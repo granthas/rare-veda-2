@@ -1,0 +1,520 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-341919-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. प्रथम अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. प्रथम अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vedant Rahsya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+वेदान्त-रहस्य
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रकाशक का निवेदन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सू
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. प्रथम अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. प्रथम अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 प्रथम अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीय अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीय अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. छठा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सप्तम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अष्टम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. नवम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. दशम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. एकादश अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. द्वादश अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. वेदान्त और वाल्मीकि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. वेदान्तिक समन्वय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. दर्शन-अनुसन्धान
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 प्रथम अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: प्रथम अध्याय<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 प्रथम अध्याय<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>प्रथम अध्याय</p>
+<p>उपक्रम</p>
+<p>‘वेदान्त’ किसे कहते हैं १ एक बात में इसका उत्तर है ‘वेदान्तों नाम उपनिपद्'----उपनिपद् ही मुख्य चेदान्त है। बादरायर्ण का ब्रह्म- सत्र-जिसे वेदान्तदर्शन कहते हें---ग्रौर उसके भाष्य, टीका तथा निवन्ध त्रादि ग्रन्थ उपनिपद् के उपकारी होने के कारण, गौण रूप से, वेटान्त हैं---‘तटुपकारीणि शारीरक सत्राणि’ ।</p>
+<p>तो उपनिपद् को ‘वेदान्त’ क्यो कहते हैं ? इसका उत्तर दो प्रकार का है। (१) स्तर के हिसाव से उपनिषद् वेद का अन्त अथवा चरम भाग है, अतएव यह वेदान्त है। पहले सहिता, उमके बाद ब्राह्मण, उसके बाद ग्रारएयक ग्रीर सव के ग्रन्त में उपनिषद् का नम्बर है। यह सहिता, ब्राह्मण, ग्रारण्यक ग्रोर उपनिषद् ही वेद है। सहिता है वेद का मन्त्रमाग, ब्राह्मण भाग में है यज की व्याख्या श्रीर विवृति तथा ग्रारण्यक में है यज के सम्बन्ध में रूपक-कल्पना एव प्रतीक-उपासना का ग्रादेश, तथा उपनिपद् में हैं चरम ब्रह्मजान का उपदेश। जान पडता है कि प्राचीन ग्रार्यसमाज में मानव-जीवन चार ग्राश्रमों में सुविन्यम्त था-प्रथम ब्रह्मचर्य, उसके बाद गाईस्थ्य, फिर वानप्रस्थ श्रीर सब के अन्त में सन्यास था। 'ब्रहाचारी भृत्वा रही भवेत रही भृत्वा वनी भवेत वनी भूत्वा प्रवजेत्।' व्रसचारी की ग्रवस्था में ग्रायं वालक वेद के मन्त्रभाग ग्रथवा सहिता को कण्ठम्थ करते थे। ग्रध्ययन समाप्त करके यार्थ युवक गृहस्थ ग्राश्रम में प्रवेश करते थे। उन ममय उन्हें वेह के ब्राह्मए भाग में वतलाये हुए यम आदि का अनुष्ठान करना पटता था। ग्रहस्य, प्रोढ जीवन में, घर-द्वार छोडकर वनी या वानप्रस्थी हैं। जाते थे । तव उनका नाम 'ग्रारएयक' होता था: पठनीय णाम्त्र वा ही नाम ‘श्रारएय क’ है। ‘श्ररएये अनुच्यमानत्वात् श्रारएय कम्’। वानप्रस्य के वाद सन्यास का नम्बर था। यही चरम ग्राश्रम है। ग्रार्थ मानव जिम समय इस ग्राश्रम में प्रवेश करता था उम ममय उमका नाम भिन्नु हो जाता था। उसी मुक्तिमार्ग के पथिक मिक्तु ग्राथवा मन्यामी के पठनीय शास्त्र का नाम उपनिपद् हैं। व्यतएव उपनिपद् वेद का चरम भाग या वेदान्त हुन्रा ।</p>
+<p>(२) उपनिपद् ब्रह्मवित्रा है। 'सेय ब्रह्मविद्या उपनिषद्-शब्द- वाच्या।' चूँ कि उपनिपद् में वेद का चरम जान ब्रह्मवित्रा निवद हुई हे इसलिए उपनिषट् वेद का शिरोभाग अथवा वेदान्त है।</p>
+<p>तो उपनिपद् को ब्रह्मविद्या क्यो कहते हैं ? क्योंकि उपनिपद् ग्रज्ञर ब्रह्मतत्त्व का प्रतिपादन करता है।</p>
+<p>येनाचरं पुरुपं वेट सत्यं</p>
+<p>प्रोवाच तां तत्त्वतो वह्यविद्याम्---</p>
+<p>मुराडक १-२-१३</p>
+<p>जिसके द्वारा उस ग्राच्रर सत्य पुरुप को जाना जाता हे, उसी त्रहाविद्या का गुरु ठीक-ठीक उपदेश करे । ब्रहा का एक सुपरिचित नाम ‘ग्रज्रर’ है। जिसका न तो ज्ञय है न व्यय, जो ग्रज्ञय-ग्रव्यय है, जो ग्रजर ग्रीर ग्रमर है वही ब्रहा है। जिस विन्या के द्वारा उस ग्रजर पुरुप वही ब्रह्मविद्या है।</p>
+<p>ग्रतएव ब्रह्म ही उपनिपद का मुख्य विषय हुत्रा त्रोर इसी लिए इसका नाम ब्रह्मविद्या है।</p>
+<p>ग्रार्य ऋषि लोग कहते थे कि ब्रह्म ही चरम जेय है--उसको जान लेने मे फिर ग्रीर कुछ ग्रजात नही रह जाता ।</p>
+<p>एतद स्म वे तद्विद्वांस आहु. पूर्व्वे महाशाला महाश्रोत्रिया न नोद्यकरचन अश्रुतम् अविज्ञातम् उदाहरिष्यतीति-छान्दोग्य, ६। ४। ५</p>
+<p>इस ब्रह्मजान को प्राप्त करके पिछले महाश्रोत्रियां ने कहा था कि श्राज से हम लोगों के लिए कुछ भी अविजात नई। रह गया।</p>
+<p>किन्त ब्रह्मतत्त्व को समझने के लिए दो त्रोर तत्त्वो को समझना पड़ता हैं---वे हैं जगत् ग्रौर जीव । इनको समभे विना ब्रह्मतत्त्व हृदयङ्गम नहीं होता । क्यांकि जीव ग्रौर जड- ब्रह्म के ये दो विमाव (aspects) हैं। गीता ने इन दोनो का नाम परा और ग्रपरा प्रकृति रक्खा है । पृथ्वी, ग्रप, तेज, वायु ग्रौर ग्राकाश ग्रादि जडवर्ग ब्रह्म की ग्रपरा प्रकृति है ग्रौर जीववर्ग--जिसके द्वारा जड जगत् धारित है---व्रह्म की परा प्रकृति है।</p>
+<p>ग्रतएव ब्रह्म को जानने के लिए ब्रह्म की परा और ग्रपरा प्रकृति--- उन्ही जीव ग्रौर जड को भली भॉति जान लेना ग्रावश्यक है। इसीलिए जीव ग्रौर जड का विज्ञान ब्रह्मविद्या का ग्राझीभूत है। फलत देख पडता है कि ब्रह्म, जड़ श्रौर जीव-यही तीन प्राचीनों का तत्त्वत्रय है, वास्तव म टन तीनों के स्वरूप और सम्बन्ध का निर्णंय करना ही समस्त दर्शन का मूल ग्रौर मुख्य समस्या है।</p>
+<p>इस तत्त्वत्रय के सम्वन्ध में ग्रार्थ ऋषियों ने उपनिषद् में जिस सत्य- ममुचय का प्रचार किया है वह speculation या निरी गवेपणा नहीं है, वह तो उनका ग्रपरोच्च, पत्यच्चीकृन मनातन मत्य है । वे कहते हें---</p>
+<p>वेदाहमेतं पुरुपं महान्तं</p>
+<p>भ्रादित्यवर्गं तमस परस्तात् ।</p>
+<p>‘मॅने उस ज्योति.स्वरूप, तमस् के परात्पर महान पुरुप को जान लिया है।' वे और भी कहते हें---</p>
+<p>थपाम सोमं अमृता अभूम</p>
+<p>श्रगन्म ज्योतिरविदाम देवान् ।</p>
+<p>‘सोमपान करके हम लोग ग्रमर हो गये हैं, हमे ज्योति की प्राप्ति हो गई है, हमने देवतात्रों को जान लिया है।' वास्तव मे इसी लिए उनके ऋषि-नाम की सार्थकता है। ऋषि का ऋर्थ है द्रष्टा (seer) जो लोग वे ही ऋषि हैं। * वही लोग ऋषि हैं जिनके विज्ञान का विषय वही सत्यस्वरूप सत्यस्य सत्य ब्रह्मवस्तु है। ग्रौर जिस ग्रन्थ में ऋषियां का प्रत्यत्त किया हुन्ना वह त्रपरोत्त् सत्य-समुचय ग्रथित है उसका नाम वेद है, उसी का शिरोभाग वेदान्त है।</p>
+<p>जव कि यह सत्य-समुचय सनातन सत्य है तव जिस प्रन्थ में उक्त सत्य निवद है वह ग्रन्थ भी सनातन है। इसी से वेद को नित्य कहने हैं। इसका यह मतलव नहीं है कि वेट के शब्द ख्रयवा उसकी भागा चिरस्थायी है। अर्थात् यह धारणा ग्रानावश्यक है कि हम लोग जिसे चेद कहते है वही वेद इम समय जिस ग्राकार में निवढ है वही साकार उसका ग्रनादिकाल से था। इसी लिए पतझलि ने 'महाभाष्य' में कहा है कि वेद की शाब्दी मावना नित्य नहीं है, उसकी तो ग्रार्थी भावना</p>
+<p>* पाश्चात्य देश में भ्रव हम इस बात को सुनने लगे है। वहाँ पर ऋपियों का नाम रक्सा गया है mystic, एक श्रमिज़ लेखक ने mysticism का लच्या इस प्रकार दिया है--The temperamental re-action to the vision of Reality-vision of Reality म्रायीत् मत्य-टर्शन, सत्य को प्रत्यच्च टेग्रना । नहीं---ग्रर्थ ही नित्य है। उसीका नाम प्रजा है; यह प्रज्ञा सदा से है त्रौर सदैव वनी रहेगी। वह नित्य है, उसका न तो च्चय होता है ग्रौर न व्यय । जो लोग ऋषि हैं वे व्यान-पवित्र दृष्टि द्वारा उस प्रजा को सिर्फ देख लेते हैं। उनके टेखने के पहले भी वह प्रजा विद्यमान थीं, जय सारी दृष्टि विलुप्त हो जायगी तव भी उक्त प्रजा वनी रहेगी। इस सम्वन्ध में ग्रन्यत्र इस प्रकार लिखा गया है---“न्यूटन के माध्याकर्पण के नियम का ग्राविष्कार करने से पहले भी माघ्याकर्पंग सोलहों ग्राने ग्रपनी शक्ति को प्रकट कर रहा था। किन्तु यूग्प में उस शक्ति के दर्शन उस ममय तक किसी को नहीं हुए थे। अतएव इस विद्या का द्रष्टा ग्रथवा ग्राविप्कर्ता न्यूटन हैं। इसी प्रकार सत्य जानं ग्रनन्त ब्रहा ( ब्रह्म सचिदा- नन्द स्वरूप है )-यह विद्या तैत्तिरीय उपनिषदु में प्रकाशित होने से पहले भी विद्यमान थी, किसी ऋषि ने ध्यानदृष्टि के यल से इस सत्य का साज्ञात्कार करके उसका प्रचार कर दिया। वे इम ग्रार्य-सत्य के सिर्फ इण्टा हैं। वह सत्य नित्य है, वह वेद ज्रनाटि है। ग्रशरीरी रूप से वह विद्या पूर्वापर विद्यमान थी, ऋषि ने तो उमे शरीर-दान कर दिया है।</p>
+<p>इस अशरीरी प्रज्ञा का नाम स्फोट है। objective भाव मे जो स्फोट है वही subjective भाव में idea है ! इसी लिए भारतीय रफोटवाद के साथ, महामनीपी सेटो के प्रचारित 'ग्राइडिया'-वाद का खासा सादृश्य देख पडता है। सेटो कहते हैं कि सारे 'ग्राइटिया' नित्य हें ग्रोर उनका ग्राधार ग्रयवा निधान Devine mind ग्रर्थात् ईर्वर का चित्त है। इस देश की भी यही शिज्ञा है कि ब्रह्म ही शास्त्रयोनि है ---‘शास्त्रयोनित्वात्’---व्रह्म से ही सारी विद्यात्रों की उत्पत्ति होती है।*</p>
+<p>व्रह्म ही प्रजा का प्राचीन प्रख़वर्ग ( सोता ) है---प्रजा च तत्मात् प्रसता पुराणी।</p>
+<p>* योनि कारणम्-शङ्कर ।</p>
+<p>इसीलिए पतझलि ने योगसूत्र मे ब्रह्म को 'पूर्वेपामपि गुरुः' कहा है।</p>
+<p>श्रस्य महतो भूतस्य निःश्वसितं यन्तेतद् ऋग्वेटो यजुर्वेदः सामवेद इत्याटि ।</p>
+<p>म्योकि जिसने जिस विगा का उपदेश दिया है उस मव का ग्रादि मूल वही है। प्रलय के ममय पर जव सुष्टि-नाटक की यवनिका गिरती है, जब सब के सब श्रमिनेता प्रलय-पयोधि के जल में हुव जाते हैं, तब वह विद्या ग्रथवा प्रजा ब्रह्म में ग्रव्यक्त या ग्रन्त- हिंत हो जाती है। फिर सुण्टि के प्रारम्भ में वे च्यादि-पुरुप ब्रह्मा के हृदय में उस विद्या ग्रथवा प्रजा का सझार कर देने हैं।</p>
+<p>ऋर्पि प्रसूत कपिल यस्तमग्रे</p>
+<p>ज्ञानैर्विभर्ति जायमानज्ञ परयेत्--- रवेत, ४। २</p>
+<p>त्रहा ने कपिलवर्ग, पहले उपजे हुए, ऋषि ( ग्रायात व्रहाा ) का ममग्र जान द्वारा भूपित किया था।</p>
+<p>यो वह्याणं चिद्धाति पूर्व</p>
+<p>यो वै नेदाश्च प्रहिणोति तस्मै--- श्वेत, ६ । १म</p>
+<p>वहा पहले ब्रह्मा को उत्पन्न करता है झौर फिर उन्ह समय वेद प्रदान करता है। वित्रा का ही दूसरा नाम वेद है। इसकी प्रतिव्वनि करके भागवतकार ने कहा है----</p>
+<p>तेने ब्रह्म हटा य श्रादिकवये मुटान्ति यत् सूरयः</p>
+<p>धाम्ना स्वेन सदा निरस्तकुहकं सत्यं परं धीमहि ।</p>
+<p>में उस सत्य स्वरूप परमात्मा का व्यान करता हूँ, जो ग्रादि कवि (ब्रह्मा) के हृदय में ऐने वंड का सञ्चार परता है जो कि सुधी लोगों के लिये भी दुर्वोध्य है आरे जो अपनी स्वम्रकाण ज्योति से ग्रजान-ग्रन्धकार को दूर करता है। इस प्रकार ग्राहि-युग में ब्रह्मा म</p>
+<p>* सहद् ऋग्वेडाडे शाखस्य । हें पूर्वकल्प के मिद्ध महात्मा लोग. जोकि प्रलय-पयोधि मे ग्रापनी ग्रपनी। जान-सवित को ग्रछती वचाये रहकर उठते हैं। इन लोगो को शिष्ट कहा जाता है। ये लोग पूर्वकल्प के अवशिष्ट अर्थात् Remnants E</p>
+<p>युगान्तेऽन्तर्हितान् वेदान् सेतिहासान्महर्पय- ।</p>
+<p>लेभिरे तपसा पूर्वं ममाढिष्टा स्वयसुवा ॥---शंकरोद्धत वचन</p>
+<p>युगान्त में वेद-इतिहान प्रसृति जो विया अन्तर्हित हो गई थी वही विद्या महर्षियां को, ब्रह्मा के ज्यादेश-कम मे, तपस्या द्वारा पुन प्राप्त हुई । व्याम और वशिष्ठ प्रमृति इमी तरह के 'शिष्ट' महापुरुप हैं। वे ममार के भले के लिए फिर टेह धारण करके, शिष्य-प्रशिण्या की पग्म्परा ढारा, जगत् में ब्रहाविद्या का पुन- प्रचार करते हैं। इम प्रकार में एक सन्वन्तर के वाट दूसरे सन्वन्तर में, जगत् में, ब्रह्मविद्या का मबाह लगातार बहता ग्हता है।</p>
+<p>इम कल्प में ब्रह्मा में किम प्रकार बहाविद्या का प्रचार हुआ था, इसका विवरण मुडक उपनिपद् में इस प्रकार दिया हुन्ना है---</p>
+<p>व्रह्या टेवाना प्रथम संवभूव विश्वस्य कर्ता सुवनस्य गोसा ।</p>
+<p>स व्रत्वविद्यां सर्व्वविद्याप्रतिष्ठां ग्रथर्थ्वाय जपेष्ठपुत्राय प्राह ॥</p>
+<p>म्रथर्व्वेगे यां प्रवटेत ब्रह्माऽथर्च्चा ता पुरोवाचाहिरे ब्रह्मविद्याम् ।</p>
+<p>स भारद्वाचाय सत्यवाहाय प्राह भारद्वाजोऽद्गिरसे परावराम् ॥</p>
+<p>-स्ररडक १।१।१--२</p>
+<p>ग्रर्थात् विश्वस्रष्टा जगदुमर्ता ग्रादिटेव ब्रह्मा ने सारी विद्याश्रो की ग्राश्रयभूत ब्रह्मविद्या ग्रपने वडे वेटे ग्रथर्वा को वतलाई । वही व्रह्मविद्या अथर्वा ने पुराकाल में अड़िर को प्रटान की। अडि़र ने वही अ ेे ज वित्रा भारद्वाज मन्यवाह को ग्रौर सत्यवाह ने ग्राझिरा को दी तथा इन ग्रगिरा ऋषि ने ही ब्रह्मविद्या के उस ग्रश का भारतवर्ष मे प्रचार किया।</p>
+<p>बहा से माप्त उस बहाविद्या का प्रचार ब्रह्मा, ऋषियों के द्वारा, जगत में करते हैं।</p>
+<p>एतद् वह्या प्रजापतये उवाच प्रजापतिर्मनवे मनु प्रजाम्य.</p>
+<p>यह ब्रह्मविद्या ब्रह्मा ने प्रजापति को, प्रजापति ने मनु को त्रोर मन ने मनुप्यों को वतलाई थी।</p>
+<p>इस प्रकार ऋषि लोग ग्रोपनिषद जान ग्रथवा वेदान्त के धारक, पालक त्रोर रचक हैं। इसी से वेदान्त का एक सार्थक विशेषण 'ऋषि- सधजण्द' है।</p>
+<p>प्रोवाच सम्यग् ऋपिसङ्घल्रम् ।</p>
+<p>यह जो ऋषिसहजुष्ट वेदान्त ग्राथवा ब्रह्मविद्या है वही उपनिषद में नियद है श्रीर उसी का श्रनुसरण करके हम उल्लिखित तत्वत्रय ग्रथति ब्रह्म, जगत ग्रौर जीव-तत्व की छान-वीन करेगे।</p>
+<p><em>Scan pages 10–17 of the <a href="https://archive.org/details/in.ernet.dli.2015.341919">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: विषय-सू">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+विषय-सू
+</div>
+</div>
+</a>
+<a href="chapter-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. द्वितीय अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. द्वितीय अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

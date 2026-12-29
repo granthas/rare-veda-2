@@ -1,0 +1,637 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-553699-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. कठरुद्रोपनिषत् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. कठरुद्रोपनिषत्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Samnyasa Upanishads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-samnyasa-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SAMNYASA UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयसूचिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अवधूतोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. आरुण्युपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. कठरुद्रोपनिषत्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. कठरुद्रोपनिषत्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 कठरुद्रोपनिषत्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. कुण्डिकोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. जाबालोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. तुरीयातीतावधूतोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. नारदपरिव्राजकोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. निर्वाणोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. परब्रह्मोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. परमहंसपरिव्राजकोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. परः हंसोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ब्रह्मोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. भिक्षुकोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. मैत्रेय्युपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. याज्ञवल्क्योपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. शाव्यायनीयोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. संन्यासोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+नामधेयपदसूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+विशेषपदसूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपनिषदां नामानि
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 कठरुद्रोपनिषत्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: कठरुद्रोपनिषत्<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 कठरुद्रोपनिषत्<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>कठरुद्रोपनिष्त्</p>
+<p>सह नाववतु-इति शान्तिः</p>
+<p>न्नह्मविद्याध्ययनम्</p>
+<p>1देवा ह वे भगवन्तमब्रुवन् । अधीहि भगवन् ब्रह्मविॄद्याम् ।</p>
+<p>स प्रजापतिरब्रवीत् ॥ १ ॥</p>
+<p>पारिब्राज्यधर्मपूरगालङ्काग यत्पदं ययुः ।</p>
+<p>तढहं कठविद्यार्थरामचन्द्रपदं भजे ॥</p>
+<p>इह खलु कृप्णयजुर्वेदप्रविभक्तेयं कठरुद्रोपनिषत् पागिबाज्यधर्मप्रकटन- व्यप्रा ब्रह्ममात्रपर्यवसन्ना विजृम्भते । अस्याः संक्षेपतो विवरणमारभ्यते । देवता- .पटल्प्रजापतिप्रश्नप्रतिवचनरूपेयमाख्यायिका विद्यास्तुत्पर्था आख्यायिकामव- ताग्यति --- देवा इति । देवकृतप्रश्नोत्तां स प्रजापतिरव्वीत् ॥ १ ॥<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">1</a></sup></p>
+<p>कटरहोपनिषत</p>
+<p>ब्रह्मविद्याङ्गसंन्यासनिरूपणम्</p>
+<p>सशिखान् केशान्निष्कुष्य, विसृज्य, यज्ञोपवीतं निष्कुष्य.</p>
+<p>ततः पुत्रं दृष्ट्रा, त्वं ब्रह्म त्वं यज्ञस्त्वं वषट्कार्रस्त्वमोंकारस्त्वं स्वाहा</p>
+<p>त्वं स्वधा त्वं धाता त्वं विधाता । अथ पुत्रो वदति । अहं ब्रह्माहं</p>
+<p>यज्ञोऽहं वपट्कारोऽहमोंक़ारोऽहं स्वाहाहं स्वधाहं धाताहं विधाताहं</p>
+<p>त्वष्टाहं प्रतिष्ठास्मीति । तान्येतानि अनुत्रजन्नाश्रुमापातयेत् ।</p>
+<p>यदश्रुमापातयेत्प्रजां विछिन्द्यात् । प्रदक्षिणमावृत्यैतचैतचानवेक्षमाणः</p>
+<p>प्रत्यायति1 । स स्वर्ग्यो भवति ॥ २ ॥</p>
+<p>किमिति। अत्र ब्रह्मविद्याङ्कतया संन्यासं निरूपयति----सशिखानिति। ब्रह्म वेद: यज्ञवपट्कागदिकं गयांनुष्ठितमननुष्ठितं व। तच्छेपपूरणं त्वदधीनमिति भवत्यात्मानमेवं ध्यात्वानवेक्षमाणः प्राचीमुदीचीं वा दिशं प्रवजेत् । चतुर्षु वर्णेषु भैक्षचर्यं चरेत् । पाणिपात्रेणाशनं कुर्यादोषधवत्प्राक्षीयाद्यथालाभमक्षीयात्प्राणसंधारणार्थं यथा मेदोवृद्धिर्न जायते । क्रशीभत्वा प्राम एकरात्रं, नगरे पचरात्रं, चतुरो मामान्वार्षिकान्यामे वा नगरे वापि वसेत । विशीर्ण वस्त्रं वल्कलं वा प्रतिगृह्य नान्यतप्रतिगृह्णीयात् । यद्यशक्तो भवति येन क्रेशसहः स तप्यते तप इति । यो वा एवं कमेण संन्यसति यो वा व्यत्तिष्ठति किमस्य यज्ञोपवीतं कास्य शिखा कथं चास्योपस्पर्शनमिति । तान्होवाच । इदमेवास्य तयज्ञोपवीतं थदात्मध्यानं, या विद्या सा शिखा, नीरै: सर्वत्रावस्थितै: कार्यं निर्वत्तयेक्रोदपात्रे । जलतीरे निकेतनं हि ब्रह्मत्रादिनो वदन्ति । अस्तमित आदित्ये कथं चास्योपस्पर्शनमिति । तान्होवाच ॥</p>
+<p>यथाहनि तथा रात्रौ नास्य नक्तम् न वा दिवा । तदप्येतद्दषिणोक्तम् । सकृद्दिवा है वास्मै भवति । य एवं विद्वानेतेनात्मानं संधत्ते संधत्ते ॥</p>
+<p>देत्रा ह वै समेल प्रजापतिमन्न्रन् । न विदामो न विदाम इति । सोऽनवीद्वद्विष्ठिस्यः । मे तद्वदतो ज्ञास्यथेति । ततो वै ते ब्रह्मिष्ठा न वदन्तो न वदन्त इत्येतत्मर्वम् । देवानां सार्ष्टितां सालोक्यतां सादुज्यतां गच्छति य एवं वेद ॥<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">2</a></sup></p>
+<p>कठाखोपनिषत अहं करोमीति पुत्रोक्तिमाकर्ण्य तं विसृज्य प्रवजनकाले तद्वियोगजाश्चपातं सन्तति- विच्छेदकरं न कुर्यात् । ततः किं इत्यत्र - प्रदक्षिणमिति । यः संन्यासादुध्र्वे स्वाधिष्ठितप्रामं स्वजनं वा प्रदक्षिणीकृत्य पुनस्तमनवेक्षमाणः प्रवजति स स्वग्यों ब्रह्मलोकं गतो भवतीत्पर्थ: ॥ २ ॥</p>
+<p>संन्यासकम:</p>
+<p>ब्रह्मचारी वेद्मधीत्य वेदोक्ताचरितब्रह्मचर्यी दारानाहृत्य</p>
+<p>प्रत्रानुत्पाद्य ताननुरूपोपाधिभिर्वितत्य, इष्ट्रा च शक्तितो यज्ञैस्तस्य</p>
+<p>संन्यासो गुरुभिरनुज्ञातस्य बान्धवैश्व । सोऽरण्यं परेत्य द्वादशरात्रं</p>
+<p>पयसाग्निहोत्रं जुहुयाद् द्वादशरात्रं पयोभक्षः स्यात् । द्वादशरात्र-</p>
+<p>स्यान्तंऽयये वैश्वानराय प्रजापतये च प्राजापत्यं चरुं, वैष्णवं त्रिकपालं</p>
+<p>अग्निम् । संस्थितानि दारुपात्राण्यय्ञौ जुहुयात् । मृन्मयान्यप्सु</p>
+<p>जुहुयात् । तैजसानि गुरवे दद्यात् । मा त्वं मामपहाय परागा नाहं</p>
+<p>त्वामपहाय परागामिति गाईपत्यदक्षिणाझ्याहवनीयेषु, अरणिदेशा-</p>
+<p>द्धस्ममुष्टिं पिबेदित्येके । सशिखान् केशान्निष्कृष्य विसृज्य यज्ञोपवीतं</p>
+<p>भूः स्वाहेत्यष्सु जुहुयात् । अत ऊर्ध्वमनशनमर्पां प्रवेशनमभिप्रवेशनं</p>
+<p>वीरांध्वानं महाप्रस्थानं वृद्धाश्रमं वा गच्छेत् । पयसायं प्रश्नीयात्सो-</p>
+<p>अस्य सायंहोमो यत्प्रातः सोऽयं प्रातः, यद्दर्शे तद्दर्शे यत्पौर्ण-</p>
+<p>मास्ये तत्पौर्णमास्यं •यद्वसन्ते केशश्मश्रुलोमनखानि वापयेत्सो-</p>
+<p>र्डम्याशिष्टोमः ॥ २ ॥</p>
+<p>कटस्त्रोपनिषत इष्ट्रा चेति । अम्रये वैश्वानराय इति मन्त्रेण संस्थितानि दारुपात्राण्यमौ जुहुयात् । तत अनेन मन्त्रेण मा त्वमिति । एतज्ञाबाळोपनिषदि व्याख्यातम् ॥ संन्यासानन्तरमुक्तलक्षणलक्षितमग्निष्ठोमादिकं तन्मन्त्रं वा न पुनरावर्तयेदिखाह— पयसेति । इत्यग्निष्टोमलक्षणमुक्तम् ॥ ३ ॥</p>
+<p>. संन्यस्तस्य कर्तव्यानि</p>
+<p>संन्यस्याग्निं न पुनरावर्तयेत् । यन्मृत्युर्जीयमावहं इत्य-</p>
+<p>ध्यात्ममन्त्राञ्जपेत् । स्वस्ति सर्वजीवेभ्य इत्युक्ता आत्मानमनन्यं</p>
+<p>ध्यायन् तद्र्ध्वबाहुर्विमुक्तमार्गो भवेदनिकेतश्चरेत् । भिक्षाशी</p>
+<p>यतिंकचिन्न दद्यात् । लेवैकं नाधावयेत् जन्तुसंरक्षणार्थं वर्षवर्जम्</p>
+<p>इति । तद्पि श्लोका भवन्ति ॥ ४ ॥</p>
+<p>कुण्डिकां चमसं शिक्यं त्रिविष्टपमुपानहौ ।</p>
+<p>शीतोपघातिनीं कन्थां कौपीनाच्छाटनं तथा ॥ ५ ॥</p>
+<p>पवित्रं स्नानशाटीं च उत्तरासङ्गमेव च ।</p>
+<p>यज्ञोववीतं वेदांश्च सर्वं तद्वर्जयेद्यतिः ॥ ६ ॥</p>
+<p>स्नानं पानं तथा शौचमद्भिः पताभिराचरेत ।</p>
+<p>नदीपुलिनशायी स्यादेवागारेषु वा स्वपेत् ॥ ७ ॥</p>
+<p>नात्यर्थ सुखदुःखाभ्यां शरीरमुपतापयेत् ।</p>
+<p>स्तूयमानो न तुष्येत निन्दितो न शपेत्परान् ॥ ८ ॥</p>
+<p>संन्यस्याप्रिं न पुनरावर्तयेत् इत्यादि निन्दितो न शपेत् परान् इत्यन्तं कुण्डिकोपनिषदि प्रायशो व्याख्यातम् ॥ ४-८ ॥</p>
+<p>कठरूद्रोपनिषत</p>
+<p>ब्रह्मचर्यलक्षणम्</p>
+<p>ब्रह्मचर्पेण संतिष्ठेदप्रमादेन मस्करी ।</p>
+<p>दर्शनं स्पर्शनं केलिः कीर्तनं गुह्यभाषणम् ॥ ९ ॥</p>
+<p>संकल्पोऽध्यवसायश्च कियानिर्वृतिरेव च ।</p>
+<p>एतन्मेथुनमष्टाङ्गं प्रवदन्ति मनीषिणः ॥ १० ॥</p>
+<p>विपरीतं ब्रह्मचर्यमनुष्ठेयं मुमुक्षुभिः । ब्रह्मचर्येण सदा स्थेयं इत्याह---ब्रह्मचर्येणेति । किमिदं ब्रह्मचर्यम् इत्यत</p>
+<p>ब्रह्मचर्यस्य फलम</p>
+<p>1यज्जगद्भासकं भानं नित्यं भाति स्वतः स्फ़ुरत् ॥ ११ ॥</p>
+<p>स एष जगतः साक्षी सर्वात्मा विमलाकृतिः ।</p>
+<p>प्रतिष्ठा सर्वभूतानां प्रज्ञानचनल्रक्षणः ॥ १२ ॥ ंब्रह्मचर्यपरिष्कृतज्ञानफलात्मा कीदृशः इत्यत आह- - यदिति ॥ प्रत्य- भूपेण स एव जगतः साक्षी ॥ ११, १२ ॥</p>
+<p>ब्रह्मभावापत्तेः ज्ञानायत्तता</p>
+<p>न कर्मणा न प्रजया न चान्येनापि केनचित् ।</p>
+<p>ब्रह्मवेदनमात्रेण ब्रह्माप्तोत्येव मानवः ॥ १२ ॥ प्रत्यगभिन्नब्रह्मभावापत्तिः ज्ञानायत्ता नान्यायत्तेत्याह---न कर्मणेति ॥१३॥<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">3</a></sup></p>
+<p>कठस्द्रोपनिषत</p>
+<p>ब्रह्मज्ञानफलम् तद्विद्याविषयं ब्रह्म सत्यज्ञानसुखाद्वयम् । संसारे च गुहावाच्ये मायाज्ञानादिसंज्ञिंके ॥ १४ ॥ निहितं ब्रह्म यो वेदु परमे व्योम्नि संज्ञिते । सोऽइनुते सकलान कामानकमेण द्विजोत्तमः ॥ १५ ॥ प्रत्यगात्मानमज्ञानमायाशक्तेश्च साक्षिणम् । एकं ब्रह्माहमस्मीति ब्रह्मैव भवति स्वयम् ॥ १६ ॥ ब्रह्मभूतात्मनस्तसादेतस्माच्छक्तिमिश्रितात् । अपञ्चीकृत आकाशः संभूतो रज्जुसर्पवत् ॥ १७ ॥ आकाशाद्वायुसंज्ञस्तु स्पर्शोऽपश्चीकृतः पुनः । वायोरग्निस्तथा चाम्नेराप अद्भुचो वसुन्धरा ॥ १८ ॥ तानि सर्वाणि सूक्ष्माणि पञ्चीकृत्येश्वरस्तदा । तेभ्य एव विसृष्टं तत् ब्रह्माण्डादि शिवेन ह ॥ १९ ॥ ब्रह्माण्डस्योदरे देवा दानवा यक्षकिन्नराः । मनुष्याः पशुपक्ष्याद्यास्तत्तत्कर्मानुसारतः ॥ २० ॥ अस्थिस्नाय्वादिरूपोऽयं शरीरं भाति देहिनाम् । योऽयमन्नमयो ह्यात्मा भाति सर्वशरीरिणः ॥ २१ ॥ ततः प्राणमयो ह्यात्मा विभिन्नश्चान्तरस्थितः । ततो मनोमयो ह्यात्मा विभिन्नश्चान्तरस्थितः ॥ २२ ॥ ततो विज्ञान आत्मा त ततोऽन्यश्चान्तरस्थितः । आनन्दमय आत्मा तु ततोऽन्यश्चान्तरस्थितः ॥ २३ ॥</p>
+<p>कटस्द्रोपनिषत योऽयमन्नमयः सोऽयं पूर्णः प्राणमयेन तु । मनोमयेन प्राणोऽपि तथा पूर्णः स्वभावतः ॥ २४ ॥ ततो मनोमयो ह्यात्मा पूर्णो ज्ञानमयेन तु । आनन्देन सदा पूर्णः सदा ज्ञानमयः सुखी ॥ २५ ॥ तथानन्दमयश्चापि ब्रह्मणान्येन साक्षिणा । सर्वान्तरेण पूर्णश्च ब्रह्म नान्येन केनचित् ॥ २६ ॥ यदिदं ब्रह्मपुच्छाख्यं सत्यज्ञानाद्वयात्मकम् । सारमेव रसं लब्ध्वा साक्षादेही सनातनम् ॥ २७ ॥ सुखी भवति सर्वत्र अन्यथा सुखिता कुत: । असत्यस्मिन् परानन्दे स्वात्मभूतेऽखिलात्मनाम् ॥ २८ ॥ को जीवति नरो जातू को वा नित्यं विचेष्टते । तस्मात सर्वात्मना चित्ते भासमानो ह्यसौ नरः ॥ २९ ॥ आनन्द्यति दुःखाढ्यं जीवात्मानं सदा जनः । यदा होवैप एतस्मिन्नदृश्यत्वादिलक्षणे ॥ ३० ॥ निर्भेदं परमाद्वैतं विन्दते च महायतिः । तदेवाभयमित्यन्तं कल्याणं परमामृतम् ॥ ३१ ॥ ंसद्रूपं परमं ब्रह्म त्रिपरिच्छेदवर्जितम् । यदा होवैष एतस्मिन्नल्पमप्यन्तरं नरः ॥ ३२ ॥ विजानाति तदा तस्य भयं स्यान्नात्र संशयः । अंस्यैवानन्दकोशेन स्तम्बान्ता विष्णुपूर्वकाः ॥ ३३ ॥</p>
+<p>कठरद्वोपनिषत ્ર૪</p>
+<p>भवन्ति सुखिनो नित्यं तारतम्यक्रमेण त ।</p>
+<p>तत्तत्पदविरक्तस्य श्रोत्रियस्य प्रसादिनः ॥ ३४ ॥</p>
+<p>स्वरूपमत आनन्दः स्वयं भाति पदे यथा ।</p>
+<p>निमित्तं किञ्चिदाश्रित्य खल्टशब्दः प्रवर्तते ॥ ३५ ॥</p>
+<p>यतो वाचो निवर्तन्ते निमित्तानामभावतः ।</p>
+<p>निर्विशेषपरानन्दे कथं शब्दः प्रवर्तते ॥ ३६ ॥</p>
+<p>तस्मादेतन्मनः सक्ष्मं व्यावृत्तं सर्वगोचरम् ।</p>
+<p>यस्माच्छोत्रत्वगक्ष्यादिखादिकर्मेन्द्रियाणि च ॥ ३७ ॥ ं</p>
+<p>व्यावत्तानि परं प्राप्तुं न समर्थानि तानि तु ।</p>
+<p>तद्वद्यानन्दमद्वन्द्वं निर्गुणं सत्यचिद्धनम् ॥ ३८ ॥</p>
+<p>विदित्वा स्वात्मरूपेण न बिभेति कृतश्चन ।</p>
+<p>एवं यस्तु विजानाति स्वगुरोरुपदेशतः ॥ ३९ ॥</p>
+<p>स साध्वसाधुकर्मभ्यां सदा न तपति प्रभुः ।</p>
+<p>तप्यतापकरूपेण विभातमखिलं जगत ॥ ४० ॥</p>
+<p>प्रत्यगात्मतया भाति ज्ञानाद्वेदान्तवाक्यजात् ।</p>
+<p>कीदर्श ब्रह्मेन्यत्र तद्विद्याविषयं ब्रह्म इत्यादिना आनन्दवल्ल्यर्थ स्पष्टी- करोति । ‘‘ब्रह्मविदामोति परम्’’ इति सूत्रवाक्यं ‘‘न कर्मणा ’’ इति वाक्येन स्पष्टीकृतम् । तदुवृत्तिस्थानीय---- ‘‘ सत्यं ज्ञानमनन्तं ब्रह्म ’’ इति वाक्यमपि ‘‘तदिद्याविषयं ब्रह्म ’’ इति वाक्येन स्पष्टीक्रुस, ‘‘यो वेद निहितं गुहायाम् ’’ इत्यादि संसारे च इति वाक्ये: स्पष्टीकरोति---संसार इत्यादिना ॥ ‘‘ यज्जगद्गा- सकं भानम '' इत्यादि' '' झानाद्वेदान्तवाक्यजान '' इत्यन्तं आनन्दवत्हीव्याग्वया- नेनेव व्याख्यातं स्यादिति मन्तव्यम् ॥ १९–४० ॥</p>
+<p>कठखोपनिषत</p>
+<p>एकस्यैव निर्विशेषब्रह्मणः सप्तधा भेदः</p>
+<p>शुद्धमीश्वरचैतन्यं जीवचैतन्यमेव च ॥ ४१ ॥</p>
+<p>प्रमाता च प्रमाणं च प्रमेयं च फलं तथा।</p>
+<p>इति सप्तविधं प्रोक्तं भिद्यते व्यवहारतः ॥ ४२ ॥</p>
+<p>मायोपाधिविनिर्मुक्तं शुद्धमित्यभिधीयते ।</p>
+<p>मायासम्बन्धतश्चेशो जीवोऽविद्यावशस्तथा ॥ ४३ ॥</p>
+<p>अन्तःकरणसम्बन्धात् प्रमातेत्यभिधीयते ।</p>
+<p>तथा तद्वत्तिसम्बन्धात् प्रमांणमिति कथ्यते ॥ ४४ ॥</p>
+<p>अज्ञातमपि चैतन्यं प्रमेयमिति कथ्यते ।</p>
+<p>तथा ज्ञातं च चैतन्यं फलमित्यभिधीयते ॥ ४९ ॥</p>
+<p>सर्वोपाधिविनिर्मुक्तं स्वात्मानं भावयेत्सुधीः । ण्कस्येव निर्विशेषब्रह्मणः सप्तधा भेदः स्वाज्ञदृष्टिविकल्पितः इत्याह---- शुद्धमिति ॥ श्रुतिः स्वकृतसूक्तवाक्यं स्वयमेव विवृणोति—मायेति । स्वाति-<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">4</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">5</a></sup></p>
+<p>कटखोपनिषत्</p>
+<p>विद्याफलमाह---- एवमिति । स मुनिर्न्रह्मभूयाय कल्पते ॥ सर्ववेदान्त- सिद्धान्तसारं प्रकट्यन्नुपसंहरति— सर्वेति । किं तत् इत्यत आह—स्वयमिति । स्वदेहादौ रूढमूलं स्वंभावमहंभावं मृत्वा मृतीः , नीत्वा स्वात्मनि विलाप्य तद्विलापनाधिकरणं स्वयं भूत्वा अधिष्ठेयसापेक्षाधिकरणतापाये निग्प्रतियोगिकं निर्धिकरणतया स्वयभेवावशिष्यते इत्यत्र---</p>
+<p>स्वात्मन्यागेपिताहोषाभासवस्तुनिगसतः ।</p>
+<p>स्वयमेव परं ब्रह्म पूर्णमद्वयमक्रियम् ॥ इति ॥ इत्युपनिषच्छन्दः कठोपनिषत्समान्यर्थः ॥ ४६, ४७ ॥</p>
+<p>श्रीवामुदेवेन्द्रशिष्योपनिषद्कसयोगिना ।</p>
+<p>लिग्वितं स्याद्विवरणं कठोपनिषदो लघु ।</p>
+<p>कठोपनिषदो व्याख्या द्विषष्टिप्रन्थसंयुता ॥</p>
+<p>इति श्रीमदीशाद्यश्रोत्तरशतोपनिषच्छास्त्रविवरणे त्र्यशीतिसंख्यापुरकं</p>
+<p>कठोपनिषद्विवरणं सम्प्रर्णम् ॥</p>
+<p><em>Scan pages 42–51 of the <a href="https://archive.org/details/in.ernet.dli.2015.553699">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p42-1">
+<p>अङ्यार् पुस्तकशालायां मुद्रिते संन्यासोपनिषत्कोशे अधोलिखितमधिकं प्रारम्भे हश्यते :---- 3 । योऽनुकमेण संन्यसति स संन्यस्तो भवति । कोऽयं संन्यास उच्यते । क्थं संन्यस्तो भवति । य आत्मानं कियाभिः सुगुप्तं करोति मातरं पितरं भार्थो पुत्रान्युहृदो बन्धूननुमोदयित्वा ये चास्यर्तिंतजस्तान्सर्वोश्व पूर्ववद्वणीत्वा वैश्वानरीमिष्ठिं कुर्यात् । सर्वस्वं दयात् । यजमानस्याङ्गानृत्विजः सर्वैः पात्रैः समारोप्यं यदाहवनीये गाईपत्येSन्वाहार्यपचने सम्यावसथ्ययोश्च प्राणापानव्यानोदानसमानान्सर्वान् सर्वेषु समारोपयेत्। सशिखान्केशान्निष्कृष्य, विम्ठ्य यक्कोपवीतं, निष्कम्य, पुत्रं दृष्ट्रा, त्वं ब्रह्म त्वं यज्ञरूत्वं मर्वमित्यनुमन्त्रवेत् । यद्यपुत्रो&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>उ १, प्रत्यायन्ति, बद्यचर्याद्याश्रमाचारप्रकटनपूर्वकं क्रमसंन्यासमाह--- ब्रह्मचारीति । ब्रह्म- चर्यं समाप्याथ गुर्वनुज्ञयोदाह्याथ दारानाहृत्येति । तदनुरूपोपाधिभिः संयोज्याथ&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>यज्जगद्धासकमित्यारभय आसमाप्ति अड्यार् पुस्तकशालायां मुक्ति कोशे न दश्यते.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>रेकेणं मायास्ति नास्तीति विश्रमासंभवप्रबोधसिद्धं शुद्धमित्यभिधीयते ॥ स्वाज्ञान-&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>तानवताग्तम्यानुरोधेन सर्वोपाधिविनिर्मुक्तम् ॥ ४१–४९ ॥</p>
+<p>विद्याफलम्</p>
+<p>ं एवं यो वेद तत्त्वेन ब्रह्मभूयाय कल्पते ॥ ४६ ॥</p>
+<p>सर्ववेदान्तसिद्धान्तसारं वच्मि यथार्थतः ।</p>
+<p>स्वयं मृत्वा स्वयं भूत्वा स्वयमेवावशिष्यते ॥ ४७ ॥</p>
+<p>इत्युपनिषत् ॥&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. आरुण्युपनिषत्">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. आरुण्युपनिषत्
+</div>
+</div>
+</a>
+<a href="chapter-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. कुण्डिकोपनिषत्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. कुण्डिकोपनिषत्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

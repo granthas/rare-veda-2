@@ -1,0 +1,554 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-341919-text/chapter-12.html">
+<link rel="prev" href="chapter-11.html">
+<link rel="next" href="chapter-13.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. नवम अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. नवम अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vedant Rahsya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+वेदान्त-रहस्य
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रकाशक का निवेदन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सू
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीय अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीय अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. छठा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सप्तम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अष्टम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. नवम अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-12.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. नवम अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 नवम अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. दशम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. एकादश अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. द्वादश अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. वेदान्त और वाल्मीकि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. वेदान्तिक समन्वय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. दर्शन-अनुसन्धान
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 नवम अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9">Chapter 9: नवम अध्याय<a class="headerlink" href="#chapter-9" title="Permanent link">&para;</a></h1>
+<h2 id="91">9.1 नवम अध्याय<a class="headerlink" href="#91" title="Permanent link">&para;</a></h2>
+<p>-असत् से सत् की सृष्टि ( creation ab mhilo,--out of nothing )-इसका अनुमोदन भारतीय दर्शनशास्त्र नही करता---</p>
+<p>नासत् उत्पद्यते न सत् विनश्यति ।</p>
+<p>ग्रसत् उत्पन्न नहीं होता; सत् का विनाश नहीं होता ।</p>
+<p>नाभावात् भावोत्पत्तिः ।</p>
+<p>ग्रभाव से माव कभी उत्पन्न नहीं हो सकता।</p>
+<p>इसी लिए इस मत से सृष्टि का अर्थ creation नहीं है--- ग्रवस्था,--जो विलीन ( latent ) या उसका अविर्माव, उसका प्रकट patent ) होना । इस मत से सृष्टि अनादि है, जगत् का न तो आदि एकीसूत हो जाता है,--फिर सृष्टि के समय विश्व वहा से आविर्भुत व्याकृत होता है। पर्याय क्रम से संष्टि होने के बाद प्रलय हो जाता है त्रौर प्रलय हो चुकने पर फिर सृष्टि होती है। इसी से नपनिपद् ने कहा है---</p>
+<p>ग्रचग तमसि लायते तम परे देवे एकीभवति ।</p>
+<p>श्राद्धर तमस् में लीन होता हैं। तमस् परमात्मा में एकीभृत होता है।</p>
+<p>यही ग्राशय ईश-उपनिपद् का है---</p>
+<p>तस्मिन् अपो मातरिश्वा दधाति ।---ईश, ४।</p>
+<p>मातरिश्वा ( प्रार्ग ) उस ( ब्रह्म ) मे अप् रखता है ।</p>
+<p>श्रप्=कांरणार्णंब=ग्रब्यक्त प्रकृति--“ग्रप एव ससर्जादी”-- मनु । मातरिश्वा = प्राण = पुरुष ।</p>
+<p>इस सम्वन्व में विष्णुपुराण का वचन है—</p>
+<p>प्रकृतियां मयाख्याता व्यक्ताच्यक्तस्वरूपिगी।</p>
+<p>पुरुपश्चाप्युभावेतौ लीयेते परमात्मनि ॥--विष्णु० ६।४।३=</p>
+<p>व्यक्त श्रौर श्रव्यक्त स्वरूप प्रकृति तथा पुरुप दोनों ही परमात्मा मे लीन होते हैं। प्रलय के समय प्रकृति ग्रौर पुरुप व्रह्म मे विलीन हो जाते हैं. इससे ब्रह्म का एक सार्थक नाम नारायण है। नार का ग्रायन (ग्राश्रय)=नारायण्। नार का ग्रर्थ है कारणार्ण्य (ग्रन्यक्त प्रकृति )---ग्रीर नार का ग्रथं है नर ( पुरुप ) का समूह। पलय के समय पर वहा ही प्रकृति श्रौर पुरुप टोनो का निधान रहता है। उम समय पुरुप ग्रौर प्रकृति दोनो ही वहा में विलीन हो जाते हैं। उस त्रयतस्था में एक एकाकार ब्रह्म के सिवा ग्रौर कुछ भी नही रहता 🖡 इस ग्रयस्था को लच्च्य करके श्रुति ने कहा है----</p>
+<p>सदेव सोम्य इदमग्र श्रासोद् एकमेवाद्वितीयम् ।</p>
+<p>हे सोम्य ! आदि में यह सभी सत्, एकमेवादितीय ब्रह्म था।</p>
+<p>'धात्मा वा इद्मग्र घासीत् ।---पुत॰</p>
+<p>पहले यह समी परमात्मा ही था-।</p>
+<p>फिर प्रलग्न का श्रन्त होने पर ब्रहा को सुष्टि उत्पन्न करने की इच्छा हुई</p>
+<p>स ऐकत एकोऽहं बहु-स्याम् प्रनायेय ।</p>
+<p>में एकमेवादितीय हूँ; मैं बहुत होऊँगा, मैं सुष्टि करूँ गा।</p>
+<p>तव उमीमें लीन (latent) विश्व फिर व्यक्त (patent) हुम्रा, उसमें तिरोहित जगत् फिर ग्राविर्भंत हुन्रा--- उसने सृष्टि की !</p>
+<p>म तप तप्त्वा इटं सर्व्वम् असजत यदिटं किञ्च-तैत्ति० २ । ६</p>
+<p>उसने तप करके यह सारी सुष्टि उत्पन्न की-यह सव जो कुछ है ।</p>
+<p>जगत को उत्पन्न करके ब्रह्म ने क्या किया ?</p>
+<p>तत् सृष्ट्वा तदेव अनुप्राविशत्-तैत्ति० २ । ६</p>
+<p>जगत् को उत्पन्न करके ब्रह्म उसी मे समा ( ग्रनुप्रवेश कर ) गया ! इसी अनुप्रवेश-तत्व की हमे आलोचना करनी हैं । क्योंकि भारतीय भूमा-वाद का यह एक प्रधान ग्रश है।</p>
+<p>मोऽमन्यत एतासां प्रतिब धनाय अभ्यन्तरं विविशामि । स वायुरिव झात्मान इत्वाम्यन्तरं प्राविणत् ।--मैत्री, २ । ६</p>
+<p>उसने सोचा कि इनके वोवन ( जगाने ) के लिए प्रवेश करूँ । उसने मानो वायुरूप होकर अम्यन्तर मे प्रवेश किया।</p>
+<p>इसी भाव को लच्च करके गीता में भगवान कहते हैं---</p>
+<p>भया ततमिदं सन्वम् जगदन्यक्तमूर्त्तिना ।</p>
+<p>ग्रन्यक्त मूर्ति द्वारा मैं इस सारे जगत् मे व्याप्त हो रहा हूँ। इसी लिए विश्व के वीच कोई जट पदार्थ (dead matter) नहीं है। सभी पदाथ उसके जीवन से उज्जीवित हैं, उसके प्राणों से अनुप्राणित हें, उसकी युति से युतिमय हें श्रीर उसकी भाति से चिन्मय हैं। विश्व इस जगत् में ऐसा कुछ भी नहीं है जिसमें वह अनुप्रविष्ट नहीं है ।*</p>
+<p>न तदस्ति विना यव् स्याव् मया सूतं चराचरम् 1--गीता ।</p>
+<p>जगत में ब्रहा ने प्रवेश किया। जगत ने उसे ढक लिया, वह मानों जगत् के भीतर छिप रहा।</p>
+<p>टेवात्मर्शीक स्वगुर्खेर्मिगूहाम् ॥--- श्वेत, ॥ । ३</p>
+<p>महेश्वर की शक्ति स्वसुरा से निगृढ हो गई।</p>
+<p>स एव इह प्रविष्ट'। आनसायेम्यो यथा चुरः चुरधाने अवहित. स्यात् विश्वम्भरो वा विश्वम्भरकुलाये तं न पश्यन्ति ।--- ह० १/। ४। ७</p>
+<p>उसने जगत् में 'प्रवेश किया । 'वह नखाग्र पर्यन्त अनुप्रयिष्ट हो गया---जिस प्रकार उत्तरा अपने घर में वैठ जाता है, जिस प्रकार ग्राग ग्ररणि में छिपी रहती है। उसको कोई देख नहीं पाया।</p>
+<p>वह मानों संसार में गुम 'हो गया'। पानी में जिस तरह नमक की डली घुल कर भिल जाती है, उसी तरह वह खो गया-वह हूँ दने पर मी नहीं मिला।</p>
+<p>इस भाव को लच्च करके श्वेताश्वतर ने कहा है--- यस्तूर्णनाम इव'तन्तुंभिः 'प्रधानजै' स्वभावतो देव एक' स्वमावृणोत् ।</p>
+<p>6 1 90</p>
+<p>मकडी जिस प्रकार जाले को तानकर उसमें ग्रापने तई घर लेती है उसी प्रकार उसने प्राकृतिक जगत्-जाल मे अपने आप को आवृत कर लिया ।</p>
+<p>* अध्यापक जगदीराचन्ड वसु उद्गिद् . थौर धातव पदायों में प्राणों के स्पन्दन का अनुभव करके जड धौर जीव की एकता प्रमाणित कर रहे हैं। वे प्रारा और कुछ नहीं, विश्व में अनुप्रविष्ट इसी यहा का प्राखन है।</p>
+<p>पाधात्य दर्शन की आपा में इसे Impanence झहते हैं। न्त्रस क्या सिर्फ़ जगत् में ही Immanent है--अनुप्रविष्ट है ? क्या चह निरा विश्वानुग है ?</p>
+<p>पाश्चात्य दार्शनिक जिसे Pantheism कहने हैं उसकी शिज्ञा ऐसी ही है। उस मत से ब्रह्म जगतू को उत्पन्न करके जगतु में ही निःशेप हो जाता है। दूध जिस प्रकृार दुही के रूप में विकृत हो जाता है, मेघ जिस प्रकार वृष्टि के रूप में पर्य्यवसित हो जाता है उसी प्रकार ब्रह्म जगत् के रूप में परिएत हो रहा है। दुही वुन जाने पर जिस प्रकार दूध नहीं रह जाता, पानी बरस जाने पर जिस प्रकार फिर मेघू नहीं रह जाता, वेसे ही जगत् हो जाने पर फिर ब्रह्म नही रह गया। वह जगत् में निःशेषित हो गया।</p>
+<p>भारतीय भूमा-वाद इस मत का समर्थन नहीं करता। भारतीय भूमा-बाद की शिक्ता यह है---</p>
+<p>विष्टम्याहं इदं कृत्स्नं एकांशेन स्थितो जगत्।</p>
+<p>न्गीता, १० । ४०</p>
+<p>भगवान् एकाशमात्र द्वारा सारे जगत् को व्याप्त किये हुए हैं।</p>
+<p>इस का मतलय यह है कि ब्रह्म के जगत् में अनुप्रवेश कर जाने 'पर मी प्रपञ्च की ससीमता में 'उसकी असीमता नही डूवतां, क्योंकि ब्रहाज्योति का भवाश ही विश्व के सृष्टि-स्थिति-सहार कार्य के लिए ·पर्याप्त होता है । अर्थात् व्रह्म विश्वानुग होकर मी विश्वातिग रहता है । इसी लिए अन्नुग्वेद के ऋषि ने हजारों वर्ष पहले पुरुषसूक्त में कहा था----</p>
+<p>सा भूमि विश्वतो वृत्वा अत्यतिष्टद् दशाङ्गलम् ।</p>
+<p>सारी भूमि का द्यावरण करने पर मी ईश्वर दस आहल आधिक -रहा ।</p>
+<p>एतावान् अस्य महिमा अतो ज्यायाश्व पूरुपः ।</p>
+<p>पादोऽस्य विश्वाभूतानि त्रिपादस्यामृतं दिवि ॥</p>
+<p>इसकी इतमी महिमा है। किन्तु पुरुष (परमेश्वर) इंसमें भी वटा है। उसकी एक चौथाई में सारा विश्व है---ग्रीर तीन ग्रश विश्वा-- तिग. ग्रमत है। 🐲</p>
+<p>नारायण उपनिषदु में भी यही मान है----</p>
+<p>यच किञ्चित् जगत् सन्वं दृश्यते अयतेअपि वा।</p>
+<p>घन्तर्वहिश्च तत् सन्तें ज्याप्य नारायण स्थितः ॥</p>
+<p>-१३ अनुवाक '</p>
+<p>जगत में जो कुछ देख या सुन पडता है उस सब के भीतर झौर बाहर भी नारायण व्यास है।</p>
+<p>यही शिचा मैत्री उपनिषद में भी है---</p>
+<p>इत्यसौ च त्मा अन्तर्वहिश्च अन्तर्वहिश्च ।--- १ । २</p>
+<p>वह परमात्मा जगत् के भीतर भी है श्रौर बाहर भी।</p>
+<p>इसी सुर में सुर मिलाकर ईश उपनिषद ने कहा है---</p>
+<p>तदन्तरस्य सब्वैस्य तदु सब्वैस्यास्य वाह्यतः ।</p>
+<p>वह जगत के भीतर भी है त्रौर जगत के बाहर भी है।</p>
+<p>गीता की भी यही शिखा है----</p>
+<p>वहिरन्तश्च भूतानाम् ।--- १३ । १४</p>
+<p>भूतो ( प्राणियो ) के भीतर भी बहा है त्र्यौर वाहर भी है।</p>
+<p>इसी लिए तैत्तिरीय उपनिषद ने जगत में वहा के ज्यनप्रवेश का वर्णन करके साथ ही साथ कहा है----</p>
+<p>* But He will not be merged in His work</p>
+<p>For vast as that work seems to us, to Him it is but a little thing That marvellous individuality is not lost and only a portion thereof suffices for the life of a Kosmos-Annie Besant तत् सद्या तदेवानुप्राविशत् । तद् अनुप्रविश्य सञ्च त्यञ्च अभवत् । निरुक्तव अनिरुक्तव । निर्लयनव अनिलयनव विज्ञानव धविज्ञानछ सत्यञ्च अनृतंच ।-- २ं । ६</p>
+<p>ब्रह्म ने जगत् की सुष्टि करके उसके भोतर अनुप्रवेश किया । जगत् मे अनुप्रविष्ट होकर ब्रह्म सत् भी हुआ और त्यत् भी-निवक्त हुआ और अनिरुक्त-निलयन हुआँ और अनिलयन-विज्ञान हुआ ग्रोर ग्रविज्ञान-छत्य हुग्रा ग्रौर ग्रन्त । *</p>
+<p>इसी बात की प्रतिथ्वनि करके मैत्री उपनिषद् ने कहा है----</p>
+<p>जिप्वेकपात् चरेद् ब्रह्म त्रिपात् चरति चोत्तरे ।</p>
+<p>सत्यानृतोपभोगार्था द्वेतीभावे। महात्मन. ॥---- 1 99</p>
+<p>तिलोकी में ब्रह्म का एक चरखमात्र है, उत्तर में उसके तीन चरण हैं। सत्य और अनृत का आस्वादन करने के लिए ही उस महात्मा का द्वैतमाव हुन्ना है।</p>
+<p>इन अुतियों का तात्मर्य यह है कि ब्रह्म जगत् में अनुप्रविष्ट होकर विश्वानुग होते हुए मी माथ ही माथ विश्वातिग वना रहा । पाश्चात्य</p>
+<p>Panthusm की अपेक्ता भारतीय भूमा-वाद में यह एक विशेषता</p>
+<p>हे। भारतीय भूमा-वाद एक छोर जिस प्रकार ब्रहा को विश्वातिग</p>
+<p>भगवान (Bytra-cosmic Deily) मात्र कहने को अनिच्छक है,</p>
+<p>उसी प्रकार ब्रह्म को केवल विश्वानुग-विश्व के मध्य में नि.शेपित</p>
+<p>श्राच्यापक ढासन ने उक्त श्रुति का श्रनुवाद इस तरह किया है----</p>
+<p>Brahman in creating the universe enters into it as</p>
+<p>Being expressible, self dependent, consciousness, reality, while it in harmony with its own nature peisisis as the</p>
+<p>Opposite-inexpressible, independent, unconsciousness, unreality -P, 83 (Immanont) कहने में भी अनिच्छक है । अत्यपुत भारतीय भूमा-नाद पाश्चात्य Deism अग्रेर Pantheism इन दोनों मतुवादों सेस्वतन्त्र है । Deism का जो सत्याश है और Pantheism का जो -साराश है, इन दोनों के अपूर्व समन्तुय के ऊपर ही भारतीय भूमा-वाद मतिष्ठित है।</p>
+<p>हम अगले अध्याय में इस भूमा-वाद की अन्यान्य बातो को सम्माने -की चेष्टा करेंगे।</p>
+<p>दर्शम अध्याय जुगत में किसी और भी हम क्यों न देखे, वहीं इस शक्ति के उत्स कीउत्सारित देखते हैं । आकाश में महाज्योतिक मंगडल वडे वेग से घूमरहा है, चन्द्र, सुरी, यह और तारा कोई भी स्थिर नही हैं--- तव अनन्त रहा है, चन्द्र, पुर्यु, अह आए तारा कार मा एपर गुरा हु------------------------------------</p>
+<p>पहले पहल शक्ति का विविध वैचित्र्य देखकर हम उद्भान्त होते हैं, लुमुमते हैं कि शक्ति के अनन्त मेद हैं। किन्तु वैज्ञानिक की दृष्टिसे बिश्व मर में शक्तिपुझ का बिश्वेषण कर देने से इम जान संकते हे कि भौतिक शक्ति में कितनी ही विचित्रता क्यों न हो, वह छः विमागों के ही अन्तर्गत है—गति, उत्ताप, आलोक, तड़ित, चौम्बक औररसायनशक्ति । विज्ञान की भाषा में इस शक्तिषट्क का नाम है—</p>
+<p><em>Scan pages 140–147 of the <a href="https://archive.org/details/in.ernet.dli.2015.341919">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-11.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. अष्टम अध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. अष्टम अध्याय
+</div>
+</div>
+</a>
+<a href="chapter-13.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. दशम अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. दशम अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

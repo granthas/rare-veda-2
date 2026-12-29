@@ -1,0 +1,676 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-478129-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. প্রিত ব্রাহ্মণ কে? - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. প্রিত ব্রাহ্মণ কে?
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Gyankanda O Karmakanda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+হিন্দুশাস্ত্র / জ্ঞানকাণ্ড ও কর্ম্মকাণ্ড
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভূমিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+স্থচী পত্ৰ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. হিন্দুশান্ত্র / জ্ঞানকাণ্ড ও কর্মকাণ্ড
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. সাধক ও তীর্থ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. বর্ণ বিভেদ
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. প্রিত ব্রাহ্মণ কে?
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. প্রিত ব্রাহ্মণ কে?
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 প্রিত ব্রাহ্মণ কে?
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. সন্ন্যাগী ও মুনি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. শাস্ত্রপাঠের নিয়ম
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. সত্য ত্রেতারাদি যুগভেদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ন্বর্গ ও নরক
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. মুক্তিলাভের কয়টী পথ আছে ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. পরমেশ্বর কি স্বয়ৎ জগৎকার্য্যরূপে পরিণত হইয়াছেন, অথবা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. প্রাচীন ভারতবর্ষের সামাজিক অবস্থা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 প্রিত ব্রাহ্মণ কে?
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: প্রিত ব্রাহ্মণ কে?<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 প্রিত ব্রাহ্মণ কে?<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>প্রিত ব্রাহ্মণ কে?</p>
+<p>দ্বিবিধা ত্রাহ্মণা রাজন্ ধর্মশ্চ দ্বিবিধঃ স্মৃতঃ।</p>
+<p>ম. তা. মো. ৪. ২৬ / ৪০ /</p>
+<p>মহারাজ ব্রাক্ষণ হুই প্রকার কর্মা নিরত ও কর্মা বিরত। ধর্মও দ্রুই প্রকার প্রব্তি ধর্ম ও নিরতি ধর্ম।</p>
+<p>পুর্ব্বকালে ভারতবর্ষে হুই শ্রেণীর ব্রাক্ষাণ. ছিলেন। এক শ্রেণীর ভ্রান্মণেরা বেদাদি শাস্ত্র অধ্যয়ন করত উপনিষদ উক্ত বন্ধতত্বজ্ঞান লাভ করিয়া যথার্থ ব্রাহ্মণ নামের উপযুক্ত হইতেন । তাঁহারা আপনারা ক্রিয়া কাণ্ডে আবন্ধ থাকিতেন না তবে তম্বারা অজ্ঞ লোকদিগের উপকারের সন্তাবনা আছে এইরপ বিবেচনা করিয়া তাহাদিগকে তাহার ব্যবস্থা দিতেন মাত্র। অপর এক শ্রেণীর ব্রাহ্মণ ছিলেন তাঁহারা তত্ত্র জ্ঞানাদি বিষয়ে অপর জাতি নকল অপেক্ষা কিছুমাত্র খ্রেষ্ঠ ছিলেন না তবে ব্রাহ্মণ বংশে জন্ম, এবং তল্লিবন্ধন সাত্তিক ভাববিশিষ্ঠ ও শৌচাচারাদি নিয়ম নিষ্ঠ থাকায় তাঁহাদিগকেও ব্ৰাহ্মণ শব্দে অভিছিত করা হইত।</p>
+<p>ভগবানু বাসে শুকদেবকে প্রহৃত ত্রাঙ্গাণের লক্ষণ সন্থন্ধে বলিয়া- ছিলেন, যথা,---</p>
+<p>বন্ধজ্ঞানপ্রতিষ্ঠং হি তং দেবা ত্রান্ধণং বিচঃ।</p>
+<p>ম. তা. মেগ. ম. ৬৩ ৷ ২২ ৷</p>
+<p>ষাহার ব্রক্ষজান বিষয়ে প্রতিষ্ঠা জন্মিয়াছে, দেবতারা তাঁহাকেই বান্দাণ বলিয়া অবগত হন।*<sup id="fnref:p164-1"><a class="footnote-ref" href="#fn:p164-1">1</a></sup> 300</p>
+<p>হিম্ফুশান্ত্র।</p>
+<p>ভগবান শিব বলিয়াছেম,---</p>
+<p>বেদ্যাতাজপেনৈব ত্রান্ধণো ন হি শৈলজে।</p>
+<p>ত্ৰক্ষজ্ঞানং যদা দেবি তদা ব্ৰাহ্মণ উচ্যতে ।</p>
+<p>নীলতন্ত্র নবম ত্রিংশৎ পটলোহধ্যায়।</p>
+<p>হে পার্ব্বতি! কেবল মাত্র সন্ধ্যা বা গায়ত্রী জপের দ্বারাই যে প্রকৃত ব্রাক্ষাণ্য লাভ হয় তাহা নহে, যখন মনুষ্য ব্রক্ষজান প্রাপ্ত হয় তখনই তাহাকে ব্ৰাহ্মণ বলা যায়।</p>
+<p>ভগবান্ মহু উত্তম ও অধমভেদে চারি প্রকার ব্রাক্ষণের উলেখ করিয়াছেন; যথা,---</p>
+<p>জ্জননিষ্ঠা দ্বিজাঃ কেচিৎ তপোনিষ্ঠান্তথাপরে।</p>
+<p>তপঃস্বাধ্যায়নিষ্ঠাশ্চ কর্মনিষ্ঠাস্তথাপরে ॥</p>
+<p>মন্থু. ৩/১৩৪/</p>
+<p>কতকগুলি ব্রাহ্মণ আয়জ্ঞাননিষ্ঠ, কতকগুলি তপঃ পরায়ণ, কতক- গুলি তপদ্যা ও বেদাধ্যয়ন উভয়নিষ্ঠ এবং অপর কতকগুলি যাগযজ্ঞাদি কৰ্মনিষ্ঠ।</p>
+<p>মনু এই চতুর্বিধ ত্রাক্ষণের মধ্যে জ্ঞাননিষ্ঠ ত্রাক্ষণেরই প্রাধান্য সর্বাত্র বর্ণনা করিয়াছেন। অধিক কি তিনি জ্ঞানকেই ভ্রাক্ষণের প্রম তপদ্যা ও সাধন বলিয়া নির্দেশ করিয়া গিয়াছেন। যথা,-</p>
+<p>रेकीम्ड विविधाः आश्र कर्ड्र कवाखनकिनान्।</p>
+<p>প্রাপ্নোতি নৈব ব্রাক্ষণ্যমবিধানাৎ কথঞ্চন॥</p>
+<p>म. छो. (मो. स. १९ १२, ८। ঋত্, খজু. ও সামাদি বেদাধ্যয়ন, গুরুতজ্ঞাবা, ও ব্রন্দাচর্ধ্যের অনু- ষ্ঠান করিলেই যে ভ্রাহ্মণ বলিয়া পরিগণিত হইতে প'রা যায় তাহা 7(2121 বন্দিণ্য লাভের প্রক্ত পথ পরিত্যাগ করিয়া কেবল ভুরিদক্ষিণ যজের অমুষ্ঠান করিলেও ব্রাহ্মণ্য লাভ হর না 1-8।</p>
+<p>জ্ঞানকাও ও কর্মাকাও।</p>
+<p>505</p>
+<p>ত্রাহ্মণস্থ তপো জ্ঞানং তপঃ কল্রস্য রক্ষণং।</p>
+<p>বৈশ্যস্থ তু তপো বাৰ্দ্তা তপঃ শৃদ্ৰস্থ সেবনং ॥</p>
+<p>মনু ১১ ২৩৬</p>
+<p>ত্রামণের পক্ষে জ্ঞানই উৎক্লফ তপদ্যা। ক্ষজিয়ের পক্ষে প্রজা- পালন বা দেশরক্ষা করাই শ্রেষ্ঠ তপদ্যা। বৈশ্যের পক্ষে ক্রষিকর্ম এবং শ্বদ্রের পক্ষে দ্বিজাতিগণের সেবাই সর্বাপেক্ষা উত্তম তপদ্যা জানিবে।</p>
+<p>মহাভারতে ভ্রাম্বাণদিগের অনুষ্ঠেয় যজ্ঞসম্বন্ধে এইরপ লিখিত আছে;--</p>
+<p>আলন্ডযজ্ঞাঃ কল্রাস্ত হবির্যজ্ঞা বিশঃ স্মৃতাঃ।</p>
+<p>পরিচারযজ্ঞাঃ শৃদ্রাস্ত তপোযজ্ঞ। দ্বিজাতয়ঃ ॥</p>
+<p>म. डा. (म. स. १४ 1 00)</p>
+<p>এই মোকের টীকায় তপঃ শব্দের অর্থ টীকাকার লিখিয়াছেন "ত্রকোপাসনং"। অর্থাৎ ত্রকোপাসনাই ত্রাক্ষণের উৎকৃষ্ট যজ্ঞ। ক্ষজিয়দিগের পক্ষে পশু হনন, ইত্যাদি।</p>
+<p>মহাভারতের মোক্ষ ধর্ম পর্ব্বাধ্যায়ের ৬৪। ১২ শ্লোকে লিখিত আছে, ‘‘জপযজা দ্বিজাতয়ঃ’’ অর্থাৎ জপই ব্রাক্ষণদিগের যুক্ত।</p>
+<p>ভগবান কপিলদেবের উক্তিতে এক ছানে এইরপ লিখিত আছে,-</p>
+<p>অনারন্তাঃ স্থুয়তয়ঃ শুচয়ো ত্রন্ধসংস্থিতাঃ।</p>
+<p>বন্ধলৈব স্ম তে দেবাংস্তর্পয়ন্ত্যয়তৈ যিণঃ ।</p>
+<p>म. जो. (मो. व. 28 1 २० 1 কর্মত্যাগী, ধৈর্যান পাঁৱ বন্ধত মহাত্মারা ত্রন্দের সাক্ষাৎকার ষারাই অন্ততাকাক্রী দেবগণকে তৃগু করিতে পারেন।</p>
+<p>হিন্দুগান্ত্ৰ ৷ 202</p>
+<p>ঐ অধ্যায়ের ৩০ শ্লোকের টীকায় টীকাকার লিখিয়াছেন,—‘‘ঈদৃশং उांचानाः वाखांदा मूछा कर्मात्र मड्डा यांगंकांतमना रख देि । মনু প্রথমতঃ সাধারণ ভাবে লিখিলেন,----</p>
+<p>ঋষিযজ্ঞং দেবযজ্ঞং ভূতযজ্ঞ সর্বদা।</p>
+<p>নৃযজ্ঞৎ পিতৃযজ্ঞঞ্চ যথাশক্তি ন হাপয়েৎ ॥</p>
+<p>মনু ৪ । ২১ ।</p>
+<p>ঋষিযুক্ত অর্থাৎ বেদাধ্যয়ন, দেবযুক্ত অর্থাৎ হোমাদি অগ্নিহোত্র কর্শ্ম, ভূতযজ্ঞ অর্থাৎ ইতর জীবদিগের উদ্দেশে অন্নাদি দান, মহুষ্যযজ্ঞ অর্থাৎ অতিথিসেবা এবং পিতৃষজ্ঞ অর্থাৎ তর্পণ, এই সমুদায় যজ্ঞ সুর্বদা যথাশক্তি পরিত্যাগ করিবেক না।</p>
+<p>ইঙার পরের শ্লোকেই তিনি আবার লিখিলেন,---</p>
+<p>এতানেকে মহাযজ্ঞানু যজ্ঞশাস্ত্রবিদো জনাঃ।</p>
+<p>অনীহমানাঃ সততমিন্দ্রিয়েম্বের জ্বহৃতি ৷৷</p>
+<p>মন্থ ৪।২২।</p>
+<p>কতিপয় যজ্ঞশাস্ত্রবেত্তা জ্ঞানবান্ গৃহন্থ এইরপ (পঞ্চবিধ) মহা- যজ্জের কিছুমাত্র অনুষ্ঠান না করিয়া, কেবল পঞ্চবুদ্বীন্দ্রিয়ে পঞ্চ- প্রকার জ্ঞানের সংযমনরূপ যজ্ঞ নির্ব্বাহ করিয়া থাকেন।</p>
+<p>টিকাকার কুন্নুক ভট্ট লিখিয়াছেন,—</p>
+<p>“ব্রুনিষ্ঠানাং বেদসয়াসিনাং গৃহস্থানাম্মী বিধয়:।”</p>
+<p>বৈদিক কর্মকাত হইতে নিয়ত্ত ব্রহ্মনিষ্ঠ গৃহস্থদিগের পক্ষে এই- রপই বিধি।</p>
+<p>এতদ্যতীত ভগবান মনু আরও অনেক কথা বলিয়াছেন বাছল্য ভেরে নৈ সমন্ত উলেখ করিলান না। ( “কর্মকাও কার্ছাদের জন্য ?” নামক প্রেন্তাব (দেশ)।</p>
+<p>खानकाथ ७ कर्माकाथ।</p>
+<p>5000</p>
+<p>ভগবান ব্যাস এ সহস্কে এতদুর পর্য্যন্ত লিখিয়াল্লেন খে,---</p>
+<p>নৈতাদৃশং ত্রাক্ষণস্যান্তি বিভং</p>
+<p>যথৈকতা সমতা সত্যতা চ।</p>
+<p>भौमः विधिर्मखविधानमार्कवः</p>
+<p>তপস্বিতা চোপরমঃ ক্রিয়ান্ড্যঃ।</p>
+<p>म. डा. (मा. इ. २ 1 ७९ 1</p>
+<p>বান্দণের পক্ষে একাকিত্ব, সম্ভা, সভ্য, সচ্চরিত্রতা, অহিংসা, সরলতা, তপস্বিতা এবং ক্রিয়া কলাপ হইতে নির্ত্তি অপেক্ষা উৎক্লস্ট বিত ( ধন ) আর কিছুই নাই।</p>
+<p>‘‘বজ্রহটী’’ নামক গ্রন্থে ডগাবান্ মৃত্যঞ্জয়াচার্য্য কর্তৃক ‘‘ব্রান্মণ কে ?" এই বিষয়ের একটা স্থম্পর বিচার বিস্তারিতরপে বর্ণিত হই- রাছে। সংক্ষেপে নিম্নে তাহার মর্ম্ম উদ্ধার করিয়া দিন্ডেছি। বথা,—</p>
+<p>বজ্রস্কচীং প্রবক্ষ্যামি শাস্ত্রমজ্ঞানভেদনং।</p>
+<p>দুষণং জ্ঞানহীনানাং ভূষণং জ্ঞানচক্ষুষাং 🛚</p>
+<p>ৰক্তস্থচী নামক অজ্ঞানবিনাশক গ্ৰন্থ বলিতেছি, ইহা অজ্ঞানী- निदर्गत शत्क मुषन अवः ज्वानीनिटर्गत शत्क जूषन-चत्रश्र ।</p>
+<p>কোহসো ত্রাক্ষণো নাম, কিং জীবঃ কিং দেহঃ কিং জাতিঃ কিং বৰ্ণঃ কিং ধৰ্মঃ কিং পাণ্ডিত্যং কিং কৰ্ম কিং জ্ঞানমিতি।</p>
+<p>ব্ৰাহ্মণ শব্দে কাছাকে বুৰায় ? জীবাত্মা কি ? অথবা 'জীবের দেহ কি ? অথবা জাতি কি ? বৰ্ণ কি ? কিষা ধৰ্ম কি ? পাণ্ডিতা কি ? কৰ্ম কি ? স্প্ৰধবা জ্ঞান কি ?</p>
+<p>অর্থম করেকটা থিষর খণ্ডন করিয়া তিনি বলিলেন যে, যারি বল শাউবিহিত বিবাহদারা ত্রামণ পিতা এবং ত্রামনী মাজা হলতে হাঁহা--</p>
+<p>হিন্দুশান্ত্র। দৈর জন্ম হর তাঁহারাই ত্রান্মণ, তাহা হইলে বেদ এবং স্থৃতি পাঁস্রাদিতে প্রসিন্ধ অনেক মহর্ষিকে অব্রাত্মণ বলিতে হয়। যথা,- খ্র্যাশস, कोनिक, बाल्गोकि, माउन, वराखा, मालुका, वहत्र, एत्रहाज, रपन- राग्त * इंडानि।</p>
+<p>যদি বল যে পিতা মাতা উভয়েই যদিও ব্রামাণ না হয় অন্ততঃ পিতা ব্রাহ্মন হইলেও সন্তান ব্রাহ্মন হইতে পারে তাহাতেও দেখা যায় যে বিশ্বামিত্র প্রভৃতি অনেক শ্বযি ক্ষভিয়ের ওরসে (ক্ষভিয়ার গর্ডে) জন্মগ্রহণ করিয়াও শান্তে ত্রান্মণ শব্দে উলিখিত হইয়াছেন।</p>
+<p>* ভগবান ব্যাসদেবের জন্ম রন্তান্ত অনেকেই অবগত আছেন। পরাশরের ঔরসে অবিবাহিতা কৈবর্ত্ত কন্যা সত্যবন্তীর গর্বে তাঁহার জন্ম হর। (সূত্রবতী ক্রিয়ের বীর্য্যে মৎস্যের উদরে জন্মগ্রহণ কলে কৈবৰ্ত্ত বাধীৰর তাঁহাকে প্রতিপালন করে, পরে ভীম্মের পিডা শান্তমুদ্ধান্তার সহিত উছিার বিবাহ হর। )</p>
+<p>ভরম্বান্সের জন্মসন্বন্ধে এইরপ কথিত আছে যে রহস্পতি কামাতুর হইয়া তদীয় জ্যেষ্ঠ ভাতার পত্নী ‘‘মমতার’’ গর্ভাবন্থার তাঁহাতে উপগত হন, কিন্তু গৰ্ভস্থ শিশু আপনার ছানসঙ্কীর্ণতা ভয়ে পদাযাত ষারা রহম্পতির শুক্র বাহির করিয়া ফেলিয়া দেয়। রহম্পতির বীর্য্য অব্যর্থ, প্রতরাং ভূমিতেই ভরদ্বাজ জন্মিলেন। এই সময় মমতা কহিলেন, “রহস্পতে ! তুমি এই শিশুর ভরণপোষণ কর।” রহস্পতি কহিলেন, "আমাদের উভয়ের সন্মতিক্রমেই ত এই সন্তান জন্মিরাছে স্বতরাং তুমিই ইহাকে ভরণ কর।" এইরপে উভন্নেই বিষাদ করিয়া সেই শিশুকে পরিত্যাগা করিয়া যান। ‘‘দ্বাজং ভর’’ উদ্ভন্ন পিতা মাতা কর্ত্তক এই বিবাদ থিষয়ক বাক্য উপলক্ষে শিশুর নাম ভরমাজ হইয়াছিল। स्वागृत पूनि इतिगेत गार्ड, मांधुका (छटकत गार्ड, चराखा कनतन, বান্মীকি বন্মীকে, ইউ্টাদি রপে সকলে জন্মগ্রহণ করেন। े অনৈকেরই এইরপ বারণা আছে লে, ডগবান্ রামচল্লের জন্মের বহুসংখ্য খংসর পুর্বের রাগ্যীকি কর্তুক রাজারণ দেখা হইরাছিল। কিন্তু</p>
+<p>জানকাও ও কর্মকান্ত।</p>
+<p>300</p>
+<p>বর্ণ বিশেষদারা বে ত্রামাণ হর তাহাও নতে। কারণ (সন্তুগুণ প্রযুক্ত ) ব্রান্নণ মাত্রেরই যে শুক্ল বর্ণ হয় তাহা মহে। ক্ষজির মাত্রে- রই যে ( সত্ত ও রজোগুণ প্রযুক্ত ) রক্ত বর্ণ হয় ডাহাও নহে। এই- . রাপে দেখা যায় যে বৈশ। মাত্রেরই যে (রজঃ ও তদোগুণ প্রহুক্ত) শাতবৰ্ণ অথবা শুক্ৰমাত্ৰেরই যে (তমোগুণ প্রযুক্ত) ক্লম্ববর্ণ হয় তাছাও মহে। কি বর্ত্তমান সময়ে আর কি পুর্ব্বকালে চিরকালই অনেক হলে ইহার বিপরীত দেখা যায়, অতএব বর্ণবিশেষের ছারা কদাপি ত্রামাণ হইতে পারে না।</p>
+<p>ধর্ম, কর্ম, জ্ঞান, পাণ্ডিত্য প্রভৃতি বিষয় সম্বন্ধেও এইরপে বিবিধ প্রকার আপত্তি উত্থাপন করিয়া সর্বব শেষে তিনি ব্রাহ্মণের লক্ষণ সম্বন্ধে এইরপ মীমাংসা করিয়াছেন; যধা,---</p>
+<p>করতলামলকমিব পরমাত্মাহপরোক্ষেণ ক্লতার্থতয়া শন- দমাদিযত্ত্রশীলো দয়ার্জ্জবক্ষমাসত্যসন্তোষবিগুবো নিরুদ্ধ- মাৎসগ্যদন্তদন্মোহো যঃ স এব ত্রাহ্মণ ইত্যুচ্যতে। তথাহি, ‘‘জমনা জায়তে শুদ্রঃ সংক্ষারাহ্চ্যতে দ্বিজঃ। राजांगांगांगुरावित्था वन्न जानांति वान्नगेः ""ेहेति । মহর্ষি বাল্মীকি আপনি লিখিয়াছেন যে রামচন্দ্রের লঙ্কাজরালির অনেক পরে তিনি রামায়ণ লিখিতে প্রের হইয়াছিলেন। ক্রতিবাস পণ্ডিত বঙ্গভাষার যে রামায়ণ লিখিয়াছেন তাহার সহিত মূল বাল্যীক রামায়ণের অনেক বিষয়েই এইরপ প্রভেদ দেখা যায়। যথা,—ডারিখের জন্ম রত্তান্ত সম্বদ্ধে তিনি যেরপ অলোকিক ব্যাপার লিখিয়া গিয়াছেন, মূল বাল্মীকিতে নেরপ নাই। বাল্মীকি লিখিয়া- ছেন যে, ভগীরখ তাঁহার পিতা বর্ত্তমানে জন্মগ্রহণ করেন ; এবং জন্ম হইতেই তিনি আছি চন্দ্ৰ মাধনাদি বিশিষ্ঠ আডামিক দেই- সন্দার ছিলেন।</p>
+<p>. वा. ता. बानकाक अमानर्ग अतर कर नई कर्षा</p>
+<p>Email ... -545 জ্বত এব এক্মবিধান্নলো নান্য ইতি নিশ্চয়ঃ। তজ জ্ঞান- তারতম্যেন কল্রিরবৈশ্যে) তদভাবেন শৃদ্ধ ইতি সিদ্ধান্তঃ।</p>
+<p>যিনি করতলন্থিত আমলকী ফলের ন্যায় অপরোক্ষ রেপে. পরমান্ধার সন্তা উপলব্ধি করিয়া রুতার্থ হইয়াছেন, যিনি শনদমাদি সাধন বিষয়ে যত্ত্রণীল, যিনি দয়া ক্ষমা সত্য সরলতা ও সন্তোষ প্রভৃতি জণ সম্পন্ন এবং যিনি মোহ মাৎসগ্য ও দন্তাদির দমন বিষয়ে যতুবান্ তাঁহাকেই কেবল ব্রাহ্মণ বদা যায়। কারণ শান্ত্রে কথিত আছে “জন্ম काल मकल्बे भुज थारक ; शत उश्माय्यांति मश्कांत आख घटेल দ্বিজ, বেদাভ্যাস করিলে বিপ্র, আর ত্রন্ধকে জানিলে তবে ত্রামণ বলিয়া গণ্য হয়। অতএব ইহা নিশ্চয় হইল যে ব্রকানিষ্ঠ ব্যক্তিই কেবল ব্ৰাশ্বণ, অন্যে নহে। সেই জ্ঞানের ম্যুনাধিক্য দ্বারা ক্ষজিন্ন বৈশ্য আর তাহার অভাকদারা শুদ্র হয়। ইতি। ন্ডগাবান অত্রি কহিয়াছেন,— ব্রস্বতত্ত্বং ম জানাতি ব্রহ্মস্থত্রেণ গর্ব্বিতঃ ।</p>
+<p>তেনৈব স চ পাপেন বিপ্রঃ পশুরুদায়তঃ ॥</p>
+<p>অন্তি. সং. 1</p>
+<p>যে বাক্ষণ ব্ৰহ্মতৰ অবগত নহেন, অংচ যিনি ব্ৰহ্মত ধায়ণে গর্বিত, তিনি সেই পাপবশত: ব্রিপ্রশা নামে অভিছিত হইয়া থাকেন।</p>
+<p>বন্মজান এবং ত্রন্মাপাসনাই যে ত্রান্মণত্বের প্রধান লক্ষণ তাহা দেখাইবার নিমিত্র শান্ত্রোক্ত বচন প্রমাণ উদ্ধৃত করিবারও বিশেষ প্রোজন নাই। (কি জানবান কি অজাৰ) বালগ মাত্রকেই প্রতি মুহুর্তে বে ( এঁকার রশ) প্রশ্ব উট্টারণ করিতে হর, তাহাই র্টাহাদের সেই</p>
+<p>कानकाथ ७ कर्माकाथ।</p>
+<p>369 উপাস্য পর ব্রন্ধকে প্রতিপন্ন করিতেছে *। ব্রান্দাদিগের গায়জী ্ মন্ত্র, 🕇 ত্রামাণ্রিগের আচমন মন্ত্র সকলই সেই ত্রহ্মকে প্রতিপন্ন করে।</p>
+<p>* মাণ্ডুক্যোপনিষদের গৌড়পাদীয় কারিকার এইরপ লিখিত व्योटह ; यथा,--</p>
+<p>যুঞ্জীত প্রণবে চেতঃ প্রণবো ব্রহ্ম নির্জয়ং।</p>
+<p>প্রণবং হীশ্বরং বিদ্যাৎ সর্বন্য হাদি সংস্থিতং।</p>
+<p>সর্বব্যাপিনমোঙ্কারং মত্রা ধীরো ন শোচতি।</p>
+<p>মা. উ. গোঁ, কা. ১ম প্রকরণ, ১৪,১৮।</p>
+<p>প্রণবেতে চিত্ত সমাধান কর, প্রণবই ভরশ্ন্য বন্ধ। ১৪।</p>
+<p>প্রণাব অর্থাৎ ওঁকারকে সর্ব্ব প্রাণীর হাদয়ছিত অন্তর্যামী পরমেশ্বর রপে জানিও। ওঁকারকে আকাশের ন্যায় সর্ব্বব্যাপী ভ্রন্মরপে অবগত হইয়া পণ্ডিত ব্যক্তিয়া শোক হইতে উত্তীৰ্ণ হন, অৰ্থাৎ নিত্য আনন্দ লাভ করেন। ১৮।</p>
+<p>শকর আমী ইহার ভাব্যে লিখিয়াছেন, -- সর্বপ্রাণিজাতঁন্য স্মৃতি- প্রত্যয়াস্পদে হৃদরে ছিত্মীশ্বরং প্রণবং বিদ্যাৎ সর্বব্যাপিনং ব্যোমবৎ ওঙ্কারমান্ত্রানমসংসারিণং ধীরে। বুদ্ধিমান্ মন্ত্রা ন শোচতি। শোক- নিমিত্তামুপপতে:। তরতি শোকমাত্মবিদিতি চ্চতিড্য: ।</p>
+<p>ণ তদমৃতং সাশায়ল্রী তৎ পরমং ব্রন্মেতি।</p>
+<p>তুরীর: পাদ:॥</p>
+<p>কর্ণাদ ১/২/১২ হুত্তের ভাষ্যে ছান্দোগ্য আঁতির বচন।</p>
+<p>গায়জী অবিনাশী পরবন্ধ। উহা বন্দের তুরীয় (চতুর্থ) পাদ; অর্থাৎ উহা ত্রন্দের হুঠির অতীত অবন্থাকেও প্রকাশ করে। "निर्वाकादवन्न छेशानना इत्र-कि मा ?" जरुः "जरु?" मायक अखान-</p>
+<p>LIBRARY बन्न (मर्थ)</p>
+<p>Remmin 1 300 এডাতীত, ব্রদাধিৎ * ও বন্ধবাদী ঋষি এবং বেদান্তপারগ ত্রান্সণের जन्मान गर्दा माखिर जबिक मिथा योत्र अरेश मिरे विमोलमांख अ किवन ত্রমের কথাতেই পরিপূর্ণ।</p>
+<p>মহবি' ডরম্বাজ পিতামহ ব্রহ্মাকে জিজাসা করিয়াছিলেন ;---</p>
+<p>কো ত্রাহ্মণঃ।</p>
+<p>ব্ৰাহ্মণ কে ?</p>
+<p>পিতামছ উত্তর করিলেন.--</p>
+<p>ত্তমবিৎ স এব ত্রামণঃ।</p>
+<p>যিমি ব্ৰহ্মকে জানেন তিনিই ব্ৰাহ্মণ।</p>
+<p>নিরালদ্বোপনিষৎ।</p>
+<p>छेलेनइम काल खांचन तालकनिर्गातक (य थेनेव, वाहि धिवर সাবিত্রী উপদেশ করা হয়, তুঃখের বিষয় এই যে তাহার অর্থ বিষয়ে ভাহাদিগকে একণে সম্পূর্ণরপে অন্ধকারে রাখা হয়। কিন্তু ওগবাশ্ লিব দশবিষ সংস্থার বর্ণন প্রসক্ষে উপনয়ন সংস্কারেরও সমন্ত অনুষ্ঠান আল্যোপ্লান্ত বর্ণন করিয়াছেন, এবং এ সম্বন্ধে তথায় তিনি এইরপ দিখিরাচেন ; যথা,---</p>
+<p>শ্রাবরিত্বা ত্রিধাতারং সর্বমন্ত্রময়ং শিবে।</p>
+<p>ব্যাহ্বতিত্ররমুচ্চাধ্য সাবিত্রীৎ আবয়েদগুরুঃ ।</p>
+<p>भूनः खनवमूकार्या मावितार्थः खक्र स्वापि ।</p>
+<p>ত্র্যক্ষরাত্মক তারেন পরেশঃ প্রতিপাদ্যতে।</p>
+<p>* শকুন্তানামিবাকাশে মৎস্যানামিব চোদকে !</p>
+<p>रामर यथा न मुल्गाउ उभा उन्मविमार गीजिः ।</p>
+<p>R 51. CAL 8. 158 1</p>
+<p>त्मयांगि काटर्ग म्हाडि जशकरा गटेकविगः ॥</p>
+<p>A. 51. (A. 4. SEITA I</p>
+<p>জানকাও ও কর্মকাও।</p>
+<p>302</p>
+<p>পাতা হর্জা চ সংস্রুষ্ট। যো দেবঃ প্রক্ততেঃ পরঃ 🛚</p>
+<p>অন্সে দেবস্ত্রিলোকাত্মা ত্রিগুণং ব্যাপ্য তিষ্ঠতি।</p>
+<p>অতো বিশ্বনয়ৎ ব্ৰহ্ম বাচ্যৎ ব্যাহাতিভিন্ত্ৰিভিঃ।</p>
+<p>তারব্যাহৃতিবাচ্যো যঃ সাবিত্র্যা জেয় এব সঃ</p>
+<p>ম. নি. ত. ৯ম উল্লাস।</p>
+<p>হে পার্শ্বতি! তদনন্তর গুরু সর্ব্বমন্ত্রময় প্রণব (অর্থাৎ ওঁকার) তিনবার অবণ করাইয়া এবং ব্যাহ্যতিত্রের (অর্থাৎ ভূ: ভুব: স্ব:) উচ্চারণ করিয়া, তাহাকে সাবিত্রী অর্থাৎ গায়ন্ত্রী অবণ করাইবেন।</p>
+<p>পুনর্কার প্রণব অর্থাৎ ( ওঁ ) উচ্চারণ করিয়া গুরু সেই বালককে সাবিত্রী অর্ধাৎ গায়জীর ( অর্থ নিম্ন লিখিত রপে ) বলিরা দিবেন। 241.-</p>
+<p>যে দেবতা প্রকৃতির অতীত শ্রেষ্ঠ পুরুষ, যিনি এই জ্ঞাতের অফ্রা, পাঁতা ও সংহর্তা, সেই পরম পুরুষ পরমেশরই (অ. উ. ম.) এই ত্রিঅক্ষর সংযক্ত তার অর্থাৎ প্রণব দারা প্রতিপাদিত । *</p>
+<p>উঁকার যাঁহাকে প্রতিপন্ন করিতেছে সেই পরমেশ্বর এই , বিলো- কের আত্মা সরপ, এবং তিনি এই ত্রিগুণময়ী প্রকৃতিকে ব্যাপিয়া অবন্ধিতি করিতেচেন, অতএব এই বিশ্বময় অবন্ধিত যে পরব্রম তিনিই ব্যান্ধতি ত্রয়ের বাচ্য।</p>
+<p>প্রণৰ এবং ব্যাহ্নতির বাচ্য থিনি, সাবিত্রীরও বাচ্য তিনি জানিবে।</p>
+<p>পুনর্বার ভগান শিব গায়ন্ত্রীর অর্থ আরও স্পষ্ট রপে বলিতে-<sup id="fnref:p174-1"><a class="footnote-ref" href="#fn:p174-1">2</a></sup></p>
+<p>· হিন্দুলাত । 220-</p>
+<p>জগন্ধপদ্য সৰিতৃঃ সংজ্ঞ ফুর্দীব্যতোবিডোঃ ॥</p>
+<p>অন্তর্গতং মহর্দ্রের বরণীয়ং যতাত্মতিঃ।</p>
+<p>ধাায়েম তৎপরং সত্যং সর্ব্বব্যাপি সনাতনং ॥</p>
+<p>যো ভর্গঃ সর্ব্বসাক্ষীশো মনো বুদ্ধীন্দ্রিয়াণি নঃ।</p>
+<p>ধর্মার্থকামমোক্ষেরু প্রেরয়েদ্বিনিয়োজয়ে ॥</p>
+<p>इत्यग्र्य्यु जाः वक्तविम्रागामिमा ममुखकः।</p>
+<p>শিষ্যৎ নিয়োজয়েদ্দেবি গৃহন্থা শ্রমক শ্বস্থ ॥</p>
+<p>ম. নি. ত. ৯ম উলাস।</p>
+<p>र्ष (खा) जिः चत्र भ जर्त्र जो भे श्रिम बंद्र आ माहित्यंत्र मन युक्ति धवर ইন্দ্রিয় সকলকে ধর্ম অর্থ কাম মোক্ষে প্রেরণ করিতেছেন এবং তাহাতে নিযুক্ত রাধিতেছেন সেই জগৎঅঊা থিতুর সর্ব্বত ব্যাপনশীল, নিত্য, এবং মধার্থভূত যে জ্যোতির্ময় উজ্জ্বল সতা, সংযতচিত ব্যক্তিগণ ব্লাহার উপাদনা করিয়া থাকেন, তাহা ধ্যান করি।</p>
+<p>উত্তম গুৰু উপনয়ন কালে সেই বালক শিষ্যকে এই রূপ অর্থযুক্ত বন্ধ বিদ্যার উপদেশ করিয়া তাহাকে গৃহন্থালমোচিত কর্মে প্রবর্তিত করিবেন। ( কারণ কলিতে, প্রকৃত বের চর্যালের নাই। )</p>
+<p>পাণ্ডবদিগের অরণ্যবাস কালে যখন মহাত্মা ভীম সপ কর্তৃক আক্রান্ত হইগ্নাছিলেন, সেই সময় ধর্মিকল্রেষ্ঠ মহান্দ্রা যুধিষ্ঠির সর্পযোনি- প্রাপ্ত সেই রাজর্ধির প্রক্ষের যথোপযুক্ত উত্তর প্রদান দ্বারা ত্রাতাকে ন্দাসন্ন বিপদ হইতে মুক্ত করিতে যাইয়া জাঁহার সহিত এইরপ কথা ৰাৰ্তা কহিয়াছিলেন ; যথা,-- “গৃথিষ্ঠির কহিলেন, হে বিষধর। আপনি যথেচ্ছ প্রশ্ন কৰুন; যদি বোধহুর যে এবিষরে আপনার প্রীতি উৎপাদন করিতে সমর্থ হইব, তাহাহইলে অবশ্যই আপনার প্রশ্নের প্রত্যুত্তর প্রদাঘ করিব। কিন্ত লাপণি ব্ৰমিশের বেদ্য নির্বিদেষ পুরুত্তক লবগাত হইয়াছেম কি না, জাত দা হেরা আমি আশনরি বাক্টের প্রত্যুত্তর প্রদান করিব গাঁগি</p>
+<p>জ্ঞানকাণ্ড ও কর্ম্মকাণ্ড।</p>
+<p>333 “সর্প কহিলেন, হে যুধিষ্ঠির! তোমার বাক্যদ্বারা তোমারে বুদ্ধিমান্ বলিয়া বোধ হইতেছে; অত এব ভ্রাক্ষণ কে? এবং বেদ্যই বা কি? ইহার উত্তর প্রদান কর। “যুধিষ্ঠির কহিলেন, যে ব্যক্তিতে সত্য, দান, ক্ষমা, শীল, অন্তশংসা, তপ ও মৃণা লক্ষিত হয়, সেই ব্যক্তিই ব্রাহ্মণ; এবং যাঁহাকে প্রাপ্ত হইলে আর শোক হুঃখ থাকে না, সেই স্থখহুঃখবর্জিত নির্বিশেষ ব্রশাই বেদ্য ; যদি আপনার আর কিছু বলিবার থাকে বলুন।"</p>
+<p>শ কালী প্রসন্ন সিংহের অনুবাদিত মহাতারত।</p>
+<p>“বনপর্বর” “আজগর পর্ব্বাধ্যায়” ১৮০ অ.।</p>
+<p>ত্রান্দাদিগের মধ্যে যাঁহারা ত্রন্মজানলাভে যতুবান না হন, এবং যাঁহারা দেই জ্ঞানলাভার্থে বেদাদি শাব্র অধ্যয়ন না করিয়া অন্য রপে জীবন অতিবাহিত করেন, ত্রাক্মণবংশে জন্মগ্রহণ করিলেও শাস্ত্রকারগণ ভাঁহাদিগকে প্রকৃত ত্রাহ্মণরপে উল্লেখ করেন নাই। यशा ; जगवान वागन कहितारहन,-"'मूभ' वांचान, कार्ट्छत रखी, हर्षात মৃগ, মনুষ্যবিহীন আম এবং জলবিহীন কুপ এই কয়েকটিই সমান ,"</p>
+<p>ব্যাস সংহিতা, ৪র্থ অধ্যায়।</p>
+<p>মনুও অবিকল এইরপ অভিপ্রায় প্রকাশ করিয়াছেন। (মন্থু 213091)</p>
+<p>মমু আঁরও বলিয়াছেন যে, ‘‘বেদাধ্যয়ন ও বেদ শাস্ত্রের অনুশীলন না করিয়া যে সকল ত্রান্দাণ অন্য বিষয়ে পরিশ্রম করেন, তাঁহারা জীবিতাবস্থাতেই শুদ্রত্ব প্রাপ্ত হন।” ( মনু ২।১৬৮। )</p>
+<p>ভগবান ব্যাসদেব বেদ বিষয়ে অজ্ঞ, মুর্খ ত্রাকাণদিগের সম্বয়ে এতদুর পর্য্যন্ত লিখিয়াছেন যে,---</p>
+<p>বেদপূর্ণমুখ্য বিপ্রাং স্নভুক্তমপি ভোজয়েৎ।</p>
+<p>म চ মুখ ২ নিরাহারং , বড় রাত্রমুপবাসিনং ॥</p>
+<p>बाग मर्डिडा, हर्ष वहां हा ।</p>
+<p>হিন্দুগান্ত। 202</p>
+<p>ষে ত্রাক্ষণের মুখে বেদ শান্ত্রের কথা সর্বদা শুনিতে পাওয়া যায়, তিনি যদি উত্তম রূপে ভোজন করিয়া থাকেন তথাচ তাঁহাকে যতু. করিয়া আবার খাওয়াইবে; কিন্তু মুখ ব্রাক্ষণ যদি আহার না পাইয়া চয়রাত্রি উপবাদী থাকে তথাচ তাহাকে কোন প্রকার আহারীয় দিবে</p>
+<p>বেদ অধ্যয়ন করিয়া ব্রন্ধনিষ্ঠ না</p>
+<p>হইলে বেদাধ্যয়ন বিফল।</p>
+<p>বেদ পাঠ করিলে, বা বেদশিরোভাগা উপনিষদ পাঠ করিলেই ষে মনুষ্য ব্রহ্মধিষয়ক হুক্ম জ্ঞান হারদেন করিতে পারিবেন তাহা য কোন নিশ্চর নাই, কারণ শাস্ত্র পাঠ করিলেও আবার শাস্ত্র সকলের মধ্যে স্বন্ধরপে প্রবেশ করিবার শক্তি বা শিক্ষা থাকা আবশ্যক করে।</p>
+<p>তদ্বেদ গুহোপনিষৎসু গৃঢ়ং</p>
+<p>তদু ব্রহ্মা বেদতে ব্রহ্মযোনিম।</p>
+<p>. যে পূৰ্বাং দেবা ঋষয়শ্চ তদ্বিহ-</p>
+<p>স্তে তন্ময়া অমৃতা বৈ বভুবুঃ॥</p>
+<p>শ্বেতাশ্বতর ৫।৬। ও তি। সমগ্র বেদ অর্থাৎ কর্মকান্তীর বেদের মধ্যে পরমেশ্বর অপ্রকাশ্য ভাবে বর্ণিত হইয়াছেন, উপনিষদ বা বেদশিরোভাগেও তাঁহার মহিমা গুঢ় রপে বর্ণিত হইয়াছে। ত্রনা সেই বেদপ্রতিপাদিত দেবতাকে জান্দেন। পূর্ব্বে যে সমন্ত দেবতা ও ঝবিগাণ তাঁহাকে জানিয়াছেন তাঁহারাও তন্মর হইরা অমর হইরাচেন। sataata e astata 1</p>
+<p>300</p>
+<p>ঋচো অক্ষরে পরমে ব্যোমনু</p>
+<p>যন্মিন্ দেবা অধি বিশ্বে নিবেছঃ।</p>
+<p>যন্তন বেদ কিয়চা করিষ্যতি</p>
+<p>য ইত্তদ্বিহন্ত ইমে সমাসতে ॥</p>
+<p>শ্বেতাগ্বতর ৪া৮ চ্চেতি।</p>
+<p>দেবতারা সকলে যাঁহাকে আশ্রয় করিয়া অবস্থিতি করেন সেই পরমাকাশসদৃশ অক্ষর পুরুষকেই ঋত্ যজ্ব প্রভৃতি বেদ সকল প্রতিপন্ন করে। অতএব যে ব্যক্তি বেদাধ্যরন করিয়াও তাঁহাকে জানিতে না পারে, ঋদ যজু প্রভৃতি বেদ সকল তাহার কি করিতে পারিবে? (অর্থাৎ কোন উপকারেই আসিবে না)। কিন্তু বেদাধ্যয়ন করিয়া যাঁহারা তাঁহাকে জানিতে পারেন তাঁহারাই রতার্থ হইয়া অবস্থিতি করেন।</p>
+<p>যতো বেদাঃ পুরুাণানি বিদ্যোপনিষদন্তথা।</p>
+<p>শ্লোকাঃ সুত্রাণি ভাষ্যাণি যচ্চান্যদ্বান্থায়ং কচিও ॥</p>
+<p>বেদাম্ববচনং যজ্ঞে ত্রন্ধচর্য্যং তপো দমঃ।</p>
+<p>শ্রদ্ধোপবাদঃ স্বাতন্ত্র্যমাত্মনো জ্ঞানহেতবঃ ॥</p>
+<p>শ্বেতাশ্বতর উপনিষদের ভ্যয্যে ভগাবান্</p>
+<p>শঙ্করস্বামিপ্লত যাজ্ঞবল্বেকার বচন।</p>
+<p>যেহেতু বেদ, পুরাণ, উপনিষদ এবং অন্যান্য যাবতীয় প্রকার रिमा, लांक, चूब, छांया वा जनगाना य किडू वांका, यज्जकाल (राम भांठ, जनाग्रा, उभागा, देखिन्न निधार, अक्षा, उभयांग नां निर्क्षनजा প্রভৃতি হত কিছু ধর্ম, এ সমন্তই কেবল সেই এক আত্মার তত্ত্ব জানিবার নিমিত্ত। (পুতরাং সেই তত্ত্ব বিষয়ক জ্ঞান লাভ হইলেই সমস্ত সার্থক হয়, নতুবা সমন্তই বিফল জানিবে)।</p>
+<p>হিন্দুশান্ত ৷ 158</p>
+<p>শব্দবন্ধণি নিষ্ঠাতো ন নিষ্ঠা স্যাৎ পরে যদি।</p>
+<p>শ্রমন্তস্য শ্রমফলোহুধেমুমিব রক্ষতঃ ॥</p>
+<p>31. 221221221</p>
+<p>যদি শব্দত্রশে অর্থাৎ বেদেতে নিষ্ঠা থাকে, কিন্তু যদি পরত্রশ্বে ‘ দেরপ নিষ্ঠা না থাকে, তাহাহইলে বন্ধ্যা থেনু রক্ষকের ন্যায় কেবল পরিশ্রম মাত্র সার হয় জানিবে ৷</p>
+<p>অধীত্য চতুরো বেদান্ সর্বশাস্ত্রাণ্যনেকশঃ।</p>
+<p>ব্রন্মতত্ত্বং ন জানাতি দর্ব্বী পাকরসং যথা॥</p>
+<p>মুক্তিকোপনিষদ।</p>
+<p>যে সকল মনুষ্য চারি বেদ এবং অন্যান্য বিবিধ প্রকার শাস্ত্র অধ্যয়ন করিয়াও ব্রন্মতত্ত্ব অবগত হইতে না পারে, তাহারা পাক কার্য্যে নিযুক্ত দক্ষী অর্থাৎ হাতা বা তাড়র সমান। অর্থাৎ হাতা বা তাড় যে প্রকার পাকরসের মধ্যে ভ্রমণ করে কিন্তু আস্বাদ অনুভব করিতে পারে না, তাহারাও সেইরপ।</p>
+<p>ন ধ্বদং বেদমিত্যান্থর্বেদো ব্রহ্ম সনাতনং।</p>
+<p>उम्मविम्रां इटा यस म विखा विम्लां तभा ॥</p>
+<p>জানসঙ্গলিনী তন্ত্ৰ।</p>
+<p>খতু সামাদি বেদকে প্রকৃত বেদ কহা হয় না, সনাতন পরবক্ষই প্রকৃত বেদ; যিনি ব্রহ্ম বিদ্যাতে রত তিনিই বেদপারগ বাহ্মণ।</p>
+<p>তৈলধারামিবাচ্ছিন্নং দীর্ঘঘণ্টানিনাদবৎ।</p>
+<p>অৱাচ্যৎ প্রণবব্যঙ্গং যন্তং বেদ স বেদবিৎ ॥</p>
+<p>উ. গী. ১।২৩।</p>
+<p>যিনি তৈলের ধারার ন্যার এবং দীর্ঘষণ্টানিনাদের ন্যায় অবিচ্ছিন্ন রপে দেই বাক্যাতীত অথচ প্রণবের মাগ্রা প্রকাশিত ব্রহ্মকে জামেন তিনিই থেদবিৎ, অন্যে নহে।</p>
+<p>জ্ঞানকাণ্ড ও কর্মকাণ্ড।</p>
+<p>330</p>
+<p>ভগবান শঙ্কর স্বামী বলিয়াছেন ;--</p>
+<p>অবিজ্ঞাতে পরে তত্ত্বে শাস্ত্রাধীতিস্তু নিক্ষলা,!</p>
+<p>বিজ্ঞাতে২পি পরে তত্ত্বে শাস্ত্রাধীতিস্তু নিক্ষলা।</p>
+<p>বি. চ. ৬১ ৷</p>
+<p>পরমতত্ত্ব জ্ঞাত হইতে না পারিলে বেদাদি শাস্ত্রাধ্যয়ন বিফল মাত্র। এবং পরমতন্ত্র বুঝিতে পারিলেও শাস্ত্র অধ্যয়নের আর আবশ্যকতা থাকে না। অতথ্য কেবল মাত্র পরমতত্ত্ব অবগত হওয়াই বেদাদি শাস্ত্র অধ্যয়নের উদ্দেশ্য। সে উদ্দেশ্য সিদ্ধ না হইলেই শাস্ত্র অধ্যয়ন নিক্ষল।</p>
+<p>নিত্যশব্দ অর্থাৎ স্ফোট।</p>
+<p>ভগবান পাণিনির মতে শব্দ হুই প্রকার, অর্থাৎ শব্দ মাত্রেরই হুই প্রকার প্রকৃতি; যথা, বর্ণাত্মক ও স্ফোট। বাহা বর্ণাত্মক জ্লর্থাৎ বর্ণ এবং তাহার উচ্চারণ জন্য ধনি বা শব্দ, তাহা স্থল ও অনিত্য; এবং যাহা/ফোট অর্থাৎ উচ্চারিত শব্দের যাহা অর্থ বা ভাব, তাহা হুক্ষ ও নিত্য। মনে কৰুন কোন ব্যক্তির নিকট একজন লোক “গো” এই শক্দী উচ্চারণ করিলেন, তাহাতে সেই অনিত্য ও স্থল ‘‘গো’ শক্দী ৰারা শ্রোতার মনে হক্ষাভাবে যে একটা চতুপ্পদ জন্তুর ভাৰ সঞ্চারিত হইল, মেই স্থুল উপায় দ্বারা স্থন্ম মনোডাব বক্তা হইতে শ্রোতাতে সঞ্চারিত হওয়ার নামই হৈফাট। যথা,-</p>
+<p>‘‘ক্ষ্ট্যিতে ব্যজ্যতে বইণরিতি ক্ষোটঃ।’’</p>
+<p>जर. ज. म. जर. भौगिनि मर्भन। বৰ্ণ বা শব্দের দারা যে অর্থ বা ভাবের স্ফুটতা অর্থাৎ অভিিযুক্তি জন্মে তাহার নাম ফেটে।</p>
+<p>হিন্দুশান্ত। 335</p>
+<p>তন্মাদ্বর্ণানাং বাচকত্বান্থপপত্তো যদ্বলাদর্পপ্রতিপতিঃ স ক্ষোট ইতি বর্ণাতিরিক্তো বর্ণাভিব্যক্ষ্যোহর্পপ্রত্যা- য়কো নিত্যঃ শব্দঃ স্ফোট ইতি তদ্বিদো বদস্তি।</p>
+<p>जर. ज. म. जर. भीगिनि मर्भन।</p>
+<p>এইরপ শব্দ বা বর্ণের অতিরিক্ত অথচ বর্ণ বা শব্দের দ্বারা অভিব্যক্ত যে অর্থপ্রত্যয়ন্তনক নিত্য শব্দ, অর্থাৎ শব্দের ভাবজ্ঞান তাহাই ক্ষোট, ইহা তদ্বিষয়জ্ঞ পণ্ডিতেরা কহিয়া থাকেন।</p>
+<p>নিরাকার মনোভাব সকলকে একজন হইতে অন্য জনে চালন বা বছন করিয়া দিবার নিমিত্ত শব্দ কেবল সর্ববাদিসন্মত পার্থিব বা লৌকিক উপায় মাত্র। বন্থুতঃ এপ্রকার নিরাকার ভাব সকল শব্দ হইতে সম্পূর্ণ নির্লিপ্ত ভাবেই থাকে। স্ফোট অর্থাৎ এই প্রকার নিরাকার ভাবজানই ব্রশ্বজ্ঞানের হেতু। এজন্য ডগবান্ পাণিনি তাঁহার দর্শনে অর্থাৎ তৎপ্রণীত ব্যাকরণ শান্ত্রে শব্দের ঐ স্ফোটকেই নিরাকার ব্রহ্মরপে উলেখ করিয়াছেন। যথা,-</p>
+<p>"ক্ষোটাখ্যো নিরবয়বো নিত্যঃ শব্দো ত্রন্ধিবেতি।"</p>
+<p>মাধবাচার্য্যপ্রণীত সংক্ষত</p>
+<p>সক্ষদর্শন সংগ্রহ। পাণিনি দর্শন।</p>
+<p>স্ফোট নামধের যে নিরবয়ব নিত্যশব্দ (অর্থাৎ শব্দের ভাবজ্ঞান) তাহাই বন্দা স্বরপ *।</p>
+<p>*. স্পার্ক প্রাক্ষরে ক্ষীণে নিঃশব্দং পরমং পদম ॥</p>
+<p>शानविम् छेश्रनिष्र । 8।</p>
+<p>অনাদি বিষনং ব্ৰহ্ম শব্দতত্বং যদক্ষরম্। । ' বিষর্ততে র্পভাবেন প্রক্রিয়া জগতো বত: ॥</p>
+<p>রামামুজাচার্য্যপ্ত ত্রন্দকারেওর বচন।</p>
+<p><em>Scan pages 164–181 of the <a href="https://archive.org/details/in.ernet.dli.2015.478129">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p164-1">
+<p>তিনি শুকঁদেবকে আঁরও বলিয়াছিলেন,--- मर्काम् (बहानबी ही ७ अव्य युर्ज मार्ग्याम् । খচো যজ্থবি সামানি ন যো বেদ ন বৈ দিজে:।&#160;<a class="footnote-backref" href="#fnref:p164-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-1">
+<p>অ কারেণ জগৎপাতা সংহর্তা স্যাহকারত:। म कार्टान, क्रां र करी क्षेत्रा के हा का : !</p>
+<p>म. मि. फ. अभ्य ।. चर्षाः (....) भरषंत् वर्ष एकि हिणि आगा जर्णा।&#160;<a class="footnote-backref" href="#fnref:p174-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. বর্ণ বিভেদ">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. বর্ণ বিভেদ
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. সন্ন্যাগী ও মুনি">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. সন্ন্যাগী ও মুনি
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

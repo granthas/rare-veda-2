@@ -1,0 +1,742 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-wg997-text/adhyatmatattvanirupanam.html">
+<link rel="prev" href="daivalokanirupanam.html">
+<link rel="next" href="bhagavadbhagavatsambandhanirupanam.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. Adhyatmatattvanirupanam - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#varnashramabandha" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. Adhyatmatattvanirupanam
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1920 -Shri Shambhu Geeta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shri-shambhu-geeta.html" class="md-nav__link">
+<span class="md-ellipsis">
+Shri Shambhu Geeta
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vishayanukramanika.html" class="md-nav__link">
+<span class="md-ellipsis">
+Vishayanukramanika
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shri-shambhu-bhagwan.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Shri Shambhu Bhagwan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dharmanirupanam.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Dharmanirupanam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pindasrishtinirupanam.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Pindasrishtinirupanam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chakrapithashuddhinirupanam.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chakrapithashuddhinirupanam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="daivalokanirupanam.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Daivalokanirupanam
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. Adhyatmatattvanirupanam
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="adhyatmatattvanirupanam.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. Adhyatmatattvanirupanam
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#varnashramabandha" class="md-nav__link">
+<span class="md-ellipsis">
+Varnashramabandha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#61-adhyatmatattvanirupanam" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 Adhyatmatattvanirupanam
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="bhagavadbhagavatsambandhanirupanam.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Bhagavadbhagavatsambandhanirupanam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shivalinganirupanam.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Shivalinganirupanam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhishishvasayo-jayati.html" class="md-nav__link">
+<span class="md-ellipsis">
+Bhishishvasayo Jayati
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#varnashramabandha" class="md-nav__link">
+<span class="md-ellipsis">
+Varnashramabandha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#61-adhyatmatattvanirupanam" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 Adhyatmatattvanirupanam
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-adhyatmatattvanirupanam">Chapter 6: Adhyatmatattvanirupanam<a class="headerlink" href="#chapter-6-adhyatmatattvanirupanam" title="Permanent link">&para;</a></h1>
+<h2 id="varnashramabandha">Varnashramabandha<a class="headerlink" href="#varnashramabandha" title="Permanent link">&para;</a></h2>
+<p>वणांश्रमबन्ध</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0113.jpg" alt="Page 113 of the scan: a picture, a plate or a page with little text." loading="lazy" width="522" height="977">
+<figcaption><strong>Scan page 113.</strong> Page 113 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0114.jpg" alt="Page 114 of the scan: a picture, a plate or a page with little text." loading="lazy" width="522" height="977">
+<figcaption><strong>Scan page 114.</strong> Page 114 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 113–114 of the <a href="https://archive.org/details/wg997">original scan</a>.</em></p>
+<h2 id="61-adhyatmatattvanirupanam">6.1 Adhyatmatattvanirupanam<a class="headerlink" href="#61-adhyatmatattvanirupanam" title="Permanent link">&para;</a></h2>
+<p>अध्यात्मतत्त्वनिरूपणम् ।</p>
+<p>पितर जचः ॥ १॥ ·</p>
+<p>तवापांरऋपाराशेर्ज्ञानाधार ! जगद्गुरी ! ।</p>
+<p>अस्माकं निखिछाः शङ्का निरस्ता नितरां विभो ! ॥ २ ॥</p>
+<p>दैवराज्यरहस्यञ्च श्रावं श्रावं द्यानिधे ! ।</p>
+<p>अस्माभिः परमोत्साहः समासादि न संशयः ॥ ३ ॥</p>
+<p>क्रुपयाऽऽध्यात्मिकं पुण्यं रहस्यं श्रावयाऽद्य नः ।</p>
+<p>शास्तरहुं कथं नाथ ! वेदार्धमतिपादके ॥ ४ ॥</p>
+<p>वैगसं वै वरीवात्तें नैकमत्पे च सत्याप ।</p>
+<p>धर्म्मस्याद्वेतरूपं स्यात्कथं वा हृद्यङ्गमम् ॥ ५ं ॥</p>
+<p>सदाशिव उवाच ॥ ९ ॥</p>
+<p>ञ्यामाया नास्ति मच्छक्तेः कोऽपि भेदो मया सह ।</p>
+<p>यतोऽव्यक्तदशायां सा मल्लीनैवाऽवतिप्रते ॥ ७ ॥</p>
+<p>′ पित्रगण वोले ॥ १ ॥</p>
+<p>हे बानाधार जगदूगुरो ! हे विमो ! आपकी अपार छपासे हमारी सब शङ्गाएँ दूर हुई ॥ २ ॥ और हे दयानिधे ! दैवीराज्यका रहस्य सुन सुनकर हमें परम उत्साह प्राप्त हुआ !! ३ !! अव आप रूपा करके हमें पवित्र श्रध्यात्म-रहस्य छनाइये और हे नाथ ! यह वताइये कि वेदार्थप्रतिपादक शास्त्रोमें मतभेद को हे स्रोर मतभेद रहते हुए धर्म्मका अहैतरूप कैसे हदयक्षम हो लकता 8 11 8-4 11</p>
+<p>श्रीसदाशिव वोले ॥ ६ ॥</p>
+<p>हे पितृगण ! मुझमें और मेरी शक्ति श्यामामें कोई भी भेद नहीं है; क्योंकि वह अञ्यक्त द्शामें मुस्तमें लीन रहती है॥ ७॥</p>
+<p>अद्य यां मत्पृथग्भूतां क्यागां मेऽङ्के स्थितां पराम ।</p>
+<p>निरीक्षन्ते भवन्तोऽस्या व्यक्तावस्थाऽस्यसौं ध्रुवम् ॥ ८</p>
+<p>अस्म्यहं सचिदानन्दाँद्वेतज्ञानमयो विशुः ।</p>
+<p>श्यामाया मन्न पार्थक्यं तद्दजायां प्रतीयते ॥ ९ ॥</p>
+<p>सद्भावं मे समाश्रिस यदाऽसौ मकातिः परा ।</p>
+<p>मकटीकर्त्तुमानन्दविलासं जीवमोहकम् ॥ १० ॥</p>
+<p>दृश्यमपञ्चसङ्घातस्वरूपं व्यक्तिमेसलम् ।</p>
+<p>तदाऽहमेव चिद्रावमाअितः स्यां निरीक्षकः ॥ ११ ॥</p>
+<p>प्रकृतेः पुरुषस्यापि सच्छ्रङ्गारात्मकं जगत् ।</p>
+<p>तदैवोत्पद्यते नूनं पितरों नात्र संजयः ॥ १२ ॥</p>
+<p>यूल्लमाध्यात्मिकस्यास्ते रइस्यस्यैतदेव हि ।</p>
+<p>नात्र कश्चन सन्देहः कंत्त्रेच्यो विस्मयोऽधवा ॥ १३ ॥</p>
+<p>आविद्यारूपमाश्रिस मङ्घतिमें निरन्तरम् ।</p>
+<p>जीवत्वं सर्वभूतेभ्यः सम्प्रदत्ते स्वधाभुजः ! ॥ १४ ॥</p>
+<p>. भूयो विद्यास्वरूपं हि धृत्वा निःश्रेयसम्पदम् । अाजी आपलोग मुझसे अलग तथा मेरे अङ्कस्थित श्यामाको देख रहे हैं, यह उसकी व्यक्तावस्था है॥=॥मैं सच्चिद्ानन्द्मय और ब्राह्रैत- का सिकप हूँ। उस दशामें श्यामाका मुझसे पार्थक्य अनुभूत नहीं ही सकता है ॥ ९ ॥ जब मेरी परा प्रकृति मेरे सद्भावको आश्रय क के जीवमुग्धकारी इएय प्रपञ्चरूपी आनन्द-विलासको प्रकट क नेके लिये वक्तां होती है तब मैं ही चित्सावमें स्थित रहकर ईच ण करता हूँ॥ १०-११ ॥ उसी खमय हे पितृगण ! प्रकृति-पुरुष- श्रारात्मक संसार उत्पन्न होता है, यही अध्यात्मरहस्यका मूल है, इस में सन्देह या विस्मय न करना चाहिये ॥ १२-१३ ॥ मेरी प्रकृति ही हे पितृगण ! अविद्यारूप धारण करके सब जीवींको जीवत्व प्रद न करती है और पुनः मेरी प्रकृति ही विद्याद्वप धारण प्रदके</p>
+<p>पदत्ते सैव जीवेभ्यो नात्र कार्य्या विचारणा ॥ १५॥</p>
+<p>अहन्तु केवलज्ञानस्वरूपः प्रकृतोरिदम् ।</p>
+<p>स्रहेर्छीलाल्डामार्लं तन्निरीक्षे मुहुर्मुहुः ॥ १६ ॥</p>
+<p>ञ्यामा।साजन्द्मङ्के मे सपासीनैव सन्ततम् ।</p>
+<p>विश्वलीलाञलामेदं सलीलं वितनोत्यलम् ॥ १७ ॥</p>
+<p>अस्य विश्वविलासस्य ञक्तत्या सहितस्य मे ।</p>
+<p>स्वरूपं हि यथातथ्यमात्मज्ञानेन दृश्यते।। १८ ॥</p>
+<p>ज्ञानिभक्तश्च यो मेऽरुं द्रष्टुपेतद्यथार्थतः ।</p>
+<p>स एव धार्म्मिकोऽध्यात्परहस्यज्ञो यथार्थतः ॥ १९ ॥</p>
+<p>मत्सायुज्यमवाप्नोति भाग्यवाचात्र संशयः ।</p>
+<p>मत्सायुज्यद्शामत्य लभते च कृतार्थताम् ॥ २० ॥</p>
+<p>यथा सञ्चालकास्सन्ति भवन्तः पितरो ध्रुवम्.।</p>
+<p>आधिमौतिकराज्यस्य देवाश्च निखिला यथा ॥ २१ ॥</p>
+<p>आधिदैविकराज्यस्य चालका अपि रक्षकाः</p>
+<p>ऋषयोऽध्यात्मराज्यस्य, चालका रक्षकास्तथा ॥ २२ ॥ जीवमुक्तिविधोयिनी बनती है॥ १४-१५॥ मैं केवल झानस्वरूप होकर प्रकृतिकी यह सब उछिलीला देखा करता हूँ ॥ १६ ॥ श्याता मेरे ही श्रङ्कपर आनन्दपूर्व्वक आसीना रहकर संखारकी इस विचित्र लीलाको अनायास विस्तार करती है ॥ १७ ॥ मेरे प्रकृतिके सहित इस संसारविलासका यथार्थ स्वरूप आत्मज्ञोनके द्रणा ' ही देखा जाता है और जो मेरा ज्ञानी भक्त इसको यथार्थक्रपमें दर्शन करनेमें समर्थ होता है वही भाग्यवान् परमधार्मिक अध्यातम- रहस्यका यथार्थ झाता होकर अत्सायुज्यको लाभ करके कृतार्थ हो जाता है ॥ १=-२० ॥ हे पितृगण !.जिस प्रकार आपलोग आधि- भौतिक राज्यके चालक हो, जिस प्रकार देवतागण आधिदैचिक राज्यके चालक और रत्तक हैं, उसी प्रकार ऋषिगण अध्यात्म-राज्यके</p>
+<p>स्वभावतो नियोज्येरन् प्राणिनां सम्प्रहत्तयः ।</p>
+<p>चतुर्धा नात्र सन्देहो विद्यते विश्वभूतिदाः ! ॥ २३ ॥</p>
+<p>प्रकृतिः शूद्रवर्णस्य दासी कामस्य सत्यलम् ।</p>
+<p>तमोधाराश्रिता ज्ञश्वज्जायते परिणामिनी ॥ २४ ॥</p>
+<p>मकातिवैंग्यवर्णस्य सत्यर्थानुचरी सदा ।</p>
+<p>अस्मिन् मधानतो लोके जायते परिणामिनी ॥ २५ ॥</p>
+<p>क्षत्रियमकुतिधर्म्मलक्ष्येणेव प्रधानतः ।</p>
+<p>परिणामं किलाप्नोति पितरो नात्र संशयः ॥ २६ ॥</p>
+<p>त्रासणमकुतिर्मुख्यं मोसलक्ष्यं निरन्तरम् ।</p>
+<p>निजायत्तं प्रकुर्वाणा नूनमग्रे सरोदिह् ॥ २७ ॥</p>
+<p>चातुर्वर्ण्यकथर्म्भर्स्य गुह्यादगुह्यतरं परम् ।</p>
+<p>रहस्यं पितरो नूनमेतदेवास्ति ज्ञाश्वतम् ॥ २८ ॥</p>
+<p>धर्म्भमोक्षपरा एवाक्रुप्यन्ते तेजसा मम ।</p>
+<p>यां मे शक्तिः सदा जीवान् समाकर्पति माम्प्राते ॥ २९ ॥</p>
+<p>तदेव तेजः सम्प्रोक्तं यतो वेदान्तपारगैः ।</p>
+<p>धर्म्ममोक्षात्मकं नित्यं स्वलक्ष्यं यैः स्थिरीकृतम् ॥ ३० ॥ चालक और रत्तक हैं॥ २१-२२ ॥ हे पितृगण ! जीवकी प्रवृत्ति स्वभावतः चार प्रकारसे नियोजित होती है, इसमें संदेह नहीं ॥२३॥ ग्रहप्रकृति कामकी दासी होकर तमकी धारा आश्रय करती हुई सदा परिणामिनी होती है। वैश्यप्रकृति प्रधानतः अर्थकी दासी होकर इस संसारमं परिणामको प्राप्त होती है। ज्ञत्रिय-प्रकृति प्रधानतः धर्मलन्य सेही परिणामको प्राप्त होती है और ब्राह्मण-प्रकृति प्रधानतः मोर्चको अपने तत्याधीन रखकर इस विश्वमें अग्रसर होती है। हे पितृगण! यही चातुर्वर्ण्यधर्मका सनातन अति गुहा रहस्य है ॥ २४-२८ ॥ धर्म्म और मोत्तके लद्य करनेवाले ही मेरे तेजसे आरुष्ट होते हैं,. क्योंकि मेरी जो शक्ति जीवको मेरी ओर आइए करती है उसीको वेदान्तपारगोंने तेज कहा है। धर्म्म और मोत्तको नित्य अपने सच्यमें</p>
+<p>पुण्यवन्तस्त एवाहो वाच्यास्तेजस्विनो नन् ।</p>
+<p>स्वभावतः प्रसीदन्ति तेषु देवर्षयो भ्रुवम् ॥ ३१ ॥</p>
+<p>अतोऽन्तःकरणेऽध्यात्मरहत्यस्य यथाक्रमम् ।</p>
+<p>विकाशो जायते तेपां नात्र कार्य्या विचारणा ॥ ३२ ॥</p>
+<p>ततस्ते सॅछभन्तेऽन्ते मत्सायुज्यमसंशयम् ।</p>
+<p>नैवात्र विस्मयः कार्य्यो भवद्गिई स्वधाभुजः ! ॥ ३३ ॥</p>
+<p>वर्त्तन्ते पितरो यानि भुवनानि च्तुर्द्श ।</p>
+<p>ऋषीणांमधिकारोऽस्ति सर्वथाऽक्षुण्ण एष्वलम् ॥ ३४॥</p>
+<p>यथा देवाधिकारो हि सर्वी स्टाप्टें समञ्जुते ।</p>
+<p>देवानुशासिता सा स्याद्मुरैर्वाऽनुशासिता ॥ ३५ ॥</p>
+<p>व्रह्माण्डपिण्डसञ्जुष्टां जङ्गमस्थावरात्मिकाम् ।</p>
+<p>सम्पूर्णां ताम्पारेच्याप्य दैवी शक्तिर्विराजते ॥ ३६ ॥</p>
+<p>ज्ञानराज्याथिदैवानामधिकारस्तथैव हि ।</p>
+<p>अस्तिं व्याप्तः किलर्पीणां भुवनानि चतुर्द्श ॥ ३७ ॥ किन्तु तत्रैव पिण्डेऽलं तेपां कार्य्य प्रकाशते । रसनेवाले पुरायात्मा तेजस्वी कहलाते हैं और उनपर देवताओंक तथा ऋषियोंकी स्वमावतः प्रसन्नता होती है, रसमें सन्देह नई ॥ २९-३१.॥ इसी कारण उनके अन्तःकरणमें अध्यात्मरहस्यक कमविकाश होता है और अन्तमें वे निश्चय ही मत्सायुज्यको प्राप्त कर लेते हैं; हे पितृगण ! इसमें विस्मय न करें ॥ ३२-३३ ॥ हे पितृ- गण ! ऋषियोंका अधिकार चतुर्देश मुवनोमें सर्वथा अक्षरण है॥३४॥ जिस प्रकार देवताओंका अधिकार सम्पूर्ण चुष्टिम परिव्याप्त है। चाहे दैवी अनुशासन हो, चाहे ओसुरी अनुशासन हो, ब्रह्माएड- पिएडात्मक और जड़चेतनात्मक सब सृष्टिमें दैवीशकि व्याप्त है, उसी प्रकार झानके अधिष्ठातृदेवता ऋषियोका अधिकार. चतुर्देश, भुवनमें परिव्याप्त है, परन्तु हे पितरों ! उनका कार्थ्य उसी पिएडमें</p>
+<p>'सम्पूर्णैः पञ्चकोषाणां विकार्रीर्यः प्रपूरितः ॥ ३८ ॥</p>
+<p>क्षेत्रं ज्ञानविकाशस्य प्रजायेत स्वधाभुजः !</p>
+<p>नात्र कश्चन सन्देह ऋषीणां पूजनं ध्रुवम् ॥ ३९ ॥</p>
+<p>जायते निखिलेप्वेव मुवनेषु गतिक्षणम् ।</p>
+<p>प्रतिष्ठास्थानमास्ते मे यतो हि ज्ञानभूमयः ॥ ४० ॥</p>
+<p>पितरो ज्ञानराज्यस्य विस्तीर्णस्य रहस्यकम् ।</p>
+<p>अपूर्वं भवतो वच्मि श्रूयतां सुसमाहितैः ॥ ४१ ॥</p>
+<p>ममैवाध्यात्मिकज्ञानमूलिकाः शास्त्रराशयः ।</p>
+<p>स्यूलान्नमयकोषेण सम्वन्धस्थापनक्षणे ॥ ४२ ॥</p>
+<p>स्युलाक्षरमये रूपैर्वर्त्तरन् पुस्तकात्मकैः ।</p>
+<p>अत्र नानाविधेर्नूनं विश्वस्मिन् सम्प्रकाशिताः ॥ ४३ ॥</p>
+<p>स्यूलपुस्तकपुझ्नेऽयं यद्यप्यास्ते चिनंग्वरः ।</p>
+<p>स्यूलाक्षरमयानाञ्चे पुस्तकानां यथायथम् ॥ ४४ ॥</p>
+<p>भवेतामीदृशां देशकालपात्रमसेद्तः ।</p>
+<p>आविर्भावतिरोभावौ यथाकालं न संजयः ॥ ४५ ॥ प्रकट होता है जो पिएड पञ्चकोपके पूर्ण विकाशले पूर्ण होकर झानविकाशका चेत्र वन जाता है। परन्तु इसमें सन्देह नहीं कि, सव सुवनीमं ही ऋषिगण सदा पूजे जाते हैं। क्योंकि ज्ञानभूमियाँ ही मेरी प्रतिष्ठाका स्थान हैं ॥ ३५-४० ॥ हे पितृगण ! ज्ञानराज्य- विस्तारका अपूर्व्व रहस्य मैं आप लोगोसे कहता हूँ, ध्यान देकर छनो ॥ ४१ ॥ मेरे अध्यात्मज्ञान-यूलक गास्त्रसमूह स्थूल मन्तमय- कोषसे सम्वन्ध रखनेके समय इस संसारमें अनेक प्रकारसे प्रका- शित स्थूल अत्तरमय पुस्तकोंके कपमें विद्यमान रहते हैं ॥४२-४३ ॥ यद्यपि स्थूलपुस्तक-समूह नाशवान् हैं झौर इस प्रकारके स्थूल अजरमय पुस्तक-समूहका देश, काल और पात्रके प्रमेद्से समय२ पर, आविर्माव और तिरोसाव हुआ करता है, परन्त संदमराज्यमें</p>
+<p>सूक्ष्मराज्ये तु ज़ास्त्राणां निससंस्थितिहेतवे ।</p>
+<p>चतुर्विधानि वर्त्तन्ते पुस्तकान्यपराण्यापि ॥ ४६ ॥</p>
+<p>ब्रह्माण्डपिण्डो नादश्च विन्दुरक्षरमेव च ।</p>
+<p>पञ्चमकारकाण्याहुः पुस्तकानि पुराविदः ॥ ४७॥</p>
+<p>श्रुतिर्नादे स्मृतिर्विन्दौ ब्रह्माण्डे तन्त्रमेव च ।</p>
+<p>षण्डे च वैद्यकं शास्त्रमक्षरेऽन्यदुदाहृतम् ॥ ४८ ॥</p>
+<p>नूनं ज्ञानस्य निखत्वान्नित्याः ज्ञास्त्रसमुचयाः ।</p>
+<p>एते पञ्चविधेष्वेषु कापि तिग्रन्ति गुस्तके॥ ४९ ॥</p>
+<p>पञ्चमकारकं सर्वं पुस्तकं मलयक्षणे ।</p>
+<p>वेदेषु प्राविलीयैव भजते मां न संजयः ॥ ५० ॥</p>
+<p>पञ्चमावप्रपत्नानां पुरंतकानां स्वधाभुजः ! ।</p>
+<p>रक्षका ऋषयो नूनं विद्यन्ते च मुकाज्ञकाः ॥ ५१ ॥</p>
+<p>अध्यात्मज्ञानमास्ते हि विभक्तं सप्तमूमिषु ।</p>
+<p>ऋपिशब्दे ंहातो ज्ञानभूमिज्ञानप्रकाशके ॥ ५२ ॥ शास्त्रोंकी नित्य स्थिति रहनेके लिये और भी चार प्रकारकी पुस्तकें हैं।इसी कारण पुस्तकोंके पांच भेद हैं; यथा, ब्रह्माग्रङ, पिग्रङ, नाद, विन्दु श्रीर अत्तरमय । ४४-४७॥ इन पांच प्रकारकी पुस्तकोका एक २ उदाहरण बताया जाता है । यथा-नादमयी पुस्तकका उदा- हरण श्रुति है, विन्दुमयी पुस्तकका उदाहरण रुष्टति है, ब्रह्मारंड- मयी पुस्तकका उदाहरण तंत्र है, पिएडमयी पुस्तकका उदाहरण वैद्यक शास्त्र है और इनसे अतिरिक्त पृथ्वीके अन्यान्य प्रन्थ अक्षर- मयी पुस्तकके उदाहरण हैं ॥ ४८ ॥ ज्ञान नित्य होनेके कारण नित्य शास्त्रसमूह इन पुस्तकोंमें से किसी पुस्तकमें अवश्य विद्यमान रहते हैं और प्रलयावस्थामें भी ये पुस्तकसमूह वेदमें लय होकर मुमाको प्राप्त होते है॥४६-५०॥हे पितृगण्। ऋषिगणं ही इन पञ्चभावापन्न शास्त्रोंके प्रकाशक और रक्षक हैं॥५१॥ और झघ्यात्मज्ञान सप्त भूमि- काओंमें विशक्त होनेको कारण उन हानसूगियोंके हानके प्रकाशक</p>
+<p>भेदोऽवश्यं भवेदत्र संशयावसरः कुतः ।</p>
+<p>ऋषिप्रवर्त्तिते स्वच्छे निदिध्यासनवर्त्मनि ॥ ५३ ॥</p>
+<p>अधिकारप्रभेदाश्च सम्भवेयुर्न संजयः ।</p>
+<p>ऋषीणां किन्तु लक्ष्येषु भेदो नास्ति कदाचन ॥ ५४ ॥</p>
+<p>सिद्धान्तेषु स्वकीयेषु विनाऽभ्रान्ति स्वधाभुजः !।</p>
+<p>स्वस्वमदर्शितंज्ञानमार्गे वा केऽपि नेशते ॥ ५५ ॥</p>
+<p>ऋषीणां पद्वीं पुण्यां परिलब्धुं कदाचन ।</p>
+<p>निश्चितं वित्त पितरो नात्र कथन संशयः ॥ ५६ ॥</p>
+<p>ऋषयो मन्त्रद्रष्टारः कथ्यन्ते नात्र संशंयः ।</p>
+<p>शन्दास एव मन्त्राः स्युर्थे मद्रूपमकाशकाः ॥ ५७ ॥</p>
+<p>अतो ये शक्तुवन्तीह मन्त्रान द्रष्टुं स्वधामुजः !।</p>
+<p>अह्रो मामपि ते द्रष्टुं क्षमन्ते नात्र संशयः ॥ ५८ ॥ -</p>
+<p>दुर्दभाया हि मांयायाः प्रभावांत्पितरो ध्रुवम् ।</p>
+<p>यद्यपि स्वस्वरूपं मे वाङ्मनोबुद्धचगोचरम् ॥ ५९ ॥</p>
+<p>अथवा चिद्विलासस्य तस्य ज्ञानं यथार्थतः । अधियोंके शब्दोंमें अवश्य भेद रहता है और ऋषियोंके झारा प्रवर्ति निद्िष्यासन-मार्गके अधिकारोंमें भी अवश्य भेद रहता है, परन्तु ऋषियांके लच्यमं कदापि मेद नहीं रहता है ॥५२-५४॥ हे पितृगण ! अपने २ सिद्धान्तमें और अपने अपने प्रदर्शित ज्ञानपथमें अभ्रान्त हुए विना कोई भी ऋषिपदवीको नहीं प्राप्त कर सकतो। हे वितृगण ! रसको निश्चय जानो, रसमें संदेह नहीं है ॥ ५५-५६ ॥ मंत्रके द्रष्टा भूषि कहाते हैं। मेरे रूपका वतानेवाला जो शब्द है उसीको मन्त्र कहते हैं। इस कार्यां जो मन्त्रको देख सकते हैं वे मुझे भी देख सकते. है ॥५७-५=॥ हे पितृगण । यद्यपि मेरी दुईमनीय मायाके प्रमाव लेमेरे वाक् मन और बुद्धि अगोचर स्वस्वरूप अथवा उसके चिट्-</p>
+<p>नानुभूतं भवेन्नूनं निखिल्र्ण्यन्तरात्मानि ॥ ६० ॥</p>
+<p>तथापि मन्त्रद्रष्ट्रलात्ते मज्ज्ञानाववोधिनः ।</p>
+<p>भवेयुर्नात्रं सन्देहः ससमेतद्ववीमि वः ॥ ६१ ॥</p>
+<p>अतः परस्परं तेषां मतं नूनं स्वधाभुजः ! ।</p>
+<p>मद्यथार्थस्वरूपस्य ज्ञाने नैंव विभिद्यते ॥ ६२ ॥</p>
+<p>पुरुपार्थाधिकाराणां भेदैहिं ज्ञानभूमिषु ।</p>
+<p>विरोध इव भासेत. भूमिभेदैश्च केवलम् ॥ ६३ ॥</p>
+<p>मत्तः पराङ्गुखा एव तत्त्वज्ञानाध्वक्रण्टके।</p>
+<p>पतन्सेवंविधे गर्त्ते विरोधभ्रमपङ्किले ॥ ६४ ॥</p>
+<p>यथा पर्वतवांस्तव्या मानवाः जिक्षयन्त्यहो ।</p>
+<p>स्वानुरूपां गतिं विज्ञाः ! समभूमिनिवासिनः ॥ ६५ ॥</p>
+<p>एकस्या ज्ञानभूमेश्व तथा दर्जनशासनम् ।</p>
+<p>स्वीयां गतिं मर्शसन्तो दूपयन्तश्च तद्रतिम् ॥ ६६ ॥</p>
+<p>विज्ञानरीतिमन्यस्याः कचिद्विप्रतिपाद्येत । विलासका ज्ञान सब ऋषियोंको सम्यक् प्रकारसे अनुभूत न होता हो, परंन्तु वे संत्रद्रएा होनेसे मेरे ज्ञानके ज्ञाता हैं, इसमें संदेह नहीं। यह मैं सत्य कहता हूं ॥५८-६१॥ अतः मेरे यथार्थ स्वरूपके ज्ञानमें उनके परस्पर यथार्थरूपसे मतभेद् हो नहीं सकता है ॥६२॥ केवल भूमिमेद, अधिकारमेद और पुरुषार्थमेद होनेके कारण इन ज्ञान- भूमियोंमें विरोधामास प्रतीत होता है ॥ ६३ ॥ मुझसे विमुख लोग ही तत्त्वज्ञानके पथके कएटकरूपी ऐसे विरोध और ममसे भरे हुए गड्नेमें पतित हुआ करते हैं ॥६४ । हे विशो ! पन्त्रेतवासी मनुष्य जिसप्रकार समतलवासी मनुष्योंके चलनेकी शैली का दोष- ं दर्शन कराके अपनी गृतिकी प्रशंसा करते हुए पन्वत-आरोहगु- प्रणाली सिखाया करते हैं, ठीक उसी प्रकार एक झान भूमिका दर्शन दूसरी ज्ञानमूमिके दर्शनशास्त्रींकी विज्ञानशैलीका कदाचित् सएडन</p>
+<p>नारित तत्खण्डनं कल्याः ! मतस्यान्यस्य निश्चितम् ॥६७॥</p>
+<p>अपि तु स्वंमतस्यास्ति पोपकं सर्वधा यतः ।</p>
+<p>तत्खण्डनमतो भक्ता ज्ञानिनो मण्डनं विदुः ॥ ६८ ॥</p>
+<p>खदा सुकवयो नैशमाकाशं वर्णयन्त्यहो ।</p>
+<p>दिवाकाशस्तदा नूनं स्वत एवावधीर्य्यते ॥ ६९ ॥</p>
+<p>दिवाकागमशंसायां कृतायां कविभिः खुछ ।</p>
+<p>व्योस्रो नैशंस्य जायेत स्वत एव पराभनः ॥ ७० ॥</p>
+<p>सप्तानां ज्ञानभूमीनां तथा दर्शनसप्तके ।</p>
+<p>निन्दकानि चं वाक्यानि स्तवकानि कचित कचित ॥ ७१ ॥</p>
+<p>लभ्यन्ते यैर्विमुह्यन्ति मानसान्यल्पमेथसाम् ।</p>
+<p>नैवात्र विस्मयः कार्य्यो भवद्भिः पितृपुङ्गवाः ॥ ७२ ॥</p>
+<p>केवलं पितरो ज्ञानभूमिपार्थक्यतो धुवम् ।</p>
+<p>स्वरूपे चिन्मये तेर्नु निरीक्ष्येऽहं प्रथक् पृथक् ॥ ७३ ॥</p>
+<p>पार्थक्याज्ज्ञानभूभीनां तत्पार्थक्यं न तत्त्वतः । ‘</p>
+<p>यथा सोपानतो मत्त्र्य एकस्मादपरं कमांव्री। ७४॥ करता है, उसको मेरे ज्ञानो भक्त परमतका खएडन नहीं समझते बल्कि स्वमतको पुष्टि समझते हैं ॥ ६५-६८ ॥ कविं जव रात्रिके आकाशका वर्णन करता है तो स्वतः ही दिनके आकाशकी निन्दा हो जाती है और जब वह दिनके आकाशका वेर्णन ,करता है तो रात्रिके आकाशकी निन्दा स्वतः ही हो जाती है, इसी प्रकार निन्दास्तुतिका सम्बन्ध इन सातौ ज्ञानमूमियोंके दर्शनशास्त्रोमें कहीं कहीं पाया जाता है, जिससे अल्पवुद्धियोंका मन, घवरा जाता है। हे पितृगण ! इसमें आपलोग विस्मय न करें॥ ६९-७२ ॥ हे पितृगण ! केवल ज्ञानभूमियोंकी पृथक्तासे ही मैं चिन्मयस्वरूप में उनको पृथक् पृथक् दिखाई पड़ता हूँ ॥ ७३ ॥ वह पृथक्ता छानभूमिके फारण हे, तत्वतः नहीं है। जिल प्रकार सनुष्य एक सोपानके</p>
+<p>शासादस्य समारोहन् पृष्ठमारोहाते ध्रुवम् ।</p>
+<p>शास्त्रासक्तास्तथा भक्ता लभन्ते सन्निधि ममं ॥ ७५ ॥</p>
+<p>नास्तान्तरमतानाञ्च भेद्रोऽप्येवं विवुध्यताम् ।</p>
+<p>कियुतां नात्र सन्देहो विस्मयो न विधीयताम् ॥ ७६ ॥</p>
+<p>भावैराध्यात्मिकः पूर्णः शास्त्रपुझो यतोऽजनि ।</p>
+<p>त्रःनस्भराख्यवुद्धेश्वाधिकारिभेदलक्ष्यतः ॥ ७७ ॥</p>
+<p>अतो यथार्थतो नास्नि गिथोऽमुज्य विरोधिता ।</p>
+<p>मत्वाऽप्यनादिकां त्रह्माश्रयीभूताश्च भूतिदाः ! ॥ ७८ ॥</p>
+<p>मायां वेदान्तिकाः सान्तां मन्यन्ते जगतो ख़तः ।</p>
+<p>असत्यत्वं प्रमातुं वे लमन्ते स्म न संशयः ॥ ७९ ॥</p>
+<p>भक्तिशास्ते पुनर्दवीमीमांसानामके हिते।</p>
+<p>मायां तां व्रत्मणः शक्ति यत्वा भक्तेः प्रकल्प्यते ॥ ८० ॥</p>
+<p>अभिन्नत्वं तयोः कल्याः ! उभयोर्झसमाययोः ।</p>
+<p>शक्तिशक्तिमतीर्यस्माव भेदाभावः मसिध्यति ॥ ८१ ॥ चाद ट्सरा सोपान झारोहण फरता हुआ अन्तमें छतपर चढ़ ही जाता है, उसी प्रकार शाखनिरत मेरे भक्त मुझ तक पहुंच ही जाते हें ॥ ७४-७ . ॥ हे पितृगण ! शास्त्रान्तरांका मतमेद भी ऐसा ही जानिये, इसमें सन्देह या विस्मय न करिये ॥ ७६ ॥ मेरे अध्यात्म- भावसे पूर्ण शास्त्रसमूह ऋतम्बरासे उत्पन्न होनेके कारण और अधिकारिभेदके लद्द्यसे कहे जानेके कारण इनका परस्पर यथार्थ विरोध नहीं है । वेदान्तशास्त्रने मायाको ब्रह्मकी आश्रयभूता अनादि मार्नकर भी सान्त माना है। इसी कारण यह शास्त्र जगत्को मिथ्यारूप प्रमाणित कर सका है पयं हे पितृगण ! दैवीमीमांसारूपी उपासनाताएड-सम्बन्धीय भक्तिशास्त्रने मायाको ब्रह्मशक्ति मानकर त्रहा झौर मायामें अभेद, बताया है; क्योंकि शक्ति और शक्तिमान्में</p>
+<p>लोके शक्तेर्यया नास्ति भेदः शक्तिमता सह ।</p>
+<p>ब्रह्मशक्तेस्तथा नास्ति भेदो वै ब्रह्मणा सह ॥ ८२ ॥</p>
+<p>यथा शक्तिमतः शक्तिस्तत्रैवाऽव्यक्ततां गता ।</p>
+<p>कदाचिद्व्यक्तिमापन्ना तत्पृथक्त्वेन भासते ॥ ८३</p>
+<p>तयैवोपासनाशास्त्रविधानेन स्वधाभुजः !</p>
+<p>स्टोर्दशायां द्वैतत्वं मुक्तावद्वैतता मता ॥ ८४ ॥</p>
+<p>एतद्विज्ञानतो नूनमबैतद्वैतयोईयोः ।</p>
+<p>कश्चिदिरोधो नैवास्त्युपासना सिद्धचति त्वलम् ॥ ८५ ॥</p>
+<p>तत्त्वजिज्ञासवः कल्याः ! एवमेव समन्वयः ।</p>
+<p>साङ्ख्यादिद्र्शनैः सार्द्धं वेदान्तस्य भुवेद्धुवम् ॥ ८६ ॥</p>
+<p>अतोऽयुक्ताऽस्ति शास्त्रेपु विरोधस्यैव कल्पंना ।</p>
+<p>तस्माद्भवाद्भः शास्त्रेषु विरोधो नैव हब्यताम् ॥ ८७॥</p>
+<p>ज्ञानस्य पितरो नूनं तिस्रः श्रेण्यो भवन्ति ह।</p>
+<p>तत्राधिभौतिकं ज्ञानं शाखानन्त्यसमन्वितम् ॥ ८८.॥ अमेद होना प्रसिद्ध है ॥ ७७ -=१ ॥ जैसे में और मेरी शकि, ऐसा कहनेमें दोनोंका अभेद सिद्ध होता है, ऐसे ही ब्रह्म और ब्रह्मशक्ति मायामें अमेद है॥ ८२ ॥ जैसे शक्तिमान्की शक्ति उसमें कभी अव्यक रहती है श्रीर कभी उससे प्रकाशित होकर अलग प्रतीत होती है उसी प्रकार उपासना-शांस्त्रके अनुसार चुष्टिदशामें द्वेतवाद श्रोर मकिदशामें अद्वैतवाद, दोनों ही सिद्ध होते हैं ॥ =3-= 8 ॥ छतरां इस विज्ञानके अनुसार हैत और अहैतवादका कोई भी विरोध नहीं हो सकता श्रोर उपासनाकी सब्वेधा सिद्धि होती है ॥ ८५ ॥ हे पितरो ! सांख्य आदि शास्त्रोंके साथ वेदान्तशास्त्रका समन्वय भी इसी ढंगपर हो सकता है, इस कारण शास्त्रोंमें विरोधकी कल्पना करना उचित नहीं है। इसलिये आप लोग शास्त्रोमें विरोध न देखें ॥=६-=७॥ हे पितृगण ! डानकी तीन श्रेणियां हैं, आधिमौतिक डान भनन्तशाखायुक्त होकर नाना.पदार्थविद्याओंमें परिणत हुआ है; वह</p>
+<p>आद्यं पदार्थविद्यायां परिणामं वजत्यलम् ।</p>
+<p>नन्वाधिदै्विकं ज्ञानं द्वितीयं पितरस्तथा ॥ ८९ ॥</p>
+<p>अनेकांभिश्च शाखाभिरुपेतं विद्यते धुवम्.।</p>
+<p>यतो दैवं जगन्नूनं विद्यतेऽतीव विस्तृतम् ॥ ९० ॥</p>
+<p>स्थूलसप्टेस्तदेवास्ते कारणं पितरस्तथा ।</p>
+<p>परन्त्वन्तिममध्यात्मज्ञानं वै सप्तभूमिषु ॥ ९१ ॥</p>
+<p>संविभक्तं वरीवार्त्तं केवलं नात्र संशयः ।</p>
+<p>तस्यानेकासु ज्ञाखासु विद्यमानास्वपि ध्रुवम् ॥ ९२ ॥</p>
+<p>विभक्ताः स्युश्च ताः सर्वाः सप्तस्वेव हि भूमिषु ।</p>
+<p>तदेव ज्ञानमाध्यात्मं प्रपूर्णञ्चेव जायते ॥ ९३ ॥</p>
+<p>यदा सर्वेषु, भूतेष्वविभक्तो ऽद्वैत एकझः ।</p>
+<p>ज्ञानदृष्ट्या निरीक्ष्येत भावो नूनं स्वधाभुजः ! ॥ ९४ ॥</p>
+<p>देशे काले च पात्रे च सर्वत्रेवात्मवेदिाभेः ।</p>
+<p>न च कुत्रापि चाध्येत यदा तज्ज्ञानलोचनम् ॥ ९५ ॥</p>
+<p>वेद्सम्मतज्ञास्तीया ज्ञैली सोपानसचिभा ।</p>
+<p>एतदाध्यात्मिकं ज्ञानं समुत्पाद्यैव प्राणिनः ॥ ९६ ॥</p>
+<p>पितरः ! मापयत्यन्ते मत्सायुंज्यं न संशयः । प्रथम है। द्वितीय आधिदैविक ज्ञान भी बहुशाखायुक्त है क्योंकि दैवी , जगत् भी अतिविस्तृत है और दैव जगत् ही स्थूलस्पृष्टिका कारण है; परन्तुं अन्तिम अध्यात्मज्ञान केवल सात भूमियोंमें ही विभक्त हे उसकी अनेक शाखाएँ होने पर भी खब सात भूमियोंमें ही विभक्त होती हैं और आध्यात्मिक ज्ञानकी पूर्णता तभी होती है जब सब मूतोंमें अविमक्त एक अद्वितीयभावको ज्ञानदृष्टिंसे सय देश काल पात्रमें देखाजाय त्रौर कहीं वह ज्ञानदृष्टि वाधाको प्राप्त नहीं हो ॥ ८८-८५ ॥ वेद्सम्मत शास्त्रीय सोपानशैली इसी ग्रध्यात्मज्ञानको उत्पन्न करके जीवोंको. मत्लायुज्य प्राप्त करातो है और मेरे सायु-</p>
+<p>१२ ं</p>
+<p>मत्सायुज्यद्शां नीत्वा कृतार्थत्वं नयत्यलम् ॥ ९७ ॥</p>
+<p>वैदिकानां हि शास्त्राणामेपैवास्ति प्रपूर्णता ।</p>
+<p>महत्त्वञ्चेतदेवास्ति तेषां नैवात्र संशयः ॥ ९८ ॥</p>
+<p>नूनमाश्रमधर्मोऽपि ज्ञानस्यास्य सहायकः ।</p>
+<p>उत्पादने वरीवर्त्ति परमः पितृपुङ्गवाः ! ॥ ९०, ॥</p>
+<p>त्रह्मचर्याश्रमे तूनं गुरुसेवाविधानतः ।</p>
+<p>लक्ष्यमध्यात्मविद्याया लभ्यते ब्रह्मचारिभिः ॥ १०० ॥</p>
+<p>लक्ष्यमात्मवलस्यापि गृहस्थैः संयमेन च ।</p>
+<p>वानमस्याश्रमस्यैश्च तपसाऽऽत्मधनं ध्रुवम् ॥ १०१ ॥</p>
+<p>सन्न्यासिभिस्तु त्यागेनैवात्पधम्मोंऽधिगम्यते ।</p>
+<p>सर्वेषां पुरुषार्थानां यदास्ते फलमन्तिमम् ॥ १०२ ॥</p>
+<p>वर्त्तते पितरोऽध्यात्मज्ञानस्याऽदः परम्पद्म् ।</p>
+<p>नात्र कश्चन सन्देहो विवेयो विस्मयोऽथवा ॥ १०३ ॥</p>
+<p>अतौ मे ज्ञानिनो भक्ताः सन्न्यासाश्रमवर्त्तिनः ।</p>
+<p>आत्मधर्म्भसमायुक्ता मत्सायुज्यं त्रजन्त्यलम् ॥ १०४ ॥ ज्यको प्राप्त कराकर छतार्थ कर देतो है । यही वैदिक शास्रोंका अवश्य पूर्णत्व ग्रीर महत्त्व है ॥ ९६-९= ॥ और आधमधम्म इसी ज्ञानके उत्पन्न करनेमें परम सहायक है ॥ ९८ ॥ हे श्रेष्ठ पितृगण ! व्रह्मचर्य्याश्रममें ब्रह्मचारी ग्रात्मविद्याके लुद्यको गुरुसेवासे प्राप्त करते हैं । गृहस्याश्रमी आत्मवलके लदयको संयमके द्वारा प्राप्त करते हैं। वानप्रस्थाश्रमी आत्मधनको तपके द्वारा प्राप्त करते हैं। श्रीर सन्ग्यासाश्रमी श्रात्मधर्मको त्यागके द्वारा प्राप्त करते हैं। जो सब पुरुषार्थीका चरम फल है और अध्यात्मझानका परमपद है। इसमें सन्देह या विस्मय न करता चाहिये॥ १००-१०३॥ इसी कारण मेरे ज्ञानीभक्त सन्न्यासीगण आत्मधर्मयुक होकर मत्सा-</p>
+<p>राजानः केऽपि संसारे विविधैश्वर्थ्यशालिनः ।</p>
+<p>वर्णिजो वित्तपूर्णा वा वस्तुतो धनिका न हिं॥ १०५ ॥</p>
+<p>ऐश्वर्यञ्च धनं तेषां यतः स्यात्क्षणमङ्गुरम् ।</p>
+<p>अकिञ्चित्करमप्यास्ते पितरो नात्र संशयः ॥ १०६ ॥</p>
+<p>वस्तुतस्त्विह संसारे वानप्रस्थास्तपोधनाः ।</p>
+<p>आत्मधरम्मे तथैवात्मधनं सन्न्यासिनो गताः ॥ १०७ ॥</p>
+<p>ऐश्वर्य्यशालिनः सन्ति धनिकाश्चैव निश्चितम् ।</p>
+<p>नैवात्र संशयः कार्य्यों भवद्भिः पितृपुङ्गवाः ! ॥ १.०८ ॥</p>
+<p>आर्य्यजातौ कमान्नूनं शुद्धिः शोणितशुक्रयोः ।</p>
+<p>पीटशुद्धेः समुत्पत्तौ परमास्ति सहायिका ॥ १०९ ॥</p>
+<p>अध्यात्मलक्ष्यद्वारेव चक्रशुद्धियथात्रमम् ।</p>
+<p>लभ्यते नात्र सन्देहो विद्यते पितरो ध्रुवम् ॥ ११० ॥</p>
+<p>अतो वार्णाश्रमा धम्मीः पृवृत्ते रोधकास्तथा ।</p>
+<p>निटत्तेः पोपकाः सन्तो संशुद्धिं पीठचक्रयोः ॥ १११ ॥ युज्यको प्राप्त करते हैं॥ १०४॥ हे पितृगण ! इस संसारमें परम ऐश्वर्य्यवान् राजा अथवा अतिधनवान् चणिक् वास्तवमं धनवान् नहीं हैं क्योंकि उनका ऐश्वर्य्य और धन ज्ञणभङ्गर और अकिञ्चित्- कर है और तपोधनप्राप्त वानप्रस्थ अथवा आत्मधन और आत्म- धर्म्मप्राप्त सन्न्यासी ही यथार्थमें पेश्वर्य्यवान् और धनी है इसमें आपलोग सन्देहन करें॥१०५-१०८॥हे पितृगण ! रजवीर्व्यकी शुद्धि ही कमशः आर्यजातिमं पीठग्रुद्धिको उत्पन्न करनेकी परम संहा- यक है और अध्यात्म लद्यके द्वारा ही.क्रमशः चक्रशुद्धि प्राप्त हुआ करती' है इसमें सन्देह नहीं है ॥ १०९-११० ॥ इसी कारण वर्णधम्म और ब्राश्रमधर्म प्रवृत्तिरोधक ग्रौर निवृत्तिपोषक होते हुए पीठ- " शुद्धि और चकशुद्धिके परम सहायक बनो करते हैं इसमें कुंच</p>
+<p>समुत्पादायेतुं नूनं पराः सन्ति सहायकाः ।</p>
+<p>नात्र कश्चन सन्देहो विद्यते हे स्वयामुजः ! ॥ १९२ ॥</p>
+<p>इच्छाम्यहं निजानन्दे हैतभावं निमज्जितुम् ।</p>
+<p>आद्यावस्थेयमेवास्ते पितरो नात्र संशयः ॥ ११३ ॥</p>
+<p>मम शाक्तिस्ततः श्यामा मत्त एव प्रकाश्य च ।</p>
+<p>व्रह्मानन्द्समुलासरूपिणो जगतोऽस्य हि ॥ ११४॥</p>
+<p>निदानं जायते नृनं द्वैतभावे मनोहरे ।</p>
+<p>असावेव द्वितीयास्ति नन्ववस्था स्वधाभुजः ! ॥ १५५ ॥</p>
+<p>नारीधारा नृथारा च स्वतन्त्रा भुवने ततः ।</p>
+<p>वैजीमारभते रहाएँ तृतीया स्यादियं द्जा ॥ ११६ ॥</p>
+<p>नारीधारा मुपूर्णत्वं संस्पाप्ता तद्नन्तरम् ।</p>
+<p>सतीधर्म्मममोवेण नृधारायां विलीयते ॥ ११७॥</p>
+<p>इयमेव चतुर्थी स्यादवस्था पितरो ध्रुवम् ।.</p>
+<p>स्वानुकूलां ततः शक्तिं निजां लब्ध्वा नर्र्षभाः ॥ १९८ ॥</p>
+<p>शक्तिमन्तः प्रपूर्णत्वं स्वाधीनत्वं च यान्ति वै ।</p>
+<p>पञ्चमी विद्यते नूनमवस्थेयं न संज्ञयः ॥ ११९ ॥ सन्देह नहीं है ॥ १११-११२ ॥ हे पितृगण ! मैं अपने आनन्दमें मग्न होनेके लिये हैंतकी इच्छा करता हूँ यह प्रथम अवस्था है। तत्पश्चात् मेरीशकि गुसहीसे प्रकट होकर श्यामारूपिणी हो मनोरम द्वैतभावमें ब्रह्मानन्द्वितासरूपी जगत्का आदि कारण वनती है, यही द्वितीया अवस्था है ॥ ११३-१ 4 ॥ हे पितृगण !तत्पञ्चात् संसारमें स्त्रीधारा और पुरुपधारा दो स्वतन्त्र होकर वैजी खुष्टि प्रारम्म होती है यही तृतीयावस्था है। तत्पृश्चात् जव स्त्रीधारा पूर्णतोको पास होती है. तो वह पुनः सतीत्वधम्मेके प्रमावसे पुरुषधारामें लयको प्राप्त होती है यही चतुर्थ अवस्था है। तत्पश्चात् निज शक्तिको अपने अनुकूल पाकर शक्तिमान् होकर पुरुष स्वाधीन और पूर्ण वनता है यही</p>
+<p>आचारवान् वै पुरुपो नृनं स्यात्तदनन्तरम्</p>
+<p>इयं पष्टी दशा वोध्या अवद्भिः पितृपुङ्गवाः !॥</p>
+<p>जातिंयम्मविकाशस्य पूर्णत्वं जायते ततः ।</p>
+<p>इयं हि सप्तमी नूनमवस्थाऽऽस्ते स्वधाभुजः!॥ १२१॥</p>
+<p>ततः शरीरसंशुद्धिः शूद्रधर्म्भेण, जायते ।</p>
+<p>इयं वै वर्त्ततेऽवस्था सर्वथा पितरोऽएमी ॥ १२२ ॥</p>
+<p>इन्द्रियाणां ततः शुद्धिर्वेश्यधर्म्भण जायते ।</p>
+<p>इयं भोः पितरोऽवस्था नवमी सम्प्रकीर्त्तिता ॥ १२३ ॥</p>
+<p>मनोराज्यस्य संखुद्धिः स्यात्ततः क्षात्रधम्मतः।</p>
+<p>इयमेवास्ति हे कल्याः ! अत्रस्था दशमी धुवम् ॥ १२४ ॥</p>
+<p>वुद्धिराज्यस्य संज्ञुद्धचा ततो वाह्यणघर्म्मकः ।</p>
+<p>पुनाति प्राणिनो तूनं ट्रेोपैकाद्शी यता ॥ १२५ ॥</p>
+<p>नूनमाश्रमधर्म्भस्य सम्वन्धाद्धि स्वधाभुजः ! ।</p>
+<p>वद्याचर्याश्रमप्राप्तधर्म्पेण बाह्मणोत्तमाः ॥ १२६ ॥</p>
+<p>वेदान सम्प्राप्नुवन्सेपा ह्यवस्था द्वादशी मता । पञ्चमावस्था है। हे पितृवरो !तत्पश्चात् पुरुप आचारवान् होतां हे यही पष्ठ अवस्यां है। तत्पश्चात् जातिधर्म्मका पूर्ण विकाश होता है यही सप्तम अवस्था है। तत्पश्चात् श्रद्रधर्म्मसे शरीरकी शुद्धि प्राप्त होती है यही अप्रम अवस्था है। तदनन्तर वैश्यधर्ममेसे इन्द्रियोंकी गुद्धि होती है यही नवम है। तदनन्तर ज्ञत्रियधर्म द्वारा मनोराज्यकी शुद्धि सम्पादित होती है यही दशम अवस्था है। तन्पश्चात् बुद्धिराज्यकी शुद्धि द्वारा ब्राह्मणधम्म जीवको पवित्र करता है यही एकादशवीं अवस्था है । ११६-१२५-॥ हे पितृगण ! आश्रमधर्माके सम्बन्धले व्रह्मचर्याथम धर्म्य हीरा- जहाँ एकाए वेइकी प्राप्ति होरी है यहीं द्वादश्वीं ग्रवस्था है तित्पश्चात् ग्रहस्था-</p>
+<p>श्रीशम्भगीता । 207</p>
+<p>गांईस्थ्ये च ततो विमा अध्यात्मज्ञानमूलकम् ॥ १२७</p>
+<p>वेदानुष्ठानमाश्रिस दशां यान्ति त्रयोदशीम् ।</p>
+<p>वानग्रस्थाश्रमस्याथ धर्म्मेण ब्राह्मणोत्तमाः ॥ १२८ ॥</p>
+<p>यथार्थोपरतिं सम्यक् प्राप्तुवन्ति स्वधाभुजः ! ।</p>
+<p>अस्या हापरतेर्नूनं परवैराग्यमुद्भवेत् ॥ १२९॥</p>
+<p>अवस्था पितरो नूनमेपैवास्ते चतुर्द्शी ।</p>
+<p>अतः परे दशे द्वे साः श्रूयेतां ते स्वधाभुजः !॥ १३० ॥</p>
+<p>ततः सन्न्यासधम्मेण यथार्थात्मरतिर्धुवम् ।</p>
+<p>रुभ्यते साधकैरेषा द्वा पञ्चद्वी मता ॥ १३१ ॥</p>
+<p>ततो यो विषयानन्दे ब्रह्मानन्दो विवर्त्तिः ।</p>
+<p>मालिन्यमाप्तवान् पूर्वं स्वस्वंरूपमसौ पुनः ॥ १३२ ॥</p>
+<p>सम्प्राप्य पितरो नूनं सचिद्रावसमन्वितम्।</p>
+<p>भावमद्वेतमासाद्य परानन्द्पदात्मकम् ॥ १३३ ॥</p>
+<p>कैवल्यं लभत्ते नित्यमवस्थेयं हि पोड़शी ।</p>
+<p>एप एवास्ति वेदानां सारः श्रेयान् स्वधाभुजः ! ॥ १३४ ॥ . अममें ब्राह्मण अध्यात्मज्ञानमूलक वेदानुष्ठानके द्वारा त्रयोद्शवीं अव- स्थाको प्राप्त करता है। वानप्रस्थाश्रमधर्म्म द्वारा श्रेष्ठ ब्राह्मण यथार्थ उपरतिको प्राप्त करता है यही उपरति परवैराग्य उत्पन्न करती है और पही चतुर्दश्वीं अवस्था है । हे पितृगण ! इसके परे दो अवस्थाएं हैं सां सुनो ॥ १२६-१३० ॥ तदनन्तर सन्न्यासाश्रम धम्मके द्वारा यथार्थ आत्मरति प्राप्त होती है यही पञ्चदशवीं अव- स्था है और अन्तमें जो ब्रह्मानन्द विषयानन्दमें परिणत होकर मलिनताको प्राप्त हुआ था वह पुनः अपने ख़खकपमें पहुंचकर सत् और चित्के सावसे युक्त और ब्रहितीयसावको प्राप्त करके परमा- नन्दपद्रत्वी कैवल्यको प्राप्त करता है। यही सोलहवीं अवस्था है।</p>
+<p>एतदेवास्ति वेदान्तरहस्यश्चेव दुर्रुभम् ।</p>
+<p>एतदेव रहस्यञ्च सम्यग्रूपेण सत्वरम् ॥ १३५ ॥</p>
+<p>अपरोक्षानुभूतिं हि कृत्वैवासाद्यन्त्यलम् ।</p>
+<p>जीवन्मुक्तिपदं भक्ता ज्ञानिनों में न संशयः ॥ १३६ ॥</p>
+<p>इति श्रीशम्भुगीतास्पनिपत्स ब्रह्मविद्यायां योगशास्ते</p>
+<p>सदाशिवपितृसंवादेऽध्यात्मतत्त्वनिरूपणं,</p>
+<p>नाम पञ्चमोऽध्यायः । हे पितृगण ! यही वेदका सार है इसीको वेदान्तका दुर्रुभ रहस कहते हैं और इस रहस्यको सन्यक्रूपसे अपरोज्ञानुमव करके मेरे ज्ञानीभक्तगण शीघ्रही जीवन्मुक पद्वीको प्राप्त करते हैं; इसमें सन्देह नहीं ॥ १३१-१३६ ॥</p>
+<p>इस प्रकार श्रीशंम्भुगीतोपनिपद्के व्रह्मविद्यासम्बन्धी योग-</p>
+<p>शास्त्रका सदाशिवपितृसंवादात्मक त्रध्यात्मतत्त्व-</p>
+<p>निरूपणनामक पञ्चम अध्याय समाप्त हुआ।</p>
+<p>भगवद्धागवतसम्बन्धनिरूपणम् ।</p>
+<p>पितर जचुः ॥ १ ॥</p>
+<p>देवादिदेव ! सर्वज्ञ ! सर्वज्ञानाश्रयस्थल ! ।</p>
+<p>गुरूणां हे गुरो ! नाथं ! क्रुपया ते कृपाम्बुधे ! ॥ २ ॥</p>
+<p>वेदिकज्ञानकाण्डस्य सारं वेदान्तमद्भुतम् ।</p>
+<p>गुह्यातिगुह्यमाकर्ण्य कृतकृत्या अमृम ह ॥ ३ ॥</p>
+<p>किन्तु यद्भवता मोक्तं वेदान्तस्याधिकारिणः ।</p>
+<p>ज्ञानवन्तोऽभिधीयन्ते जीवन्मुक्ता इति प्रभो ! ॥ ४॥</p>
+<p>सम्भाव्यते कथं होतत्तन्न विद्यो वयं विभो !।</p>
+<p>अल्पज्ञ ईरितो जीवः सर्वज्ञोऽस्ति भवान् यतः ॥ ५ ॥</p>
+<p>देशकालापरिाच्छिन्नस्तं जीत्रश्चेकदेशिकः ।</p>
+<p>समदर्शी भवानन्तर्थ्याम्यहङ्कारवर्जितः ॥ ६ ॥</p>
+<p>पितृगण चोले ॥ १ ॥</p>
+<p>हे देवादिदेव हे सप झानांके आश्रयस्थलं ! हे सर्वझ ! हे गुहओंके गुरु ! हे द्यासागर ! हे नाथ ! आपकी कृपा से हम वैदिकज्ञानके साररूप वेदान्तका अद्भुत रहस्य सुनकर छतछत्य हुए ॥ २-३ ॥ परन्तु हे प्रमी ! आपने जो वेदान्तकें अधिकारी. ज्ञानी व्यक्तिको जीवन्मुक्त नामसे श्रमिहित किया है वह जीव- न्मुक्त पदवी कैसे सम्मव है ? हे विभो ! इसको हमलोग नहीं जानते हैं थ्योंकि हे शम्मो ! आप सर्वन्न हैं जीव अल्पन्न है,आप देश. कालसे अपरिच्छिन्न हैं जीव देश कालसे परिच्छिन्न है, आप समदर्शी सबके अन्तर्यामा और अहङ्कारादिसे रहित हैं और जीव</p>
+<p><em>Scan pages 115–134 of the <a href="https://archive.org/details/wg997">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="daivalokanirupanam.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. Daivalokanirupanam">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. Daivalokanirupanam
+</div>
+</div>
+</a>
+<a href="bhagavadbhagavatsambandhanirupanam.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. Bhagavadbhagavatsambandhanirupanam">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. Bhagavadbhagavatsambandhanirupanam
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

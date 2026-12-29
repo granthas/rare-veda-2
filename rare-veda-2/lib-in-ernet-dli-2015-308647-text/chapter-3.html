@@ -1,0 +1,566 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-308647-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. वेद में खियाँ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. वेद में खियाँ
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Veda Me Istriya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veda-me-istriya.html" class="md-nav__link">
+<span class="md-ellipsis">
+Veda Me Istriya
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोदघात
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. वेद में खियाँ
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. वेद में खियाँ
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 वेद में खियाँ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. (४) रसोई-घर
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. (७) कुद्रम्प में रहाँ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. सख की प्राप्ति
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. व जी के अधिकार
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. सौभाग्यवती बंचा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ज्ञान प्राप्य
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. (१४) दीर्घाय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. बलवान सन्तान
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. सदाशयना और सन की पवित्रता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ईश्वरोपासना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. सनानोत्पादन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. दियर्थों के विच्या
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. वाल विवाइ-निषेध
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. गहस्थाश्रम की जीजा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. तन सन धर्न पति की मेल में
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. यज करने की आजग
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. रियताओं का क्येंगा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. विधवाओं का कर्षस्य
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. नियमधी का क्रजीव
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 वेद में खियाँ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: वेद में खियाँ<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 वेद में खियाँ<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>👾 वेद में खियाँ 🗟</p>
+<p>· (१) ग्रह-कार्य ॐ पमा अग्रयोधितः शंभमामा उत्तिष्ठ नारि तवसं रमस्य । सुपत्नी पत्याप्रजया प्रजायत्या त्वागन् यद्यः प्रति कुम्मं ग्रुभाय॥</p>
+<p>81220 11 1 1 1.18</p>
+<p>( इमाः ) ये संय ( इंगमानाः ) इाम गुणों में युक्त ( योपितः ) कियां ( आअगुः ) आ पहंची है। हे ( नारि ) छी. स ( उतिछ ) पही हो ( तबसं ) यल ( रभस्व ) प्राप्त कर । ( पत्या ) पति के साथ ( सु- पनी) उत्तम पानी बनकर और (प्रजया) द्यम सन्तान में (प्रजा- बती ) उत्तम सन्तान वाली होश्रर स्ट । यह (बज.) गृह बज गृहस्य व्यवहार का छुम कर्म (त्या ) तेरे पास ( अगनू ) आ गया है, अतपूप ( हुग्मं ) पदा ( प्रति गूमाय ) उठाले और गृह कार्य कर ।</p>
+<p>(१) "जय कि वड़ी बुढ़ी, गुण्यती, बिदुपी पर्य सुग्रीला सियां अथवा स्त्री अपने घर पर आवें. तय सियों को चा- दिए, कि उन आई हुई खियों के खागत सरकार के लिए खड़ी हो जायें ।" मूर्ग्या तथा असम्या नी तरह बैठी म रहें अथवा' उस ओर से मुँह न फेर लें । उन खियों को थथायोग्य प्रणाम करें, जिससे यल भी वृद्धि हो। मनुने भी कहा है कि 🛶 💡</p>
+<p>श्रभिचादनशीलस्य नित्यं वृद्धोपसेविनः।</p>
+<p>चत्यारि तस्य बर्द्धन्ते श्रायन्त्रिंद्या यशोयलम्ः ॥</p>
+<p>जो मनुन्य अपने बहाँ का आदर बरता है और उन्हें प्रणाम आदि अपने आचरणों डारा सान देता है वह आय, निद्या, यस और यम इन चार चीनों का पाता है। येड के उक्त मन्त्र में भी पड़ी झएकना है कि "आदर द्वारा चल प्राप्त कर"। बढीं वा आदर सरगर देने किया जाये. इस विषय म मनुस्मृति का यह श्लोक दखिए-</p>
+<p>श्वभिषादयेत वजाश दद्याच्चैचासन स्वकम् ।</p>
+<p>कताञ्चलियपासील गच्छत प्रष्ठतोऽन्वियात् ॥</p>
+<p>अपने वयोवृद्धों को अधवा सम्मातित अनुप्यों को पटले प्रणाम करे और बाद में उन्हें बेठने के लिए उत्तम आसन दे। सत्पश्चात् उनने सामने हाथ जोड कर केठ. और जय हे जायें, तब उनके पीछे पीछे घरे । यह हमारी सालीय प्राचीन सम्यता है । पहले समय में प्रणाम करने का यह तरीका था कि सनुष्य प्रणास करने के साथ ही साथ अपना नामोद्यारण भी करता था। इस समय प्रजाम के साथ नामोधारण करने की प्रथा का विरुप्त राप हो गया है। महाराज श्री रामचाढ़जी की अर्हाहिनी श्रीसीता दर्भ ने बननास के समय जब ऋषि पत्नी अनस्याजी को प्रणाम रिया था. तब अपना नामान्नारण किया था। वाब्मीनीय रामायण में लिपा है कि —</p>
+<p>ता त सीता महाभागामन स्यां पतिव्रताम ।</p>
+<p>ग्रभ्य पादयदन्यात्रा स्वनाम समुदाहरत्॥</p>
+<p>“उस सौमाग्यवती अवसया को सीता ने सावधानी से अपना नाम योल्ते हुए प्रणाम किया।" मारतीय प्राचीन सम्यता प्रणाम के लिए इस प्रभार आज्ञा देती है। ताल्पर्य यह है कि की को चाहिये कि अपने धर पर आए हुए प्रणासकोत्थ व्यक्तियों का बडे आदर पूर्वक स्वागत सकार कर । किसी को देखकर मुँह चढ़ा छेना, अयवा मन में उसके प्रति आदर करना चाहिए । इस दृष्टि से अपने घर पर आई हई खियों का यह ही प्रेय से स्वायन करी और उनके सीठी वल्ली कोले ।</p>
+<p>(२) "पति वे साथ उत्तम पत्नी प्रनवर और यम सन्तान से उत्तम सन्तान वाली होकर रही '। येद हा यह वादर सिरों क लिए उपटल देना है रि-हे खिया ! तम अपने पति की उत्तम पत्नी यनों । पत्नी तो हो ही, परन्त "उत्तम" यनों । मध्यम "ही, नी उ गई। यत्निक उत्तम यनने की भाजा है। गहम्याधन में स्वर्ग का भागन्द तभी ही तो है जब परप की उत्तम पानी प्राप्त हो । कर्कशा, बल्ह प्रिया और अमार्गगामिनी पानी दारा रुप्ते का नन्द्रनपत-ग्रहस्याश्रम जी इसझात क माय बन जाना है। प्ररच अपने घर के बाहर किनना ही प्रसन्न अथना सुनी क्यों न रहता हा, परन्तु यदि घर में हुपली है, ता घट स्वय प्रमालना और सुख घर के दरवाज पर कहम रग्त हा काफर हा जाते हैं । पानी के कुटिन व्यवेहार से उसना पून जर जाता है । इस रिण खिनों का यह प्रथम कर्त्तस्य है कि वे "सुपली" यनें। पनि की उचित इच्छाणा क अनुप्रान कार्य करने धार्मा की "सुप मी" यन सरुता है। क्मी कर्मा लगा जाता है कि प्ररूप अपनी पानी को कई अनुचित एव धर्मविग्द कार्यों के लिए बाधित करता है। ऐसे समय म सुपनी का कर्त्तत्य है कि अपने पति को घड सिष्ट एव नस्र बान्से में अनुचित कार्य से रोक दे। कठार यचनीं द्वारा हृदय पर उतना प्रभाव नहीं पहता, नितना नग्र यचनों हारा शिलनपुत्र प्रायेत्र स्त्री को चाहिए कि वह सपानी यने । ऐसा काई भी जार्य न करे, जिससे ‘‘उप नी ’ कहलाने का भीता आवे ।</p>
+<p>जी सुपानी होती है, उसके ही गर्म से सुसन्तान उत्पन्न हो सत्रती है। अयोग्य माना की सन्तान क्वापि योग्य नहीं हो सकती। सन्तान के स्वभाव अथवा सन पर जिल्ली गढरी छापा साता के विचारों की पक्षती है. उतनी पिता के विचारों की नहीं । इस लिए उत्तम सन्तान की प्राप्ति के लिए खियों को सपली बनने थी बडी भारी आवडचरता है। छियाँ यदि कप नी यन जायेँ, तो ये रुपय तो विगडी ही, साथ ही अपनी भाषी सम्तान को, या यों कहिए कि सारे वंश को विगाध देती है। “कडवी बेक के एक भी कड़ए ही होते हैं''-यह एक मानी हई बात है । अतपय अच्छी सम्तान की इच्छा करने वाली ख़ियों को चाहिए कि पहले वे स्वय भच्छे स्वभाग, अच्छे आचार और अच्छे कर्मों को करने याएी बर्ने । इसी स उसका परम कल्याण है, क्योंकि अच्छी सल्तान को पैटा करने वाली माता की लोग प्रधासा करते हैं और बरी औल्पद की जननी बरी तरह निन्दाकी पान वन जाती हैं। इस लिये अपनी कोख की साज स्टम के लिए. प्रत्येक की को सुपत्नी बन कर सुसन्ताव की साता बनके का सौमाग्य प्राप्त करना चाहिए ।</p>
+<p>(३) “यह गृदयह का कार्य तेरे पास आगया है इस लिए घडा ले और ग्रभ कार्य कर।" यह उपदेश खियों को गड कार्य के लिप मेरित करता है। सुस्त रह कर बैठे रहना बेद की पसन्द महीं है। अस्य्वेद में कहा है कि---</p>
+<p>क्षमयुव पदल्यो धियंधाः</p>
+<p>तस्य परे परमे चार्थते ॥ १। ७२। २॥</p>
+<p>अर्थात-परिश्रमी, डवित गड पर चलने वाले, युद्धिमान और प्ररुपार्थी तेजस्वी के परम पड में विराज्ये हैं। अमझील रोजस्वी यनकर अप्रति करते हैं। वेद स्त्रियों को शाज्ञा देता है कि “घर का कामकरों।” धुपचाप न वैठो । चुपचाप बैठना बहुत र्र्लगों को पसन्द होता है, रेकिन यह चारनड में अत्यन्त हानिवारक है। वहाँ सुम्ती और आलस्य हे वहाँ ही दरिदता और सृत्यु है। जहाँ पुरुषार्थ और परिश्रम हे यहाँ रूप्मी हाथ बाँधे खडी रहती है, और खुख भी ऐसे व्यक्ति से घवराती है। यहा भी है---</p>
+<p>उद्योगिनं पुरुषसिंह मुपेति लक्षी ।</p>
+<p>यर्भमान युग में आम शिशयत है कि खियाँ दिन प्रतिदिन आएसी बन रही हैं इसका एकमान्न कारण आरामतरुवी है आराम झौन महीं चाहता ? सभी की इच्छा होती है कि आराम कर । पड रहे. खाते रहें और मौत मारें। किन्तु अब से आराम में ज्यादनी आगई, सभी से यह दर्दशा मी आई । आराम करना चाहिए कार्य की धडायद उतारन के लिए । अस तो जिया ही नहीं, फिर आराम कैसा ? भव्य तो है ही नहीं, माजन कैसा ? इस आरामनल्बी को सुर्सा कडना चाहिए। यदि सनुग्व परिश्रम में मुँह छुपायेगा, ती पुक दिन महा आएसी होकर लिकम्मा हो जायगा । दासीर पीला, निर्वल और रोगी वन जायगा । भागन न पचगा। डॉक्नर, धेशों और इर्कामों के आने जाने का साँता देधा रहगा । रात दिन दवाओं से जीपन व्यतीत करना पडगा । इस प्रकार यह आनन्द्रमय जीवन होशमय बनकर भारमप हो जापगा। ऐमे जीपन से मरना अच्छा है। इसी लिए वेद कहता है कि "खियो ! ग्रह-कार्य करो, उससे मॅह न मोडो।"</p>
+<p>गृह कार्य को येद ने 'यज्ञ' वहा है । इसकी पविग्रता, उत्तमता इस "यन" याद से समझी जासकती है। खियों को चाहिए कि अपना गढ हाये, विना आएस्य के, यज्ञ समझ कर, बड़े आनन्द एव उासाह से करें। पर के काम को सार मानकर वेगार के रूप में करने से उसे “यज्ञ” नहीं वहा जा सकता। उसे छुभ तथा कर्चन्य वर्म समझ कर ही करना चाहिए । ग्रह-कार्यं खियों के लिए व्यायाम है । व्यायाम से शरीर नीरोग और बल्वाज़ होता है। घर की चहारदीवारी में बन्द रहने पाली खियाँ को घर का काम घन्धा ही स्वस्य रखता है । आजन्छ यहथा देखा गया है कि गृह-देवियाँ अपने हाथों से रोटी बनाना, तथा अपने यचों को खिलाना भी अच्छा नई। समझतीं! यह घटत ही घरा है। पेसी आगमतत्वी का भगवत परिणाम सिवर्षें को प्रसत काल के वक्त भोगना पडता है । यहाँ तक कि जीवन से भी हाथ धो बैठने की नौबत आ जाती है। पानी लागा, धर के सब कामों में अन्यन्स मिहनन वा काम है. इस लिप क्षेट्र कहता है कि ‘‘घडा उठा कर घर फा पानी भरो।’’</p>
+<p>प्रयेक गढ के साथ ही साथ एक छोटी सी प्रध्य-बाटिका भी होनी खाहिए, जिसे सँवारने वा काम गुहिणी के हाथ में हो । पहले जमाने में ऐसा ही होता था। खियाँ वाटिका को सींच कर उन्हें हरी-भरी रक्खा करती थीं। जिन्होंने शकनाला का आख्यास पढा हैं, उन्हें इस यात का अच्छी तरह पता है कि, हाइन्तला अपने हाथों से ही प्रप्य बाटिका के बक्षों को पानी पिछाया करती थी। बक्षों को पानी पिछाने में मनोरजा का मनोरअन और साथ ही काफी परिश्रम भी हो जाता है। खियाँ मो चाहिए कि यह-कार्य में कदापि सस्त न रहा करें।</p>
+<p>(२) भोजन थनाना।<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">1</a></sup> पकाने थाला ( मकुता ) उत्तम कर्म करने वालों के ( लोई ) स्थान को ( पत ) प्राप्त हो ।</p>
+<p>(१) वेद कहता है कि “स्त्रियों को चाहिए कि वे गढ. पवित्र निर्मल और पजनीय वन कर अपने गृहकार्य में सलग्न हों। यर में पानी श्रीर श्रज का उत्तम प्रबन्ध रक्खें।" खियाँ को बाद पवित्र और निर्मल रहने की आज्ञा है। वर्त्तमान काल में देखा जाता है कि. खियों को क्रितना बेंबर और अच्छ पछा से प्रेम है, उतना ग्रदता अथया पवित्रता से नहीं। जेवर और वर्खी के लिए रात दिम -ग्रह-कल्ह चला करता है, किन्दु झुद्धि की ओर जो कि मनुष्य का पहला भूषण है, हसारी यहनों का बहत कम ज्यान जाता है। जेवर और यहमूच्य गोटे किनारी के रेवामी वस्त, गन्देपन के मुख्य कारण हैं। अधिक नेवर लाइने पाली खियाँ प्राय गन्दी रहा करनी है। आफने देखा होगा कि लिन आ हॉ पर जेउर रहता है, वे मली मॉति घो पोंछ कर हाद नहीं किए जा सकते । नाक में लोग, कॉन या नथ पहन सेने से नाक की शुद्धि अच्छी तरह नहीं ही सकती । छोनी उन्नकी वालिकाओं को देखिए, जिनकी नाक छेद दी गई, दे अपनी नाक मच्छी तरह साप महीं रूप सक्तीं । हाथों पर खुडियाँ पहने रहने के कारण पहुचा साफ महीं ही सरुता । परीं में चौंदी के कडे वगेरह होने से तथा परीं की अगुलियों में खुटकी निष्ठुषु रहने से ये स्थान शुद्ध नहीं रहते, यलिक नाले और मैले हो जात हा गले के स्वर्णामपण, इस्सी, घजटी, गल्सरी, जो मृत या रेजम के साथ पिरोए जाते हैं, धुरी सरह मैंने हो जाने पर भी धारण किंगु जात हूँ। इससे वारीर में चर्म रोगों की सृष्टि तो होती हो है, किन्तु साथ ही बसीने वगैरह की बदबू पास बैठने वाले लोगों को भी दिक करती है। इसी तरह गोट किनारी के वख तथा रेदामी वख घाए नहीं जाते । क्योंकि धीने से उनकी चमकन्द्रमक और सन्दरता पर है। इन सातों से स्पष्ट है कि जेवर और बहमूल्य कपड मेल यने रहन म बडे ही सहायक होते हैं।</p>
+<p>खिया को चाहिए कि वे हाड और पवित्र रहा करें । शरीर केमन्येक अवयग्र को जरू से धोकर झज कर लिया करें। मेंह से यदव न आवे. इस लिए हाँत खय अच्छी तरह साफ करने चाहिए । जो खिया अपना मुल गम्दा रखती हैं, उनकी सन्तान अप्यायु पुच रोगी होती हैं। इस लिए अह को हमेशा झद रखने का ध्यान रहे शय्या से उटते ही और सोने के पहले, अपने दाँतों को अच्छी तरह माँन कर जिह्ता, साल और कण्ठ का मैल साफ कर देना चाहिए । स्नान अधिक पानी में खुव अच्छी तरह रगड पोंछ कर करना धाहिए । दी सीटे पानी ढाल छेने का नाम खान नहीं है। साथ नाममात्र के लिप करना मर्पता है, सान तो इाहि के लिए अण्डी तरह करना चाहिए । यस्तों से बदयू न आहे. इस लिए बच्चा को अच्छी तरह साफ-मुधरे रखना चाहिए। स्त्रियों के सिर पर बड यडे बाल रहते हैं, अतएव उनकी शुद्धि बहुत जरूरी है। यालों को दिनों के लिए बाँध रखने से गन्दगी पैदा होती है। बाल बदि निय थोए न जायें, तो कघी से तो अवश्य ही प्रतिदिन साफ करने चाहिए । कई जातियों म, बालों में थी डालने का रियाज है । तेल बालना अग्रुम माना जाता है। यह एक मुर्खता भरा खयाल है। घी डाल कर वालों को बाँध रखने से उनमें थड़ी दुर्गन्ध आने स्गती है। चौथे पाचर्ने दिन वाली नो घो धालना चाहिए और उनमें कोई सुगायित सैछ डाल कर सँवार रखना चण्डिए । सिर में जएँ और लीखों का होना<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">2</a></sup> ऐसे मतुष्य को "त्रिपकुम्भं पयोग्रखम्" की उपमा दी जा सकनी है। जिसके पवित्र शरीर में पवित्र आत्मा का निवास है, वही सचा शह और पविश्व स्थक्ति कहाता है । खियों को चाहिए कि वे छल, क्पट, द्रोड, दग्भ, ईर्प्या, झठ, चोरी, दगा, फरेब वगैरह को अपने इट्य से निकाल हैं। गर्मी की मौसिम में पसीना आदि दूपित पदार्थ धारीर से निकलने के कारण शरीर शीम ही यदवतार हो जाता है । पास से निकलने में भी घटन आती है। हया के साथ उड़कर यह यदय उर तक लोगों के दिमाग को क्य पहंचाती है। खियों को चाहिये कि वे सदा झड़ और पवित्र रहे तथा सगरिक्स पटाओं को दारीर में छगाने । जो खियो छद्र और निमंल हैं, वे भच्छी समझी जाती हैं । सियों के लिए सम्दरसा और घडता आवश्यक हैं। इन्द्र और पवित्र स्त्री अधिक मान्य होती है । ख़ियों के लिए गौर वर्ण लोगों ने अच्छा माना है । परन्त कभी कभी देखा जाता है कि गोरे रह के चेहरे की बनावट ठीक म होने से यह मोहक नहीं रहता और काले वर्ण का चेहरा बनावट में ठीक होने के कारण आकर्षक हो जाता है। इसारे देश में नहीं, किन्तु पश्चिमीय देशों में खियां अपने झुँह पर खूबसुरती शाने के लिए पाउडर लगाती 🕯 f वहाँ लाखों करोड़ों रपयों का पाउदर प्रतिवर्ष रूप रह बनाने के लिप् स्वर्च होता है। इमारे भारत की बेदयाएं भी मुँह पर पाउडर लगाती है। बेद इस प्रशार की बनायटी खुनसुरती का विरोधी है। यह सचा रूप स्रावण्य रखने की आजा देता है। पाउडर के प्रभाव से खियों के मुँह की पार्कृतिक-मनोहरता नष्ट हो जाती है। उन्हें ऐसी कृत्रिम सुन्दरता से ৰখনা খাচিত। जो छियां सर्वगुण सम्पन्न हैं, वे पूजनीय हैं । पूजनीय का अर्थ है--- आदरणीय, माननीय, इत्यादि । मनुजी ने भी कहा है किः---</p>
+<p>यत्रनार्थ स्तु पुज्यन्ते रमन्ते तन देवता ।</p>
+<p>यन्नेतास्त न पुज्यन्ते सर्वास्तत्राफला निया ॥</p>
+<p>जिस घर में कियों का आदर होता है उस घर में देवता वास करते हैं, और जहाँ इनका अनादर होता है, यहा सब काम निष्फल होते हैं ! सापर्य यह है कि. अपनी गहत्वी के कल्याण की इच्छा से उम्हें इग्रदाचरण तथा पविनाचरण हारा घर में हज्जत बढानी चाहिए 1 जिन घरों में आ। वरणीय गड देत्रियों का उचित आदर होता है, ये शान्ति निकेतन यनकर स्वर्गीय सखों के भण्डार यन जाते हैं । इसके विपरीक्ष जहाँ गादी, मैली, अष्टाचार वाली, कल्डवती, कर्कशा पत्नी होती है वहा धीरे धीरे नाग होने रुगता है।</p>
+<p>जहाँ समति तहें सम्पति गाना।</p>
+<p>जहाँ व मति तहूँ विपति निधाना ॥</p>
+<p>आगे येद कहता है कि केवल हाद, पवित्र, रूपवान, और पूज्य वन कर ही न बैंढ जाओ. यल्कि इतना होने पर भी अपने ग्रंड का कास सैसे पानी लाना और रोटी वगैरह चनाना नहीं छोडना चाहिए । खियों में अय पश्चिमीय यू आती जा रही है। वे अप रोदी यनाना, पानी लाना, चौका वर्तन करना अपना अपमान समझती हैं। किन्तु ऐसा मान ऐना भयहर भूछ है। भारतीय की धर्म में और विदेशीय की धर्म में जमीन आस्मान का अन्तर है। इसारे देश का नारी धर्म अयन्त पथित्र और धार्मिक है हमें विदेशों की नकल न करनी चाहिए । खियों के लिए रोटी बगैरह पदार्थ वनाकर खिलाने की जो उत्तम प्रथा इमारे देश म है वह वडी ही अच्छी है। खिया अपने पुत्र, पुत्री, पति, सासु, ससुर, देवर आदि क लिए जो पदार्थ बनावेंगी, वे अचन्त सुन्दर और पचित्र होंगे। इस मकार तैयार किया हुआ भोजन अयन्त लाभदायक होता है। इस लिए पानी छाना, चौका वर्चन करना आदि घरेछ काम पानी को अपने पडेगा. मसाले वयेरह भी कटने पीसने पहुँचे हों। वाल तैयार काने के लिए दलना, फुटना, फुटकना वगैरह कास भी करने पहेंग । चावल और जी आदि का छिलका कटकर निवालना होगा। बाजरा वगेरह अब भी कटकर शब्द करना पटेगा मिहनत होने से खियाँ कास्यास्थ्य ठीक रहेगा । चीजें सय अच्छी, स्वच्छ, सन्दर और सस्ती तैयार हो जायँगी। पुरुष धर्म का एक काम हरका हो जायगा ओर वे कमाने में रखे रहेंगे । इनकी सैयारी में जो मजदरी देनी पडतां, यह बच जायगी । काम में लगे रहने से समय सहज ही में कट जायगा । इन सब वानी पर ध्यान देवर खियाँ को चाहिये कि वे अपना समस्त-ग्रह कार्य आलस त्याग कर सर्यदा किया को ।</p>
+<p>(२) "ये लियां हमें सन्तान देती ह"। येद कहता है कि रेसी गढ. उत्तम रूप वाली, कर्त्तव्यपरायणा मिहनती खियाँ जा सन्तान उत्पत्र करती हैं, वे ससन्तान होती हैं । सम्त और आएसी खियों की औरराद भी वैसी ही नियम्मी होती है। खिया सन्तान उत्पद्म करती हैं. अनपय इनका आदर विशेषरूप से होता है। तभी कहा जाता है कि---</p>
+<p>जननी जन्म भूमिश्च स्वर्गादपि गरीयसी</p>
+<p>अच्छी जननी ही इस मान के काविए हैं। जननी धनने के लिए योग्यता की आज्ञ्यकता है । जो फियाँ योग्यता पाकर ही माता बनती हें, वे सची मालापू कहलाती हैं। संसार में उनका आदर होता है। खियों को चाहिये कि सुसन्तान उत्पन्न करें।</p>
+<p>(३) “गौ श्रादि पशुओं की देख भाल रक्खें”। वसे तो "पद्यपालन" चेरव जाति का कर्म माना गया है, किन्तु यह घरेत्र धन्धा भी है डाफि को बडाने के लिए शायवा घरांत को इद और पुष्ट रागते के लिए घर में दधारू पद्मओं का पालन एक ज़रूरी यात है। उपनयन संस्कार के अधिकारी, द्विज छीगों को तो गी पालना एक अनिवाये बात हे। मयांकि विना गोधत के प्राधयकों में सेकोई यज्ञ नहीं हो सकना । यह पद्मपालन का घन्धा खियों का ही है। क्योंकि यदि पुरुपवर्ग दोरों की देख रेख में प्रातः सार्य अपना समय गुजार दिया करें, तो फिर उन्हे खामे कमाने तथा आगम काने का समय ही न मिलेगा । इसलिए घर के दोरों की देख भारू खियों के हाथ में ही होनी चाहिए ! घर आए पहा को बाँभ देना, ग्रेस से उस पर हाथ फेरना, खाने को अच्छा चारा, दाना और जल देना मधा थक्त पर दूध दुइल्ना, यह सब काम सियाँ कर सकर्ता है। उनके गोवर के कण्डे थाप देना था सौकर वगैरह से थपवा हेना चाहिए । पश्च-सेवा नौकरों के भरोसे कभी न छोड देनी चाहिए । गइ-स्वामिनी को स्वयं अपने हाथों गोसेवा करनी चाहिए । गो सेवा करने पार्ली खियां सदा सुखी और आवन्द् ब रहती हैं। गोसेवा का महात्म्यधणन रिया जाय, तो एक अलग पुस्तक तैयार हो सकती है। यह इस निवन्ध मा विपय न होने से इस पर अधिक लिपने का हमें कोई अधिकार नहीं। तात्पर्य यह है कि खियों को अपना परम-सौभाग्य समझना चाहिए कि गोसेवा माअत्यन्त पवित्र कार्य उनके सुपुर्व रिया गया है। प्रत्येक खी मा कर्त्तच्य होना चाहिए कि यह अपने घर में गी रक्ले और तन-मन-धन से उसकीख्व सेवा करें । गोदन्ध अमृत के समान होता है । छोटे-छोटे वर्षों की यह सर्वोत्तम खुराक है। अपने वच्चों की पालने के लिए, अपने पति के शरीर को सुरद एवं दीई- जीनी बनाने के लिए खियाँ को चाहिए गो पा- छन का गाम अपने घर में अवस्य रक्षें। पहले समय में हरेक घर में गौएं रहती थीं । जिस घर में गो-पालन नहीं होता यह घर अभागा गिना जाना था। सहाभारत में कथा है कि बालक अचरधाना ने जब अपने<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">3</a></sup></p>
+<p>(पर्याभि सह ) पश्चओं के साथ (एना ) इसकी (अभ्यावर्णस्व ) चारों ओर घुमा और (देवनाभि सह) देवताओं क साथ (एना) इसके प्रति ( प्रन्यह ) उद्धति करता हथा ( एघि ) प्राप्त ही । (शपथ ) गाली. शाप तथा (अभिचार) ब्यभिचार (न्वा) तुझे (मा) न ( प्रापत् ) प्राप्त हों। ( स्वेक्षेत्र ) अपने क्षेत्र में ( अनसीना ) नीरोग होकर ( विराज ) न्नाभित हा ।</p>
+<p>(१) " प्रश्नज्ञों के साथ इसकी चारों झोर घमो झौर वैचताओं के स्नाथ उन्नति करके झागे बढो ।” बेद का यह .बास्य स्टियों क लिए उपदेश करता है कि पशु-सेथा से घुणा मल करो, बलिक उनके पालन में आनन्द मानो । पड़ाओं से इतना प्रेम हो कि बे त्तरहार साथ साथ लगे फिरें, अर्थात पदा आज्ञानवर्त्ता हों । वे अपनी मारकिन को एक क्षण के लिए भी न छाउँ। बदि गृह स्थामिनी यज्ञ शाला में जाय्र. तो ये भी यज्ञशाला की चारों और रहा इस प्रकार देवताओं, अर्थात धार्मिक पुरुषों, सजना, तथा परोपनारी महापुरुषों के साथ रह कर अपनी उछति में आगे वदो । यज्ञशाला म वेदजाता पुरुषों के उपदेशों की श्रवण कर की जाति को उन्नति करनी चाहिए। पहुर पारून कर उनसे घुत माछ करी, जिससे यज्ञ कार्य का सम्पादन हो सक। यज्ञ में निद्वान् छोग आधने, उनके उपदवामृत का पान कर अपना जामाको उन्नत तथा पवित्र घनाओ । वेद् इस लिए बारम्बार गी आदि पड़ाओं के पालने की आज्जा देता है और इस कार्य का जियों का धन्धा बताता है। छियाँ को चाहिर कि अपने कल्याण के लिए अपने घर में गौ आदि पड़ाओं को अन्त्रय रक्खें और उनसे लाभ उठावें ।</p>
+<p>(२) “ गाली, शाप और व्यभिचार तके प्राप्त न हों।” चियों को चाहिए कि अपने सुख से किसी के लिए गाली, अपशब्द आदि कदापि न निकार्टें। तिसी के लिए अपने दिल में ब्रेरे विचार रख कर उस३ा अग्रुम दिन्तन नहीं करना चाहिए। इसमें अहिंसा तत्व का उपदेश है । मन, बचन और वार्थ से विसी को कप्र पहचाना हिमा मानी गई है। चेद बहता है कि किसी को गार्टा मत दो । द्याप मत दो । गारी आदि कड़ प्रचन प्राय कोध में निकल्मे लगते हैं। इसका विज्ञा रक्तो कि कोध के सीके में कहीं।तुम्हारे मुख से दिसी के प्रति वरे हाज म जिन्ह जायें। क्रोध बहुत हुरी वस्तु है। उस वक्त मनप्य की बहि. विचार. ज्ञान, विवेक, विद्वत्ता, धार्मिन्सा आदि सभी नष्ट हो जाते है। भल घरे का विचार जाता रहता ह । इसी लिप धारीरस्य उ धानओं में इने भी रक्ता गया है। इसे साधारण न समझना चाहिए। क्रोध से मनुष्य के स्वास्थ्य को भी भारी धक्का पहुचता है। क्षेध के बक्त रक्त का रह बदए जाना ? । इससे धर्म की भी हानि होती है-</p>
+<p>"धर्मचयहर कोधसत्वात्कोघ परिस्वजेत।"</p>
+<p>सापर्य पह है कि माध के वशीभूत होकर, अपने मेंड से कभी भूर रर भी गानी गलीज अधवा दुरे बचन न निकालों। किसी को. रॉंड. निपनी आदि कड बचन मत कहो । यदि कोई तुमसे ऐमे कड शब्द बोले, सा खुरचाप सुन लने की आदत ढालो । उसे कड़े शब्द बोल कर अपनी वाणी का अपवित्र मत करो। इसी में तुम्हारी भलाई है। वधान की योग्यता भोर अयोग्यता से ही मनुष्य के स्वभाव का अनुमान होना है। जो भेम पूर्वक बोल्से चालते हैं, वे ही सजन भले माने जासे है, और जो भाषण में निष्ठुरना रखते हैं, ये निन्द एव दुर्वन गिने जाते हैं।</p>
+<p>"तुलसी" भीठे वचन से सुघ उपजत चहुं और ।</p>
+<p>वशीकरख इक सन्ज है परिहर यचन कडोर ॥”</p>
+<p>गोस्वामी तुल्सीदासजी का यह बचन प्रखेक छी को याद रागा। धाहिए । यदि किसी को अपने वदा में रखना हो तो मोटा वालना सीमी ।</p>
+<p>( पग्रभि सह ) पत्रओं के साथ ( एना ) इसकी ( ? चारों ओर घुमो और ( देवनामि सह ) देवताओं के सा इसके प्रति ( प्रन्यक ) उत्तति करता हुआ ( एघि ) प्राप्त ह गाली, बाप तथा (अभिचार) व्यभिचार ( त्वा ) सहो ( प्रापतः ) प्राप्त हों। ( स्वेक्षत्र ) अपने क्षेत्र में ( अगमी' होकर ( विराज ) दार्भित हो ।</p>
+<p>(१) " प्रश्न को साथ इसकी चारों झोर । रेचताओं के लाथ उद्यति करके आगे वहो।” धास्य स्टियों के लिए उपदेश करता है कि पड़ा-सेवा से घूप वलिक उमके पालन में आवन्द्र मानो । पशुओं से इतना ' तगहारे साथ साथ लगे फिरें, अर्थात पड़ा आज्ञान्वर्ची हों मारकिन को एक क्षण के लिए भी न छाई। यदि गृहम्य चाला में जाय, तो वे भी यहाशाला की चारों और देवताओं, अधात धार्मिक प्रख्यों, राजनों, तथा पर 🖘 के साथ रह कर अपनी उल्लति म आगे वढो । यज्ञ शांग प्ररुपों के उपदेशां को अवण कर की जाति को उच्चति करन पहा पालन कर उनसे घुन प्राप्त करो. जिससे यज्ञ कार्य का - सक। यज्ञ में निद्वानु छोग आयगे, उनके उपदशासुत । अपनी भामा को उज़त तथा पवित्र थनाओं । बेद इस लि गी आदि पश्चओं के पालने की आज्ञा देता है और इस का का धन्धा बताता है। खियों को चाहिर कि अपने क्ल्याण के धर में गी आदि पद्यओं को सबच्य रक्षें और उनसे साम उ</p>
+<p>(२) “ गाली, शाप और व्यभिचार तभे पाप्त चियों को चाहिए कि अपने मुख से किसी के लिए गाली आदि कदापि न निकालें। किसी के लिए अपने दिल म खुरे ( पण्ता है। लियों को चाहिए कि इस निषय म बट्टत सावधान रह । पाति मन धर्म खियों का सधा, आभवण है। इसी से ससार म सख और कीर्ति है । जो नियाँ व्यभिचारिणी होती है, उनके नाम पर सारा ससार अकता है, जो पतिमता होती है उनका नाम खार-जमर हो जाता है। मर जाने पर भी उनके नाम की पूजा होती है। आज देवी गाल्धारी, साविती, सीता, पार्यसी आदि खिथों वा नास लेकर लोग अपने को पवित्र क्यों मानते है ? केंग्रल पातियत धर्म के कारण । श्रीमद्वागयत में लिर्रम हे ---</p>
+<p>स्रीखाञ्च पति देवामां तच्छ्रश्रूपाऽनुकृलता ।</p>
+<p>तदबन्ध्रप्रसुवृत्तिश्च निस्य तद्वत धारणम् ॥</p>
+<p>खियों के लिए बहि देवता है, तो एकमात्र पति है। सदैव उसी की सेवा शुश्रुपा से रहे । जहाँ वह मावना हो वहाँ व्यभिचार कहाँ ? श्रीमझाग- मत के पत्रम स्कन्ध में लिया है कि जो छी या प्ररप व्यभिचारी होते है. धन्हें यमग्रत कोडों से तो पीन्त ही हैं। साथ ही नई से उन्ह लहकी आग से तपाई हई मूनि से लिपगते है इग्यादि । इन बातों से जियाँ को उपदेश प्रहण करना चाहिए और अपने मा में पक्षी धारणा कर छेनी चाहिए कि-"भले ही प्राण चले जायँ किन्तु पानिनतथर्म न जाने पाये” । इसवात को न भूल जाओ कि येद आज्ञा देता हे-“स्त्रियो ! तम्हें व्यभिचार न मास हो”।</p>
+<p>(३) “अपने क्षेत्र में नीरोग होकर शोभित हो”। यियाँ को अपने स्वास्थ्य वा जिशेष ध्यान रग्गता चाहिए रोगी जीवन घराम और भागमय होता है। सब प्रकार के मुख और ऐसर्य के होते हुए भी यदि शरीर रोगी है, तो वे संब व्यर्थ हें। इसीटिप कहा गया है कि 'नीरोग यनो' । आरोग्यता एक अत्य न आप्रदयक प्रियय हे । नीरोग पति पती के द्वारा ही उत्तम, मेघावी और दीर्घायु सन्तान हो सकती है। रोगियों को औसाद पेदा होकर क्या करेंगी ? खियों का क्षेत्र ‘‘गर्भादाय’’ अन्यन्त भीरोग होना चाहिए । गर्माझय सम्यन्धी वोई विकार रहना अच्छा गई। हे । इसी 🗐 की जीवन की महत्ता है । श्रमशील शिया कभी भी रोगी नहीं होतीं । सस्त और जाटसी खियों को प्राय गर्भाशय सम्यन्धी र्थामारियाँ हो जाया करती है। इसलिए हम अपनी गुइर्छाइमयों से बार बार प्रार्थना करत है किवे सिटनत से जी न खुराया करें । गृह-कार्य को अपने हाथा करत रहन पर काफी सिंहनत हो जाती है, जिससे शरीर सयक और म्यस्थ्य रहता हे ।</p>
+<p>स्त्रियों को अपना कार्य क्षेत्र सङ्घलित नहीं रखना चाहिए, यल्कि विस्तन रचना आन्द्रथक है सी जाति पर प्रत्यों द्वारा जो अन्याय अधवा अन्याचार हो रहे हैं, उन्हें हटाने का सतन उद्योग करना चाहिए । अपने अधिकारों के लिए प्ररथ-समाज को विषया वरता थाहिए । यहाँ हमारी यह हच्छा नहीं है कि पश्चिमीय देशों म निस प्रकार खिया स्वतन्य होकर गहना चाहती ह. बेसे ही यहा भी हों ! इसारा ता पर्य यह है कि शाखा ममोदिन एथ धर्मविदित अधिकारों को प्राप्त करने के लिए सैयार होना चाहिए । घर को ही अपना वार्य क्षेत्र समझ कर कृपमण्डून की सरह ज रहना चाहिए, बरिक सामाजिक, धार्मिक ओर राष्ट्रीय आल्दोरनों में भी भगना हाथ भवदय रएता बाहिए । धार्मिक सभा सोसाइटियों म भवने पनि के साथ साथ भाग ऐना चाहिए। सामानिक सथा नेतिन उछति में अपने परि का साथ देना चाहिए । राष्ट्रीय आन्दोलन से गृहदेवियों क आग आने की जरूरत है। क्योंकि "द्वा सेवा" प्रयेक देश वासी का मधम वर्त्तन्य है, चाहेवह पुरंप हो वा छो। जिन सियों रारायं क्षेत्र इस मकार उग्रा और जिल्हा रहता है, उनके गर्म म जो बालक उपय हाता है, यह मर्च गुणसम्पद्य और जररज बजता है। इसलिए अपने क्षेत्र में भीरांग गोकर इस प्रकार अपनी उछनि करनी चाहिए। यह येद की आज्य हे ।</p>
+<p><em>Scan pages 11–27 of the <a href="https://archive.org/details/in.ernet.dli.2015.308647">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p16-1">
+<p>ॐ ग्रदाः पना योपितो यश्चिया इमा स्नापअरुमय- सर्पन्त श्रम्ताः। श्रद्धः प्रजो बहुलान् पशन् नः पक्तीदनस्य सुरुतामेत लोकम [Skt.] अथर्य० ११ १ १७ ॥ · ( शुद्धाः ) शुद्ध ( पूताः ) पांतत्र ( शुम्राः ) और शुम्र वर्ण वाली (यज्ञिया) पुत्रनीय ( इमा' योपित ) ये खियाँ ( आप चरुं ) जल और जन्न के कार्य में (अवसर्पम्तु) प्राप्त हों। ये खियां (मः) हमें (मजां) सन्ताम (अःद्र) देती हैं तथा (बहुलान् पश्चन्) यहुत ·413ओं को सँमालती हैं। ( ओदनस्य पक्ता ) चावल आदि अन का&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>गन्देपन का प्रमाण है।</p>
+<p>जिस तरह वाह्य शुद्धि की जरूरत है, उसी तरह भान्तरिक शुद्धि की भी जरूरत है। जो बाहर से तो झुद्ध हो किन्तु अन्दर अपचित्र मन वाठा हो&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>पिना दोणाचार्य से पीने के लिए दूध सॉंगा, तब अपने घर में गी न होने से उन्हें असदा दु ख हुआ। वे गौ हेने के लिए पाजालराज द्वपद के दुर-&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: उपोदघात">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+उपोदघात
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. (४) रसोई-घर">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. (४) रसोई-घर
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

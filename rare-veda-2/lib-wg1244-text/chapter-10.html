@@ -1,0 +1,918 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-wg1244-text/chapter-10.html">
+<link rel="prev" href="chapter-9.html">
+<link rel="next" href="chapter-11.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. बृहज्जाबालोपनिषत् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. बृहज्जाबालोपनिषत्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1925 -The S'aiva Upanishads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-s-ana-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE S'ANA-UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-editor-s-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE EDITOR'S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषयसूचिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अक्षमालिकोपनिषत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथर्वशिखोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. कालाग्निरुद्रोपनिषत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. कैवल्योपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. गणपत्युपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. जाबाल्युपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. दक्षिणामूर्त्युपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. पञ्चब्रह्मोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. बृहज्जाबालोपनिषत्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-10.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. बृहज्जाबालोपनिषत्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 बृहज्जाबालोपनिषत्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. भस्मजाबालोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. रुद्रहृदयोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. रुद्रांक्षजाबालोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. शरभोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. श्वेताश्वतरोपनिषत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+नामभेयपदसूची
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+विशेषपदसूची
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 बृहज्जाबालोपनिषत्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9">Chapter 9: बृहज्जाबालोपनिषत्<a class="headerlink" href="#chapter-9" title="Permanent link">&para;</a></h1>
+<h2 id="91">9.1 बृहज्जाबालोपनिषत्<a class="headerlink" href="#91" title="Permanent link">&para;</a></h2>
+<p>बृहज्जाबालोपनिषत्</p>
+<p>भद्रं कर्णभिः-इति ज्ञान्तिः</p>
+<p>प्रथमं बाह्मणम्</p>
+<p>प्रजापतिकृताविद्याऽण्डमृष्टिः</p>
+<p>आपो वा इदमासन् सलिलमेव । स प्रजापतिरेकः पुष्करपर्णे समभवत् । तस्यान्तर्मनसि कामः समवर्तत इदं मृजेयमिति । तसाद्यत पुरुषो मनमाऽभिगच्छति । तद्वाचा बदति । तत् कर्मणा करोति ॥ १ ॥</p>
+<p>तदेषाऽभ्यनूक्ता----कामस्तदग्रे समवर्तताधि । मनसो रेतः प्रथमं यदासीन् । सतो बन्धुमसति निरविन्दन् । हृदि प्रतीष्या कवयो मनीषेति । उपैनं तदुपनमति । यत्कामो भवति । य एवं वेद ॥ २ ॥</p>
+<p>यज्ज्ञानाग्निः स्वातिरिक्तभ्रमं भस्म करोति तत् ।</p>
+<p>बृहजाबालनिगमशिरोवेद्यमहं मह: ॥ इह खल्वधर्वणवेदप्रविभक्तेयं ब्रहजाबालोपनिषत् खातिरिक्तप्रपश्चभस्मी- करणपटीयसी सती विजयते । अस्याः खल्पप्रन्थतो विवरणमारभ्यते । प्रश्न- मुण्डकादिवदुपोद्धातादिकमस्यामप्यूह्यम् । भुसुण्डादिशिष्यवर्गकालाग्निरुद्रप्रश्न- प्रतिवचनरूपेयमाख्यायिका विद्यास्तुत्यर्था । अस्यामुपनिषदि स्वातिरिक्तं अस्म, ततः शिष्टं खयमेवेति प्रतिपाद्यते । तत्र खातिरिक्तेयत्तापरिज्ञानं विना न हि तद्वस्म भवितुमईतीति तदियत्ताप्रकटनाय पुराणमवतारयति—आपो बा इति । प्रळय- कालीना आपो वै प्रसिद्धाः अनभिव्यक्तनामरूपं इदं अविद्याऽण्डं आसन् सलिलमेव। न हि सलिलादतिरिक्तं किंचिदस्ति। तत्र बृहजाबालमन्त्रद्रष्टा यः सोऽयं प्रजापतिरेकः पुष्करपणें नारायणनाभिपद्मे समभवत् । तस्य प्रजापते- रन्तर्भनसि कामः समवर्तत । किमिति ? इदं अनन्तकोटिब्रह्माण्डात्मक- मविद्याऽण्डं सृजेयमिति । यस्मादयं जगत्स्रष्टुकामो भवति तस्माचत्पुरूषः मनसा अन्तःकरणेन अभिगच्छति निश्चिनोति यन्मनसि स्मृतं तद्वाचा वद्ति । यद्वाचोक्तं तत् इारीरनिर्वत्यंकर्मणा, करोति ॥ १ ॥ बाक्षणोक्तेऽर्थे तदेषाऽभ्यनु पश्चात् उक्ता । वक्ष्यमाणाविद्याऽण्डोद्भूतेः अप्रे प्राक् अधिकत्वेन कामोऽभिलाषः समवर्तत । कामः क जातः इत्यत्र मनसोऽन्तःकरणस्य यद्रेतो वीर्य प्रथममासीन्, स कामा भवतीति पूर्वेणान्वयः,</p>
+<p>न हि संकल्पातिरिक्तं मनोऽस्तीति विचिन्त्यताम् ।</p>
+<p>काम जानामि ते. रूपं संकल्पात् किङ जायसे ॥ इति स्मृतेः । सतः चक्षुर्प्राह्मप्रपञ्चस्य बन्धुरिवोपकारकत्वात् कामो बन्धुः असति अचाक्षुपे ब्रह्मणि निरविन्दन् निःशेषमगमन् । कवयो मनम ईष्ट इति मनीट् धीः तया मनीषा हृदि प्रतीष्य अवलोक्य । उप समीपे एनं कामिनं उपनमति आप्नोति यस्य दारादिविषये कामो भवति स बत्कामो भवति इति मन्त्रसमास्यर्थः । य एवं यो वेद् जानाति स प्राजापत्यपदम्बनुत इत्यर्थः ॥ २ ॥</p>
+<p>विभूतिष्टाक्षवृष्ठवाषाराजिन्नासा</p>
+<p>स तपोऽतप्यत । स तपस्तस्वा । स एतं अुसुण्डः कालाम्नि-</p>
+<p>रुद्रमगमदागत्य भो विभूतेर्माहात्म्यं ब्रहीति ॥ ३ ॥</p>
+<p>तथति प्रत्यवोचद्भृ सुण्ड वाच्यमानं किमिति ॥ ४ ॥</p>
+<p>विभूतिरुद्राक्षयोर्माहात्म्यं बभाणति ॥ ५ ॥</p>
+<p>आदावव पैप्पलादेन सहोक्तमिति ॥ ६ ॥</p>
+<p>तत्फलश्रुतिरिति ॥ ७ ॥</p>
+<p>तम्योध्वें किं वदामति ॥ ८ ॥</p>
+<p>ब्रहजाबालाभिधां मुक्तिश्रुतिं ममोपदेशं कुरुप्वति ॥ ९ ॥</p>
+<p>इदानीं प्रासङ्किंक पग्चिज्य प्रकृतमनुसरति---स इति । स प्रजापति: नपोऽतप्यत आलोचनं कृतवान् । एवं स नपस्तम्बा यो वायमाकारो भुमुण्ड इति विग्व्यातः पग्मयोगां तमनुप्रविष्टवान् । सोऽयं प्रजापतिनाऽऽविष्टः भुसुण्डः म्वातिरिक्तभस्मावगन्यर्थ एतं कालाग्निरुद्रमगमन् । नं गत्वा किं कृतवानित्यत आह्--आगत्य भो विभूतेर्माहात्म्यं बृहीति ॥ ३ ॥ भुमुण्डप्रश्नात्तरं भगवा- नाह-तथेति प्रत्यवोचन् । किमिति? अुसुण्ड वाच्यमानं किमिति, उच्यमानं किमिस्यर्थः ॥ ४ ॥ आहेतरः विभूतिरुद्राक्षयोमहित्म्यं वभाणेति उपदिशेसर्थः ॥ ५ ॥ पुरैवोक्तमियाह-आदावेव पेप्पलादेन सहोक्तमिति, पंष्पलादेन साकं नुभ्यं विभूतिम्दाक्षमाहात्म्यं उक्तमिन्यर्थः ॥ ६ ॥ इतर आह---- तत्फलश्रुतिरिति । वक्तत्र्येन्यध्याहार्यम् ॥ ७॥ ततः किमिति भगवानाह--- तस्योर्ध्वं किं बदामेति ॥ ८ ॥ इतग आह--बृहजाबालाभिधामिति ॥ ९ ॥</p>
+<p>अस्मपञ्चकस्य नामस्वरूपनिरूपणम्</p>
+<p>🕉 तथेति । सद्योजातात् पृथिवी । तस्याः स्यान्निवृत्तिः ।</p>
+<p>तम्याः कपिलवर्णा नन्दा । तद्वोमयेन विभूतिर्जाता ॥ १० ॥</p>
+<p>वामदेवादुद्कम् । तसान् प्रतिष्ठा । तस्याः कृष्णवर्णा भद्रा ।</p>
+<p>तदोमयेन भसितं जातम् ॥ ११ ॥</p>
+<p>। सुण्डं -- मु.</p>
+<p>3 बच्च — अ १, क. बरुच — २:</p>
+<p>B 12</p>
+<p>बहजावाकोपनिवत</p>
+<p>अत्रोराद्वहिः । तस्माद्विद्या । तस्या रक्तवर्णा सुरभिः ।</p>
+<p>तद्गोमयेन भसं जातम् ॥ १२ ॥</p>
+<p>तत्पुरुषाद्वायुः । तस्माच्छान्तिः । तस्याः श्वेतवर्णा सुशीला ।</p>
+<p>तस्या गोमयेन क्षारं जातम् ॥ १३ ॥</p>
+<p>ईशानादाकाशम् । तस्माच्छान्त्यतीता । तस्याश्चित्रवर्णा</p>
+<p>समना । तद्रोमयेन रक्षा जाता ॥ १४ ॥</p>
+<p>विभूतिर्भसितं भस्स क्षारं रक्षेति भस्सनो भवन्ति पश्च</p>
+<p>नामानि । पश्चभिर्नामभिर्भुशमैश्वर्यकारणाद्भृतिः । भस्म सर्वाघ-</p>
+<p>भक्षणात् । भामनाद्धमितम् । क्षारणादापदां क्षाग्म् । भूतप्रेतपि-</p>
+<p>शाचब्रह्मराक्षमापम्मारभवभीतिभ्योऽभिग्क्षणाद्रक्षेति ॥ १५ ॥</p>
+<p>भगवान् तत्प्रश्नमङ्गकृय प्रतिवचनमभिधाम्यति--- ॐ नथेति । आङ्कार- स्यानुकुयर्थन्वात् , ‘‘ओमिन्येतदनुकृतिः ’’ इति श्रुतेः । आदौ वक्ष्यमाण- नामपञ्चके तत्राद्यनामात्मकविभूतिम्बरूपमाह---मद्यो ज्ञानादिति । ईश्वगपूर्वाभि- मुखसञ्जातसद्यो जातंप्रपद्यामीतिमन्त्रतो जाता प्रथिवी ! तस्याः सकाशात निवृत्तिकला संजाता । तम्याः मकाशात् नन्दा नाम कपिलवर्णा धेनुरभूत् । वक्ष्यमाणप्रकारेण संस्कृततहोमयेन विभूति: संजाता ॥ १० ॥ तद्दितीय- भसितस्वरूपमाह-वामद्वादिति ॥ ११ ॥ भस्मस्वरूपमाह--- अघोरादिति ॥ १२ ॥ आगस्वरूपमाह---नदिति ॥ १३ ॥ ग्आस्वरूपमाह--ईशानादिति<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">1</a></sup></p>
+<p>द्वितीयं ब्राह्मणम्</p>
+<p>अप्तीषोमात्मकमस्मकान जिज्ञासा अथ मुतुण्डः कालाझिरुद्रमधीपामात्मकं भएमस्नानविधि 11 8 11 Earl भुमुण्डो भगवन्तं भस्मस्नानविधि पृच्छतीत्याह-अथ भुमुण्ड इति ॥१॥</p>
+<p>जगनः अप्रांगमात्मकत्वम् अग्नियेथेका मुवनं प्रविष्टां रूपं रूपं प्रतिरूपा बभूव । एकं भम्म मर्वभूतान्तरात्मा रूपं रूपं प्रतिरूपो वहिश्च ॥ २ ॥ अग्रीकेमान्मकं विश्वमित्यग्निरित्याचलनं । रोद्री घोरा या तैजमी तनृः । मामः शक्तयमृतमयः शक्तिकरी तनूः ॥ २ ॥ अमृतं यन्प्रतिष्ठा मा तजोविद्याकला स्वयम् । म्थूलमूक्ष्मेषु भूरेषु त एव रमतेजमी ॥ ४ ॥ द्विविधा नजमो वृत्तिः सूर्यातमा चानजात्मिका । तथैव रमशक्तिश्च सामात्मा चानलात्मिका ॥ ५ ॥ वैद्युदादिमयं तजा मधुरादिमयो रसः । तं जोरसविभेदैस्तु वृतमंतचराचरम् ॥ ६ ॥ अभ्रेरमृतनिष्पत्तिरमृतनाभिरेधते । अत एव हविः कृल्ट्रसमझीषोमात्मकं जगत् ॥ ७ ॥</p>
+<p>भगवानाह---अग्निरिति । यथैको ऽप्यग्निर्भुवनं प्रविश्य</p>
+<p>प्रश्नोत्तरं साभ्रयदार्वनुरूपं रूपं प्रतिरूपो बहुरूपो बभूव तथा एकं स्वातिरिक्तभस्म स्वा- तिरिक्तप्रपञ्चापवादाधिकरणं व्यष्टिसमष्टिप्रपञ्चारापाधिकरणविश्वविराडोत्राद्यात्मना सर्वभूतान्तरात्मा भूत्वा तूलान्तःकरणोपाधियोगात् रूपं रूपं प्रतिरूपः स्वातिरिक्तप्रवज्ञापवादाधिकरणद्वितुर्यतदेक्याविकल्पात्मना तद्वहिश्च विलक्षणा भवति, ‘‘ सर्वस्माइन्यो विलक्षणः ’’ इति श्रुतेः । चशच्दात् वस्तुतो निर्धिकरणं निष्प्रतियोगिक ब्रह्ममात्रमवशिष्यते इति द्योत्यते ॥ २ ॥ भस्मनस्तत्कार्यविश्वस्य वाऽमीषोमात्मकत्वं कथमियत आह्-अग्नीषोमात्मकमिति । अग्निश्व सामश्व अम्रीपोमौ तावंत्र आत्मा यस्य तत् अम्रीषोमात्मकं तद्र्पेण विश्वासार्ह विश्वमप्रिरित्युच्यते विश्वस्याग्रीपोमकार्यत्वात् । या तनूघोरा तेजसी च भवति अस्या अझ्यंशन्वात् । अपरा तु शक्तिकरी तनूः अमृतमयः सोम एव शक्तिः वामभागस्थेडाञकरमृतमयत्वात् ॥ ३ ॥ अमृतं यत्प्रतिष्ठा यस्यां चन्द्रनाड्यां अमृतस्य प्रतिष्टितन्वात् संयं स्वयं चन्द्रनाडी तेजोविद्याकलाऽऽत्मिका भवति । त एव रसतेजसी स्थूलसूक्षमभूतेयु दिवा भवतः ॥ ४ ॥ सूर्याप्रिमेदेन यथा तेजसो वृत्तिः द्विविधा नयेव सोमात्मानलात्मिकति च रसशक्तिश्व द्विधा भवति॥ ९॥ तत्र किं तेजः को ग्सः इयत्र विद्युदेव बैद्युत , आदिशब्देन प्रदीपनक्षत्रादयां गृहान्ते, तन्मयं हि तेजः मधुराम्छादिमयो रसः । इत्थं चराचरमेदभिन्नं जगत् तेजोरसभूतराष्ट्रतम् । तुशब्दोऽवधाग्णार्थ: ॥ ६ ॥ मथनाविर्भुताग्नेः अमृननिष्पत्तिः, नवनीतघृतादेः मथनाग्निनिष्पन्नत्वात् । असूतस्थानीयाज्यतैलकाष्टगतमेहादिना अग्निरेधने बुद्धिमुपति । यता मथना-</p>
+<p>तज्जोऽमृतविशेषः सामो भवति, यत प्वामीपोमीयं विभेताष्णांशाऽगिः इविः कृन्द्रमं निव्यनं अन एवटं जगन् अग्नीषोमात्मकमिति ज्ञेयम् ॥ ७ ॥</p>
+<p>जगतः शिवशक्त्यात्मकृत्वम्</p>
+<p>उर्ध्वशक्तिमयः माम अधःशक्तिमयोऽनलः ।</p>
+<p>ताभ्यां संपुटितं तसाच्छश्वद्विश्वविदं जगत् ॥ ८ ॥</p>
+<p>अभ्रेरूर्ध्व भवत्येषा यावत् सौम्यं परामृतम् ।</p>
+<p>यावदायात्मकं सौम्यममृतं विस्रजत्यधः ॥ ९ ॥</p>
+<p>अत एव हि कालाग्निरध'स्ताच्छक्तिरूर्ध्वगा ।</p>
+<p>यावदादहनश्वोर्ध्वमधस्तात् 2पावनं भवेत् ॥ १० ॥</p>
+<p>आधारशत्तयाऽत्रधृतः कालाग्निरयमूर्ध्वगः ।</p>
+<p>तथैव निम्नगः सोमः शिवशक्ति वदास्पटः ॥ ११ ॥</p>
+<p>जिवश्चोर्ध्वमयः ज्ञक्तिरूर्ध्वज्ञक्तिमयः जिवः ।</p>
+<p>तदित्यं शिवशक्तिभ्यां नाव्याप्तमिह किंचन ॥ १२ ॥</p>
+<p>असक्तचाग्निना दग्धं जगत्तद्रसमात्कृतम् ।</p>
+<p>अन्नेर्वीर्यमिदं प्राहुस्तद्वीर्यं भस्म यत्ततः ॥ १३ ॥</p>
+<p>अग्रीषोमात्मकतया जगत् प्रतिपाद्य पुनः शिवशक्त्यात्मकतया जगत् प्रदर्शयति--- ऊर्ध्वेति । ऊर्ध्वाधोभेदेन परमेश्वरशक्तिर्द्वविधा । सोमस्तूर्ध्व- शक्तिमयः शिवफालाक्षस्थान्यपेक्षया सर्वोर्ध्वतन्मौळिप्रतिष्ठानात् । तदपेक्षया अधःशक्तिमयोऽनलः । यदा--- जध्वंशक्तिमयः सामः शिवः, खभक्तोध्वंपद- प्रापकविद्याशक्तिसंपन्नत्वात् । यस्य शब्दादिविषये अलंबुद्धिर्न विद्युते सोऽयं अनलो जीवः अधः शक्तिमयः परमार्थतत्त्वाधः प्रापकत्लान्तः करणाविद्याशक्ति- सहितत्वात् । अयमविद्याशक्तिरित्यर्थः, •</p>
+<p>अपरेयमितस्त्वन्यां प्रकृतिं विद्धि मे पराम् ।</p>
+<p>जीवभूतां महाबाहां ययेदं धार्यते जगत् ॥ इति स्मृतेः । यस्मादेवं तस्मात् ताभ्यां शिवशक्तिभ्यां स्वाइण्ड्या स्वातिरेकेणा- स्तीति शश्वद्विश्वसनीयं इदं विश्वं जगन् संपुटितं कबळितमित्यर्थः ॥ ८ ॥ येषा</p>
+<p>1 स्तच्छ-अ २. ६.</p>
+<p>3 पदात्सकः — अ १, अ २, क. पदाल्पदम् — अ. शिवशक्तिः अग्नेरप्यूर्ध्वं अवति बावन् सोमसंबन्धि सौम्यं पराझ्तं मूलाधार- स्थामेरूर्ध्वं यावदावाचकसहस्रारचकान्तराळविलसत्सोममण्डलं सौम्यं परामृतं विद्यते तदेतद्यावत् केवलकुम्भकोत्थितं अप्रयात्मकं अग्निसंयुक्तं सत् अधः आपादं सौम्यमसूतं विस्रजति तावच्छिवशक्तियोगो भवतीत्यर्थ: ॥ ९ ॥ यतोऽग्रीषोमयोग एव शिवशक्तियोगो जीवेशैक्यं भवति अत एव राधस्ताच्छक्तिः कालाग्निजीवाभिधाना ऊर्ध्व ऐश्वरं तत्त्वं तावत् गच्छतीति ऊर्ध्वगा भवति । यावच्छिवज्ञक्तिस्थानीयजीवज्ञयोरेक्यं भवति तावत्पुराऽनुभूतभिदादहनो निरुरोषदहनं भवति । च शब्दान् पुनर्जविशभिदायोगो द्यायते । ततः पराइन- भूतोध्वधिः कलनामलं पावनं ब्रह्मभावापन्नमेव भवेन ॥ १० ॥ पुनरुकार्थमेव इडयति-आधारेति । मूलाधारशकत्याऽवधृतो युक्ताऽयं कालाग्निजीवः स्वोपाधिशक्त्यंशं विहाय डर्ध्वगो यथा भवति तथैव शिवशक्तिपदास्पदः शिवशक्त्येक्यनिम्नगो भवतीव भवति वस्तुतन्तुन्य निम्नान्नतवगळ्यात् ॥ ११ ॥ इक्तिइक्तिमतोर भेदमाह- शिव इति । शिवश्च जियोऽपि ऊर्ध्वमयः शक्तिः यथा तथा ऊर्ध्वशक्तिमयः गिवः, शिवातिरेकेण शक्यभावात् । इति यत् तदित्थं इह किंचन किंचिर्राप शिवशक्तिभ्यां नाव्याप्रमस्ति सर्व शिवात्मक- मित्यर्थ: ॥ १२ ॥ शिवातिग्किंगवन्यंगं भस्मापह्नवं कृत्वा तटपह्नवसिद्धं शिवं खमात्रमिति यः पश्यति तस्य तद्भावापत्तिः फलं इति ब्राह्मणार्थमुपसंहरति--- असक्रदिति । यत् असक्रन् झार्म्वायज्ञानाग्निना दर्ग्धं तज्ञगन् ब्रह्मानिग्तिं न किंचिटस्तीति मम्यज्ञानाग्निना भस्ममात्कृतं भस्मायमानं कृतमियर्थः, "भस्मान्तं झगरं" इति श्रुतेः । यत् यस्मात् काग्णात् इदं जगत् अग्नेवीये प्राहः जगतस्तावदग्निस्थानीयजीवविकल्पितत्वात् ततः तस्मात् कार्णात् तम्य जगतो वीर्य भस्म नासति जगति तद्रस्म तद्पह्नांत्मशक्यत्वात् ॥ १३ ॥</p>
+<p>जानानधिकारिणां भग्मस्नानविधिः</p>
+<p>यश्चेत्यं भससद्धावं ज्ञात्वाऽभिम्नाति भसना ।</p>
+<p>अग्निरित्यादिभिर्मन्त्रैर्दग्धपाद्याः स उच्यतं ॥ १४ ॥</p>
+<p>हितीयं जाकनम्</p>
+<p>अन्नेर्वीर्यं च तद्धस सोमेनाष्ठावितं प्रनः ।</p>
+<p>अयोगयुक्त्या प्रकृतेरधिकाराय कल्पते ॥ १५ ॥</p>
+<p>योगयुक्त्या तु तद्भस साव्यमानं समन्ततः ।</p>
+<p>शाक्तेनामृतवर्षेण ह्यधिकारान्निवर्तने ॥ १६ ॥</p>
+<p>ण्वं ज्ञान्मञक्तानां म्वाज्ञानपाञटहनापायमाह--- यश्चेति । यश्च यः कोऽपि इत्थं वश्यमाणब्राह्मणांक्तविधानेन यथाविधि अस्मसद्भावं ज्ञात्वा “ अग्निरिति भस्म ” इत्यादिमन्त्रैः भस्मना स्नानि सोऽयं विधिभस्मस्नानमहिस्ना दग्धस्वाज्ञानपाश इत्युच्यते ॥ १४ ॥ विधिभस्मस्नातम्य मुख्यभस्माधिगमाधिकारः कृत: इत्यत आह ---अंग्रेगिति । यत् अग्नेवींयं तन् पुनः सोमेन शिवशक्यमृत- वारिणा द्रावितं मिश्रीकृतमिव भाति । तत्प्रकृतंग्योगयुक्त्या सामातिरेकेण प्रकृतिर्विकृतियां न ह्यस्ति इति श्रुत्यनुप्राहकयुक्त्या तर्कण यदि विशिष्टम्तदा पुमान् मुख्यभस्मावगत्यधिकाराय कल्पते अधिकारी भवनीत्यर्थः ॥ १९ ॥ व्यतिरेक- माह---योगयुक्त्येति । यस्तु शाक्तेनामृतवर्षेण प्रकृतविकृतयोगयुक्त्या तु समन्ततः द्वाव्यमानं भस्म म्वाविद्योपहितमात्मानं जानाति संसार्यहमित्यात्मानं पश्यति स पुमान् मुख्यस्वातिरिक्तभस्मावगन्यधिकारान्निवर्तते । अनधिकार्ययं मन्द्रप्रज्ञो भवतीत्यर्थः ॥ १६ ॥</p>
+<p>जीवेशैक्यज्ञानतः संसारनिवृत्तिः</p>
+<p>अतो मृत्युंजयायेत्थममृतष्ठावनं मताम् ।</p>
+<p>शिवशकत्यमृतम्पर्शे लब्ध एव कुतो मृतिः ॥ १७ ॥</p>
+<p>यो वद गहनं गुह्यं पावनं च ततोदितम् । 🕖</p>
+<p>अग्नीपोमपुरं कृत्वा न स भूयोऽभिजायते ॥ १८ ॥</p>
+<p>अनधिकारिताहेतुसंसारित्वासंभवोपायमाह - अत इति । यतः शक्तियोग- युक्त्या संसारित्वं अतः कारणात् स्वातिरिक्तास्तिताहेतुस्वाज्ञानमृत्युं जयति अपहवं करोतीति मृत्युंजयः परमात्मा तस्मै सृत्यु आयाय इत्थं असृतन्नावनं शिवातिरेकेण शक्त्यंशो न विद्यत इति स्वमात्रज्ञानसमर्पणं ये कुर्वन्ति ते सन्तः तेषां सतां स्वाइदृष्ट्या झिवशक्त्यसुतस्पर्श एव लब्धेऽपि खइदृष्ट्या शिवशक्त्य- मृतस्पर्शवैरळ्यात् कुतो सृतिः परमार्थदृष्टया न कुतश्विदित्यर्थः ॥ १७ ॥ जीवेर्रोक्यज्ञानतो नेह पुनर्जात्यादिरस्तीत्याह--- य इति । यः पुमान् खाज्ञजनगहनं दुरवगमत्वात् गुद्धं अनधिकारिणे गोपनीयत्वात् पावनं च पवित्राणां पवित्रत्वात् । खातिरिक्ताप्रावनासंभवद्योतकः चरान्दः । सर्वत्र ततत्वेन सदोदितं, कदाऽप्यनम्तमितत्वात् । किं तत् ? अग्नीषोमपुरं. पगकप्रपञ्च-</p>
+<p>प्रत्यक् सर्वात्मकत्वात् , स्वातिरिक्तसर्वाप्यायकत्वाच सोमः दाहकत्वादग्निः परमात्मा, तयोरग्रीषोमयोः प्रत्यक्परयोः पुटमैक्यं ब्रह्माहं अहमेव ब्रह्म इति वेद जानाति स मुनिरेवमन्यं इत्वा तद्भेदसापेक्षप्रभवेक्यगतमविशेषांशमप्यपद्भवं कृत्वा तदपह्नवसिद्धं ब्रह्म निष्प्रतियं।गिकस्वमात्रमियवगम्य नेह पुनः स्वानिग्किा- स्तित्वमोहाय जायते तदासकऱ्या म्रियते वेल्पर्थः ॥ १८ ॥</p>
+<p>सविशेषव्रद्योपासनेनापि अमृतत्वव्राप्तिः</p>
+<p>शिवाझिना तनुं दुग्ञ्वा शक्तिसोमामृतेन यः ।</p>
+<p>छावयेद्योगमार्गेण सोऽमृतत्वाय कल्पते ।</p>
+<p>मोऽमृतत्वाय कल्पत इति ॥ १९ ॥</p>
+<p>सविशेषब्रह्मोपासकोऽपि तत्प्रसादानिर्विशेषब्रह्मोपासनाफलमेवेतीत्याह---- शिवेति । स्वातिरिक्ताशिवग्रासः शिवः परमात्मा म एवाग्निः तेन शिवाग्निना तनुं तद्रुपलक्षितस्वाविद्यापदतत्कार्यजातं दग्ध्वा भस्मीकृत्य तत्पुनर्भस्मशक्तिरेव सोमः स एवामृतं तेन शकिसोमामृतेन योऽयं योगी सुषुम्रावायुप्रवेशलक्षणयोगमागेण ब्राबयेत् पिण्डीकुर्यात् ईश्वरभावमापादयेत् सोऽपि तत्प्रसादलब्धनिविद्येष- बानसमकालं अस्ततत्वाय केवल्याय कल्पतें । आवृत्तिरेतद्राह्मणसमास्यर्था ॥१९॥</p>
+<p>इति द्वितीयं ब्राह्मणम</p>
+<p>ततीयं ब्राह्मणम्</p>
+<p>विभूतियोगजिज्ञासा</p>
+<p>अथ मुसुण्डः कालाग्निरुद्रं विभूतियोगमनुबूहीति होवाच ॥ १ ॥</p>
+<p>भुमुण्डः पुनः भगवन्तं विभूतियोगबुभुत्सया प्रच्छतीत्याह -- अथेति ॥१॥</p>
+<p>विभतेः उत्पनिकमः</p>
+<p>विकटाङ्कामून्मत्तां महाखला मशिवादिचिह्नान्वितां पुनर्धेनुं</p>
+<p>क्वशाङ्गां वत्महीनामशान्तामदुग्धदाहिनीं निरिन्द्रियां नग्धतृणां</p>
+<p>केशचेलास्थिभक्षिणीं मंधिनीं नवप्रमूतां रोगार्ती गां विहाय प्रशस्तगोम-</p>
+<p>यमाहरेद्रोमयं ग्वमंस्थं ब्राह्यं शुभे म्थानं वा पतितमपरित्यन्यात</p>
+<p>ऊर्ध्व मर्दयेद्रव्येन । गोमयग्रहणं कपिला वा धवला वा अलाभे</p>
+<p>तदुन्या गीः म्याद्दोषवर्जिता । कपिलागोभम्मोक्तम् । 2ल्ञ्घगो3भम्मना</p>
+<p>चेदन्यगोक्षारं चत्र कापि म्थितं यत्तन्न हि धार्यं 'मंस्काररहितं</p>
+<p>धार्यम् ॥ २ ॥</p>
+<p>भुमुण्डेन विभूत्युत्पत्तिकमं पृष्टां भगवान् धेनुलक्षणादि सप्रकारमाह-- बिकटामिति । बिकटांगां विरूपाङ्गां उन्मत्तां इत्यादि रोगातीं इत्यन्तविशेषण- विशिष्टां गां विष्ठाय कपिलादि वर्णतां गुणतः प्रशस्तगोः सकाशात् गोमयमाहरेत्। तदाहरणविधिस्तु गोमयं खसंम्थं अन्तराळस्थं शुभे स्थाने वा पतितं प्राद्धं यनिर्दुष्टं तत् अपरित्यज्य अत ऊर्ध्वं गब्येन गामयेन सम्यक् मई्येत् । यत्</p>
+<p>' मलिनामशि---- भ १, अ २, क.</p>
+<p>े लब्धं-म.<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">2</a></sup><sup id="fnref:p116-2"><a class="footnote-ref" href="#fn:p116-2">3</a></sup> गोमयमहणं कार्य इत्यत्र लाभे कपिला वा धवला वा अलाभे विकटाऽऽदि- बोषवर्जिता वा स्यात् तस्याः सकाज्ञात् गोमयं प्राह्यम् । कपिलादिप्रज्ञात- गोशकुद्रस्म प्रशस्तत्वेन उक्तम् । एवं लब्धगोशकुद्रस्मनोद्रूळनादिः कार्यः । एवं लामे दोषविशिष्टान्यगोक्षारं यत्र कापि स्थितं वक्ष्यमाणसंस्काररहितं वा न हि धार्यम् ॥ २ ॥</p>
+<p>गामयादी बिद्याऽऽदिरष्टिः</p>
+<p>तत्रैत श्लोका भवन्ति----</p>
+<p>विद्यार्श्वाक्तः समस्तानां शक्तिरित्यभिधीयते ।</p>
+<p>गुणत्रयाश्रया विद्या सा विद्या च तदाश्रया ॥ २ ॥</p>
+<p>गुणत्रयमिदं धेनुर्विद्याऽभूद्रोमयं शुभम् ।</p>
+<p>मूत्रं चोपनिषन् प्रोक्तं कुर्याद्भस ततः परम् ॥ ४ ॥</p>
+<p>वत्सस्तु म्मृतयश्चास्यास्तत्संभूतं तु गोमयम् ।</p>
+<p>इत्यर्थप्रकाशनं एतं ऋोका मन्त्रा भवन्तीत्याह - तत्रेति । समस्तानां इक्तानां मध्ये विद्याशक्तिरंव शक्तिः । मा सत्त्वादिगुणत्रयाश्रया गुणत्रयमपि तदाश्रयम् ॥ ३ ॥ इतं गुणत्रयमेव भेनुः । शुभं गोमयं विद्याऽभूत्। गोमूबसुपनिषन् इति प्रोक्तम् । इत्थं धेनुगामयगाम्त्रादौ गुणत्रयविद्यापनिषद्दष्टिं कुर्यात् ॥ ४ ॥ अस्याः गुणत्रयविशिष्टधेन्याः वत्सस्तु स्मृतिगणो क्रेयः । गोतद्वत्सेषु अतिस्मृतिदृष्टिः कार्यत्यर्थः । तन्संभूतं यत् गोमयं तद्वस्म कुर्यादिति प्रवैणान्वयः ॥</p>
+<p>गवादिभस्मान्तस्य मन्त्रसंस्कारः</p>
+<p>आगाव इति मन्त्रंण धेनुं तत्राभिमन्त्रयेत् ॥ ५ ॥</p>
+<p>गावो भगो गाव इति प्राशयेत्तत्तुणं जलम् ।</p>
+<p>उपोध्य च चतुर्दस्यां शुक्ते कृष्णेऽथवा वती ॥ ६ ॥ परेद्युः वातरुत्थाय शुचिर्भूत्वा सवाहितः । कृतस्तानो धौतवम्त्रः पयोर्ध्वं च सृजेब गाम् ॥ ७ ॥ उत्थाप्य गां प्रयत्नेन गायत्र्या मुत्रमाहरेत् । सीवर्णे राजते ताम्रे धारयेन्मुण्मये घंटे ॥ ८ ॥ पौष्करेऽय पलाहो वा पात्रे गोश्टक एव वा । आदधीत हि गोमूत्रं गन्धद्वारेति गोमयम् ॥ ९ ॥ आभूमिपातं गृह्वीयान् पात्रे पूर्वोदिते गृही । गोमयं शोधयेद्विद्रान् श्रीमें भजतुमन्त्रतः ॥ १० ॥ अन्त्रःमीर्म इति मन्त्रेण गामयं धान्यवर्जितम् । मं त्वा सिंचामि मन्त्रेण गोमूत्रं गोमये क्षिपेत् ॥ ११ ॥ पञ्चानां त्वेतिमन्त्रेण पिण्डानां च चतुर्दश । कुर्यात् संशोध्य किरणैः सौरकैराहरेत्ततः ॥ १२ ॥ निदध्यादथ पूर्वोक्तपात्रे गोमयपण्डकान् । म्वग्रह्योक्तविधानेन प्रतिष्ठाप्याग्निमीजयेत् ॥ १३ ॥ पिण्डांश्च निक्षिपेत्तत्र आद्यन्तं प्रणवेन तु । षडक्षरस्य 1सूक्तस्य व्याकृतस्य तथाऽक्षरैः ॥ १४ ॥ स्वाहाऽन्ते जुहुयात्तत्र वर्णदेवाय पिण्डकान् । आन्नारावाज्यभागौ च प्रक्षिपेद्याहृतीः सुधीः ॥ १५ ॥ ततो निधनपतये त्रयोर्विशञ्जुहोति च । होतव्याः पश्च ब्रह्माणि नमो हिरण्यबाहवे ॥ १६ ॥ इति सर्वाहुतीर्हुत्वा चतुर्थ्यन्तैश्च मन्त्रकैः । ऋतं सत्यं कटुदाय यम्य वैकंकतीति च ॥ १७ ॥ एतैश्च जुहुयाद्विद्वाननाज्ञातत्रयं तथा । व्याइतीरथ हुत्वा च नतः स्विष्टकृतं हुनेत् ॥ १८ ॥ इध्महोषं तु निर्वर्त्य पूर्णपात्रोदकं तथा । पूर्णमसीति यजुषा जलेनान्येन बुंहयेत् ॥ १९ ॥ बाह्यणेष्वयुनयिति तज्जलं शिरसि क्षिपेत् । प्राच्यामिति 1दिशं लिङ्गेर्दिक्ष नोयं विनिक्षिपन ॥ २० ॥ ब्रह्मणे दक्षिणां दत्त्वा शान्त्ये पुलकमाहरेत् । आहरिष्यामि देवानां सर्वेषां कर्मगुप्तये ॥ २१ ॥ नातवेद्ममेनं त्वां पुल्कैञ्छादयाम्यहम् । मन्त्रेणानेन तं वर्ह्ति पुल्केइछाद्येत्ततः ॥ २२ ॥ त्रिदिनं 2ज्वलनस्थित्ये छादनं पुलकैः स्मृतम् । बासणान् भानयेद्धत्तया म्वयं मुझीत वाग्यतः ॥ २३ ॥ भस्माधिक्यमभीष्सुस्तु अधिकं गोमयं हरेत् । दिनन्नयेण यदि वा एकस्मिन् दिवमंऽथवा ॥ २४ ॥ तृतीये वा चतुर्थे वा प्रातः स्नात्वा सिताम्बरः । शुक्लयज्ञोपवीती च शुक्लमाल्यानुलेपनः ॥ २५ ॥ ' दिशां---अ २, क. ज्यक्संस्थि-अ १, अ २, उ १. उवलनं हिय - क.</p>
+<p>श्रहदन्तां भम्मदिग्धां मन्त्रंणानन मन्त्रवित् ।</p>
+<p>🏂 तद्वहोति चांचार्य पोलकं भम्म मंत्यजेन् ॥ २६ ॥</p>
+<p>तत्र चावाहनमुग्वानुपचारांस्तु पोडश ।</p>
+<p>1कर्तञ्या व्याह्रतास्त्वेवं ततांऽभ्रिमुपमंहंग्त् ॥ २७ ॥</p>
+<p>अग्नेर्भम्मेति मन्त्रेण गृहीयाद्धम्म चोत्तरम् ।</p>
+<p>अग्निरित्या2दिमन्त्रेण प्रमृज्य च ततः परम ॥ २८ ॥</p>
+<p>मंयोज्य गन्धमल्लिः कपिलामूत्रकेण वा ।</p>
+<p>चन्द्रकुङ्कमकाश्मीरमुशीरं चन्दनं तथा ॥ २९ ॥</p>
+<p>अगरुत्रितयं चैव चूर्णयित्वा तु मूक्ष्मतः ।</p>
+<p>शिपद्धम्मनि तच्चूर्णमोमिति व्रह्ममन्त्रतः ॥ ३० ॥</p>
+<p>प्रणवनाहरेद्विदान ब्रह्मतो वटकानथ ।</p>
+<p>अणोरणीयानिति हि मन्त्रेण च विचक्षणः ॥ ३१ ॥</p>
+<p>तत्तन्मनुना गवादिसंस्कागं कुर्यादित्याह - आ गाब इति । “आ गावो अइमलूत भट्रमकन '' इति मन्त्रेण धेनुमभिमन्त्र्य ॥ ९ ॥ ‘'गावो भगो गाव इन्ट्रो मे अच्छात् ’’ इनि मन्त्रेण तृणोदकं प्राशयित्वा श्रौतभस्मन्नती शुङ्करूणपक्षयोग्न्यतरचतुर्द्दयासुपोर्ण्य ॥ ६ ॥ परेशुः स्नानादिनिन्यकर्म कृत्वा पयोर्ध्व पयोदोहनानन्तरम् ॥ ७ ॥ प्रयत्नेन गामुत्थाप्य सौवर्णीयन्यतमपात्रे गायत्र्यभिमन्त्रणपूर्वकं गोमूत्रमादधीत ॥ ९ ॥ ततो “गन्धद्वारां” इति गोमयं आभूमिपातं पूर्वोदितपात्रं गृह्वीयात् ॥ १० ॥ “श्रीमें अजतु अलक्ष्मीमें नइयतु '' इति मन्त्रेण गोमयं संशोध्य, "सं त्वा सिआमि " इति मन्त्रेण गोमये गोमूत्रं निश्चिप्य ॥ ११ ॥ “पश्चानां त्वा वातानां<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">4</a></sup><sup id="fnref:p120-2"><a class="footnote-ref" href="#fn:p120-2">5</a></sup> 909</p>
+<p>वृष्ठव्यावाकोयनिवत यन्साय धर्त्राय गृह्णामि " इति चलुर्देश पिण्डान् कृत्वा, सौरकिरणे: शुष्कीकृत्य ॥ १२ ॥ पूर्वोक्तपात्रे निक्षिप्य, स्वगृह्योक्तविधानेन अग्नि प्रतिष्ठाप्य ॥ १३ ॥ आधन्तप्रणबोचारणपूर्वकं तत्रत्यवर्ण: स्वाहाऽन्तैः पञ्चनसपरनसाधिष्ठितैः स्वाहाऽन्तैः हुत्वा, तृष्णीं ‘‘अग्नये स्वाहा सोमाय स्वाहा " इति मन्त्रेव्याइतिभिश्च हृत्वा ॥ १४-१५ ॥ ततः " निधनपतये नमः '' इत्यादित्रयोविंशतिमन्त्रैः पञ्चन्नह्यमन्त्रैः ॥ १६॥ "त्रतं सत्यं परं बस '' इति, '' कडूद्राय प्रचेनमे मीदुष्टमाय तव्यसे '' इति मन्त्राभ्यां च ॥ १७ ॥ “अनाझातं” इति त्रयेण व्याहतित्रयेण च यथावड्त्वा, ततः स्विष्टकृत्यूर्णाहुती च हत्वा ॥ १८ ॥ इध्मशेषं निर्वत्यं, पूर्णेपात्रोदकं “ पूर्णमसि ” इति यजुषा जलान्तरेण संपूर्य, “ प्राच्यां दिशि देवाः” इत्यादिना दिक्षु तोयं निक्षिप्य ॥ १९ ॥ “ बाह्यणेष्वमृतं ” इति तज्जलं शिरसि संप्रोक्ष्य ॥ २० ॥ अग्रदक्षिणां दत्वा, ‘‘ आहरिष्यामि देवानां ’’ इति जातवेदसं पुलकैः मंछाद्य ॥ २१-२२ ॥ ब्राह्मणान् भोजयित्वा, स्वयमपि भुक्त्वा ॥ २३–२४ ॥ चतुर्थेऽऽहनि शान्तेऽम्रौ निन्यानुष्टानानन्तरं “ ॐ तद्वया ” इति मन्त्रेण पौलकभरूमन्यागप्रुर्वकं भरूममात्रं पूर्वोटितपात्रे निक्षिप्य ॥ २९-२६ ॥ तत्र जिवमावाह्य, षोडशोपचारैग्न्यच्यं, अग्निमुप- संहरेत् । इति श्रोतभम्माविभावविधिः ॥ २७ ॥</p>
+<p>पुनर्भस्मनः संस्कागन्नगमुच्यतं --- अग्नेरिति । ‘‘अग्नेभेस्मास्यग्नेः पुरीषमसि '' इति मन्त्रेण चतुर्देश भस्मपिण्डान् गृहीत्वा, ततः परं "अग्निरिति भस्म " इत्यादिमन्त्रेण सम्यग्विमृत्र्य एकीकृत्य ॥ २८ ॥ कपिलामूत्रदिव्यगन्धसलिलैः संमिश्र्य, चन्द्रकुङकुमकुसुमादिचूर्णसंयोजनं कृत्वा, "अोमिति जहा " इति, " अणोग्णीयान् " इति च मन्त्राभ्यां अथ वटकान् कृत्वा, यथासंमवपात्रे निक्षिप्य, नित्यं संप्रजयेत ॥ २९-३१ ॥</p>
+<p>अस्मो दूळनप्रकारः</p>
+<p>इत्थं भस्म सुसंपाद्य शुष्कमादाय मन्त्रवित् ।</p>
+<p>प्रणबेन विमृज्याथ सप्तप्रणवमन्त्रितम् ॥ ३२ ॥</p>
+<p>401</p>
+<p>तृतीयं जासमझ्</p>
+<p>ईशानेति शिरोदेशं मुखं तत्पुरुषेण तु।</p>
+<p>उत्त्वेशमघोरेण गुह्यं वामन मन्त्रयेत् ॥ ३३ ॥</p>
+<p>संयोजातन वे 1पादान् सर्वाझं प्रणवन तु ।</p>
+<p>तत उद्धुल्य सर्वाङ्गमापादतल्मस्तकम् ॥ ३४ ॥</p>
+<p>आचम्य वसनं धौनं ततश्चेतत् प्रधारयेन् ।</p>
+<p>पुनराचम्य कर्म 'स्त्रं कर्तुमईसि मत्तम ॥ ३५ ॥</p>
+<p>अथ भम्मोद्धळनप्रकारमाह--प्रणवेनेति । वामहस्ते भस्म निक्षिप्य, प्रणवेन विम्रुम्य पुन: प्रणवेन सप्तवारमभिमन्त्र्य ॥ ३२ ॥ “ईशान: सर्वविद्याना '' इत्यादिपञ्च ब्रह्ममन्त्रेः शिगेमुखोक्गुह्यपादान्तं प्रणवेन शिष्टाङ्कं च उद्धळय, आचम्य, अहरहर्नित्यादिकर्म कर्तव्यमित्यर्थः ॥ ३३-३५ ॥</p>
+<p>चनुर्विधं भस्मकल्पनम्</p>
+<p>अथ चतुर्विधं भस्मकल्पम् । प्रथममनुकल्पम् । द्वितीयमुप-</p>
+<p>कल्पम् । उपापकल्पं तृतीयम् । अकल्पं चतुर्थम् ॥ ३६ ॥</p>
+<p>अग्निहात्रसमुद्भूतं विरजानलजमनुकल्पम् । वने शुष्कं</p>
+<p>शक्रत्संगृह्य कल्पाक्तविधिना कल्पितमुपकल्पं स्यात् । अरण्ये</p>
+<p>शुष्कगोमयं चूर्णीकृत्यानुसंगृह्यं गोमूत्रैः पिण्डीकृत्य कूल्पोक्त-</p>
+<p>विधिना कल्पितमुपोपकल्पम् । शिवालयस्थमकरूपं शतकरूपं</p>
+<p>न। २७॥</p>
+<p>इत्थं चतुर्विधं भस्म सर्वपापं निकृन्तयेन्मोक्षं ददातीति भग- वान् कालाभिरुद्रः ॥ ३८ ॥</p>
+<p>‘पादौ—अ.२. पादाः — अ.१, उ.१, क.</p>
+<p>'त्वं---अ, अ १. अनुकल्पादिमेदेन भस्मकल्पनं चतुर्विधमित्याह---अधेति ॥ ३६ ॥ सूत्र- भूतवान्यचतुष्टयस्य हत्त्यर्थमुत्तरां प्रन्थ इत्याह---अम्रीति । स्वष्टोऽर्थः ॥३७-३८॥</p>
+<p>इति तृतीयं बाद्यणम्</p>
+<p>चतुर्थं बाह्यणम्</p>
+<p>भस्मस्रानप्रकारः</p>
+<p>अथ भुसुण्डः कालाझिरुद्रं भस्मस्नानविधि ब्रूहीति होवा- 711211</p>
+<p>अथ प्रणवेन तिमुज्याथ मन्नप्रणवेनाभिमन्त्रितमागमेन त तेनैव दिग्वन्धनं कारयेत पुनरपि तेनास्त्रमन्त्रेणाङ्गानि मूर्धादीन्यु- दुल्येनमलमानमिदम् ॥ २ ॥</p>
+<p>ईशाचैः पश्चभिर्मन्त्रैम्तनुं कमादुद्धूल्येत् । ईशानति शिरोदेशं मुखं तत्पुरुषण तु । 1 ऊरुदेशमधोरण गुह्यं वामेन । मद्यांजातेन वै पादौ सर्वाङ्गं प्रणवेन । आपादनल्मम्तकं सर्वाङ्गं तत उद्धूल्याचम्य वसनं चौतं श्वेतं प्रधारयेद्विधिस्नानमिदम् ॥ ३ ॥</p>
+<p>तत्र श्लोका भवन्ति----</p>
+<p>भत्ममुष्टिं समादाय संहितामन्त्रमन्त्रिताम् ।</p>
+<p>मस्तकात् पादपर्यन्तं मलस्नानं पुरोदितम् ॥ ४ ॥ 1 38 3. 3 9.</p>
+<p>तन्मन्त्रेणैव कर्तव्यं विधिस्तानं समाचरेत ।</p>
+<p>ईशाने पद्मधा भम्म विकिरेन्मू झि यबतः ॥ ५ ॥</p>
+<p>मुखे चतुर्थवक्त्रेण अघोरेणाष्ट्रधा हदि।</p>
+<p>वामेन गुह्यदेशे तू त्रिद्शान्थानभेदतः ॥ ६ ॥</p>
+<p>अष्टाबङ्गेन साध्येन पाटाबुद्धूल्य यन्नतः ।</p>
+<p>सर्वाङ्गोद्धलनं कार्यं राजन्यम्य यथाविधि ।</p>
+<p>मुखं विना च तत्मर्वमुद्धूल्य' कमयोगतः ॥ ७ ॥</p>
+<p>पुनर्भुमुण्डो भगवन्तं भस्मन्नानविधि प्रच्छतीत्याह---अधेति ॥ १ ॥ भुमुण्डेनैवं पृष्टो भगवान् द्विविधभस्मम्नानप्रकारमाह --- अथंति । अथ प्रातः- स्नानानन्तरम् । प्रणवंनेत्याद्युकार्थम् । यत् सप्रप्रणवंनाश्रिमन्त्रितं तत् आगमेन तु आगममध्यविलसितपञ्चाक्षरेणापि । तेनैव दिग्बन्धनं कारयेन् । पुनरपि तेन पञ्चाक्षराखमन्त्रेण मूर्धादिसवांङ्गं उद्धळयेन् इति यत्तदिदं मलम्बानं, एवं मलकानतो निर्मलो भवतीत्पर्थः ॥ २ ॥</p>
+<p>विधिस्नानं कीदृशं इग्यत आह -- ईशाधौरिति । उक्तार्थमेतत् ॥ ३ ॥ तत्र एवमुक्तार्थप्रकाशकाः श्रोकाः मन्त्रा भवन्तीयाह—भस्मेति मन्त्रोक्त- स्नानद्वयं पुरोक्तब्राह्मणेनेव व्याख्यातम् .॥ ४ ॥ ईशाने ईशानमन्त्रेण ॥ ९ ॥ चतुर्धवक्त्रेण तत्पुरुषमन्त्रेण सप्तधा विकिरेत् । इदि अघोरमन्त्रेण अष्टधा विकिरेन् । गुझदेशं गुह्योपरि नाभिदेशे तु वामदेवमन्त्रेण नवधा विकिरेत् । तत्तदङ्खविद्यमानत्रिद्शानां हस्तादिस्थानभेदतः ॥ ६ ॥ उर आद्यष्टावङ्गानि विद्यन्ते । तत्र अङ्गेन हृदयादिमनुना साध्येन खाभिलषितसाध्यनामाक्षरयुक्ते- नाभिमन्त्र्य, पादावुद्भूळय, ततो बाह्मणेन विधिवत् सर्वाङ्गोद्भूळनं कार्यमित्यर्थः ॥</p>
+<p>1 43-5.</p>
+<p>B 14 बाह्मणेतरस्य कथमित्यत आह-राजन्यस्येति । राजन्यस्यायं विधिः---मुलं तत्पुरुषस्थानं बिना क्रमयोगतः सर्वमुद्धच्च्य नित्यादिकमं कर्तव्यमित्यर्थः ॥ ७॥</p>
+<p>अस्मजानकालविशेषाः</p>
+<p>संध्याद्वये निशीथं च तथा पूर्वावसानयोः ।</p>
+<p>सुप्त्वा भुक्त्वा पयः पीत्वा कृत्वा चावइयकादिकम् ॥ ८ ॥</p>
+<p>स्त्रियं नपुंमकं गृधं बिडालं बकमूपिकम् ।</p>
+<p>म्युष्ट्रा तथाविधानन्यान् भम्मस्नानं समाचरेत् ॥ ९ ॥</p>
+<p>देवाभ्रिगुरुवद्धानां ममीपेऽन्त्य नदर्शने ।</p>
+<p>अशुद्धभूतले मार्गे कुर्यात्रोद्धलनं वनी ॥ १० ॥</p>
+<p>कदा कटा भस्ममानं कर्तव्यं इत्यन आह--मन्ध्याह्रय इति ॥ ८-९ ॥ अन्वयमुक्त्वा व्यतिंग्कमाह - देवामीति ॥ १० ॥</p>
+<p>जानार्थिना शहनोयादिमिश्रनस्म धार्यम्</p>
+<p>शङ्खतोयेन मूलेन भम्मना मिश्रणं भवेत् ।</p>
+<p>योजितं चन्द्नेनैव वारिणां भम्ममंयुतम् ॥ ११ ॥</p>
+<p>चन्दनेन ममालिम्पेज्ज्ञानदं चूर्णमेव तत् ।</p>
+<p>मध्याद्वात् प्राग्जल्युक्तं तोयं तदनु वर्जयेत् ॥ १२ ॥</p>
+<p>कि केवलभस्म धार्य इत्यत्र यदि ज्ञानाधीं तदा तेन राज्जतोयादिमिश्रभस्म धार्य इत्यत आह- शङ्कतोयेनेति । मूलेन मूलमन्त्राभिमन्त्रितशङ्कतोयेनेत्यर्थः ॥ ११ ॥ कि संदेवं धार्य तत्राह--मध्याह्वान् इति ॥ १२ ॥</p>
+<p>সিদুত্ত্বৰিখি: अय मुसुण्डो भगवन्तं कालाग्निरुद्रं त्रिपुण्ड्विर्धि पप्रच्छ ॥ १ २॥ तन्नेत आका भवन्ति- त्रिपृण्डुं कारयेन् पश्चाह्रस्वविष्णुशिवान्मकम् । मध्याङ्गलीभिरादाय तिसृभिर्मूलमन्त्रतः ॥ १४ ॥ अनामामध्यमाङ्ग्रेष्टरथवा स्यान्त्रिपुण्ड्कम् । उद्धुलयेन्मुखं विप्रः क्षत्रियस्तच्छिरोदितम् ॥ १९ ॥ द्वात्रिशत्स्थानके8वार्ध षोडशस्थानकेऽपि वा । अष्टम्थानं तथा चैत्र पश्चस्थानंऽपि यांजयेत् ॥ १६ ॥ उत्तमाङ्के ललारे च कर्णयोर्नेत्रयोस्तया । नामावक्त्रे गलं चैवमंमद्वयमतः परम् ॥ १७ ॥ कूर्परे मणिबन्धे च हृद्ये पार्श्वयोईयोः । नाभौ गुह्यद्वये चैत्रमूर्वोः स्फिग्बिम्बजानुनी ॥ १८ ॥ जङ्खाद्वये च पादौ च द्वात्रिंशत्स्थानमुत्तमम् । अष्टमूर्त्यष्टविद्येशान् दिक्पालान् वसुभिः सह ॥ १९ ॥ धरो धुवश्च सोमश्च कृपश्चैवानिलोऽनलः । प्रत्यूषश्च प्रभासश्च वसवोऽष्टावितीरिताः ॥ २० ॥ एतेषां नाममन्त्रेण त्रिपुण्डूं धारयेहुधः । विद्ध्यात् षोडशस्थाने त्रिपुडूं तु समाहितः ॥ २१ ॥ शीर्षके च ललाटे च कण्ठे चांसद्वये तथा । कुर्प रे मणिबन्धे च हृदये नाभिपार्श्वयोः ॥ २२ ॥ पृष्ठे चैकं प्रतिस्थानं जपत्तत्राधिदेवताः । शिवराक्ति च सादाख्यामीशं विद्याऽऽख्यमेव च ॥ २३ ॥ वामादिनवशक्तीश्च एतं पोडश देवताः । 1नासत्यो दस्नकइचैव अश्विनौ हो समीरितौ ॥ २४ ॥ अथवा मूर्ज्न्य हीके च कर्णचोः श्वसने तथा । बाहुद्वये च हृद्ये नाभ्यामूर्वोर्युगे तथा ॥ २५ ॥ जानद्वये च पदयां: प्रष्ठभागे च षांडरा । शिवइचन्द्रश्च रुद्राकौं विघ्नेशो विष्णुरेव च ॥ २६ ॥ श्रीरचैत हुद्येराश्च तथा नाभो प्रजापतिः । नागश्च नागकन्याश्च उमे च ऋषिकन्यकं ॥ २७ ॥ पाद्योश्च समुद्राश्च तीर्थाः पृष्ठेऽपि च स्थिताः । एवं वा पाइदास्थानमष्टस्थानमथोच्यते २८॥ गुरुम्थानं ललाटं च कर्णद्वयमनन्तरम् । अंमयुग्मं च हृद्यं नाभिरित्यष्टमं भवेत् ॥ २९ ॥ ब्रह्मा च ऋषयः सप्त देवताश्च प्रकीर्तिताः । अथवा मस्तकं बाहू हुद्यं नाभिरेव च ॥ ३० ॥ पश्च स्थानान्यमून्याहुर्भस्मतत्त्वविदो जनाः । यथासंभवतः कुर्यादेशकालार्यपंक्षया ॥ ३१ ॥ भूमुण्ड: तद्ताद्वळनविधिं ज्ञात्वा त्रिपुण्ड्विधिं ज्ञातुं पृच्छतीत्याह- शति ॥ १३ ॥ तत्प्रश्नानुराधेन भगवता यद्वक्तव्यं तत्र प्राचीना मन्त्रास्तदर्थ- प्रकाशका भवन्तीत्याह ---- तत्रेते स्होका अवन्तीति । ब्रह्मविय्णुशिवात्मकमेतदिति इत्वा त्रिपुण्डं धारयेत् । तत्रादी मध्याङ्ख्वीभिः तिस्तभिः मूलमबतः त्रिपुण्डं कुर्यात् ॥ १४ ॥ अथवा अनामिकामध्यमाक्नुष्ठैः त्रिपुण्ड्ं धारयेत् । ब्रह्मक्षत्रयोविशेषविधिमाह --- उद्धृळयेदिति ॥ १५ ॥ त्रिपुण्ड्धारणीयस्थानानि कतीत्याशाङ्क्रयाह — ढात्रिंशदिति ॥ १६ ॥ तत्र तदधिष्ठानदेवतासहितं द्वात्रिंशतस्थानं निर्दिशति -- उत्तमाङ्ग इति ॥ १७-१८ ॥ अष्टमूर्तयस्तु शिखण्डिश्रीकण्ठप्रभृतयः, सत्येशाद्या अष्टविद्याः, नदीशास्तु शिवात्तमादयः रीवागमप्रसिद्धाः, अष्टवसवस्तु धरादयः । दिक्पाला इन्द्रादयः ॥ १९-२० ॥ षोडइास्थानं विशदयति --- विदृध्यादिति । पुनः पक्षान्तग्माह --- अथवेति ॥ २१-२७ ॥ एवं वा बोडशस्थानं जानीयादित्यर्थः ॥ २८-२९ ॥ पक्षान्तरमाह---अथवेति ॥ ३० ॥ पर्यायचतुष्टयेषु कः पर्यायोऽनुष्टेयः इत्यत आह---- यथेति ॥ ३१ ॥</p>
+<p>उद्धळनाशको त्रिपुण्ड्धारणम्</p>
+<p>उद्धलनंऽप्यशक्तरचेत्त्रिपुण्ड्रादीनि कारबेत् ।</p>
+<p>ललाटे हृदये नाभौ गले च मणिवन्धयोः ।</p>
+<p>बाहुमध्ये बाहुमूले पृष्ठे चैव च शीर्षके ॥ ३२ ॥</p>
+<p>ल्लाटे ब्रह्मणे नमः । हृदये हव्यवाहनाय नमः । नाभौ</p>
+<p>स्कन्दाय नमः । गले विष्णवे नैमः । मध्ये प्रभञ्जनाय नमः ।</p>
+<p>मणिबन्धे वसुभ्यो नमः । पृष्ठे हरये नमः । ककुदि शंभवे नमः ।</p>
+<p>शिरसि परमात्मनं नमः । इत्यादिस्थानेषु त्रिपुण्ड्ं घारयेत् ॥३३॥</p>
+<p>त्रिणेत्रं त्रिगुणाधारं त्रयाणां जनकं प्रमुम् ।</p>
+<p>सरक्षमः शिवायेति ललाटे 'तत्त्रिपुण्डूकम् ॥ ३४ ॥</p>
+<p>' g A-W 2, 6.</p>
+<p>कूर्पराधः पितृभ्यां तु ईशानाभ्यां तदोपरि ।</p>
+<p>ईशाभ्यां नम इत्युक्त्वा पार्श्वयोश्च त्रिपुण्ड्कम् ॥ ३५ ॥</p>
+<p>खच्छाभ्यां नम इत्युक्त्वा धारयेत्तत्प्रकोष्ठयोः ।</p>
+<p>भीमायेति तथा पृष्ठे शिवायेति च पार्श्वयोः ॥ ३६ ॥</p>
+<p>नीलकण्ठाय शिरसि क्षिपेत् सर्वात्मने नमः ।</p>
+<p>पापं नाइायते कृत्स्नमपि जन्मान्तरार्जितम् ॥ ३७ ॥</p>
+<p>कण्ठोपरि कृतं पापं नष्टं स्यात्तत्र धारणात् ।</p>
+<p>कर्णे तु धारणान् कर्णरोगादिकृतपातकम् ॥ ३८ ॥</p>
+<p>बाह्वोर्बाट्टकृतं पापं वक्षःसु मनसा कृतम् ।</p>
+<p>नाभ्यां शिक्षकृतं पापं ष्टंष्ठं गुदकृतं तथा ॥ ३९ ॥</p>
+<p>पार्श्वयोर्घारणान् पापं परम्यालिङ्गनादिकम् ।</p>
+<p>तद्धस्मधारणं कुर्यात् सर्वत्रैव त्रिपुण्ड्कम् ॥ ४० ॥</p>
+<p>त्रह्यविष्णुमहेशानां त्रय्यग्नीनां च धारणम् ।</p>
+<p>गुणलोकत्रयाणां च धाग्णं तेन वै श्रृतम् ॥ ४१ ॥</p>
+<p>उद्गळनत्रिपुण्ड्रयोः किमनुंष्ट्रयं इत्यत आह------------------------------------ त्रिपण्डुं इत्यत आह--ललाट इति ॥ ३२-३३ ॥ पर्यायान्तरेण त्रिपुण्डुविधि तत्फलं चाह- त्रिणेत्रमिति ॥ ३४-४० ॥ येन यदा विधिवद्विभूतिधारणं कृतं तेन ब्रह्मादिधारणं कृतमित्यर्थः ॥ ४१ ॥</p>
+<p>इति चतूर्थ त्राह्मणम्</p>
+<p>पश्चमं ब्राह्मणम्</p>
+<p>वदत्रयदृष्टिपूर्वकं त्रिपुण् इधारणम्</p>
+<p>मानस्तोकेति मन्त्रेण मन्त्रितं भस्म धारयेत ।</p>
+<p>ऊर्ध्वपुण्डुं भवेत् साम मध्यपुण्डुं त्रियायुषम् ॥ १ ॥</p>
+<p>त्रियायुपाणि कुरुते ललांट च मुनद्वये।</p>
+<p>नाभौ शिरसि हृत्पार्श्व त्राह्मणाः क्षत्रियास्तया ॥ २ ॥</p>
+<p>पुनर्विधाऽन्तरेण भूमभ्याग्णत्रिपुण्डुवेदत्रयदृष्टित्राह्मणादिवर्णचतुष्टयभस्म- भेदभस्मधारणविशिष्टफलं तद्दुपकमहापानकिन्वं सर्ववर्णाश्रमावश्यधारकत्वं चाह भगवान् कालाग्निरुद्र इति श्रुतिगह —मा नस्तोकेतीति । “मा नस्तोके तनये '' इति मन्त्रेण अभिमन्त्रितं त्रिपुण्ड्रं भस्म धारयेन् । तत्र ऊर्ष्वपुण्ड्रं साम भवेन्, ऋगाद्यपेक्षया साम्न ऊर्ध्वत्वात् । ऊर्ध्वभागविलसिततिर्यक्पुण्ड्रे सामदृष्टिः कर्तन्येत्यर्थः । मध्यपुण्डं तु त्रियायुषं — याजुषमित्यर्थं यायुषमिति वर्णव्यस्ययः । मध्यस्थतिर्यक्षुण्डं मंहितापदन्नमविशिष्टं त्रियायुपं विद्धीसर्थः । अधःस्थतिर्यक्षपुण्डे त् ऋग्वेददृष्टिः कर्तत्र्ये यध्याहार्यम् ॥ १ ॥ य एवं रेखात्रये ऋक्सामत्रियायुषाणि तद्विशिष्ट्रष्टिं कुरुते स विशिष्टफलमाक् भवतीत्पर्थः । यथा बाह्मणास्तथा क्षत्रियादयांऽपि ललाटे मुजद्वये नाभौ शिगसि हत्पार्श्वं च त्रिपुण्डुं कुर्वन्त्वित्यर्थः ॥ २ ॥</p>
+<p>वर्णाश्रमभेदानुसारेण भस्मविशेषविधिः</p>
+<p>त्रैवर्णिकानां सर्वेषामझिहोत्रसमुद्भवम् ।</p>
+<p>इदं भुख्यं गृहस्थानां विरजानलजं भवेत् ॥ ३ ॥</p>
+<p>विरजानलजं चैव धार्यं प्रोक्तं महर्षिभिः ।</p>
+<p>औपासनसमुत्पत्नं गृहस्थानां विशेषतः ॥ ४ ॥</p>
+<p>समिदझिसमुल्फां धार्थ वे व्रधां चारिणा । शहालां श्रोत्रियागारपचनाझिसमुद्धवम् ॥ ५ ॥</p>
+<p>अन्येषामपि सर्वेषां धार्यं श्नेवानलोजवम ।</p>
+<p>यतीनां ज्ञानदं प्रोक्तं वनम्थानां विरक्तिदम् ।</p>
+<p>अतिवर्णाश्रमाणां तु इमझानाभ्रिसमुद्भवम् ॥ ६ ॥</p>
+<p>सर्वेषां देवालयम्थं अस्म शिवाग्निनं शिवयोगिनाम् ।</p>
+<p>जिवालयस्थं तलिङ्गलिप्तं वा मन्त्रसंस्कारदग्धं वा ॥ ७ ॥</p>
+<p>त्रेवर्णिकानां त्रैवर्णिके: श्रोताग्निहोत्रसमुद्भवं भस्म धार्यमित्पर्थ: ॥ ३ ॥ गुहस्थेः विरजानलजं भस्म धार्यमिति महर्पिभिः प्रोक्तम् । औपासनसमुत्पन्नं यदि स्वीयं तदा गृहस्थैः विशेषनो धार्यं इति च ॥ ४ ॥ समिदाधानाग्निजं भस्म अध्यचारिणा धार्यम् । गृहैः श्रोत्रियपचनाग्निनं भस्म धार्यम् ॥ ५ ॥ विधिवत्सिद्धभस्मालाभे सर्वेषां गोमयञ्जन्कनं भत्म धार्यमेव । तद्भस्म यतीनां ज्ञानदं, बनस्थानां विरक्तिदम् । अतिवर्णाश्रमस्थानामवधुतानां इमझानाग्निजं भस्म विहितमित्यर्थः ॥ ६ ॥ सर्वेपां शिवयोगिनां शिवालयस्थं शिवाम्रिजं शिवलिङलिमं वा मन्नसंस्काग्दग्धं वा विहितमिन्यर्थः ॥ ७॥</p>
+<p>भम्मधारणे फलविशेषः</p>
+<p>अन्नते श्लोका भवन्ति-</p>
+<p>तेनाधीतं श्रुतं तेन तेन मर्वमनुष्टितम् ।</p>
+<p>येन विप्रेण शिरसि त्रिपुण्डुं भम्मना घृतम् ॥ ८ ॥</p>
+<p>त्यक्तवर्णाश्रमाचारो लुप्तमर्वक्रियोऽपि यः ।</p>
+<p>सकृत्तिर्यक्तित्रपुण्डाङ्कत्रारणान् मोऽपि पूज्यते ॥ ९ ॥</p>
+<p>' बारिणः-- अ 1, उ 1.</p>
+<p>दावा---अ १. एवं विधिभस्मधारी कृतार्थों भवति तद्विपरीतस्तद्दूषको वा हीयत इत्यस्मिन्नर्थं प्रकाशकाः एते मन्त्रा भवन्तीत्याह-अन्नैते ऋोका भवन्तीति । “तेनाधीतं” इत्यादि “धिग्विद्यामशिवात्मिकां” इत्यन्तं स्पष्टम् ॥ ८-१७॥</p>
+<p>मस्मधारणविमुखस्य दूषणम्</p>
+<p>ये भस्मधारणं त्यक्त्वा कर्म्र कुर्वन्ति मानवाः ।</p>
+<p>तेषां नास्ति विनिर्माक्षः संसाराजन्मकोटिभिः ॥ १० ॥</p>
+<p>महापातकयुक्तानां पूर्वजन्मार्जितागसाम् ।</p>
+<p>त्रिपुण्ड्रोद्धूलने द्वेषो नायते सुदृदं बुधाः ॥ ११ ॥</p>
+<p>येषां कोपो भवेद्वसन् ललाटे भम्मदर्शनान् ।</p>
+<p>तेषामुत्पत्तिसांकर्यमनुमेयं विपद्दिचता ॥ १२ ॥</p>
+<p>येषां नास्ति मुने श्रद्धा श्रोते भस्मनि मर्वदा।</p>
+<p>गर्भाधानादिसं-कारम्तेषां नास्तीति निश्चयः ॥ १३ ॥</p>
+<p>ये भस्मधारिणं दृष्ट्वा नराः कुर्वन्ति ताडनम् ।</p>
+<p>तेषां चण्डालतो जन्म ब्रह्मजूह्यं विपरिचता ॥ १४ ॥</p>
+<p>येषां कोधो भवद्धसाधारणं तत्प्रमाणके ।</p>
+<p>तं महापातकैर्युक्ता इति शास्त्रस्य निश्चयः ॥ १५ ॥</p>
+<p>त्रिपुण्डूं ये विनिन्दन्ति निन्दन्ति शिवमेव ते ।</p>
+<p>धारयन्ति च ये भक्तया धारयन्ति शिवं च ते ॥ १६ ॥</p>
+<p>धिग्भस्मरहितं फालं धिग्माममशिवाल्यम् ।</p>
+<p>धिगनी1शार्चनं जन्म धिग्विद्यामशिवात्मिकाम् ॥ १७ ॥ 1 शात्मकं--अ १, अ २, उ १. B 15</p>
+<p>मालेकन् करं बीचें तप्रका परिकीर्तितम् ।</p>
+<p>तान्यात् सर्वेषु कालेषु वीर्यवान् भन्मसंयुतः ॥ १८ ॥</p>
+<p>भन्मनिष्ठस्य द्वान्ते दोषा भस्माझिसंगमात् ।</p>
+<p>भस्मस्त्रानविशुद्धात्मा भस्मनिष्ठ इति स्मृतः ॥ १९ ॥</p>
+<p>भस्मसंदिग्धसर्वाङ्गो भस्मदीप्तत्रिपुण्डूकः ।</p>
+<p>भस्मशायी च पुरुषो भस्मनिष्ठ इति स्मृतः ॥ २० ॥</p>
+<p>स्वातिरिक्तश्रमदावको हि कद्र: म एव अग्नि: तस्य यन् परं वीर्य स्वातिरिक्तासंभवप्रवोधजनकसामध्यं नदेव स्वानिग्किभस्म स्वातिग्क्तिापह्रवसिद्धं ब्रह्मति स्मृतम् । यस्मादेवं तस्मान् काल्वत्रयेऽपि खातिरिक्तभस्मसंयुतः पुमान् बीर्यवान् भवेत् ॥ १८ ॥ एवं भस्मनिष्ठस्य भस्माग्निसङ्मान् खातिरिका- स्तिताम्रान्तिसंभवा दोषाः दृग्रन्ते भस्मभावं भजन्ति । इत्यंभूतो भस्मस्नान- विशुद्धात्मा भस्मनिष्ठो भवति इति स्मृतः ॥ १९ ॥ यदा - भस्मसन्दिग्ध- सर्वाङ्गः ज्ञानाग्निभस्मीकृतसर्वाङ्गः भम्मावकुण्ठितसर्वाङ्गा वा भस्मसंदीप्त- न्निपुण्डुकः भस्मशायी च पुमान् भस्मनिष्ठो भवति इति स्मृतः ॥ २० ॥</p>
+<p>इति पञ्चमं त्राह्मणम्</p>
+<p>षष्ठं बाह्यणम्</p>
+<p>नामपषकमाहात्म्यजिज्ञासा</p>
+<p>अथ मुसुण्डः कालाग्निरुद्रं नामपश्चकस्य माहात्म्यं बूहीति॰</p>
+<p>होवाच ॥ १ ॥</p>
+<p>स्त्रं आधानस विभूत्यादिनामपश्चकमाहात्म्यबुभुत्सया भुमुण्डो भगवन्तं प्रुच्छतीत्याह — अधेति॥ १॥</p>
+<p>भरममाहात्म्यख्यापनार्थां करणाख्यायिका</p>
+<p>अथ वसिष्ठवंज्ञजस्य ज्ञतभार्यासमेतस्य धनंजयस्य बाह्यणस्य ज्येष्ठभार्यायाः पुत्रः करुण इति नाम । तम्य शुचित्मिता भार्या । असौ करुणो भ्रात्वेरमसहमानो भवानीतटस्थं नृर्मिहमगमत् । तत्र देवसमीपेऽन्येनोपायनार्थं ममर्पितं जम्बीरफलं गृहीत्वाऽनिघत् । तदा तत्रस्था अशपन पाप मक्षिको भव वर्षाणां शतमिति । सोऽपि शापमादाय मक्षिकः सन् स्वचेष्टितं तम्यै निवद्य मां रक्षेति स्वभार्या- मवदत् । तदा मसिकोऽभवत् । तमेवं ज्ञात्वा ज्ञातयस्तैलमध्ये ह्यमारयन् । सा मृतं पतिमादायारुन्धतीमगमन् । भो शुचिस्मितं शोकेनालमरुन्धत्याहामुं जीवयाम्यद्य विभूतिमादायेति । एषाऽग्नि- होत्रजं भस्म---</p>
+<p>मृत्युंजयेन मन्त्रंण मृतजन्तौ तदाऽक्षिषत् ।</p>
+<p>मन्दवायुस्तदा जज्ञे व्यजनेन शुचिस्मितं ॥ २ ॥</p>
+<p>उदतिष्ठत्तदा जन्तुर्भसनोऽस्य प्रभावतः ।</p>
+<p>ततो वर्षशतं पूर्णे ज्ञातिरेको ह्यमारयत् ॥ ३ ॥</p>
+<p>भम्मैव जीवयामास काइयां पश्च तथाऽभवन् ।</p>
+<p>देवानपि तथाभूतान् मामप्येतादृ इरा ॥ ४ ॥</p>
+<p>तस्मात्तु भस्मना जन्तुं जीवयामि 1तदाऽनघे । 1 तवान-क.</p>
+<p>इत्येवमुक्त्वा भगवान् दधीचिः समजायत ।</p>
+<p>खरूपं च ततो गत्वा खमाश्रमपदं ययाविति ॥ ॥ ५ ॥</p>
+<p>एवं प्रष्टे। भगवान् आख्यायिकां वक्तव्यार्थं प्रमाणयति-- अधेति ॥२-३॥ यस्मात् देवानपि तथाभूतान् स्वकृतदोषतो विपर्रातभावमापनान् मामप्येतादृशं अस्मेव जीवयामासेति यस्मादेवं विश्वतं तस्मान् मक्षिकत्वमापन्नमेतं जन्तुं हे अनचे शुचिस्मिते अस्मना जीवयामीत्युक्त्वा मक्षिकत्वमापन्नकरुणोपरि अस्म प्राक्षिपत् । ततोऽसौ करुगां भगवान् दिजझापात् आगतमक्षिकत्वं विहाय द्धीचिरिति नाम्ना समजायत । ततो यथापूर्वस्थिति गत्वा स्वमाश्रमपदं ययो । धनझयसूनुः यथावत् स्वाश्रमं गतवानिन्यर्थः । इतिज्ञब्दः करुणाख्यायिकासमान्यर्थः ॥ ४-५॥</p>
+<p>भस्मनः पापग्नन्वल्यापनार्था अहल्याख्यायिका</p>
+<p>इदानीमम्य भस्सनः मर्वाघभक्षणमामर्थ्यं विधत्त इत्याह ।</p>
+<p>श्रीगौतमविवाहकाले तामहल्यां दृष्टा सर्वे देवाः कामातुरा अभवन्।</p>
+<p>तदा नष्टज्ञाना 1दुर्वाममं गत्वा पप्रच्छुः । तद्दोपं शमयिष्यामीत्यु-</p>
+<p>बाच । तनः शतरुद्रेण मन्त्रेण मन्त्रितं भस्म वै पुरा मयाऽपि दत्तं</p>
+<p>तेनैव ब्रह्महत्याऽऽदि शान्तम् ॥ ६ ॥</p>
+<p>इत्येवमुक्त्वा दूर्वामा दत्तवान् भस्म चोत्तमम् ।</p>
+<p>जाता मद्वचनान् सर्वे यूयं तेऽधिकतंजमः ॥ ७ ॥</p>
+<p>शतरुद्रेण मन्त्रेण भस्मोद्धूलितविग्रहाः ।</p>
+<p>निर्धूतरजसः सर्वे तत्क्षणाश्च वयं मुने ।</p>
+<p>आध्वर्यमेतज्जानीमो भस्समामर्थ्यमीदृशम् ॥ ८ ॥<sup id="fnref:p135-1"><a class="footnote-ref" href="#fn:p135-1">6</a></sup> सर्वपापघ्नं अस्मेत्यत्र बाख्यायिकाऽन्तरमाह--- इंडानीमिति ॥ ६-८ ॥</p>
+<p>भस्मनः हरिशंकरज्ञानप्रदत्वम्</p>
+<p>अस्य भसनः शक्तिमन्यां शृण् । एतदेव हरिशंकरयोर्ज्ञानप्रदं ब्रसहत्याऽऽदिपापनाशकं महाविभूतिद्मिति ॥ ९ ॥ शिववक्षसि स्थितं नखेनादाय प्रणवनाभिमन्त्र्य गायत्र्या पश्चाक्षरेणाभिमन्त्र्य हरिमस्तकगात्रेषु समर्पयेत् । 1तदा हृदि ध्यायम्वति हरिमुक्त्वाऽय हरिः खहदि ध्यात्वा दृष्टो दृष्ट इति शिवमाह ॥ १० ॥</p>
+<p>ततो भस्म भक्षयेति हरिमाह हरस्ततः ।</p>
+<p>भक्षयिष्ये शिवं भस्म स्नात्वाऽहं भस्मना पुरा ॥ ११ ॥</p>
+<p>ष्ट्रष्टेश्वरं भक्तिगम्यं भस्माभक्षयदृच्युतः ।</p>
+<p>तत्राश्चर्यमतीवासीत् प्रतिविम्बसमद्यतिः ॥ १२ ॥</p>
+<p>वासुदेवः शुद्धमुक्ताफलवर्णोऽभवत् क्षणात् ।</p>
+<p>तदाप्रभृति शुक्लाभो वासुदुवः प्रसन्नवान् ॥ १३ ॥</p>
+<p>न शक्यं भस्मनो 2ज्ञानप्रभावं ते कुतो विभो ।</p>
+<p>नमस्तेऽस्तु नमस्तेऽस्तु त्वामहं शरणं गतः ॥ १४ ॥</p>
+<p>त्वत्पादयगले शंभो भक्तिरस्त सदा मम ।</p>
+<p>भस्मधारणसंपन्नो मम भक्तो भविष्यति ॥ १५ ॥ पनरपि भस्म स्तौति-अस्येति । किं तन्माहातम्यं इत्यत्राह-एतदेवेति ॥ ९ ॥ कथमस्य हरिशाङ्करब्रानप्रदत्वमित्यत्र आख्यायिकामवतारयति----<sup id="fnref:p136-1"><a class="footnote-ref" href="#fn:p136-1">7</a></sup><sup id="fnref:p136-2"><a class="footnote-ref" href="#fn:p136-2">8</a></sup></p>
+<p>वेद्रजावासोपनिषस 396 विषवकासीति । शिवस्य शिवत्वहेतु स्वातिरिक्तभस्मैव शिवत्वसिद्धेः स्वातिरिक्ता- शिवत्वापह्ववपूर्वकत्वात् तथा हरेरपि ज्ञानप्रदं भस्मैव । तत् कथमित्यन्नाऽऽह--- बरेति ॥ १०-१३ ॥ यद्रस्मस्पर्शनभक्षणाभ्यां नीलवर्णो वासुदेवः श्रुक्रवर्णोऽ- भवत् तद्भस्ममाहातम्यं वकुं न शक्यमित्याह---न शक्यमिति। हे बिभो ब्यापकेश्वर ते तव अस्मनो झानप्रभावं त्वयाऽपि ज्ञातुं न हि शक्यम् । कुतो (न) मया तत् ज्ञातं शक्यम् । यतस्त्वं स्वातिरिक्तभस्मसिद्धोऽसि अतस्ते नमोऽस्त्वित्याह—नम इति ॥ १४ ॥ हरिणा प्रार्थितो हर आह—अस्मेति । यो भस्मधारी स मद्भक्त एवेल्पर्थः ॥ १५ ॥</p>
+<p>भस्मनः भूतिकरत्वम्</p>
+<p>अत एवेषा भूतिभूतिकरीत्युक्ता । अस्य पुरस्ताद्वसव आसन्</p>
+<p>रुद्रा दक्षिणत आदित्याः पश्चाद्विश्वेदेवा उत्तरतो ब्रह्मविष्णमहेश्वरा</p>
+<p>नाभ्यां सूर्याचन्द्रममौ पार्श्वयोः ॥ १६ ॥</p>
+<p>यत एवं अन एवंति । तत् कथं इत्यत्र वस्वादिविभूतीनामेतदायत्तत्वात् इत्याह - अस्येति । अस्य भस्मना वम्वाद्यास्पदत्वात् वस्वादिभूतीनां तदायत्त- त्वात भूतेः भूतिकान्वं युज्यत इन्यर्थः ॥ १६ ॥</p>
+<p>ब्रह्मभावरहितज्ञानतंत्साधनानां वैय्वर्थ्यम्</p>
+<p>तदतदचाऽम्युक्तम्-</p>
+<p>ऋचो अक्षरे परमं व्योमन् यस्मिन् देवा अघि विश्वे निषेदः ।</p>
+<p>यस्तन वेद किम्टचा करिष्यति य इत्तद्विद्रम्न इमं समासते ॥१७॥</p>
+<p>स्वातिरिक्तभस्मसिद्धब्रह्ममात्रज्ञानतत्साधनानां ब्रह्मभावाद्दने वैययर्थ्य स्यादि- त्येतहगादिनाऽप्युक्तमित्याह --- तदंतहचाऽभ्युक्तमिति । अरगादयः सर्ववेदाः</p>
+<p>999 अक्षरे स्वातिरिक्तक्षरभस्मतः सिद्धे परमे व्योमनि निषदुः यस्मिनक्षरे विराहादवो देवाः अधिनिषेदुः । यदगादिवेदमन्तकप्रतिपाद्यं ब्रह्म निग्प्रतियोगिकस्वमात्रमिति ऋगादिवेदविहितकर्मचित्तञुद्धिसंन्यासश्रवणादिसाधनेन यदि यो न वेद तदा स आजा कि करिष्यति न किमपीत्थर्थः । ये जगादितजकर्मसंन्यासश्रवणादि- सजातज्ञानेन बिदुस्त इमे ब्रह्मविद्रगीयांसस्ते स्वे महिम्नि समासते ब्रह्मव भवन्तीत्यर्थः ॥ १७ ॥</p>
+<p>बहुज्जाबालविद्यामहिमा</p>
+<p>यद्तद्हहजाबालं सार्व1कामिकं मोशद्वारमृङ्मयं यजुर्मयं</p>
+<p>साममयं ब्रह्ममयममृतमयं भवति । यद्तहू हजावालं वालो वा युवा</p>
+<p>वा बेद स महान् भवनि । स गुरुः मर्वेषां मन्त्राणामुपदेष्टा भवति ।</p>
+<p>मृत्युतारकं गुरुणा लब्धं कण्ठे बाहौ शिखायां वा बधीत । सप्तद्वीप-</p>
+<p>वती भूमिर्दक्षिणार्थं नावकल्पते तस्माच्छ्रद्धया यां कांचिद्गां दद्यात्</p>
+<p>मा दक्षिणा भवति ॥ १८ ॥</p>
+<p>यदंतत्त्वातिरिक्तभस्मज्ञानप्रकाशकं ग्रन्थजातं तदपि तन्मयमिति स्तौति— यदेतदिति । ऋगादिसाहचर्यात् ब्रह्मशब्देन अधवंवेद उच्यते । यदेतद्ग्रन्थ- जातार्थवित् सर्वज्ञेश्वरां भवति एतदृपद्रेष्टुः सर्वस्वमपि दातुं नालमित्याह— यदिति ॥ १८ ॥</p>
+<p>इति षष्ठं ब्राह्मणम्</p>
+<p>1 डालिके-</p>
+<p>सप्तमं बाह्यणम्</p>
+<p>त्रिपुण्डविधिः</p>
+<p>अथ जनको वैदेहो याज्ञवल्क्यमुपसमेत्योवाच भगवन् त्रिपुण्ड्- विधि नो ब्रहीति ॥ १ ॥</p>
+<p>स होवाच मद्योजातादिपञ्चवसमन्त्रैः परिगृह्याग्निरिति अस्मे- त्यभिमन्त्र्य मानस्तोक इति ममुद्धत्य त्रियायुषमिति जलेन संसञ्च त्र्यम्बकं यजामह इति मन्त्रेण शिगोललाटवक्षःस्कन्धेषु त्रिपुण्डूं धुत्वा पूनो भवति मोक्षी भवति । शतरुद्रेण यत् फलमवाप्नोति तत् फलमश्रते स एष भसाज्यातिरिति वै याज्ञवल्क्य: ॥ २ ॥</p>
+<p>त्रिपुण्ड्विषये जनकयाञ्चवल्याग्व्यायिकामवताग्यति-अथेति ॥ १॥ जनकप्रश्नोत्तरं मुनिगह--स होवाचेति । एतदर्थस्य पुरा प्रपश्चितत्वात् नेह पुनरथों वर्णितः ॥ २ ॥</p>
+<p>भस्मधारणफलम्</p>
+<p>जनको ह नैदंह: स होताच याज्ञवल्क्यं 1 मसाधारणान् कि फलमश्रुत इति ॥ ३ ॥</p>
+<p>स होवाच तद्धसाधारणादेव मुक्तिर्भवति तद्धसाधारणादेव शिवसायुज्यमवाप्नोति न स पुनरावर्तते न म पुनरावर्तते स एष अस्मज्योतिरिति वै याज्ञवल्क्यः ॥ ४ ॥<sup id="fnref:p139-1"><a class="footnote-ref" href="#fn:p139-1">9</a></sup></p>
+<p>जनको ह वैदेह: स होवाच याज्ञवल्क्यं मसाधारणात कि</p>
+<p>फल्मक्षते न बेति ॥ ५ ॥</p>
+<p>तत्र परमहंसा नाम संवर्तकारुणिश्वेतकेतुदूर्वासऋमुनिदाघजड-</p>
+<p>भरतदत्तात्रेयरैवतकमुतुण्डप्रभृतयो विभूतिधारणादेव मुक्ताः स्युः स</p>
+<p>एष भस्मज्योतिरिति वै याज्ञवल्क्यः ॥ ६ ॥</p>
+<p>पुनर्भस्मधारणफलं प्रच्छति-जनक इति ॥ ३ ॥ खातिरिक्तं अस्मेति धारणात् निश्चयज्ञानात् खमात्रावरोषणरूपेयं मुक्तिः अवतीत्पर्थः ॥ ४ ॥ श्रुतार्धदार्व्याय पुन: पृच्छतीत्याह -- जनक इति ॥ ५ ॥ राज्ञा पृष्टेऽर्थे झिष्टाचारं प्रमाणयति-तन्नेति ॥ ६ ॥</p>
+<p>भस्महनानफलम</p>
+<p>जनको ह वैदेह: म होवाच याज्ञवल्क्यं भसम्बानेन कि</p>
+<p>जायत इति ॥ ७ ॥</p>
+<p>यस्य कस्यचिच्छरीरे यावन्तो रोमकूपास्तावन्ति लिज्ञानि</p>
+<p>भूत्वा तिष्ठन्ति ब्राह्मणो वा क्षत्रियो वा वैश्यो वा शुद्रो वा</p>
+<p>तद्भसाधारणादेतच्छन्द्रस्य रूपं यस्यां तस्यां क्षेवावतिष्ठते ॥ ८ ॥</p>
+<p>अस्मस्नानं किंफलकं इति पुनः पृच्छति-जनक इति ॥ ७ ॥ पृष्टो मुनिराह---- यस्येति ॥ ८ ॥</p>
+<p>त्रिपुण्डमाहात्म्यम्</p>
+<p>जनको ह वैदेह: पैप्पलादेन सह प्रजापतिलोक जगाम तं</p>
+<p>गत्वोवाच भो प्रजापते त्रिपुण्डूस्य माहात्म्यं बृह्दोति ॥ ९ ॥</p>
+<p>B 16 तं प्रजापतिरबवीचयैवेश्वरस्य माहात्म्यं तथैव त्रिपुण्डूस्येति ॥ १०॥</p>
+<p>अथ पैप्पलादो वैकण्ठं जगाम तं गत्वोवाच भो विष्णो चिपुण्डूस्य माहात्म्यं ब्रहीति ॥ ११ ॥</p>
+<p>यथैवेश्वरस्य माहात्म्यं तथैव त्रिपुण्ड्रस्येति विष्णुराह ॥ १२ ॥ गुरुदेवतापरायणोऽपि सम्राट् पामग्लोकसंज्ञायोच्छित्तये ब्रह्मविष्णुरुद्ध- ळोकान् गत्वा ब्रह्मादिमुखतांऽपि त्रिपुण्डूमाहात्म्यमवगम्य सर्वत्र प्रकाशयामासे- त्याह--- जनक इति ॥ ९-१४ ॥</p>
+<p>विभनिधारणमहिमा</p>
+<p>अथ पैष्पलादः कालाग्निरुद्रं परिममेत्योवाचाधीहि भगवन् त्रिपुण्डुस्य विधिम् ॥ १२ ॥</p>
+<p>त्रिपुण्ड्रम्य विधिर्मया वक्तुं न राक्यमिति सत्यमिति होवाच । अथ भस्मच्छन्नः संमारानमुच्यते । भस्मशय्याशयानस्तच्छन्द- गोचरः शिवमायुज्यमवाप्नीति न म पुनरावर्तते न म पुनरावर्तने । रुद्राध्यायी मन्नमृतन्तं च गच्छति । म एष भस्राज्योतिः । विभूतिधारणाह्र सेकृत्वं च गच्छति विभूतिधारणादेव मर्वेषु तीर्थेषु स्नानो भवति विभूतिधारणाद्वाराणम्यां स्नानेन यत् फलमवाप्नोति तन् फलमक्षते । म एष भसम्योतिः । यम्य कस्यचिच्छरीरे त्रिपुण्डूस्य लक्ष्म वर्तने प्रथमा प्रजापतिर्द्वितीया विष्णु- स्तृतीया मदाशिव इति म एष भस्मन्योतिः म एष भस्मन्यो- तिरिति ॥ १४ ॥</p>
+<p>रद्वाक्षधारण जिल्लासा</p>
+<p>अय कालाग्निरुद्रं भगवन्तं सनन्कमारः पत्रच्छाश्रीहि भगवन् रुद्राक्षधारणविधिम् ॥ १५ ॥ सनत्कमारो मुनिः रुद्राक्षेयत्तापरिज्ञानपूर्वकं तद्रारणविधि ज्ञानुमिच्छन् प्रच्छती-याख्यायिकामवतार्यति-अर्थति ॥ १५ ॥</p>
+<p>स्टाक्षजन्म</p>
+<p>म होवाच रुद्रम्य नयनादुत्पन्ना रुद्राक्षा इति लोकं ख्यायन्ते । सदाशिवः मंहारं कृत्वा मंहाराक्षं मकुलीकरोति तन्नय- नाजाता रुद्राक्षा इति होवाच । तसाट्ट्राक्षन्वमिति ॥ १६ ॥</p>
+<p>मुनिना पृष्ट: स होवाच ॥ १६ ॥</p>
+<p>रदाक्षधारणमहिमा</p>
+<p>तट्ट्राक्षे वाग्विषये कृतं दशगांप्रदानन 1यन् फलमवाप्नोनि तत् फलमश्चते । स एष भस्मन्योती रुदाक्ष इति । तद्द्राक्षं करेण स्यष्टवा धारणमात्रेण द्विसहस्रगोप्रदानफलं भवति । तद्रदाक्षे कर्णचोर्धार्यमाणे एकादशमहस्रगोप्रदानफलं भवति एकादशरुद्रत्वं च गच्छति । तद्रदाक्षे शिरसि धार्यमाणे कोटिगोप्रदानफलं भवति । एतेषां स्थानानां कर्णयोः फलं वक्तुं न शक्यमिति होवाच । मूर्भि चत्वारिंशच्छिलायामेकं त्रयं वा श्रोत्रयोर्द्वादश द्वादश कण्ठे 1 बत् फलं अवति तत्---- ३, ३ १. द्वात्रिशहाहीः षोढश बोढश द्वादश द्वादश मणिवन्धयोः षट् पहरूगुष्ठयोस्ततः संघ्यां सकुशोऽहरहरुपासीत। अभ्रिज्योतिरित्यादि- थिरमौ जुहुयात् ॥ १७ ॥ “ अग्निज्योंतिज्योंतिरग्निः स्वाहा सूर्यो ज्योतिज्योंतिस्सूर्यः स्वाहा ” इति कन्त्रेणाज्याहतीरमा जुहुयात् न हि रुद्राक्षाहुतीरित्यर्थः ॥ १७ ॥</p>
+<p>इति सप्तमं बाह्यणम्</p>
+<p>अष्टमं बाह्यणम्</p>
+<p>उपनिषत्पारायणफलजिज्ञासा</p>
+<p>अथ बृहजाबालस्य फलं नो बूहि भगवन्निति ॥ १ ॥</p>
+<p>अहरहरर्थानुसन्धानपूर्वकम्पनिषत्पारायणफलेयत्तां प्रच्छति-अथेति ॥१॥</p>
+<p>सर्वषुतत्वम्</p>
+<p>स होवाच य एतदुबृहज्जाबालं नित्यमधीते सोऽप्निपूतो भवति स बायुपूतो मवति स आदित्यपूतो भवति स सोमपूतो भवति स अक्षपूतो भवति "स दिष्गुपूतो भवति स रुद्रपूतो भवति स सर्वपूतो भवति स सर्वपूतो भवति ॥ २ ॥</p>
+<p>अझ्यादिना पूर्ता भवति अझ्यादिवत् पूर्ता भवतीति बेल्यर्थः ॥ २ ॥</p>
+<p>अभ्यादिस्तम्भनम्</p>
+<p>य एतदबहज्जाबालं नित्यमधीते सोऽग्निं स्तम्भयति स वाखं स्तम्भयति स आदित्यं स्तम्भयति स सोमं स्तम्भयति स उदकं स्तम्भयति स सर्वान् देवान् स्तम्भयति स सर्वान् ग्रहान् स्तम्भयति स विषं स्तम्भयति स विषं स्तम्भयनि ॥ ३ ॥ किंच--- य एतदिति ॥ ३-५ ॥</p>
+<p>मृत्य्वादितरणम्</p>
+<p>य एतदबहज्जाबालं नित्यमधीते स मृत्युं 'तरति स पाप्मानं तरति स बसहत्यां तरति स अणहत्यां तरति स वीरहत्यां तरति स सर्वहत्यां तरति स संसारं तरति स सर्वे तरति म सर्वे तरति ॥ ४ ॥</p>
+<p>मर्वलोकजयः</p>
+<p>य एतद्बृहज्जाबालं नित्यमधीते स भूर्लोकं जयति स मुक्लोंकं जयति स सुक्लोंकं जयति स महलोंकं जयति स जनोलोकं जयति स तपोलोकं जयति स सत्यलोकं जयति स सर्वान् लोकान् जयति स सर्वान् लोकान् जयति ॥ ५ ॥</p>
+<p>सर्वशास्त्रज्ञानम्</p>
+<p>य एतद्बृहजावालं नित्यमधीते स ऋचोऽधीते स यजूंव्यधीते स सामान्यधीते सोऽयर्वणमधीते सोऽक्रिरसमधीते स शाखां अधीते ' जबति--अ १, अ २, इ.</p>
+<p>स कल्पानधीते स नाराइांसीरधीते स पुराणान्यधीते स ब्रह्मप्रणव-</p>
+<p>मधीते स ब्रह्मप्रणवमधीते ॥ ६ ॥</p>
+<p>यत्र व्यष्टिसमध्यात्मक जाग्रजाग्रदादित द्वाष्ट्रिसमध्यारोपापयादाधिकरण - विश्वविश्वाद्यविकल्पानुँबेकरसान्तचनुण्पञ्चदशकलनापह्नवतां भजति तदपह्नव- सिद्धोऽयं परमात्मा तुर्यतुर्यो बह्यप्रणवशच्देनाच्यते । तत्रापह्णातव्यजाप्रजाप्रदादि- चतृष्पञ्चदशकलनाया अपि तादर्ध्यन तस्या अपि गौण्या वृत्त्या ब्रह्मप्रणवत्वं युज्यत इत्यर्थः ॥ ६ ॥</p>
+<p>बहजाबालाध्यापकस्य सर्वोत्तमन्वम्</p>
+<p>अनुपनीतशतमेकमेकेनोपनीतेन तत्मममपनीतशतमेकमेकेन</p>
+<p>गुहरूथेन तत्ममं गृहस्थशतमेकमेकेन वानप्रस्थेन तत्ममं वानप्रस्थ-</p>
+<p>शतमेकमेकेन यतिना तत्ममं यतीनां तु शतं पूर्णमेकमेकेन</p>
+<p>रुद्रजापकेन तन्ममं रुद्रजापकशतमेकमेकेन अथर्वशिर:शिखाऽध्या-</p>
+<p>पकेन तत्सममथर्वशिरःशिखाऽध्यापकशनमकमकेन ब्रहजावालोपनि-</p>
+<p>षदध्यापकेन तत्ममम् ॥ ७ ॥</p>
+<p>अत एव प्रन्थपारायणस्य फलाधिक्यं दर्शयति—अनुपनीतेति ॥ ७ ॥</p>
+<p>बृहजाबालजपशीलस्य परंधामप्राप्तिः</p>
+<p>तद्वा एतत् परं धाम बृहजाबालोपनिपजापशीलम्य यत्र न</p>
+<p>सूर्यस्तपति यत्र न वायुर्वाति यत्र न चन्द्रमा भाति यत्र न</p>
+<p>नक्षत्राणि भान्ति यत्र नाम्निर्दहति यत्र न मृत्युः प्रविदाति यत्र न</p>
+<p>दुःखानि प्रविद्यान्ति सदानन्दं परमानन्दं ज्ञान्तं ज्ञाश्वतं सदाशिवं</p>
+<p>ब्रह्मादिवन्दितं योगिध्येयं परं पदं यत्र गत्वा न निवर्तन्ते</p>
+<p>योगिनः ॥ ८ ॥</p>
+<p>यत्र खातिग्किभस्माधिकरणे सूर्यादयो न भान्ति मृत्युगपि यत्पदं स्व्रष्टं न हि पारयति बृहजावाछोपनिपदर्थमननं कुर्वतः तडा एतत्पगं धाम तदि सद्दानन्दं इत्यादिनवविद्यापणविशिष्टम् ॥ ८ ॥</p>
+<p>परंधासम्बरूपम</p>
+<p>नदेतदचाऽभ्युक्तम्---</p>
+<p>तद्विष्णोः परमं पदं मदा पश्यन्ति सूरयः ।</p>
+<p>दिवीव चक्षुगततम् ॥ ९ ॥</p>
+<p>तद्वित्रामो विपन्यवो जागृवांमः ममिन्धते ।</p>
+<p>विष्णोर्यत्परमं पदम् ॥ ॐ सत्यमित्युपनिषत् ॥ १० ॥</p>
+<p>‘‘ यहत्वा न निवर्तन्ते तद्राम परमं मम ’’ इत्यादिस्मृतिसिद्धं यद्राम तरेतदचा मन्त्रेणापि प्रतिपादितम् । किं तन् ?---स्वाइदटिप्रसक्तप्रपञ्चाधिकरण-</p>
+<p>विष्णोः व्यापकस्य व्याप्यसापेक्षव्यापकत्वाधिष्टानत्वासंभवप्रवोधसिद्धं तया निर्धिष्टानतया परमं निगतिशयं खमात्रतया पद्यत इति पदं यत् तदिष्णोः परमं पदं ‘‘ राहो: शिर: ’’ इतिवत् विष्णुयाधातम्यं स्वातिरिक्तभस्मसिद्धं ब्रह्ममात्रं स्वावशेषतया सूग्यः सदा पश्यन्ति । पश्यन्तीति व्यपदेशतः परिच्छेदता स्यादित्यत आह--दिवीति । दिवि द्यातनात्मके ब्रह्मणि इव चक्षुः दृष्टिर्दर्शनं तद्रोचरज्ञानं आततं अपरिच्छित्रं तद्वद्विज्युपदं निष्प्रतियोगिकपूर्णम् ॥ ९ ॥ सूरय: कीदृशा: ? विप्रासो थिप्राः विपन्यवो थिगतमन्यवः मन्युहेतुस्वातिरिक्तस्य स्वभावं गतत्वात् अतो जागृबांसः स्वाज्ञाननिदाऽसंभवात् नित्यं जागरूका?। यहिष्णोः परमं पदं पश्यन्ति तद्र्शनसमकालं तत् पदं समिन्धते तन्मात्रतया अवझिष्यन्ते । इति एवं यत् प्रतिपादितं तत् ओं तुरीयोङ्काराप्रविद्योतत्वात् । तदेव तुर्यतुर्य ब्रह्म सत्यं निष्प्रतियोगिकसन्मात्रत्वात् । इत्युपनिषच्छन्दः प्रकृतोपनिषत्समात्यर्थः ॥ १० ॥</p>
+<p>इत्यष्टमं त्राझणम्</p>
+<p>श्रीवासुदेवेन्द्रशिष्योपनिषद्रसयोगिना ।</p>
+<p>लिखितं स्याद्विवरणं बृहजात्रालभासक्म ।</p>
+<p>ब्हजाबालटीकेयमशीस्थिचतुःशतम् ॥</p>
+<p>इति श्रीमदीशायष्टोत्तरशनोपनिषच्छामविवरणे षड्रिंशतिसक्त्यापूरकं</p>
+<p>बहजाबालोपनिषदिवरणं सम्पूर्णम्</p>
+<p><em>Scan pages 106–147 of the <a href="https://archive.org/details/wg1244">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p109-1">
+<p>१४ ॥ ण्वं भम्मनः पत्रनामान्यभिश्राय तेषां यौगिकार्थमाह— विभूतिरिति॥ १५॥</p>
+<p>इति प्रथमं ब्राह्मणम्&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>अस्मनो----ड, मु.&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-2">
+<p>संस्कार्यर--- उ. संस्कारसहि---म.</p>
+<p>B 18&#160;<a class="footnote-backref" href="#fnref:p116-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>क्रयांद्रचाहतिभिस्त्वेवं-- उ. मु.&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-2">
+<p>दिभिसन्त्री:-- 8, 3 9.&#160;<a class="footnote-backref" href="#fnref:p120-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-1">
+<p>दर्बा-- उ १.&#160;<a class="footnote-backref" href="#fnref:p135-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-1">
+<p>ज्ञावेप्र---अ १, क.&#160;<a class="footnote-backref" href="#fnref:p136-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-2">
+<p>ततो—ड.&#160;<a class="footnote-backref" href="#fnref:p136-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-1">
+<p>अस्त्रधारिणा----व.&#160;<a class="footnote-backref" href="#fnref:p139-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. पञ्चब्रह्मोपनिषत्">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. पञ्चब्रह्मोपनिषत्
+</div>
+</div>
+</a>
+<a href="chapter-11.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. भस्मजाबालोपनिषत्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. भस्मजाबालोपनिषत्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

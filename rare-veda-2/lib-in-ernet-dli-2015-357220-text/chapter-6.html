@@ -1,0 +1,679 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-357220-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="../lib-in-ernet-dli-2015-357677-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>পরিশিষ্ট - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+পরিশিষ্ট
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu Nari (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+বিষয়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+অবতরণিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. হিন্দুধর্মে নারী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. শিক্ষা ও নারী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. সম্বৰ্বন
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+পরিশিষ্ট
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+পরিশিষ্ট
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+পরিশিষ্ট
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+পরিশিষ্ট
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">পরিশিষ্ট<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">পরিশিষ্ট<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>পরিশিষ্ট</p>
+<p>—ফুটনোট— স্বামী প্রজ্ঞানানন্দ</p>
+<p>&gt;1 Louis Jacolliot : The Bible in India, p. 201.</p>
+<p>? I Louis Jacolliot : The Bible in India, p. 205.</p>
+<p>• Roman Emperor, Justinian I. (483-565 A. D.)</p>
+<p>৪। মহু, ১ম অ° ৩২</p>
+<p>৫। বেদেও ঠিক এই কথার বীজ নিহিত আছে। ঋথেদের বিরাট — পুরুষ, নারী নন। নারী বিরাট পুরুষের ইচ্ছায় হুষ্ট হইলেন। বেদের অস্কুরই পরে পুরাণ প্রভৃতিতে ফল-ফুলশোভিত বুক্ষে পরিণত হইয়াছে। বুহলারণ্যক উপনিষদের স্প্রতিত্ত্বে দেখা যায়, ঈশ্বর বন্থ হইবার ইচ্ছা প্রথমে প্রকাশ করেন—‘আত্মৈবেদমগ্র আসীদেক এব. দোহকাময়ত জায়া মে স্থাৎ’ (১.৪.১৭)। তিনি আপনারই অর্ধেক অংশ হইতে জায়া অর্থাৎ পত্নীকে স্বষ্টি করিলেন। তিনি আর একক হইয়া থাকিতে পারিলেন না---'দ হৈতাবানাস যথা স্ত্রীপুমাংসৌ সংপরিশ্বক্রো। স ই মমেবাত্মানং দ্বৈধা পাতম্বৎ। ততঃ পতিস্চ পত্নী চাভবতাম’ (১.৪.৩)। অবশ্য মহুর ভায্যকার মেধাতিথি এবং টীকাকার কুল্লৃকভট্টও এই স্নোকে এই সব কথারই অবতারণা করিয়াচেন।</p>
+<p>বান্তবিক দেখা যায়, স্বষ্টি এই জগতে নিমন্তরের bioplasm হইতে আরম্ভ করিয়া bisexual পর্যন্ত একাধারে সেই অর্ধনারীশব-মিথুনের পূর্ণরণ প্রদান করিয়াছে। তিনি দ্বিতীয় হইতে ইচ্ছা করিলেন—‘স দ্বিতীয়মৈচ্ছৎ।’ এই দ্বিতীয়ই তাঁহার (বিরাট্ট পুরুষের) সহচারিণী। তথন হইতে তিনি অর্ধনারীশ্বর-রূপে পরিচিত হইলেন এবং ইনিই তন্ত্রের ‘অহং ও ইদং’-এর (প্রকাশ ও বিমর্শশক্তির) চণকাকারে একরপ। মেধাতিথি এজন্য এখানে বলিয়াছেন: ‘অর্ধেন নারীগৌরীশ্বরভঙ্গ্যাহথবা পৃথগেব তাং নির্মিতবান। * * ইদমপি জায়াপত্যো: শরীরমাত্রভেদাৎ সর্বত্র কার্যেম্ববিভাগাৎ তদালম্বনং দৈধংকার বচনম।'---</p>
+<p>৬। ঝার্যেদ, ৫ম° ৬১ স্থ ৮ জো°</p>
+<p>৭। স্বামী অভেদানন্দ মহারাজ তাঁহার স্থবিথ্যাত Why a Hindu accepts Christ and rejects Churchianity প্ৰিকায় ( প° ১০-১১ ) এ-সম্বন্ধে বলিয়াছেন: 'খুষ্টানদের চার্চীয় ধর্ম আদমের ( Adam ) প্রলোভন ও স্বর্গ হইতে পতনের ঘটনাটি বেশ নাটকীয়ভাবে পরিক্ষৃট করিয়া তুলিয়াছেন এবং সেই পতনকে তাঁহারা জগতের যত কিছু অনর্থ ও ছংথের কারণ বলিয়া দেগাইয়াছেন। হিন্দুরা কিন্তু এই কথা আদে) বিশ্বাস করেন না, ইহাকে বরং তাঁহারা আদিম কালের উপকথা এবং অমুর্বর ও অপরিণত মনের হৃষ্টি বলিয়া মনে করেন। * * তাঁহারা বলেন, পাপ আকাশ হইতে পড়ে নাই, ইহা মান্নুষেরই স্বার্থপরতা। মারুষ যে তাহার ঈশ্বরীয় ভাব উপলব্ধি করিতে পারে নাই. এই না-পারা রপ অজ্ঞানের নামই পাপ।'</p>
+<p>৮। যদিও একথা সত্য যে, সেন্ট পল (St. Paul) প্রকৃতপক্ষে 'higher authority of Christ,' ar 'Paul was the first to understand the history of religion as a divine education of the human race.' তথাপি নিউ টেষ্টামেন্টে bro ( New Testament ) নারীদের প্রতি তিনি উদারতা রক্ষা করিতে পারেন নাই, বরং কলঙ্কের ভাগী করিয়াই পুরুষের চুষ্কৃতির জন্ত দায়ী করিয়াছেন নারীকে এবং ধর্মশিক্ষা হইতেও তাঁহাদের বঞ্চিত করিয়াচেন। ডা: হফ ডিঙ Dr. H. Hoffding এই প্রসন্দের উল্লেখ করিতে গিমা তাঁহার Philosophy of Religion ( 1932 ) বইমের ১৭৪-১৭৫ পৃষ্ঠায় বলিয়াছেন: 'The Apostle Paul had indeed forbidden women to speak in the churches, and had bidden them consult the men in religious matters. And since they were lacking in the scholastic education of the men mystics, they must have been keenly alive to the insecurity of their position.'</p>
+<p>সেইজন্স ডাঃ হফ্ডিঙ এ’ সম্বন্ধে ডাথ প্রকাশ করিয়াছেন এই वनिशा: 'Hence convinced though they were that their highest experiences were of divine origin, yet they submitted themselves entirely to the authority of the church.'</p>
+<p>সেণ্ট পলের ইকিতে নারীজাতির ভাগা-গগন যে ধর্মজগতে মেঘাচ্ছন হইয়াছিল এবং দেই হুরদৃষ্টের রোষানলে দগ্ধ হইয়াছিলেন যে ভগ্ন সামান্তা নারীগণ নন, অসামান্তা বিহুষী এন্জেলা দে ফোলিয়োঁ (Angela de Foligno) ও দেন্ট থেরেদা (St. Theresa) প্রভৃতি মরমীয়া ( mystic ) ধর্মসাধিকাগণও তাঁহাদের জীবন বিসর্জন করিয়া- চিলেন এবং দে-বিষয়ে ইতিহাসই সাক্ষ্য দেয়। ডা: অটো ফ্লাইডারার (Dr. Otto Pfleiderer) Stata Philosophy of Religion (Vol III, p. 218) পুন্তকে খুষ্টধর্মে চেতনার বিকাশসমন্ধে বলিতে গিয়া স্বীকার করিয়াছেন : 'How much, in particular, the worship of Mary and of other holy women did to raise the estimation of women both in their own eves and in those of the other sex, and so to purify and ennoble social and individual life, it is quite impossible to say,' অর্থাৎ ধর্মচেতনার বিকাশের সাথে সাথে কোন সময়ে যীশুমাতা মেরী ও অক্তান্স পবিত্রচেতা নারীদের অর্চনার প্রচলন করিয়া খুষ্টানেরা সমগ্র নারীজাতির সঙ্গে তাঁহাদের সমাজ ও ব্যক্তিগত জীবনকে উন্নীত করিয়াছিলেন তাহা সঠিক নির্ধারণ করা যায় না। তবে খুষ্টান-ধর্মেতিহাস অবশ্য ইহার কথঞ্চিৎ আভাস প্রদান করিয়াছে। এ' সম্বন্ধে স্বামী প্রজ্ঞানানন্দ প্রণীত "তীর্থরেমু"-র দ্বিতীয় পরিশিষ্ট দ্রষ্টব্য ।</p>
+<p>স্বামী অভেদানন্দ মহারাজও তাঁহার Why a Hindu accepts Christ and rejects churchianity পুন্তিকায় (পৃ°৩) সামান্সভাবে উল্লেখ করিতে গিয়া বলিয়াছেন : ‘খুষ্টান চার্চের ইতিহাস (Ecclesiastical History) যাঁহারা পাঠ করিয়াছেন তাঁহাদের অবশ্রই স্মরণ আছে যে. নিসিয়ার ( Nicea ) মহাধিবেশনের আলোচনায় একবার কুমারীরা লাঞ্চিতা ও ভর্ণসিতা হইয়াছিলেন, পবিত্র গির্জা কলত্বিত হইয়াছিল, * 🔹 খুষ্টান সন্ন্যাসীগণ পদদলিত হইয়াছিলেন।’ কাজেই খুষ্টানদের ধর্ষে ও মন্দিরে যে নারীজাতির অবমাননা প্রভৃতি<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">1</a></sup></p>
+<p>৯। ঋগ্বেদের প্রথম মণ্ডলে এই ১২৬-তম স্তক্তে প্রথমা হইতে সপ্তমী পর্যস্ত সাতটি শ্লোক আছে। যথা, "অমন্দান স্তোমান প্রভরে মণীষা 🔹 🗰 সর্বাহমস্মি রোমশা গন্ধারীণামিবাবিকা ১-৭॥ ভাষ্যকার সায়ণ উল্লেখ করিয়াছেন: * * "সপ্তম্যা রোমশানামব্রহ্মবাদিনী আদিত: পঞ্চানাং ভাবয়বস্থু স্তুতিরপত্বাৎ স এব দেবতা ।’ * * রোমশানাম বুহস্পতে: পুত্রী ব্রন্ধবাদিনী * *”। १</p>
+<p>১০। ঋগ্বেদের প্রথম মণ্ডলে এই ১৭৯-তম হুক্তে প্রথমা হইতে ষষ্ঠী পর্যস্ত ছয়টি স্লোক আছে। যথা, "পূর্বীরহং শরদং শশ্রমাণা দোষাবন্ডো রুষসো জরয়ন্তী:। * * সত্যা দেবেমাশিযো জগাম। ১-৬॥ ভাষ্যকার সায়ণও বলিয়াছেন: * * অত্র ত্রয়াণাংদ্চানাং লোপমুদ্রাগন্থ্য তচ্ছিয়ৈর্দ ষ্টত্মাত্তত্রবর্ষয়:। * * লোপমুদ্রা: আহ হে অগন্তা ! * * * অগন্তন্তামাহ ভো: পত্নি !’’ * * । লোপমুদ্রা ঋষি অগস্যের পত্নী।</p>
+<p>&gt;&gt;। ব্রহ্মবাদিনী বাকও ঝর্থেদের দশম মগুল ১২৫ তম হুক্তের রচয়িতা। যথা—‘অহংরুদ্রেভির্বস্থভিশ্চরাম্যহমাদিতোরুতবিশ্বদেবৈ:।’ হুইতে 'পরোদিবাপরত্রনাপৃথিব্যৈতাবতী মহিনাসংবভূব। ১-৮॥ ইহাতে প্রথমা হইতে অষ্টমী এই আটটি শ্লোক আছে। ভাষ্যকার সায়ণ ‘অংভণস্থ মহৰ্ষে তুঁহিতা বাল্পায়ী বন্ধবিচুধী’ বলিয়াছেন। ব্রন্ধবাদিনী বাক এই হুক্তের দ্রষ্টী—‘অহং হুক্তস্ত দ্রষ্টীবাক’। তিনি ‘সর্বানি ভূবনানি * * অহমেব পরেণানধিষ্ঠিতা স্বয়মেব * * সর্বজালাত্মনা অহং সংভূতান্মি’;—অর্থাৎ পরমত্রক্ষের চরম রহস্য প্রকাশ করিয়াছিলেন।</p>
+<p>১২। ইহা ছাড়া ত্রয়োদশ শতাব্দীতে বিজয়নগরের সম্রাট বীর হিন্দুনারী কম্পরায়ের পত্নী নারীকবি গঙ্গাদেবী, তাঞ্জোরের রঘুনাথ ভূপের বিশিষ্ট সভাকবি জ্ঞানমহীয়সী নারী মধুরবাণী, গ্রীষ্ঠীয় পঞ্চদশ শতাব্দীর মধ্যভাগে মিথিলারাজ পদ্মসিংহের মহিষী নারীস্মার্ত বিশ্বাস দেবী, ইন্দোরের রাণী অহল্যাবাই এবং রাণাকুম্ভের বিচুষী পত্নী মীরাবাই প্রভৃতির নাম উল্লেখযোগ্য। যদিও ইঁহারা ব্রন্ধজ্ঞানসম্পন্না কেহ ছিলেন কিনাজানি না, তথাপি সকলেই বিন্তা, বুদ্ধি ও বীরত্বের উচ্চ্ছল আদর্শের ছিলেন ইঁহারা জীবন্ত বিগ্রহম্বরপ।</p>
+<p>১৩। “অথ হ যাঞ্জবস্কাস্থ দ্বে ভার্যে বভুবতু:, মৈত্রেয়ী চ কাত্যায়নী চ। তয়োই মৈত্রেয়ী ব্রহ্মবাদিনী বভুব” * * (বৃহ° উ° ৪.৫.১)। বৃহদারণ্যক উপনিষদের মধুকাগু ৪.৫.১ হইতে ৪.৫.১৫ পর্যন্ত যাজ্ঞবল্ক্য- মৈত্রেয়ীসংবাদ এবং ৩.৬.১ হইতে ৩.৮.১২ পর্যন্ত গাগী- যাজ্ঞবন্ধ্যসংবাদ আলোচিত হইয়াছে।</p>
+<p>দেখা যায়, যাজ্ঞবন্ধ্য প্রব্রজ্যা গ্রহণ করিবার জন্ম বন্ধবাদিনী মৈত্রেয়ীকে তাঁহার অভিপ্রায় জ্ঞাপন করিয়াছিলেন: "মৈত্রেয়ীতি হোবাচ ঘাজ্ঞবৰু।: প্ৰব্ৰজিয়ন্বা অৱে২হমন্মাৎস্থানাদন্মি" ( বুহ উ° ৪.৫.২ )। এখানে যাজ্ঞবন্ধ্য 'যত্র হি দ্বৈতমিব ভবতি তদিতর ইতরং পশ্যতি'--- দ্বৈতই ভেদবুদ্ধির কারণ বলিয়া পরিশেষে ‘স এষ নেতি নেত্যাত্মা * * অসঙ্গে * * বিজ্ঞাতারমরে কেন বিজ্ঞানীয়াৎ,’ বলিয়া সেই সর্ববস্তুর জ্ঞাতা, অবভাসক বা সাক্ষীস্বরূপ অগঙ্গ ব্রন্ধকে নেতিমুথে উপদেশ প্রদান করিয়াছিলেন।</p>
+<p>বন্ধবিত্যী গাগী সম্বন্ধে দেখা যায়, গাগী যাজ্ঞবল্কাকে বন্ধবিতা- বিষয়ে প্রশ্ন করিয়াছিলেন এবং ব্রহ্মজ্ঞানসম্পন্ন যাজ্ঞবন্ধ্য তাহার যথার্থ উত্তর প্রদান করিয়াছিলেন: ‘অথ হৈনং গাগী বাচক্লবী প্রপচ্ছ। ষাজ্ঞবন্ধোতি হোবাচ, যদিদং সৰ্বমন্দ্ৰোতং চ প্ৰোতং চ, কস্মিল থৰাপ ওতশ্চ প্ৰোতশ্চেতি * (রৃহ°উ° ৩.৬.১)। * * কম্মিন্নু থৰাকাশ ওতশ্চ প্রোতশ্চেতি। স হোবাচ, এতদ্বৈ তদক্ষরং গাগী</p>
+<p>ব্ৰাহ্মণা অভিবদন্তাস্থলমনণু * * * এতস্থ বা অক্ষরস্থ প্রশাসনে গাগী र्श्वात्रस्वभागी विश्वर्णो जिर्हरः,” * * * ( व्रुङ ७ ७.५.१-२ )।</p>
+<p>গাগী বাচকুর কন্তা। এখানেও যাজ্ঞবন্ধ্য গাগীকে সকল প্রকার উপাধিবিহীন, অপরিচ্ছিন্ন সকলের প্রকাশক ও অব্যাকৃত হইতে আকাশ পর্যস্ত সকল প্রপঞ্চের ধার্য্যিতা সর্ববিজ্ঞাতা নিরুপাধিক চৈতন্তস্বরূপ বন্ধজ্ঞানের উপদেশ প্রদান করিয়াছিলেন।</p>
+<p>বৃহদারণ্যক উপনিষদ চাড়া আশলায়ন গৃহুন্থত্রে এই গাগী বাচক্লবী, স্থলভা মৈত্রেয়ী এবং বাড়বা প্রাতিথেয়ীর প্রসঙ্গের টল্লেখ আছে। মহাভারতেও আছে, রাজ। জনকের সভায় মৈত্রেয়ী ব্রন্ধতন্ত্ব-আলোচনায় নিযুক্তা। এতদ্বাতীত দেখা যায়, সাধ্বী ও বিদ্বুষী স্রৌপদী ধর্মরাজ যুধিষ্ঠিরের সহিত বহুবার ঈশ্বরতত্ব সম্বন্ধে হন্দ্র বিচার করিয়াছিলেন। পালি বৌদ্ধগ্রন্থে আছে. কোশলরাজ্যে আবন্তীর অধিবাসিনী এবং অগাধ ঐশ্বর্যশালিনী মহিলা বিশাখা তদানীস্তনকালে</p>
+<p>সমন্ত নাগরিকগণের পৃজ্যা এবং মাননীয়া ছিলেন।</p>
+<p>&gt;৪। স্বামী অভেদানন্দ মহারাজ তাঁর 'ইতিয়া এণ্ড হার পিপ্ল' (India and Her People) পুন্তকেও (পৃ° ৬৯-१০) উল্লেখ করিয়াছেন: 'সমগ্র পৃথিবীর মধ্যে স্থপাচীনকাল হইতে কেবলমাত্র ভারতে ঈশ্বর মাতৃভাবে পৃঞ্জিতা হন। এই ভারতেই সমগ্র নারী- জাতিকে জগজ্জননীর অর্থাং স্বর্গীয় মাতৃত্বের মৃর্ত বিগ্রহরূপে মনে করা হয়। অনেকের ধারণা যে, হিন্দুদের মতে নারীজাতির মোক্ষ লাভ হয় ন। কিন্তু প্রকৃতপক্ষে হিন্দুরা এরপ অজ্ঞতা কখনও প্রকাশ করেন নাই। তাঁহারা এই নিখিল বিশের ঈশ্বরকেও মাতৃভাবে করনা করিয়াছেন-জগৎ প্রসবিত্তী বলিয়াছেন।</p>
+<p>পুনরায় তাঁহার 'মাদারহুড অফ গড' (Motherhood of God) পুস্তকেও ( পু° ৯-১০) এ-সম্বন্ধে উল্লেখ করিতে গিয়া তিনি বলিয়াছেন ‘সমগ্র পৃথিবীর মধ্যে স্মরণাতীত কাল হইতে কেবল ভারতবর্ষেই সর্বশক্তিমান ঈশ্বর জগজ্জননীরপে পর্জিতা হইয়া আদিতেছেন। ভারতই একমাত্র দেশ, ষেখানে পাথিব জননীও প্রত্যক্ষ দেবী-স্বস্বরী বলিয়া পরিগণিতা হন, যেখানে শৈশবকাল হইতেই মামুষ শিক্ষা করে যে, সহল্র পিতা অপেক্ষাও প্রদ্ধা ও সম্মানে মাতা গরীয়সী—‘সহলস্ক পিতৃন্নাতা গৌরবেণাতিরিচাতে ৷' (Swami Abhedananda: Divine</p>
+<p>Heritage of Man-grotae pp. 106 age 93 जहेवा )।</p>
+<p>১৫। হিন্দুর প্রাচীনতন গ্রন্থ বেদে স্ত্রীলোকের সম্মান যে সম্পূর্ণ- ভাবে রক্ষিত আছে তাহার প্রমাণ যথেষ্ট পাওয়া গিয়াছে। যজ্ঞবেদী. উপাসনা, গৃহকর্ম সকল বিষয়েই নারীজাতির অধিকারকে বেদে অক্ষুণ্ণ রাখা হইয়াছে। ঋক ৪।৩৩।১৯-তে বলা হইয়াছে: ‘স্ত্রী হি ব্রহ্মা<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">2</a></sup></p>
+<p>বেদের অধিকার পরে বা সর্বতোভাবে তন্ত্রে রক্ষিত হইয়াছে বলা যায়। তন্ত্রে স্নী আরাধ্যা পূঞ্চ্যাশক্তি। তন্ত্রশান্ত্রে সকল কিছু নিয়মবিধির গণ্ডী হইতে নারীদের নিমুঁক্তা করা হইয়াছে : ‘নিয়ম: পুরুষে জেয়ো ন যোষিৎস্থ কথঞ্চন’ (বীরতন্ত্রে)। অধ্যাত্ম জগতেও ‘কেবলং জপমাত্রেণ মন্ত্রা: দিদ্ধান্তি যোষিতাম’ ( তন্ত্রসারে )। তন্ত্রশাস্ত্রে নারীদের কি কুমারী, কি যুবতী বা প্রবীণা সকলকেই দেবীরূপে চিন্তা করিতে উপদেশ দেওয়া হইয়াছে। যেমন কুমারীপুজায় দেথা যায়: 'তত্ত্র কুমারীমানীয় * * দেবীবুদ্ব্যা।' তন্ত্রে এমন কি '* * নিজকন্তা, অহজা, অগ্রজা, মাতুলানী বা মাতা, তৎসপত্বিকা' সকলে 'মদংশা'--- আগ্রাশক্তি মহামায়ার অংশ বলিয়া পূদ্ধিতা। নারীপূজা ব্যতীত অর্চনাই তত্ত্বে সিদ্ধ হয় না: ‘ন পুজয়তি চেৎ কান্তাং তদা বিদ্নৈবিলিপ্যতে।’</p>
+<p>প্রকৃতপক্ষে তন্ত্রশান্ত্রে জাতিবিচার নাই, সেখানে ‘স্ত্রীশূদ্রাণাং হোমাধিকার:' পর্যন্ত দেখা যায়। তবে স্মৃতিতে 'স চ ব্রাহ্মণদ্বারা'--- হোমকার্যে মুখ্যভাবে নারীর অধিকার নাই, কিন্তু গৌণভাবে রান্ধণের সহায়ে আছে—একথাগুলি আরও পরবর্তীকালে জুড়িয়া দেওয়া হইয়াছে বলিয়া মনে হয়। তন্ত্রদারে উল্লিখিত নারায়ণব্ল্ল এবং গোবিন্দভট্র উদ্ধত পরাশরভায়ে ‘প্রণবাদিশ্চ যো ময়োন স্ক্রীশৃন্দ্রে প্রশস্ততে। ইতি সর্বস্ত্রীণাং শূদ্রবদ্ব্যবহার:।' অথবা 'সর্বত্রং প্রণবং যন্তুর্লন্মীং স্ত্রীশূদ্রো যদি জানীয়ৎ, স মৃতোহধিগচ্ছতি'- কথাগুলিও পরবর্তীকালে সামাজিক বন্ধনের চাপে পড়িয়া ব্যবহৃত হইয়াছে বলিয়া অন্নমিত হয়। নচেৎ দেখা যায়, তন্ত্রশান্তে দেবী নিজেই বলিয়াছেন: 'মদংশা যোষিতা মতা:'--নারীমাত্রেই আমার অংশ বা প্রতিমৃতি, 'কুমারিকা হুহং নাথ সদা ত্বং হি কুমারিকা’,—হে সদাশিব, সমস্ত কুমারী তোমার ও আমার षःग। नाती वर्धनातीमदात প্রতিচ্ছবি, 'कूमाती বোগিনী সাক্ষাৎ কুমারী পরদেবতা' এবং কন্সা বা কুমারীপূজা করিলে ব্রহ্মা, বিষ্ণু, রুদ্র প্রভৃতি দেবতারাই সস্কুষ্ট হন: ‘ব্রহ্মাবিফুশ্চারুন্দ্রণ্ঠ ঈশ্বরশ্চ সদাশিব:। তে তুষ্টা: সর্বতুষ্টাশ্চ যন্ত কন্তা: প্রপুদ্ধয়ে।’ এই কুমারীরা বয়সামুসারে সন্ধ্যা, সরস্বতী, ত্রিধামুর্তি, কালিকা, স্নতগা, উমা, মালিনী, কুব্জিকা, কালসন্দর্ভা, অপরাজিতা, রুদ্রাণী, ভৈরবী, মহালক্ষ্মী, পীঠনায়িকা, ক্ষেত্ৰজ্ঞা ও অম্বিকা প্ৰভৃতি নামে তন্ত্ৰশান্ত্ৰ উল্লিখিত।</p>
+<p>স্ত্রীলোকের গুরু হইবার অধিকারও তর্ত্তশাস্ত্র দিয়াছেন, যেমন: 'সাধ্বী চৈব সদাচারা গুরুভক্তা জিতেন্দ্রিয়া। সর্বমন্ত্রার্থতত্বজ্ঞা স্থশীলা পুঙ্গনে রতা। গুরুযোগ্যা ভবেৎ সাহি' (তন্ত্রসার ১.৭৪)। বেদ ও তন্ত্রের সম্মান পরে প্রাচীন সংহিতাকারগণ রক্ষা করিয়াছেন, যেমন মন্থই বলিয়াছেন: "যত্ত্র নার্যস্ত পুজ্যন্তে রমন্তে তত্ত্র দেবতা:।" কিন্তু আরও পরবর্তী শ্বতিকারগণ স্ত্রীলোকের সে-উচ্চ সম্মানকে রক্ষা করিতে পারেন নাই. বরং খর্ব করিয়াছেন। বেদপাঠ ও ব্রন্ধবিছা হইতেও নারীরা বঞ্চিতা হইয়াছেন—‘স্ত্রীশৃন্দ্রো দ্বিঙ্গবন্ধুনাং ন ত্রয়ী শ্রুতিগোচরা:।’ পরাধীনতার সকল রকম শৃঙ্খলই যেন পরবর্তীকালে স্ত্রীলোকদিগের হন্তে তাঁহারা পরাইয়া দিয়াছেন।</p>
+<p>১৬। ঋথেদের যুগে রোমশা ( ঝক° ১'১২৬' ১-৭), লোপমৃত্রা ( अक्° )'), राक् ( अक्° ).')२१'' ); घांषा ( अक्° ১.১১৭, ১০.০০) প্রভৃতি ব্যতীতও স্থা ( ঝুকৃ° ১০.৮৫ ), বস্থকরপদ্ধী अक° &gt;•'२৮'&gt; ), इसानी (अक° &gt;•'৮७' २-२२ ), इसखननी (अक° ১০'১৫৩), জুছ ( ঋক্° ১০'১০৯), শ্রদ্ধা কামায়ণী ( ঋক্° ১০'১৫১), সর্পরাজ্ঞী ( ঋক° ১০. ১৮৯ ), মমতা ( ঋকৃ° ৬. ১০ ) যমী ( ঋকৃ° ১০. ১০; ১০ ৯৫), উর্বশী ( ঋরু ১০ ৯৫ ২-১৮) প্রভৃতি বিদুষী ও মন্ত্রস্রষ্ট্রী নারীঋষিদের নাম পাওয়া যায়। ইহা ছাড়া অদিতি, সীতা, উষা, রাজী, ইলা, সরম্বতী, ভারতী, সিণীবালী গন্ধু, সরষ্, রাকা, বৃহন্দিবা, স্থনৃতা, পুরদ্ধী, ধীষণা, অস্থমতী, নিশ্ধতি, অন্তমতী, অরমতী, দম্বতি, পৃষ্ণী, ম্বব্যানী, বরুণানী, অগ্নানী প্রভৃতি ঋগ্বেদের দেবী, নারীঋষি ও মন্ত্রস্ত্রন্ত্র উল্লেখ পাওয়া যায়।</p>
+<p>&gt;१। ১৮৫৮ খুষ্টাব্দের জন মাসে।</p>
+<p>১৮। এখানে বীরনারী চাঁদবিবির কথাও আমাদের মনে পডে। মোগলসম্রাট আকবর যখন আহমদনগর তুর্গ আক্রমণ ও অবরোধ করেন তথন ইতিহাসপ্রসিদ্ধা এই নারী সমগ্র মোগল সেনার বিরুদ্ধে দণ্ডায়মান হইয়াছিলেন। এদেশের কথা ছাড়িয়া দিলে পাশ্চাত্য দেশে চাঁদবিবির সহিত একমাত্র তুলনা করা চলে বীরষোদ্ধা নারী জোয়ান অফ আর্কের ( Joan of Arc ) গহিত।</p>
+<p>১৯। খুষ্টান বাইবেলের মতে, স্বষ্টির প্রথমা নারী ইভ (Eve) অমৃতের জগতে হু:খের ও অশান্তির বিষ বহন করিয়া আনিয়াছে। প্রথমস্থ পুরুষ আদম (Adam) স্বর্গে ছিলেন নিরবচ্ছির আনন্দে, শয়তানের প্ররোচনায় ইভ তাঁহাকে টানিয়া আনিলেন পৃথিবীতে। যত পাপ, দুষ্কৃতি ও কলঙ্কের বোঝা নারীই পৃথিবীতে মাথায় করিয়া আনিয়াচে।</p>
+<p>স্বামী অভেদানন্দ মহারাজ এই আদম ও ইভের একটি অপুর্ব ব্যাখ্যা তাঁহার 'Who is the Saviour of Souls' পুন্তিকার (পু° ১৫-১৬) উল্লেখ করিয়াছেন। তিনি বলিয়াছেন: ‘অজ্ঞানের আবরণে ঈশ্বর যে জীবরপে আত্মপ্রকাশ করেন এই উদাহরণটি ওল্ড টেষ্টামেণ্ট ( Old Testament ) আদমের ম্বর্গ হইতে পতনের গল্পরূপে লিপিবদ্ধ আছে। প্রকৃতপক্ষে আদম চৈতন্তের মৃর্ড প্রতীক ও ঈশ্বরের পূর্ণ প্রতিচ্ছবি, শয়তান অজ্ঞান। বেদান্ত যাহাকে অবিভা বলিয়াছে সেই অঞ্চানের সন্মোহনী শক্তিতে ইভ বাবুদ্ধি অভিভূভা হইয়াছিলেন। শুদ্ধস্বরূপ বা আত্মারূপী আদম সেই ইভ বা বৃদ্ধির সহমিলনে স্বর্গ হইতে পতিত হইয়াছেন, অর্থাৎ কিছুদিনের জন্ম আপনার দিব্য ও শুদ্ধ স্বভাবকে বিশ্বত হইয়া স্বার্থপর জীবরূপে জগতে আত্মপ্রকাশ করিয়াচেন।</p>
+<p>তাহার 'Lectures at Jamshedpur,' ( p. 42) পুন্তকে এ বর্ণনাটী তিনি আরও একটু অন্তভাবে উল্লেখ করিয়াছেন। তিনি বলিয়াছেন: 'আদম সত্যই ছিলেন কি-না তাহা এখনও সঠিকভাবে প্রমাণিত হয় নাই। ইডেন উন্থান (Garden of Eden) যে কোথায় তাহাও কেই বলিতে পারে না। কেহ বলেন, তাহা পারস্তে, কেহ বলেন, সিংহলে ( Ceylon ), আবার কেহ বা বলেন, উত্তর মেরুতে, স্নতরাং প্রকৃতই যে ইডেন উদ্যান কোথায় তাহা আমরা জানি না। * * কিন্তু সার্বজাতিক ধর্মের মূলতত্ত্ব অন্থশীলন করিলে আমরা জানিতে পারি যে, এ' সমস্ত উপৰুধা ও কাহিনীমাত্র, স্নতরাং অসার, একমাত্র সারবস্তু হইতেছে, আপনারা যে ঈশ্বরের সন্তান---আপনারা যে সকলেই ঈশ্বর হইতেই আদিয়াছেন এবং ঈশ্বরেই পুনরায় ফিরিয়া যাইবেন---ইহা উপলব্ধি করা। এরপ উপলব্ধিতে আপনাদের অন্তর্নিহিত হুপ্তশক্তি জাগ্রত হইবে এবং জীবত্ব হইতে দেবত্বের সিংহাসনে আপনারা আরচ হইবেন ৷’</p>
+<p>২০। পতি ও পত্নী একে অন্তের প্রতি অসদাচরণ করিলে হিন্দুসমাজ তাঁহাদের জন্স কিরপ কঠোর ব্যবস্থার বিধান করিয়াছে তাহা কৌটিল্য প্রণীত ‘অর্থশান্ত্র’ ৩য় অধি° ৫৯ অ° দ্রষ্টব্য।</p>
+<p>২১। মহু°৫ অ° ১৩০</p>
+<p>২২। মহ°ত অ°৫৫</p>
+<p>যাজ্ঞবন্ধ্যসংহিতায় (১৮২) উল্লেখ আছে: ‘ভক্তৃ ভ্রাতৃপিতৃজ্ঞাতি- খশ্রখণ্ডরদেবরৈ:। বন্ধু ভিশ্চ স্নিয়: পুজ্যা ভূষণাচ্ছাদনাসনৈ:॥’ ইহা ছাড়া দক্ষনংহিতায় ( ৪'১-২ ) পরিষ্কারভাবেই বলা হইয়াছে : ‘পত্নীমূলং গৃহং পুংসাং *। তয় ধর্মার্থকামানাং ত্রিবর্গফলমশ্বতে " অর্থাৎ পুরুষের পত্নী এ-সংগারে একমাত্র অবলম্বন, তাঁহার সহায়তায়ই পুরুষ জীবনে ধর্ম, অর্থ ও কাম লাভ করিয়া থাকেন।</p>
+<p>২୦। ଅନୁଂତ ସଂ ୧୫. ୧୫। ଅନୁଂତ ସଂ ୧୨</p>
+<p>২৫। মহু°৮অ°২৮, ২৬। মহু°৮অ°২৯</p>
+<p>২৮। মহু°৮ অ°৩৪৯.</p>
+<p>২৭। মহু°৩অ°৫২,</p>
+<p>২৯। মহু°৪ অ°১৮৫, ৩০। মহু°২ অ°১৩১</p>
+<p>৩১। স্বামী অভেদানন্দ মহারাজ এথানে প্রসক্ষজমে উল্লেখ করিয়াছেন: 'In India, the wife of a spiritual teacher is regarded as a living goddess' অর্থাৎ হিন্দুমাত্রেই ভারতে গুরুপত্নীকে মৃতিমতী ঈশ্বরী বলিয়া শ্রদ্ধা করিয়া থাকেন।</p>
+<p>অবশ্য তন্ত্রশান্ত্রে ইহা একটু অন্তভাবে বলা হইয়াছে, যেমন : ‘পিতা মাতা তথা ভাতা পিতৃব্যো মাতৃলন্তথা। * তং গুরুং সমুপাসয়েং, ‘স্ত্রীয়া দীক্ষা শুভ প্রোক্তা’, এবং ‘গুরুবত্তৎস্থতাদিযু’ প্রভৃতি।</p>
+<p>৩৩। মহু°২ অ°১৪৫</p>
+<p>৩২। মহু° ২ আব° ১৩৩</p>
+<p>৩৪। যাজ্ঞবন্ধ্যসংহিতায় (১'৩৫) উল্লিখিত আছে: 'এক- দেশমুপাধ্যায়ঋত্বিগয়জ্ঞকুত্বচ্যতে ৷ এতে মান্তা যথাপূর্বমেভ্যো মাতা গরীয়সী ॥’ মম্বুর এ (২:১৪৫) স্লোকে ‘আচার্য’-শব্দের অর্থ ভান্সকার মেধাতিথি করিয়াছেন: ‘ইহাচার্যোনৈরক্তদর্শনেনাধ্যাপক:,’ অর্থাৎ ‘সংস্কারমাত্রেণাচারোপদেশমাত্রেণ চাভিপ্রেত আচার্য আচারং গ্রাহয়তীতি’, ---আচারমাত্রের উপদেষ্টা অধ্যাপক; কাজেই তিনি ‘ইহ চাচার্যাৎ পিতৃরাধিক্যমুচ্যতে *। নৈষ দোষ:’, অর্থাৎ মন্থ যে আচার্ষ অপেক্ষা এখানে পিতাকে শ্রেষ্ঠ বলিয়াছেন তাহাতে দোষ নাই। টীকাকার কুল্লুক ভট্ট এইজন্স বলিয়াছেন : ‘অত্র উপনয়নপূর্বকসাবিত্রীমাত্রাধ্যাপয়িতা আচাধােহভিপ্রেত: তমপেক্ষ্য পিতুরুৎকর্ষ:।’ নচেৎ তৎপরবতা শ্লোকে মহর্ষি মহু স্বীকার করিয়াছেন: 'উৎপাদকব্রন্ধদাত্রোর্গরীয়ান ব্রন্ধদ: পিতা। ব্ৰহ্মজন্ম হি বিপ্ৰস্থা প্ৰেত্য চেহ চ শাখতম ॥’ (২’১৪৬), অৰ্থাৎ জন্মদাতা ও সমগ্রবেদের উপদেষ্টা উভয়েই পিতৃপদবাচ্য। তবে তুইজনের মধ্য উপদেশক আচার্য পিতাই শ্রেষ্ঠ, কারণ তিনি যে-অধ্যাত্ম জন্ম দান করেন তাহাতে ইহলোক ও পরলোকের মধ্যে পরম নিত্যবস্তু ব্রহ্মজ্ঞান লাভ হইয়া থাকে। এখানে মেধাতিখির কথাও তাই : '* তৌ দ্বাবপি পিতরৌ তয়ো: পিরোর্গরীয়ান পিতা ১ৌ বন্ধদ: । অত: পিরাচার্যসমবায়ে আচার্য: প্রথমমভিবান্ত:।’ কুল্লুকভট্ট সে-কথার অন্নবর্তনে স্বীকার করিয়াছেন: জনকাচার্যো দ্বাবপি পিতরে জন্মদাদুত্বাৎ। তয়োরাচার্য- পিতা গুরুতর। * * বন্ধপ্রাপ্তিফলকত্বাৎ ॥’</p>
+<p>বান্তবিক পিতা শরীরের জন্মদাতা, কিন্তু আচার্য জ্ঞানচক্ষু উন্মীলন করিয়া দেন। পিতা যে-শরীরের জন্মদান করেন তাহা সাধন, জ্ঞান বা ভগবদ্প্রেম লাভ করিবার উপায়স্বরূপ বা 'Temple of God', কিন্তু আচার্য সে-সকলকেও অতিক্রম করিয়া চিরদিনের জন্য জন্ম-মৃত্যুপাশ ছিন্ন করিবার মহামন্ত্র দান করেন এবং মুক্তির পথ দেখাইয়া দেন। সংসার যিনি দেখান এবং অমৃতত্বের দিগদর্শন করেন এ-ড'জনের মধ্যে ব্রন্ধবিদ্বরিষ্ঠদের মতে শেষোক্ত অর্থাৎ জ্ঞানচক্ষ্ণাতা আচার্যই শতগুণে কেন, সহস্রগুণেই শ্রেষ্ঠ। সংসারে ভোগই মান্যুযের পরম পুরুষার্থ নয়, স্থলশরীর ভোগেরও বটে, আবার ত্যাগপথযাত্রারও অবলম্বনম্বরণ, কিন্তু অবলম্বন বা উপায় তো আর মহুয়জীবনের কাম্য বালক্ষ্যবস্তুনয় ? কাম্য বা লক্ষ্য সম্পূর্ণ মুক্তি বা জ্ঞানলাড। এই জ্ঞানলাভের উপায় আচার্যই একমাত্র দিতে পারেন, এজন্ত হিন্দুশাস্ত্র এই জ্ঞানদাতা আচার্যকে সর্বশ্রেষ্ঠ আসন সংসারে দিয়াছেন। যেমন জ্ঞানার্ণবে দেখা যায়: 'শরীরদ: পিতা দেবি জ্ঞানদো গুরুরেব চ। গুরোগুঁরুতরো নান্তি সংসারে ত্রুখসাগরে ॥' ( তন্ত্রসার ১:১০)। ইহা চাডা শ্রীক্রমে বলা হইয়াছে: জন্মদাতা ও জ্ঞানদাতা এই উভয়ের মধ্যে জ্ঞানদাতাই শ্রেষ্ঠ; স্থতরাং পিতা অপেক্ষাও গুরু অধিক মাননীয়: ‘উৎপাদৰ ব্ৰহ্মদাত্ৰোৰ্গৱীয়ান ব্ৰহ্মদ: পিতা। তম্মান্মন্ত্ৰেত ২ততং পিতৃরণ্যধিকং গুরুম্ ॥’ ( — তন্ত্রসার ১'১৪)।</p>
+<p>৩৫। মন্তু ৫ অ° ১৬০ ৩৬। মন্তু ৩ অ° ৬০</p>
+<p>৩৭। মৃতু° ৯ আব° ২৮ ৩৮। মৃতু° ৯ আ ° ১০১</p>
+<p>৩৯। মহাভারত ( বর্ধমান স°), আদিপর্ব ৭৪ অধ্যায় ৩৯-৪৬ লো°। মহাভারতের এই &gt; ৭৪ ৩৯-৪৬ শ্লোকে নারীজাতির প্রশংসা ও মহত্ব বর্ণনা করা হইয়াছে সত্য, কিন্তু ঐ মহাভারতের অন্থশাসনপর্ব ৩৮ অধ্যায় ১১-৩. শ্লোকে এবং ৩৯ অধ্যায়ের ৫-৮ শ্লোকেই আবার নারী- জাতির নিন্দাও দেখান হইয়াছে। যেমন : 'পঞ্চড়োবাচ। কুলীনা রূপপত্যশ্চ নাথবত্যশ্চ যোষিত:। মর্যাদাস্থ ন তিষ্ঠস্তি স দোষ: স্নীষু नांत्रम । किश्चिमन्त्रदेव भाभीयखत्रमसि देव । जिया मूनक मार्यामाः उथा ত্বমূপি বেখ হ। সমাজ্ঞাতনুদ্ধিমত: প্রতিরপান বশে স্থিতান্। পতীনন্তরমাদান্স নালং নার্য: প্রতীক্ষিতুম ॥’ ৬৮ অ° ১১-১৩ ॥ এবং পুনরায় ‘এতা হি রমমাণাস্ত বঞ্চয়ন্তীহ মানবান্। ন চাসাং মুচ্যতে কশ্চিৎ পুরুষো হস্তমাগত: । গাবো নবতৃণানীব গুহুস্ট্যোতা নবং নবম ॥ শম্বরশ্ত চ যা মায়া মায়া যা নমুচেরপি। বলে: কুন্ডীনসেল্চৈব সর্বান্তা যোষিতো বিছ: ॥'---৩৯ অ° ৫-৬।</p>
+<p>ইহা ছাড়া মহুম্বৃতিতেও যেমন 'যত্র নার্যস্ত পূজান্তে *' ( মহু° ৩ ৫৬-৫৭) প্রভৃতি কথা বলিয়া নারীর স্তুতি দেখা যায়, তেমন ঐ মন্থতে আবার 'শয্যাসনমলগ্ধারং কামং ক্রোধমনার্জবং। দ্রোহভাবং কুচর্যাঞ্চ স্ত্রীভ্যো মন্তুরকল্পয়ৎ ॥’ (—মন্ত্র° ৯·১৭) প্রভৃতি শোকে নাবীর নিন্দাও পাওয়া যায়। এজন্স স্থার আর. জি. ভাণ্ডারকার ( Sir R. G. Bhandarkar) তাঁহার Social History of India-প্রবন্ধে নারীজাতি সম্বন্ধে উল্লেখ করিয়াছেন ( Vide Collected Works, Vol. II, pp. 461-462): বেদ এবং ব্রাহ্মণের যুগে নারীজাতির উপর যে-শ্রদ্ধা ও সম্মান অক্ষুণ্ণ ছিল, সংহিতার যুগ হইতে আরম্ভ করিয়া বর্তমানে তাহা সত্যই লুপ্তপ্রায় হইয়া দাঁড়াইয়াছে।</p>
+<p>8•। স্থার আর. জি. ভাণ্ডারকার (Sir R. G. Bhandarkar) उाँहात Social History of India खनरफ (Vide Collected Works, Vol. II, pp.461-462) নারীজাতির প্রতি অসম্মানের ভাব কথন হইতে আসিল সেই সম্বন্ধে আলোচনা করিতে গিয়া উল্লেখ করিয়াছেন: ঠিক ঠিক সংহিতার যুগ হইতে হিন্দুসমাজে নারীঙ্গাতির প্রতি অসন্মানের ভাব প্রবল হইতে আরম্ভ হয়। যেমন তৈত্তিরীমন:হিতায় দেখা যায়. নারীর বৈশিষ্ট্যকে অগ্রাহ্য করিয়া তাঁহাকে সম্পত্তির অধিকার হইতে বঞ্চিতা করার চেষ্টা হইয়াছে। নিরুক্তকার যাস্ক দেই তৈত্তিরীয়সংহিতার নির্দেশের</p>
+<p>পক্ষে ও বিপক্ষে হুইরকম ভাবে অভিমত দিয়াছেন: 'One agreeing with this, and another to the effect that they can inherit,' এজতা ভার ভাণ্ডারকার বলিয়াছেন : 'Women began to suffer in the estimation of men about the time of Yaska,'—অর্থাং আর এক দিক দিয়া বলিতে গেলে যাস্কের সময় হইতেই প্রায় নারীজাতি সমাজে যথার্থভাবে আদ্ধালাভ হইতে কখনও কখনও বঞ্চিতা হইয়াছেন। তাহার পর মন্তুন্মতির প্রণয়ন (খৃষ্টীয় ৪ শতান্ধী) ও মহাভারতের পুনর্লিখনের ('retouched') পূর্বকাল হইতে আরম্ভ করিয়া বর্তমান কাল পর্যস্ত নারীজাতির প্রতি শ্রদ্ধার পাশে ক্ষুগ্নতার ভাবও সমাজে চলিয়া আসিতেছে।</p>
+<p>বৌদ্ধযুগের কথা আলোচনা করিলে দেখা যায়, বৌদ্ধসাহিত্যে এরপ নারীজাতির প্রশংসা ও নিন্দা উভয়ই আছে। বিমলাচরণ লাহা মহাশয় তাঁহার ‘বৌদ্ধরমণী’-পুস্তকে ইহার উল্লেথ করিয়াছেন। তিনি লিথিয়াছেন, যেমন সংযুক্তনিকায়ে ( খ° ১ পৃ° ৩৭) দেখা যায়, নারীজাতিসম্বন্ধে বলা হইয়াছে : 'সদ্গৃহস্থ বধুরা বিশেষভাবে পতির অন্নরাগিণী হন। তাঁহারা নিজেদের ব্যক্তিগত স্বধ-শান্তি পতির জন্স বিসর্জন দিতে কখনও দ্বিধা করেন না এবং প্রিয়তমের দেবার জন্স যে-কোনও রকমের চুঃখ তাঁহারা হাস্তমুথে বরণ করেন, সেইজন্ত ভার্যাকে পরম সথী বলা হয়।' সম্থল-জাতকে ( ন: ৫১৯) পতিত্রতা রমণীর আদর্শ চরিত্রসম্বন্ধে এবং কর্কটা-জাতকে ( मः ১৯৪. मः २०८. मः २७२. मः २७१. मः २४४) नांदीत्र भाष्ठित्रछात्र কথা উল্লিখিত আছে। ‘ইখি ভণ্ডানম উত্তমম্’—নারীই শ্রেষ্ঠ সম্পদ এরপ কথার উল্লেখও জাতকে পাওয়া যায়। 'দীঘনিকায়' গ্রন্থের ‘মহাস্থদস্দন স্নতন্তে’ ভগবান বৃদ্ধ নিজেই নারীদের ‘যে নারী স্থদর্শনা, স্ত্রীমন্ত * ইখিরত্ব—স্ত্রীরত্ন' বলিয়াছেন। ললিতবিন্তরেও (প° ১৭) নারী চরিত্রের স্থ্যাতি আছে ( বৌদ্ধরমণী পু° ৪৬-৫০, এবং ৭৫-৯৬ স্তর্ষ্টব্য )।</p>
+<p>ইহা ছাড়া নারীচরিত্রের নিন্দাও বৌদ্ধসাহিত্যে যথেষ্ট পরিমানে পাওয়া यांग्र। (यमन, Fausboll: Kunala Jataka, V, (pp. 434-435)- (ज অসংচরিত্রা নারীকে চিনিবার ২৫টী বিভিন্ন উপায়ের কথা উল্লেখ আছে। Fausboll: Iataka, V. 433-co ab atace micetara Bra দোষারোপ করা হইয়াছে। জাতক সং ১৩০, সং ৪১৭, সং ৪৪৬, কুল্লপঢ়ম-জাতক শং ১৯৩, বিনয়গ্রস্থ ৩খ° ৩৪৫ সংখ্যায় নিন্দনীয় নারীচরিত্রের পরিচয় আছে। অশ্বদোষ তাঁহার ‘সৌন্দরনন্দকাব্য’-এর ৭ম দর্গ ২৪ শ্লোকে এবং ৮ দর্গে নারীচরিত্রের বর্ণনা করিতে গিয়া বলিয়াছেন: 'রমণী তাহার বিলাস * অহঙ্কার * মোহকরী শক্তি ও বাক্যের দারা দেবতা, রাজা দেবতা, রাজা এবং ঋষিকেও জয় করিতে পারে। * তাহারা পরের নিন্দা করিতেই ভালবাসে। অর্থ লালসায় স্ত্রী স্বামীর অমুসরণ করে 🗰 * 'প্রভৃতি। জাতক ৫১৯ সংখ্যায় বলা হইয়াছে: ‘স্ত্রী-চরিত্রকে সহজে বোঝা যায় না। সমুদ্রে মাছের গতির মত তাহারা হুর্বোধ্য। * ‘সচ্চম, স্ন্যুল্লভম্’—তাহারা কখনও সত্যকথা বলে না।' মুদুপাণি-জাতক, গহপতি-জাতক সং ১৯৯, উচ্ছিখভত্ত-জাতক সং ২১২, তুরাজান-জাতক সং ৬৪, বন্ধনমোক- জাতক সং ১২০ প্রভৃতিতে নারীচরিত্রের নিন্দা আছে। ‘ইথিয়ো অসাতা নাম'—নারী লাম্পট্যের অবতার প্রভৃতি শব্দও নারীদের সম্বন্ধে ব্যবহৃত হইয়াছে। বৌদ্ধসাহিত্যে ভাল ও মন্দ অন্ধুযায়ী বছরকম ভাবে নারীদের বিভক্ত করা হইয়াছে এবং এমন কি ভগবান বৃদ্ধকেও দেখা যায়, তিনি নারীচরিত্রকে স্বয়ং সাতভাগে বিভক্ত করিয়াচেন। বিস্তৃত আলোচনা ডা: বিমলাচরণ লাহা প্রণীত ‘বৌদ্ধরমণী’ প° ৭৬-৮১ দেইবা।</p>
+<p>৪১। আমেরিকান্ পরিব্রাজক মার্ক টোয়েন লিখিয়াছেন: ‘পাশ্চাত্য সমালোচকগণ হিন্দুদের রীতি-নীতি সম্বন্ধে যাহাই বলুন না কেন, সেখানে কিন্তু আমি ইউরোপীয় কোনও কোনও দেশের স্থায় তাহাদের নারীকে হালের গরু অথবা গাড়ী-টানা করুরের সহিত জুড়িয়া দিতে দেখি নাই। ভারতে আমি কখন কোনও রমণী বা বালিকাকে চাযের কাজ করিতে দেখি নাই।’ ( স্বামী বিবেকানন্দ ভারতীয় নারী, পৃ° ১৮-১৯ দ্রষ্টব্য )।</p>
+<p>821 Mill: History of India, Vol. I, p. 248.</p>
+<p>8৩। লুথাবের (M. Luther) সময়ে পাশ্চাত্য বিবাহ- নীতির ধারণাও অনেক পরিমাণে উন্নত ও পরিবর্তিত হইয়াছিল বলা যায়। যোড়শ শতাব্দীর প্রারম্ভে লথার যখন ক্যাথলিক চার্চের প্রচলিত ধর্মমতের বিরুদ্ধে বিশেষভাবে আন্দোলন স্থষ্ট করিয়া তাঁহার প্রটেস্টাণ্ট ধর্মমত (Protestantism) প্রচার করিতে থাকেন, তখন খুষ্টধর্মে যথেষ্ট পরিবর্তন সাধিত হইয়াছিল। জার্মান মনীষী অটো क्वाइ-जातात (Otto Pfleiderer) जांशत Philosophy of Religion, (Vol. III, pp. 227-230 &amp; Vol. IV, p. 265) পুন্তকে এই সম্বন্ধে আলোচনা করিতে গিয়া বলিয়াছেন: 'Now marriage was recognised as the true spiritual order, much more sacred and more pleasing to God than the life of the cloister.'-- অর্থাৎ মাটিন লুথারের সময়ে দেখা যায়, ধর্মমতে সকল-কিছু পরিবর্তনের সাথে সাথে সামাজিক বিবাহপ্রথাও দৈহিক স্থখসন্তোগের সংকীর্ণ ধারণাকে অতিক্রম করিয়া ভগবন্মখী হইতে আরম্ভ করিয়াছিল। ডা: ফ্লাইডারার অবশ্য সেই পরিবর্তনকে সম্পূর্ণ 'arose out of the felling of the Germanic people's' এবং 'German reformation' বলিয়া গর্ব অন্মতব করিয়াচেন।</p>
+<p>প্রকৃতপক্ষে পাশ্চাত্য ধর্মের সংস্করণ-যুগের পূর্বে খুষ্টানসমাজে ও ধর্মজগতে যে-পঙ্কিল অবস্থার স্বষ্টি হইয়াছিল তাহা বর্ণনা করিতে গিয়া মনীষী লরেন্স স্বীকার করিয়াছেন : ‘Much evil had followed from the granting of marriage dispensation;' ( विद्रुত विवयन R. V. Lawrence: The church and Reform - 233 (The Cambridge Modern History, Vol. Il, Ch. XVIII, p, 643 ज्रहेवा)। मःस्वतापत्र যুগে লুথার তাঁহার Address to the Christian Nobility of of the German Nation (1520) প্রবন্ধে তাই ধর্মযাজকদের বিবাহসম্বন্ধে ('clerical marriages') উল্লেখ করিতে গিয়া वनियाहिलन: '** I say that these two (who are minded in their hearts to live together always in conjugal fidelity) are surely married before God.' (vide Lindsay: The History of Reformation Vol. 11, p. 37)। এজন্ত মনীধী লিনড দে (T. M. Lindsay) স্বীকার করিয়াছেন: 'His ( Luther's ) strongest denunciations were reserved for the practice of celibacy; he dwelt on the divine institution of marriage, its moral and spiritual necessity," ( lbid, Vol. I. pp 312-313). শুধু তাই নয়, মনীষী এ. এফ্ পোলার্ড (A.F. pollard, M. A.) Stata National Opposition to Rome in Germany প্রবন্ধে (Vide The Cambridge Modern History, Vol. II, Ch. V, p. 162) जौकात कतिशाहन: ** * but women as well—so declared Mathew Zell, in grateful recognition of the effective and which women occasionally rendered to the cause of Reform.'--- অর্থাৎ সংস্করণের জন্ত নারীজাতিও ধর্মে শ্রেষ্ঠস্থান অধিকার করিয়াচিলেন।</p>
+<p>৪৪। হিন্দুর বিবাহপদ্ধতি সম্পূর্ণভাবে আধ্যাত্মিক আদর্শের উপর স্নপ্রতিষ্ঠিত। তন্ত্রশান্ত্র স্পষ্ট উল্লিখিত আছে: ‘কন্তাদানস্ত তত্তদ্দেবতা প্রীতয়ে *। বস্তুতস্ত তত্তদ্বয়ীয়ায়া: কন্যায়ান্তত্তদ্ব দ্বা শিবরূপত্বং সম্প্রদানীয়ে বিভাব্য দত্যাদিতি রহস্তার্থ:,’ (তন্ত্রসার)। স্বামী অভেদানন্দ মহারাজ তাঁহার ‘ভালবাসা ও ভগবংপ্রেম’ (Human Affection and Divine Love, p. 19) नामक স্থবিখ্যাত পুন্তকে এই আদর্শসম্বন্ধ উল্লেখ করিতে গিয়া ৰলিয়াছেন: 'পতি যে তাঁহার পত্নীকে ভালবাদেন, পতির কর্তব্য পদ্বীর মধ্যে যে আত্মা আছেন সেই আত্মদৃষ্টিসম্পন্ন হইয়া তাঁহাকে ভালবাসা, এবং পত্নীরও উচিত তাঁহার প্রিয়তম পতির মধ্যে সেই আত্মাকে ঐকান্তিকভাবে পতিরপে ভালবাসা। অর্থাৎ স্বামী ও ন্ত্রী উভয়েই পরম্পরের প্রতি মন্যুয়বুদ্ধি না করিয়া আমাত্রদ্ধিসম্পন্ন হইয়া ভালবাসিবেন এবং এই অপার্থিব আদর্শ ই তাঁহাদের বিবাহ- জীবনের বা মিলনের একমাত্র উদ্দেশু।’</p>
+<p>স্বামী অভেদানন্দ মহারাজ পুনরায় তাঁহার 'Leaves from My Diary’-পুন্তকে ('পৃ° ১২) এ-সম্বন্ধে উল্লেখ করিতে গিয়া বলিয়াছেন: ‘হিন্দুরা পত্নীকে তাঁহাদের অধ্যাত্মপথের সহগাঁমিনী বলিয়া মনে করেন। * * * চুইটী আত্মার মধ্যে পবিত্র যোগস্থত্র রচনা করাই বিবাহের যথার্থ উদ্দেশ্র। কেবল ঐস্ত্রিয়িক স্বধ-পরিতপ্রির জন্স বিবাহ-রূপ পার্থিব মিলন নয়। অপার্থিব মিলনে মনোমালিন্স, স্বার্থপরতা এবং বলপূর্বক বা আইনের আশ্রায়ে কোন বিচ্ছেদের সম্ভাবনা একেবাবেই নাই।'</p>
+<p>স্বামী বিবেকানন্দ বলিয়াছেন: 'একটি পবিত্র নৃতন জীবকে জগতে আনিবার জন্ম স্বামী ও স্ত্রীর মিলন-স্বতরাং ভগবানের নিকট উহা তাঁহাদের এক সর্বোচ্চ মিলিত প্রার্থনা,--একি কৌতক ? একি শুধু ইন্দ্রিয়ের পরিতৃপ্তি, না পশুপ্রবৃত্তির চরিতার্থ ? হিন্দু বলে, ‘না না, কখনই না।' (ভারতীয় নারী, পু° ৯ দ্র°)। পাশ্চাত্য বিহুষী মহিলা ভাগনী নিবেদিতার দৃষ্টিভঙ্গীও এ-বিষয়ে অতিশয় উচ্চ ও পবিত্র ছিল ! তিনি বলিয়াছেন : 'Both husband and wife must set their faces towards the welfare of the family. This, and not that they should love each the other before all created beings, is the primal intention of marriage. Yet for the woman supreme love also is a duty.' (Vide Nivedita: The Web of Indian Life, pp. 32-33 ).</p>
+<p>ডা: তার রাধারুফন মি: বি. এস. উপাধ্যায়ের 'Women in Rigveda' পুশুকের পূর্বাভাদে এই হিন্দুবিবাহের আদর্শসম্বন্ধে বলিতে গিয়া স্বীকার করিয়াছেন: 'Marriage is not to be regarded as a temporary association to be dissolved at the fancy of the parties. * * To look upon husband and wife as complementaries which make up a whole is the true implication of married life.' আছম রাধারুম্ণন তাঁহার 'কমলা-লেক্চারস' Religion and Society পুস্তকেও এসম্বন্ধে উল্লেখ করিয়াছেন। স্বামী অভেদানন্দ মহারাজ তাঁহার হৃবিখ্যাত Human Affection and Divine Love-পুন্তকে (পৃ° ১৭-১৮) জার্মাণ মনীধী Otto Weininger-র অভিমত (Vide Otto Weininger : Sex and Character, p. 247 ) এই मन्नाक উল্লেখ করিয়াছেন তাহা দ্রষ্টব্য। W. B. Selbie তাঁহার Psychology of Religion-পুস্তকে ( প° ৯৮-৯৯) বিবাহ-জীবনের পবিত্রতা সম্বন্ধে Westermarck (Vide E. Westermarck : The History of Human Marriage) প্রভৃতির মত উল্লেখ করিতে গিয়াও त्रोकांत कतिश्राहन: '* * in which care must be taken not to offend the unseen powers.' মি: উপাধ্যায়ও তাঁহার Women in Rigveda-গ্রন্থে (প° ৪৭) এ-সম্বন্ধে Hartley-র মতবাদ (Vide C. Gasquione Hartley: Women, Children,</p>
+<p>303 Love and marriage) উল্লেখ করিয়াছেন, যেমন: 'No longer must marriage be regarded solely as a personal relationship. Marriage is a religious duty.' আলটেকরও তার The Position of Women in Hindu Civilisation बहेरब এ সম্বন্ধে বিস্তত আলোচনা করিয়াছেন।</p>
+<p>৪৫। মহুও (১৮২) বলিয়াছেন: 'সামুক্তাপ্যাধিবেত্তব্যা নাবমান্তা চ কর্হিচিৎ।' কৌটিল্যও ( প্রক' ৫৯) উল্লেখ করিয়াছেন: 'পুত্রার্থী দিতীয়াং বিন্দেত।’ যাজ্ঞবন্ধ্যসংহিতাও ১’৭৩ স্তষ্টবা।</p>
+<p>১৬। বিবাহবিধি সম্বন্ধে আলোচনা করিতে গেলে ঋগ্রেদের সময় হুইতে মোটামুটি ধারাবাহিকভাবে আলোচনা করা যায়। ঋকবেদের সময়েই দেখান যাইতে পারে যে, পরিণতবয়স্ক বালিকা ও বিধবাদের বিবাহ তথনও প্রচলিত ছিল। নারীদের পছন্দমত পতি বাছিয়া লইবার সম্পূর্ণ অধিকার সমাজে তখন বর্তমান ছিল। মি: বি. এস্. উপাধ্যায় তাঁহার Women in Rigveda (1941) পুস্তকে এ-সমন্ধ বিস্ততভাবে আলোচনা করিয়াছেন। বৈদিক ঋকবেদ হইতে নজির দেখাইয়াছেন যে, কুমারীরা স্বাধীনভাবে বৈদিক সমাজে মেলামিশা করিতে পারিত ( ঋকৃ° ৪'৫৮'৮, ৬'৭৫'৫, ৭'২'৫, ১০.৮৬'১০) এবং পতির সহিত কুমারীরা স্বাধীনভাবে বিহার করিত (অথর্ব° ২৩৬·১, ঋক° • • ২ · ৫, ৪ · ৫৮ ৮)। তবে এ-স্বচ্ছন্দতা যে পরে কিছু মন্থর হই য়াছিল এই ইক্সিতও আবার প্লকবেদে পাওয়া যায়, কেননা পিতা অবর্তমানে ভাতার সহিত কুমারীরা পতিনির্বাচনে গমন করিত, কন্তার পিতা বা ল্রাতা হইতেন উপলক্ষ্য বা অবলম্বন, যেমন ‘অভ্রাতেব পুংস এতি’ ( ঋক° ১'১২৪'৭, অথর্ব° ৬'৬১'১)। কিন্তু বিবাহ যে তাহাদের পরিণত</p>
+<p>205 বয়সে হইত ইহার বেশ প্রমাণ পাওয়া যায় (ঝক° ৭.৫৫.৮), অথবা দেখা যায়: ‘নব্যানব্যা যুবতয়ো ভবন্তীর্মহদদেবানামন্ত্রত্বমেকম’ ( ঋকৃ° ৩°৫৫.১৬), অর্থাৎ অপরিণত বয়সে কন্সার বিবাহ দিতে নিষেধ করা হইতেছে।</p>
+<p>কিন্তু আশ্চর্যের বিষয়, সামবেদীয় তাণ্ড্যশাধার ছান্দ্যোগ্যোপনিষদে (১'১০'১) বালাবিবাহের একটা নিদর্শনও পাওয়া যায়, যদিও তাহাকে ঋথিদিক যুগের পরবতীকালেই অবশ্য বলা চলে। যেমন: ‘মটচীহতেষ কুরুম্বাটিক্যা সহ জায়যোষন্তিইচাক্রায়ণ ইভাগ্রোমা প্রদ্রাণক উপাদ।' অর্থাৎ এখানে চক্রপুত্র উষন্তি ঋষির বালিকা- পত্নীর সহিত ইভ্যা গ্রামে যাওয়ার কথা পাওয়া যায়। আচার্য শংকর এহ ‘আটিক্যা সহ’ শব্দের অর্থ করিয়াছেন : ‘অন্নপন্ধাত. পযোধরাদিস্তীব্যঞ্জনয়া সহ জায়য়া', অর্থাৎ অহুদ্ভিন্নন্তনাদি বালিকা পত্নী সহ। কাজেই ইহা হইতে মনে করা অসমীচীন হয় না যে. চান্দ্যোগ্যে সময় কোথাও কোথাও বাল্যবিবাহ অবশ্র প্রচলিত চিল, অন্তথা উয়ন্তি ঋষিসমাজে থাকিয়া অপরিণতবয়স্ক কন্তা কথনই বিবাহ করিতে পারিতেন না। তবে মি: উপাধ্যায় তাঁহার পুন্তকে দেখাইয়াছেন (পু° ৫১), ঋথেদে কন্তা, কানীনকা ও কন্তনা-শব্দ নারী, কুমারী ও যুবতীর পরিবর্তে ব্যবহৃত হইত ( ঋকৃ° ১০ ৬১ ৫, ৪.০২.২৩, ১০.৪০.৯ এবং ঋকৃ° ৮.৩৫.৫, ৯.৯৬.২০)। তাহার পর যোষা, যোষণ, যোষণা ও যোষিৎ-শব্দও বিবাহযোগ্যা পরিণত কুমারীকেই<sup id="fnref:p142-1"><a class="footnote-ref" href="#fn:p142-1">3</a></sup> ১০ ৩৯ ৯. ১ ১১ ৭ ৭)। ঋথেদের কাক্ষীবান ঋষি রাজা ভাব্যের জ্যেষ্ঠা কন্সা রোমশাকে ( ঋক° ১.৫১.১৩ ) এবং প্রায় বুদ্ধ বয়সেও আবার বয়স্কা রাজকুমারী ঘোষাকে বিবাহ করিয়াছিলেন '* ঘোষায়ৈ চিৎ পিতৃষদে চুরোণে পতিং * 1’ ( ঋক° ১·১১٩’৭, ২’১৭’৭, ১০০০৯’০)। মি: উপাধ্যায়ের মতে তাঁহার পরই জ্যেষ্ঠ ও কনিষ্ঠ অন্থূসারে বিবাহরীতি প্রচলিত হয় এবং ইহাই ‘পরিবেম্ভা’-রূপে পরবর্তী সংস্কৃত-সাহিত্য বাজসেনেয়শংহিতা ৩০'৯, তৈত্তিরীয় স ৩'২'৫, কঠ উ ২'১'২২, কৌষিতকী ৩ ৫ প্রভৃতিতে পাওয়া যার।</p>
+<p>ঋকবেদে পরিষ্কারভাবে আবার অন্থলোম ও বিলোম বিবাহের প্রচলন দেখা যায়, যেমন ১'১১৬'১০-ঋ্বকে চ্যবানের বিবাহ সম্বন্ধে দেখা যায়: ‘জুজুরুযো * * ত্রাপিমিব চ্যবানাৎ। * * পতিমক্বণুতং কনীনাম্।’ ১’১২২’৯-ঋকে কাজ্জীবান এবং eree-৬১ স্থকে ভাবাম প্রভৃতির অন্থলোম বিবাহের দৃষ্টান্ত পাওয়া ষায়। রাজা অনঙ্গের সহিত অঙ্গিরা ঋষির কন্তা শাশ্বতীর প্রতিলোম বিবাহ হইয়াছিল ( ঋক° ৮'১'৩৪)। ঋষিদের সহিত পরিণতবয়স্ক দাসীকন্তাদেরও বিবাহ হইত ( ঋক° ৮'১৯'১৬, ৬'২৭'৮) এবং এই দাসীকন্তাদের ‘বধু’ অর্থাৎ বিবাহযোগ্যা নামে অভিহিত করা হইত ‘দাসীজননী’ কথার উল্লেখ ঋথেদে পাওয়া যায় ( ঋকৃ° ১.১৮.১ )।</p>
+<p>বিধবা-বিবাহ সম্বন্ধেও তাই। মি: উপাধ্যায় তাঁহার পৃস্তকে ( পৃ° ৯১-৯৫) উল্লেখ করিয়াছেন, ঋক্বেদে 'যুবং হ রুশং যুবমন্দিনা শয়ুং যুবং বিধস্তং বিধবামুরুষ্যথঃ’ ( ঋকৃ ১০ ৪০ ৮ ), অর্থাৎ ‘হে রুষ্ণ ও শয়ু, হে অস্বিনীষয়, তোমরা বিধবা ও পূজারিণীকে রক্ষা কর'- কথার উল্লেখ দেখা যায়। তবে ইহাও সত্য যে, ঋকবেদে উভয় রীতির ইদিত পাওয়া যায়: যেমন. ৪'১৮'১২-ঋকে বিধবার পুনবিবাহ যেন বহিত বুঝাইতেছে, আবার ১০:১৮৮-ঝকে বিধবা-বিবাহের স্পষ্ট উল্লেখ দেখা যায়। ১০'১৮'৯-ঋকে ‘স্ববীরা’-শব্দ বিধবা-বিবাহকে বঝাইয়া থাকে। ১০ ৪০ ২- ঋকে ‘কো বাং শযুত্রা বিধবেব দেবরং মর্যং ন যোষা রুণুতে সধস্থ আ' শ্লোকটীও ইহার প্রমাণ। তাহার পর অথর্ববেদেও ( ৯'৫'২৮) এই বিধবা-বিবাহের উল্লেখ স্পষ্টভাবে আচে।</p>
+<p>ডা: রাজেন্দ্রলাল মিত্রও তাঁহার 'ইণ্ডো-এরিয়ান রেসেস' (Indo- Aryan Races, Vol. II, p. 155 ) পুস্তকে এই বিধবা-বিবাহ সম্বন্ধে উল্লেখ করিতে গিয়া বালিয়াছেন: বৈদিক যুগে হিন্দুদের মধ্যে বে বিধবা-বিবাহপ্রথা প্রচলিত ছিল সে-বিষয়ে বছ প্রমাণ ও যুক্তি আছে। সংস্কৃত ভাষায় স্থপ্রাচীনকাল হুইতে ‘দিধিযু’ ‘পরপূর্বা’ ও ‘পৌনর্ভব’ প্রভৃতি শব্দের উল্লেখ আছে। যে-ব্যক্তি বিধবার পাণিগ্রহণ করে তাঁহাকে 'দিধিষু' বলে, এবং যে-নারী দ্বিতীয়বার বিবাহ করেন তাঁহাকে ‘পরপূর্বা’ বলে। ‘পৌনর্ভব’-শব্দেরও সেরপ উল্লেথ পাওয়া যায়। দ্বিতীয় স্বামীর ঔরসঙ্গাত সন্তানকে ‘পৌনর্ভব’ বলে।</p>
+<p>শ্বর ভাণ্ডারকার (Sir R. G. Bhandarkar) বিধবার পুনর্বিবাহ সম্বন্ধে তাঁহার Social History of India-প্রবন্ধে এবং Madras Reform Association Address-এ উল্লেখ করিয়াচেন (Vide Collected Works, Vol. II, pp. 466, 507): 'alar ১০ম ১৮ হুকে, অথর্ববেদ, ঐতরেয়ব্রাহ্মণ ও তৈত্তিরীয়-সংহিতা প্রভৃতিতে বিধবা-বিবাহের উল্লেখ পাওয়া যায়। পরাশর, নারদ এবং ষাজ্ঞবন্ধ্যসংহিতায় ইহার সমর্থন আছে। শুর ভাণ্ডারকারের কথায় বলিতে গেলে একমাত্র 'In later times the practice began to get out of use, and in time of Manu it was restricted to a child-widow,' অর্থাৎ পরাশর, নারদ প্রভৃতি সংহিতাকারদের পরবর্তীকালে বিধবা-বিবাহপ্রথা ক্রমশ: ক্ষীণ ও অচল হইতে আরম্ভ হয় এবং মহুর সময়ে তাহা বিধবা-বিবাহের স্থানে বালিকা-বিধবার বিবাহ বিধিসঙ্গত হইয়া দাঁড়ায়। খুষ্টীয় ছাদশ শতকে আবার দেখা যায়, বিধবা-বিবাহ একেবারেই সমাজবহিভূতি হইয়া দাঁডাইচিল।</p>
+<p>ম্বতন্ত্রভাবে বৌদ্ধযুগের কথা আলোচনা করিলেও দেখা যায়, তথন বিধবা-বিবাহ প্রভৃতি প্রচলিত ছিল। ডাঃ বিমলাচরণ লাহা মহাশয় তাঁহার ‘বৌদ্ধরমণী’-জে উল্লেখ করিয়াছেন: মহাবৎসেও ইহার একটি দৃষ্টান্ত পাওয়া যায়। ‘রাজা খল্লাটাঙ্গ তাঁহার সেনাপতি কন্মহারত্তকের দ্বারা পরাজিত হইয়াছিলেন। রাজার কনিষ্ঠ ভ্রাতা বটগামিনী সেই সেনাপতিকে নিধন করিয়া রাজ্যশাসন করিতে থাকেন। বট্টগামিনী তাঁহার ভ্রাতৃষ্ণুত্র মহাচুলীককে এবং তাঁহার জোষ্ঠা ভাতজায়া অমুলাদেবীকে পত্নীরূপে গ্রহণ করিয়াচিলেন’ ( तोकत्रमनौ 9° २४)।</p>
+<p>ইহা ছাড়া বৌদ্ধযুগে ভাতা ও ভগিনীতে এবং সম ও বিসম জাতিতে বিবাহেরও প্রচলন ছিল। খুদ্দকপাঠের পরমখদীপনীতে এবং স্থমঙ্গল-বিলাসিনীতে (১খ° পৃ° ২৫৮-২৬০) দেখা যায়, রাজা ওঙ্কারের প্রধানা মহিষীর চারি পুত্র ও পাঁচ কন্সা রাজ্যচ্যত হইয়া ৰুপিলবখ, (কপিলবস্তু) নগর প্রতিষ্ঠা করেন এবং চারি ভ্রাতা চারি ভগিনীকে বিবাহ করেন। মহাবংশে আছে, লাঢ়রাজ্যের রাজা সীহবাহু তাঁহার ভগিনী সীহসীবলীকে বিবাহ করিয়াছিলেন।</p>
+<p>200 রাজকুমারী বজিরার সহিত ওাঁহার পিতৃস্বদার পুত্র রাজা অজাতসন্তুর (অজ্ঞাতশত্রু) বিবাহ হইয়াছিল। মগধের জনৈক গৃহস্থ মঘ তাঁহার মাতৃলকন্তা স্কলাতাকে বিবাহ করিয়াছিলেন। (ধর্মপদখকথা ১খ° পৃ° ২৭১)। আনন্দ তাঁহার পিতৃস্বদার কন্সা উপ্পলবপ্লাকে বিবাহ করেন (ধর্মপদথকথা ২খ° পৃ: ৪৯)। লঙ্কার রাজা পাণ্ডুবাস্থদেবের কন্সা চিন্তার সহিত তাঁহার মাতুলপুত্র দীঘগামনির বিবাহ হইয়াছিল। স্থবন্নপানী তাঁহার পিতৃস্বদার পুত্র পুগুকাভয়কে विवार करतन ( महावर्ग &gt;० २° १৮ झा°)।--- तोकत्रमणी भु° २-७।</p>
+<p>পুনরায় বৌদ্ধসাহিত্যে দেখা যায়, বিবাহে জাতি বা বংশ- মর্যাদারও বিচার করা হইত না। অবশ্য অবদানকল্পলতা, বিরুঢ়কাবদান, থেরীগাথা, মহাবংশ ও জাতক প্রভৃতিতে তাহার দষ্টান্ত পাওয়া যায়। ডা: শ্রীবিমলাচরণ লাহা মহাশয় উল্লেখ করিয়াছেন : কোশলের রাজা পদেনাদি শাক্য মহানামের দাসীকন্তা মল্লিকাকে বিবাহ করিয়া শ্রাবন্তিতে লইয়া যান। সম্রাট অশোক বণিককন্তা দেবীকে বিবাহ করিয়াছিলেন এবং সেই দেবীর গর্ভে অশোকের পুত্র মহিন্দ এবং কন্তা সঙ্খমিন্তার জন্ম হয় (মহাবংশ প° ১০১)। দরিন্দ্রকন্যা কিসাগোতমীর সহিত এক বণিকপুত্রের বিবাহ হইগ্রাছিল (ধর্মপদখকথা ২থ° পু° ১১৭)। বঙ্কহার প্রদেশের শিকারীদের রাজকন্তা চাপার সহিত জনৈক সাধু উপকের বিবাহ- সংবাদ পাওয়া যায় (থেরীগাথাভায়া পৃ°২২০)। চণ্ডার সর্দার ত্রিশঙ্গুরের পুত্র শার্চু লকর্ণের সহিত এক ব্রাহ্ণণকন্তার বিবাহ হইয়াছিল ( तिवर्गावतान 9° ७२० )।---- (वोक्तत्रभगी 9° २-२०।</p>
+<p>অবশ্য সংহিতার যুগে হিন্দুদের মধ্যে যে এরপ অসবর্ণ-বিবাহ</p>
+<p>209 প্রচলিত ছিল তাহার প্রদাণ পাওয়া যায়। মহাভারতের আশ্বমেধিকা এবং অন্তুশাসন-পরাশরমাধ্ব (পু° ৪৯৫-৪৯৬) তাহার উদাহরণ। তবে ভবিষ্যপুরাণে উল্লেখ আছে, ঋষি অত্রি, উতথ্য, শৌনক ও ভৃগু প্রভৃতি শূদ্রার গর্ভে জন্মগ্রহণ প্রভৃতির জন্ম সমাজে পতিত হইয়াছিলেন। তাই দেখা যায়, বেদ এবং ব্রাহ্মণের যুগেই (শতপথব্রাহ্মণ ১৮৩৬ দ্রষ্টব্য) বিবাহের বিধি কথঞ্চিৎ নিয়মবদ্ধ হইলেও ত্রাহ্মণ, ক্ষত্রিয় ও এমন কি শৃদ্রের মধ্যে বিবাহপ্রথা প্রচলিত ছিল। আবার ইহার উদাহরণ এ শতপথব্রান্ধণে ( ৪.১.৫.৭) দেখা যায় যে, ক্ষত্রিয়রাজ শর্যাতের কন্তা স্থকন্তার সহিত এক ব্রাহ্মণের বিবাহ হইয়াছিল। ইহা ছাড়া মন্থ° ৩'১২, যম° ১'৫৭, বশিষ্ঠ° ১·২৪-২৫ প্রভৃতি সংহিতায় উল্লেখ আছে ব্রাহ্মণের পক্ষে চারিটি, ক্ষত্রিয়ের ভিনটি এবং বৈশ্বের জন্ত চুইটি পর্যন্ত বিবাহের রীতি সমাজে প্রচলিত ছিল। বিষ্ণুশ্বৃতি ১৫.৪২, মন্থ° ৯'১৮২, বৃহস্পতি- স্মৃতি ২৫'৯০ এবং কালিকাপুরাণ ও বৃহৎপরাশরেও উল্লেখ পাওয়া যায়, এক পুরুষ বহু স্ত্রীকে বিবাহ করিতে পারিত। বছবিবাহ- প্রথার ইঙ্গিতও বুহস্পতিশ্বতি ২৭’২০ এবং আপস্তম্ব° ২’২৭ প্রভৃতিতে দেখা যায়।</p>
+<p>পরিশেষে উল্লেখ করা অসঙ্গত হইবে না যে, বাল্যবিবাহ, বিধবা- বিবাহ, বছবিবাহ এবং অন্থলোম-বিলোম বা ব্রাহ্মণাদি বিবাহ পৃথিবীতে সমাজ-ব্যবস্থার উন্নতির সাথে সাথে সমস্ত জাতির ভিতর সকল সময়ে অহুষ্ঠিত হইত। তবে ধর্মে, আচারে বা নিয়মে প্রভেদ ছিল তাহা ষ্বীকার করিতে হইবে, অন্তথা ঋগ্বেদে ও সামবেদাদিতে বিধি ও নিষেধ এই চুই বৰুমের উল্লেখ থাকিত না। সেজন্ত যদিও লক্ষেয়</p>
+<p>200 শ্রীরাধাকুমুদ বাবু উল্লেখ করিয়াছেন : 'Rigvedic society was well organised. * * It was primarily monogamic, while polyandry was unknown. • * Sexual morality was very high. Incest. or marriage between father and daughter or between brother and sister, was not permitted (RV. X. 10. 10). Child marriage was also unknown, * * ' (Vide R. K., Mookerii, M. A., Ph. D.: Hindu Civilization, pp. 72-73), তথাপি যম ও यমী- ভাতা-ভগিনীর বিবাহ. উষস্তি ঋষির সহিত বালিকা কন্সার বিবাহ প্রভৃতি দৃষ্টান্ত সামান্ত হইলেও বৈদিক সমাজে যে এই সকল বিবাহ অহুষ্ঠিত হইত তাহা অস্বীকার করিবার উপায় নাই। ইহা ছাড়া পরবর্তীকালের কথাও তাই যে, বিধি ও নিষেধ চুই রকম ভাব হিন্দুসমাজে প্রচলিত ছিল। যেমন মন্থ° (৩·১৩) ব্রান্ধণের পক্ষে শূত্রকন্তাকে বিবাহ ন্তায়সঙ্গত বলিয়াছেন, কিন্তু যাজ্ঞবন্ধ্য° ( ৫.৫৯ ) তাহা সমর্থন করিতে পারেন নাই। মহু° (৯·৫৯-৬৯) নিয়োগপ্রথার অহুকলে ব্যবস্থা দিয়াছেন, কিন্তু যাজ্ঞবল্ব্য° (১'৬৮-৬৯) তাহা নিষেধ করিয়াছেন। কাজেই কোন নিদিষ্ট প্রচলন চিরদিন চিল বা একেবারেই ছিল না ইহা নথি বা পুঁথিপত্র দিয়া প্রমাণ করা সত্যই ত্বরহ।</p>
+<p>নিয়োগপ্রথার উল্লেখ কয়েকটি স্মৃতিতে, রামায়ণে ও মহাভারতে পাওয়া যায়। ডা: আল্টেকর বলিয়াছেন, প্রাচীন স্পার্টা ও ইহুদীসমাজের মধ্যে নিয়োগপ্রথার প্রচলন ছিল। ওল্ড টেষ্টামেন্টে এই প্রথার উল্লেখ আছে। ক্লডিয়াসের সাথে হাম লেটের মাতার ও সপ্তম হেন্ত্রীর সাথে ক্যাথারিনের বিবাহ প্রাচীন নিয়োগপ্রথাকেই</p>
+<p>202 ম্মরণ করাইয়া দেয়। ঋথেদে নিয়োগপ্রথার উল্লেখ আছে। ঋথেদে (৭'৫'৭) আছে: কোন ঋষি বলিয়াছেন, নিয়োগ দ্বারা জাত পুত্র পুত্ররূপে প্রথাকে বিশেষভাবে সমর্থন করা হইয়াছে—“নারী তু পত্যাভাবে বৈ দেবরং রুণুতে পতিম্” (১৩১২১৯)। অবশ্য বংশরক্ষার জন্ত নিয়োগের দ্বারা পুত্রোৎপাদন করা হইত। মহাভারতে বেদব্যাসের ঔরদে গান্ধারী ও মাদ্রীর পুত্র লাভ ইতিহাস-বিদিত। কেবল লোড- চরিতার্থের জন্স নিয়োগপদ্ধতি নিন্দনীয় ছিল---"লোভান্নান্তি নিয়োগ:" (বশিষ্ঠধর্মস্তত্র ১৭'৫৭)। ডা: আলটেকরের মতে, নিয়োগপ্রথা ৩০০ খৃষ্টপূর্ব পর্যন্ত ভারতীয় সমাজে প্রচলিত ছিল, তাহার পরে ইহার বিরুদ্ধে যথেষ্ট আন্দোলন হয়। আপন্তন্ত, বৌধায়ন ও মন্থ প্রভৃতি সংহিতায় নিয়োগপ্রথাকে সম্পূর্ণ নিষেধ করা হইয়াছে। মন্তু বরং ইহাকে ‘পশুধর্ম’ বলিয়া নিন্দা করিয়াছেন—“অয়ং ছিজৈইি * * পশুধর্মো বিগহিত:” ( ৯.৬৬)। ধর্মস্তরকার বশিষ্ঠ ও গৌতম কিন্তু আপস্তন্ত ও বৌধায়ণের সিদ্ধান্ত গ্রহণ করেন নি, তাঁহারা বলিয়াছেন যে, নিধবার ইচ্ছামুসারে নিয়োগপ্রথা প্রবর্তিত হইতে পারে এবং তিনি দেবর ব্যতীত কোন আগস্তুককে কখনও বিবাহ করিবেন না। কোটিল্য ও অবস্থা হিসাবে নিয়োগপদ্ধতি সমর্থন করিয়াছেন।</p>
+<p>ইহা ছাড়া অথর্ববেদের একস্থানে বিধবাবিবাহের সমর্থন আছে--- “যা পূর্বং পতিং বিত্থা অথান্তং বিন্দতে পতিম্” ( ৯ ৫ ২৯ ৮ )। ঋথেদের দশম যণ্ডলের ১৮'৮ মন্ত্রে বিধবা-বিবাহের উল্লেখ আছে। আচার্য সায়ণ তৈত্তিরীয় আবণ্যকের (৬'১) ভায়্যে উল্লেখ করিয়াছেন: “বং হন্তগ্রাভস্থ পাণিগ্রাহ্বতো দিধিযো: পুনবিবাহেচ্ছো: পত্যুবেতজ্জনিত্ব: ন্ধায়াত্মভিসংবভূথ আভিমুখ্যেন সম্যক্প্রাপ্ন হি”। স্নতরাং উল্লেখ করা সমীচীন হইবে না যে, যদিও আদ্ধেয় জীরাধাকুমুদ বাবু পুনরায় উল্লেখ করিয়াছেন: '* * The marriage of a widow was not contemplated, though there is a reference (RV. X. 40.2) to the widow married to the brother of her husband's partner at religious ceremonies (VIII. 31)' (Vide Mookerji : Hindu Civilization. p. 73), ovtifer ইহা ঠিকভাবে সমর্থন করা যায় না। কারণ বিধবা-বিবাহ যে ঋক্বৈদিক যুগেও প্রচলিত তাহার উদাহরণ স্পষ্ট পাওয়া যায়।</p>
+<p>89। কৌটিল্য তাঁহার অর্থশান্ত্রে ( প্রক° ৫৯) উল্লেখ করিয়াছেন ‘নীচন্থং পরদেশং বা প্রস্থিতো রাজকিবিষী। প্রাণাভিহস্তা পতিতস্ত্যাজা: ক্লীবোহপি বা পতি: " ইহা ছাড়া ‘পরস্পরং দ্বেষান্মোক্ষ:’-কেই কৌটিল্য বিবাহ-বিচ্ছেদের কারণ বলিয়াছেন। যেমন, 'অমোক্ষ্যা ভর্তরকামস্ত দ্বিষতী ভার্যা। ভার্যায়ান্চ ভর্তা। পরস্পরং দ্বেষাক্ষোক্ষঃ। -- ( অর্থশাস্ত্র ৩০৩ )।</p>
+<p>৪৮। মন্থ (৮.৮০-৮২): ‘মত্তপাসাহধুবৃত্তা চ প্রতিকূলা চ যা ভবেৎ। ব্যাধিতা ব্যাধিবেত্তব্যা হিংস্রার্থন্নী চ সর্বদা ॥ * * যা রোগিনী স্থাত্ত্ হিতা সম্পন্ন চৈব শীলত:। সান্মজ্ঞাপ্যাধিবেত্তব্যা নাবমাতা চ কহিচিৎ ॥’ যাক্তবদ্ধাসংহিতা ( ১'৭৩-৭৪) ‘স্নরাপী ব্যাধিতো ধুর্ত্তা বন্ধার্থক্মাপ্রিয়ংবদা। ন্ত্রীপ্রস্থশ্চাধিবেত্তব্যা পুরুষদ্বেষিণী তথা। অধিবিন্ধা তু ভর্ত্তব্যা মহদেনোহতাথা ভবেৎ ॥’</p>
+<p>বৌদ্ধসাহিত্যে স্বামী ও স্ত্রীর পক্ষে এরপ পুনর্বিবাহ এবং বছবিবাহের উদাহরণ পাওয়া যায়। যেমন কুণালজ্ঞাতকে ( সং ৫০৬)</p>
+<p>222 স্বগ্নস্বরসভায় রাজকুমারী কণ্তা পাঁচজন স্বামী মনোনীত করিয়াছিলেন। ডা: শ্রীবিমলাচরণ লাহা মহাশয় তাঁহার ‘বৌদ্ধরমণী’তে উল্লেখ করিয়াছেন: নক্ষত্রজাতকে ( সং ৪৫ ) দেখা যায়, ‘পুরুষেরা একাধিক স্ত্রী গ্রহণ করিত।’ বিমানবখ, ভায়ে (পু° ১৪৯-১৫৬) ভদ্দা নামী বন্ধ্যা স্ত্রীর অহুরোধে তাঁহার স্বামী ভদ্দারই ভগিনী স্নভদ্দার পাণিগ্রহণ করিয়াছিলেন। বব্দুজাতকে (সং ১৩৭) পত্নী পিতৃগৃহ হইতে আসিতে বিলম্ব করায় স্বামী দ্বিতীয়বার বিবাহ করিয়াচিলেন। রুহক- জাতকে (সং ১৯১) দ্রুচ্চরিত্রা পত্নীকে পরিত্যাগ করিয়া দ্বিতীয় পত্নী গ্রহণের উল্লেখ আছে। অসসকজাতকে (সং ২০৭) কাশীরাজ্যের অন্তর্গত পোতালি নগরের রাজা অস্সক তাঁহার প্রথমা মহিয়ী উব্বরীর মৃত্যুর পর পুনর্বিবাহ করিয়াছিলেন। ধর্মপদখকথায় (১ম খ°, প° ২৬৯) দেখা যায়, মগধের জনৈক গৃহস্থ মঘ নন্দা, চিত্তা, স্থধন্মা ও স্বজাতা এই চারি পত্নীকে বিবাহ করিয়াছিলেন। মহাবগুগে (৮'১'১৫) আছে, রাজা বিম্বিসারের ৫০০ পত্নী ছিল। স্থমঙ্গল-বিলাসিনীতে দেখা যায় (প° ২৫৮), রাজা ওক্কাকের পাঁচটি মহিষী ছিল। মহাবংসে (পৃ° ১৪) রাজা গুদ্ধোদনের সহিত চুই বৈমাত্র ভগিনী মায়া ও মহামায়ার বিবাহের উল্লেখ আছে (--বৌদ্ধরমণী পৃ° ২০-২১)।</p>
+<p>ইহাছাড়া বৌদ্ধসাহিত্যে স্বামীর পক্ষে স্ত্রীর জীবিতকালে বা স্ত্রীর মৃত্যুর পর অন্ত স্ত্রী গ্রহণে বাধা ছিল না। আইন অন্থসারেও পুরুষকে একাধিক পত্নী গ্রহণে বাধা দেওয়া হয় নাই। বিবাহবন্ধন ছিন্ন করিবার প্রথা তখন বিভয়ান ছিল, কিন্তু এ-সম্বন্ধে কোনও আইন ছিল না।' থেৱীগাথায় ( পৃ° ২৬• ) ইসিদাসী তুই স্বামীর নিকট হইতেই পরিভ্যজা হুইয়াছিলেন প্রমাণ পাওয়া যায়। উচ্ছঙ্গজাতকের (সং ৬૧)</p>
+<p>225 ভূমিকায় স্পষ্টভাবেই আবার স্ত্রীলোকেরও পুনবিবাহের উল্লেখ রহিয়াছে ( --বৌদ্ধরমণী প° ২২-২৪)।</p>
+<p>৪৯। মনীয়ী শুর ভাগ্তারকার (Sir R. G. Bhandarkar) এই বাল্যবিবাহ সম্বন্ধে মন্তব্য করিতে গিয়া তাঁহার ‘Age of Marriage of Girls' at 'A Note on the Age of Marriage etc.' প্ৰবন্ধগুলিতে (Vide Collected Works, Vol. II, pp 462-464, 538-545, 584-602) উল্লেখ করিয়াছেন: যে বিবাহকালে বর ও বধু যে-মন্ত্র আবৃত্তি করেন তাহাতে কন্তার নির্দিষ্ট কোন বয়সের উল্লেখ নাই। আখলায়ন, আপস্তম্ব প্রভৃতি সংহিতাকারগণ তাঁহাদের গৃহুন্দুত্রে বিবাহপ্রণালীর বিস্তৃত পরিচয় দিয়াছেন, কিন্তু কন্তার বিবাহের নির্দিষ্ট কোন কাল বা বয়স সম্বক্ষে তাঁহারা সম্পুর্ণ নিরুত্তর। তবে বৌধায়ন (IV. 1. 14) এবং বশিষ্ঠস্তত্র (XVIII. 67-68) অনেকাংশে তাহার নির্দেশ দিয়াছেন। গোভিল, গোভিলপুত্র, হিরণ্যকেশিন ‘নগ্নিকা ও অনগ্নিকা’-র আলোচনা তুলিয়া নগ্নিকা বালিকার বিবাহ পাকেপ্রকারে নিষেধ করিয়াছেন। যেমন, গোভিলপুত্র তাঁহার 'গৃহ্সংগ্রহ' পুস্তকে উল্লেখ করিয়াছেন: 'নগ্নিকাং তু বদেৎ কন্সাং যাবন্নতু মতী ভবেৎ। ঋতুমতী ত্বনগ্নিকা তাং প্রযচ্ছেত্বনগ্নিকাম " হিরণ্যকেশিন তাঁহার গৃহ্যস্তত্রে যুবকের বিবাহ- নীতি সম্বন্ধে উল্লেখ করিতে গিয়া বলিয়াছেন : 'সমাবৃত্ত আচার্যকুলা- ন্নাতাপিতরে। বিভয়ান্তাভ্যামন্বজ্ঞাতো ভার্যামুপযচ্ছেৎ সঙ্গাতানগ্নিকাং ব্রন্ধচারিণীম্।’ আচার্য ভাণ্ডাব্বকার এজন্ত এথানে বলিতে বাধ্য इरेशाइन: 'We have to suppose that then too she was a grown-up girl ;'---অর্থাৎ প্রাচীন সংহিতাকারদের সময়ে বিবাহ--</p>
+<p>220 কালীন কন্সার বয়স পরিণত থাকিত। জৈমিনি স্বীকার করিয়াছেন, অচ্ছিন্নপত্রা পরিণতবয়স্কা কন্সাই বিবাহের বধৃ হইবার উপযুক্ত।</p>
+<p>তবে মন্থ কন্তার বিবাহ-ব্যাপারে অনেকটা স্থির সিদ্ধান্ত করিয়াছেন দেখা যায়। তিনি বিশেষ করিয়া কুমারীকে ছাদশ বর্ষ বয়স পর্যস্ত অপরিণীতা থাকিবার জন্ম নির্দেশ দিয়াছেন। গোভিল, গোভিলপুত্র অনগ্নিকার প্রশ্ন তুলিলেও অনেকাংশে কুমারী কন্সার বিবাহের নির্দেশ অন্থমোদন করিয়াছেন দেখা যায়। এজন্স আচার্য ভাণ্ডারকার সেই প্রসঙ্গেও অন্তমান করিয়াছেন: 'This means that the girl should be one who has reached womanhood."</p>
+<p>ধর্মশান্ত্রের যুগ হইতে রুমারী-বিবাহের বিধিতে সংহিতা- কারগণের অন্মহােদন যেন অনেকটা বেশী হইয়াচিল</p>
+<p>বলিয়া</p>
+<p>হয়। কারণ বশিষ্ঠ তাঁহার সংহিতায় ‘প্রযচ্চেন্নগ্নিকাং মনে কন্তামৃতুকালভয়াৎ পিতা।' প্রভৃতি কথা উল্লেখ করিয়াছেন। এই নজিরে নগ্নিকা অপরিণতবয়স্কা কন্সা কুমারী হিসাবে অন্যুযোদিত, অন্তথা 'ঋতুমত্যাং হি তিষ্ঠস্ত্যাং দোষঃ পিতরমুচ্ছতি'—অনগ্নিকা হইলে পিতা পাপভাগী হইবেন প্রভৃতি নিষেধবাক্য দেখা যায়। যমসংহিতায়ও এরপ কথার উল্লেখ আছে, যেমন কিন্তা দ্বাদশ বর্ষাণি যা প্রদন্তা বসেদ গৃহে। বন্ধহত্যা পিতৃন্তন্থা: * *”।</p>
+<p>পুনরায় ইহাও দেখা যায় যে, নির্ণয়সিন্ধুকার এইসব মতের সামঞ্চন্স বিধান করিতে গিয়া দশ বংসরবয়স্কা বালিকার বিবাহ বিধিসম্মত বলিয়া নির্দেশ দিয়াছেন। কিন্তু মন্থ ও বৌধায়নস্থত্ত প্রভৃতিতে আছে: 'দশবর্ষাদুর্ধ: বিবাহো নিষিদ্ধ:। তথাপি দাতৃরভাবে ৰাদশযোড়শাৰে জ্ঞেয়ে রজোভাব ইদম্।'---অর্থাৎ বালিকার অভিভাবক</p>
+<p>228 না থাকিলে দ্বাদশ বা ষোড়শ বৎসর-বয়স্ক বালিকার বিবাহও বিধিসন্মত। কিন্তু এই প্রসঙ্গে মন্থু ( ৯ ৯৪) বলিয়াছেন : 'ত্রিংশদ্বর্ধাদ্বহেৎ কন্তাং স্বভাং দ্বাদশ বার্ষিকীং,'—অর্থাৎ ত্রিশ বৎসর বয়স্ক যুবকের সহিত বার ৰৎসরের কুমারীর বিবাহ বিহিত এবং টীকাকার কুল্লুকভট্ট সেজন্ত ষ্বীকার করিয়াছেন: ‘এতচ্চ যোগ্যকালপ্রদর্শনপরং, ন তু নিয়মার্থং।’ মন্থ° (৯৯৪) ২৪ বৎসর বয়স্ক যুবকের সূহিত ৮ বৎসরবয়স্কা কুমারীর বিবাহের কথাও বলিয়াছেন। আখলায়নগৃহুস্তরে 'শৈশবী' অর্থাৎ ৭ বংসরের কুমারীর সহিত ১৮ বংসরেরযুবকের, 'গৌরী' অর্থাৎ ৮ বৎসরের বালিকার সহিত ২৫ বৎসরের যুবকের, ‘রোহিণী’ অর্থাৎ ৯ বৎসরে কুমারীর সহিত এবং ‘গান্ধারী’ বা ১০ বৎসরের’ বালিকার সহিত ২৫ বৎসরের যুবকের বিবাহের উল্লেখ দেখা যায়। সংবর্তসংহিতায় (১.৬৬-৬৮) উল্লেখ আছে : 'অষ্টবর্ষা ভবেদগৌরী নববর্ষা তুরোহিণী। দশবর্ষা ভবেৎ কন্যা অত উদ্ধিং রজস্বলাম । * * তম্মাদ্বিবাহয়েৎ কন্সাং * *। বিবাহোই ষ্টমবর্ষায়াঃ কন্সায়ান্ত প্রশস্যতে। অন্তথা মাতা, পিতা এবং জ্যেষ্ঠ ভ্রাতা ‘ব্রয়ন্তে নরকং যান্তি'—তিনজনেই নিরয়গামী হন। কৌটিল্য তাঁহার অর্থশান্তে (প্রক° ৫৯) উল্লেখ করিয়াছেন: 'দাদশবর্ষা স্ত্রী প্রাপ্তব্যবহারা ভবতি শোড় যবর্ষ: পুমান।' --- অর্থাৎ দ্বাদশবর্ধের কন্সার সহিত যোড়শবর্ষীয় যুবকের বিবাহ বিহিত। তবে মহাভারতে (১৩.৪৪.১৪) আবার ২১ অথবা ৩০ বৎসরের যুবকের সহিত ১৬ বৎসরের পরিণতবয়স্কা কুমারীর বিবাহবিধির উল্লেখ দেখা যায়। ইহা ছাড়া মন্থ°৯°৮৮-৮৯, বৌধায়ন° ৪'১'১১, বশিষ্ঠ° ১৭.৭০, গৌতমশ্বতি ১৮.২১ এবং যম°, লল্লাট°, শাতাতপস্ংহিতা প্রভৃতি দ্রষ্টব্য।</p>
+<p>330</p>
+<p>বৌদ্ধযুগের কথাও তাই। তবে বৌদ্ধসাহিত্যে বাল্যবিবাহের দৃষ্টাস্ত একরূপ বিরল বলা যায়। তথন ১৬ বৎসর বা ততোধিক বয়স্কা কন্সার বিবাহ বিশেষভাবে প্রচলিত ছিল। অসিলকথজাতকে ( সং ১২৬) ১৬ বংসর বয়স্কা রাজকুমারীর এবং ধর্মপদের অত্থকথাতে (২খ° পৃ° ২১৭) রাজগৃহের শ্রেষ্ঠিকন্তা কুগুলকেশীরও ১৬ বংসর বয়সে বিবাহ হইয়াছিল ( —বৌদ্ধরমণী পু' ১' দ্র.)।</p>
+<p>৫০। 'নতা ৰস্তচিৎ কন্তাং পুনর্দতাদ্বিচক্ষণ:। দত্বা পুন: প্রযচ্ছন্ হি প্রাপ্নোতি পুরুষানৃতম্ ॥’ —মন্থ° ৯.৭১</p>
+<p>কল্পকভট্ট উল্লেখ করিয়াছে : 'কস্মৈচিম্বাচা কন্তাং দত্বা তস্মিন মৃতে দানগুণদোষজ্ঞস্তামহাস্মৈ ন দতাৎ। যন্মাদেকস্মৈ দত্বা অহাস্মৈ দদৎ পুরুষানুতং সহস্রমিত্যুক্তদোষং প্রাপ্নোতি। সপ্তপদীকরণস্থাজাতত্বাদ্ ভার্যাত্মনিষ্পত্তে: পুনর্দানাশঙ্কায়ামিদং বচনম্।’</p>
+<p>৫১। মহুম্বতিতে (৯'৮৯) দেখা যায়, উপযুক্ত পাত্র ব্যতীত কন্তাদান করিতে নিষেধ করা হইয়াছে: ‘কামমামরণাভিষ্ঠেদ গৃহে কন্সতু-মত্যাপ। ন চৈবৈনাং প্রযক্ষেত্র গুণহীনায় ক।হচিৎ ॥’ ভায়্যকার মেধাতিথিও স্বীকার করিয়াছেন: 'প্রাগৃতো: কন্সায়া ন দানম্ * * ন দত্বাতাবদ গুণবান্বরো ন প্রাপ্ত: ।’টীকাকার কুলুকভট্ট বলিয়াছেন<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">4</a></sup></p>
+<p>বান্ধ, দৈব, আর্থ, প্রাজ্ঞাপত্য, আস্থর, গান্ধর্ব, রাক্ষদ ও সর্বাপেক্ষা নিরুষ্ট পৈশাচ এই আট প্রকার বিবাহ হিন্দুসমাজে প্রচলিত ছিল। বশিষ্ঠ ও আপস্তম্বের মতে, বিবাহ ছয় প্রকারের। কিন্তু গৌতম ও বৌধায়ন প্রাজাপাত্য ও পিশাচ এই তুইটি অধিক পদ্ধতি স্বীকার করেন। ষাক্তবন্ধ্যসংহিতা ২.৬১ এবং গৌতমশ্বতি ৪.১-৮ এবং কৌটলোর অর্থশাস্ত্র, প্রকরণ ৫৯ এবং ডা: এ. এস. আলটেকর প্রণীত The Position of Women in Hindu Civilisation (1938), 9°8:- ৪৮ দ্রেষ্টবা।</p>
+<p>ঋক্বেদেও এই সকল বিবাহের উল্লেখ পাওয়া যায়, যেমন ১০-ম ৩৯ স্থক্তে আছে, অখিষয় দেবতা এবং ঘোষা নাম্বী নারীঋষির প্রসঙ্গে ১৪ শোকে বলা হইয়াছে : '* * হে অশ্বিদ্বয়, যেরপ জামাতাকে কন্তা দিবার সময় তাহাকে বদন-ভূষণে অলঙ্কত করিয়া সম্প্রদান করে, সেইরপ এই স্তবকে আমি অলঙ্গত করিয়াছি’। মহুর কথা অন্থ্যায়ী ইহা 'অলঙ্গত্য স্থতাদান:' দৈব-বিবাহেরই উদাহরণ। শ্রদ্ধেয় বি. এস. উপাধ্যায় তাঁহার 'Women in Rigveda'-গ্রন্থেও (পৃ° ৬৫-৭৫) এ-সম্বন্ধে উল্লেখ করিয়াছেন; যেমন: আস্থরব্রন্ধা বিবাহ ( ঋকৃ° ১'১০৯'২ ), প্রজ্ঞাপত্য ( ঋক° ১• ৮৫ স্থ° ), গান্ধর্ব (ঋকৃ° ১০ ৩৪ ৫, ১’ ১৩৪ ৩), এবং রাক্ষন-বিবাহ (ঝক°১০°৯৫°৩)। ইহা ছাড়া Dr. Ludwick Sternback তাঁহার Institutions in Ancient India প্রবন্ধে (Vide The Poona Orientalist, Vol. VI, Nos, 1&amp;2, &#36;&#36;p&#36; 52) এই সকল বিবাহ কোন কোন প্রাচীন সংস্কৃত সাহিত্যে পাওয়া যায় তাহার উল্লেখ করিয়াছেন। যেমন: আর্ধ-বিবাহ ( যম° ৩১'৫৯, ৩১'৫৯, আপস্তম্ব° II, ৫. &gt;&gt;. ১৮, গোভিন° ৫'৮, সাংখ্যায়ন° ৪'৪,</p>
+<p>229 আখলায়ন° ১'৬'8, মহাভারত° ১৩'৪৫, আদিপর্ব ১১২, ১৩'৮•)। আস্থর-বিবাহ ( যম° ১.১৬, আপন্তম° 11, ৬.১২.১, ৬.১৩.১. গোভিল° ২.১১, সাংখ্যায়ন°১.১৪.১৬, আশ্বলায়ন°১.৬.৬, মহাভারত°১৩৪৪, আদিপর্ব ১১২)। পৈশাচ-বিবাহ (যম^circ ১.৬১, গোভিল^circ ৪.১০, বৌধায়ন° I, ১১:২০'&gt;, সাংখ্যায়ন° ৪.৬, আখলায়ন° ১.৬.٩), এবং রাক্ষদ-বিবাহ ( যম° ১.৬১, আপস্তম্ব° II, ৫.১২.২, গোভিল° ৪.১২, বৌধায়ন° I. ১১.২০.৮, সাংখ্যায়ন° ৪.৬, মহাভাৱত° ১৩.১৪, আদিপর্ব ১১২. আশ্বলায়ন° ১.৬.৮)।</p>
+<p>৫৩। শ্বতি মতে ব্রাহ্ম, দৈব, আর্ধ ও প্রজাপত্য বিবাহ তিনটি প্রশন্ত। এই সকল বিবাহে পিতামাতার সন্মতি ও আশীর্বাদ থাকে। যথা : ‘স্বয়ং আহুয় দান: কত্যায়া:’ ( ব্রাহ্ম ), ‘অলঙ্কত্য স্থতাদানং’ ( দৈব ), * ‘কন্তাপ্রদানং বিধিবং’ ( আর্ষ ) এবং ‘কন্তাপ্রদানমভ্যর্চ্য’ ( প্রাজাপত্য )। মফু° ৩'২৭-৩০ দ্রন্থবা।</p>
+<p>৫৪। স্মৃতিশান্ত্র মতে, ইহাকে গান্ধর্ববিবাহ বলা যাইতে পারে, কারণ ইহা 'ইচ্ছয়াত্রোত্রসংযোগ: কর্ত্রায়ান্চ বরস্ত চ। * * কামসন্তব:' (মহু° ৩'৩৩)। এরপ বিবাহ স্মৃতিকারদের মতে, ক্ষত্রিয়েরাই করিতেন ‘গান্ধর্বো রাক্ষসস্চৈব ধর্ম্যৌ ক্ষত্রস্থা ভৌ স্মৃতম্’।</p>
+<p>বিমলাচরণ লাহা মহাশয় তাঁহার ‘বৌদ্ধরমণী’-তে উল্লেখ</p>
+<p>ডাঃ করিয়াছেন : বৌদ্ধসাহিত্যেও তিন রকম বিবাহপ্রথার উল্লেখ আছে, যেমন (১) উভয়পক্ষের অন্নমতিস্থচক বিবাহ, (২) স্বয়ম্বর-বিবাহ, (৩) গান্ধর্ব। অভিভাবকদিগের সম্মতিস্থচক বিবাহের উদাহরণ धर्रभाष्यकथा &gt;४° भे ७२०, तत्तकाठक मः २७१, नकथछकाठक मः ४२, থেরীগাথাটীকা পৃ° ২৬০, বিমানবথ,ভাষ্য পৃ° ১২৮, মনোরথপুরণী পৃ°২২৭</p>
+<p>334 প্রভৃতি দ্রষ্টব্য। গান্ধর্ব-বিবাহের উদাহরণ কট্ঠহারিজাতক সং ৭, ধর্মপদখকথা ১থ° পৃ° ১৯৯১, ২. খ° পৃ° ২৬০, অশোক-জাতক সং ১০০ এবং তরুঙ্গাতক সং ৬৩ প্রভৃতিতে পাওয়া যায় ( --বৌদ্ধরমণী পৃ°৬-১৪ দ্রষ্টব্য )।</p>
+<p>৫৫। পুরাণ, রামায়ণ ও মহাভারতাদির সময়ে স্বয়স্বরপ্রথার প্রচলন অধিক ছিল। সংস্কৃতকাব্য এবং নাটকাদিতেও বিচিত্র বর্ণনায় ইহা সমুজ্জল। বৌদ্ধসাহিত্যে সয়ম্বর-বিবাহের উল্লেখ আছে। যেমন কুণালজাতকে ( সং ৫৩৬ ) দেখা যায়, রাজকুমারী কন্তার সহিত পাণ্ডব পাঁচ পুত্রের স্বয়ম্বরপ্রথায় বিবাহ হইয়াছিল। নচ্চ-জাতকেও ( সং ৩২ ) ঠিক এই উদাহরণ উল্লিখিত হইয়াছে এবং ধর্মপদখকথায় (১ খ° পৃ° ২৭৪-২৭৯) আছে, অস্থররাজ বেপচিত্তির কন্সার স্বয়ম্বরপ্রথা অন্থগারে বিবাহ হইয়াছিল। ( বৌদ্ধরমণী পু° ১০-১২)। ইহা ছাড়া অনেকে মনে করেন, ঋক° ১০ ম° ৮৫ স্থক্তের ১৩-১৫ শ্লোকগুলিতে উল্লিখিত স্থার বিবাহই পৌরাণিক স্বয়ম্বরের বীজস্বরূপ। যেমন, ‘স্থায়াঃ বহতুঃ প্র অগাথ সবিতা যম অবহজং। star 🛪 অখিনা পৃচ্ছমানৌ অয়াতম্ ত্রি২চক্রেণ বহতুম্ ( = সায়ন: স্থ্যায়া বহতুং বিবাহমিত্যর্থ: ) * * যং অয়াতম্ * পতী ইতি বরেহয়ম উপ * * ৷’</p>
+<p>es Eitchburg Sentinel, 18 April, 1898.</p>
+<p>৫৭। প্রকৃতপক্ষে সতীদাহপ্রথা বেদ বা ব্রান্ধণের যুগে প্রচলিত ছিল না। মহাভারতের সময় যদিও সহমরণপ্রথার উল্লেখ দেখা যায়, কিন্তু তাহা বাধ্যতামুলক ছিল না বলিয়াই মনে হয়; কেননা রাজা পাণ্ড্র মৃত্যু হইলে তাঁহার চুই পত্নী কুন্তি ও মান্দ্রীর মধ্যে মান্দ্রী স্বামীর অন্তগমন</p>
+<p>222 করেন, যুধিষ্টিরাদি পুত্রগণকে রক্ষণাবেক্ষণের জন্ত সমাজ কুন্তিকে অব্যাহতি প্রদান কবিয়াছিল।</p>
+<p>ভাব ভাণ্ডারকার (Sir R. G. Bhandarkar) বলিয়াছেন. সতীদাহপ্রথা একমাত্র টিউটনিক জাতি অর্থাৎ জার্মাণ ও ওলন্দাজ প্রভৃতি এবং অনার্য সাইথিয়ানদের মধ্যে প্রচলিত ছিল। ইংরেজ ঐতিহাসিক ভিনসেণ্ট স্মিথের অভিমতও তাই। তিনি বলিয়াছেন, এই নিষ্ঠুর সহমরণপ্রথা মধ্য ও পশ্চিম এসিয়ায় এবং এমনকি পূর্ব-ইউরোপে সাইথিয়ানদের ভিতরই বিশেষভাবে প্রচলিত ছিল। ভারতে ঐ প্রথা বিদেশ হইতে আমদানী হইয়াছিল বলা যায়। তিনি গ্রীক ঐতিহাসিকদের কথাও উল্লেখ করিয়া বলিয়াছেন, তক্ষশিলায় ( Taxila ) ও রাবি নদীর তীরবর্তী দেশগুলিতে ঐ সতীদাহপ্রথা প্রচলিত ছিল এবং এমন কি খুষ্টপূর্ব চতুর্থ শতাব্দীতে পাঞ্জাব প্রদেশেও ঐ প্রথা বহুলভাবে অন্থষ্টিত हरेछ। (Vide Vincent A. Smith, C. I. E. : The Oxford History of India, p. 665)। তবে ঋকসংহিতার ১০ম° ১৮ হুক্তে, অথর্ববেদে ( ১৮.৩১), আশ্বলায়ন-গৃহুস্ত্র ( ৪'২'১৮) এবং তৈত্তিরীয়- আরণ্যক প্রভৃতিতে যদিও এই সম্বন্ধে কয়েকটি স্লোকের আভাস পাওয়া যায়, কিন্তু তথাপি সেই সব স্থানে মৃত পতীর সহিত জীবিতা পত্নীর সহমরণের কোন উল্লেখ পাওয়া যায় না। যেমন ঋকসংহিতায় ১০ম° ১৮ স্থকে দেখা যায়.</p>
+<p>ইমা নারীরবিধবা: স্বপত্নীরাঞ্জনেন সর্পিষা সংবিশস্ত।</p>
+<p>অনলবোহনমীবা: স্বর্থা আরোহন্ত জনেয়া যোনিমগ্রে ॥ १ এই সকল নারী বৈধব্য তুঃখ অন্থতব না করিয়া মনোমত পতি লাভ করুন .এবং অঞ্চন ও দ্বতের সহিত গৃহে প্রবেশ করুন। এই সকল বধু</p>
+<p>320 অশ্রুপাত না করিয়া এবং রোগে কাতর ুনা হইয়া উত্তম উত্তম রত্নধারণ করিয়া সর্বাগ্রে গ্রহে আগমন করুন।</p>
+<p>উদীর্ঘ নার্যভি জীবলোকং গতান্ত্রমেতমুপশেষ এহি।</p>
+<p>হন্তগ্রাভস্থ দিধিযোন্তবেদং পত্যুর্জনিত্বমভিসংভূথ ॥ ৮ হে নারী, সংসারের দিকে ফিরিয়া চল, গাত্রোত্থান কর। তুমি যাহার নিকট শয়ন করিতে যাইতেছ সে গতান্থ অর্থাৎ মৃত, স্থতরাং চলিয়া এন। যিনি তোমার পাণিগ্রহণ করিয়া গর্ভধান করিয়াচিলেন সেই পতীর পত্নী হইয়া যাহা কিছ কর্তব্য ছিল, সকলি তোমার করা হইয়াছে। ভাষ্যকার সায়ণ এই অষ্টম শ্লোকের ব্যাখ্যা ‘মৃতস্থ পত্নি’ বলিয়া আরম্ভ করিয়া 'দিধিযো: গর্ভন্ত নিধাতু: তবাস্থ পত্যু' বলায় মৃত স্বামী পক্ষেই ‘দিধিযু’ কথার ব্যাখ্যা করিয়াছেন বোঝা যায়। তৈত্তিরীয়-সংহিতায় আবার এই ‘দিধিযু’ কথার উল্লেখ আছে। সেখানে পরিষ্কারভাবে দ্বিতীয় স্বামীর সপক্ষে অর্থ করা হইয়াছে। পুনরায় আখলায়ন- গৃহুস্তরে (৪'২'২৮) ঋকৃসংহিতার অষ্টম শ্লোকের সমর্থন করা হইয়াছে দেখা যায়। যেমন.</p>
+<p>তামুখাপয়েদ দেবর: পতিস্থানীয়োহস্থোবাদী।</p>
+<p>জবদ্ধাসে। বোদীন্থ নাৰ্যভিজীবলোকমিতি ॥ পণ্ডিত মোক্ষমুলার (Max Mueller) ইহার অন্থবাদ করিয়াছেন: ‘Her daughter-in law being a representative of her husband. or an pupil (of her husband), or an aged servant; should cause her to rise (from the place) with (the verse) 'Arise, O wife, to the world of life.' ( RK. X. 18.8).</p>
+<p>252</p>
+<p>শ্রদ্ধেয় রমেশচন্দ্র দত্ত মহাশয় ঋকবেদসংহিতার বঙ্গামুবাদে ১০ম মণ্ডল ১৮ স্তুক্ত ৮ম স্লোকের পাদটীকায় (পু°১৪২৬) বলিয়াছেন ইহা মৃত- ব্যক্তির বিধবার প্রতি শ্মশানে প্রবোধবাক্য মাত্র, সতীদাহপ্রথা তথন প্রচলিত ছিল না। ৭ম স্লোকের পাদটীকায় পুনরায় তিনি বলিয়াছেন: 'ঋগ্বেদে সতীদাহের উল্লেখ নাই, আধুনিক কালে ঐ কুপ্রথা ভারতবর্ষে প্রচলিত হয়। ঐ কুপ্রথা ঋগ্বেদসম্মত ইহা সপ্রমাণ করিবার জন্ম বঙ্গ- দেশের কোন কোন পণ্ডিত এই ‘অগ্রো’ শব্দটি পরিবর্তন করিয়া ‘অগ্নে:’ রপাস্তরিত করিয়া ঐ ঋকের সতীদাহ বিষয়ক একটা অদ্ভূত অর্থ করিয়া- ছিলেন ( পৃ° ১৪২৫ )। বাস্তবিক পক্ষে ঐ ৭ম শ্লোকের শেষে ‘আবোহন্ড জনেয়ে। যোনিমগ্রে’ কথাগুলিই আছে, “যোনিমগ্নে” নয়। ভাষ্যকার সায়ণ ইহার অর্থ করিয়াছেন: ‘ * জনয়ে। ভার্যা: তা অগ্রে সর্বেযাং প্রথমত এব যোনিং গৃহং আরোহন্ত আগচ্ছন্ত।’ এথানে ‘অগ্নে’ কথার কোন উল্লেখ নাই। স্বামী অভেদানন্দ মহারান্ধ তাঁহার India and Her People পুস্তকে ( পৃ° ২৮০) এ'সম্বন্ধে উল্লেখ করিতে গিয়া বলিয়াছেন: 'Some of the Brahmin priests perverted the meaning of the Vedic text.' এবং পণ্ডিত মোক্ষমলারের সিদ্ধান্তও তদত্বরপ, যেমন 'This is perhaps the most flagrant instance of what can be done by an unscrupulous priesthood. Here have thousands of lives been sacrificed, and a fanatical rebellion been threatened on the authority of a passage which was mangled, mistranslated, and misapplied (Vide Selected Essays (1881), Vol. I, p. 338).</p>
+<p>বি. এস্. উপাধ্যায় তাঁহার 'Women in Rigveda' (1941)</p>
+<p>255 প্রস্তকের ৯৬ পৃষ্ঠায় ম্যাকডোনেল সাহেবের (Macdonell) অন্তমানের কথা উল্লেখ করিয়াছেন। যেমন অধ্যাপক ম্যাকৃডোনেল মনে করেন ( Vide Vedic Mythology, p. 165 ), ঋকুবেদের ১০.১৮৮ ৯ এবং অথর্ববেদের কয়েক জায়গায় নাকি সতীদাহপ্রথার ইক্সিত পাওয়া ষায় ; অর্থাৎ অথর্ববেদের ‘ইয়ং নারী লোকং রুণানা নিপন্ঠত উপত্বা মর্ত্যং প্রেতম’ ( ১৮ ৩ ১ ) এই শ্লোকে নারীর সহমরণের অনেকটা আভাস পাওয়া যায় এবং তাহাই 'ধর্মং পূরাণম'। শ্রদ্ধেয় উপাধ্যায় ডা: কেগির (Dr. Kaegi) অন্থমানের কথাও উল্লেখ করিয়াছেন। ডা: কেগি (Vide Kaegi : The Rigveda, p. 171) ঋকসংহিতার ঐ 'আরোহন্দ জনয়ো যোনিমগ্রে' ( ১০·১৮·৭ ) শ্লোকটীকে সত্তীদাহের অন্তকুলে বলিয়া অন্থমান করেন। শ্রদ্ধেয় উপাধ্যায় অধ্যাপক সরকারের অভিমত দেখাইয়া উল্লেখ করিয়াছেন যে, '* * a few traces of such custom. * * cases of widow burning were rare (and prevented) throughout Vedic period.' (Vide Prof. S. C. Sarkar: Some Aspects of the Earliest Social History of India, p. 82)। পণ্ডিত উপাধ্যায় ঋক ১০ ১৮ ৮ মোকটীকে অধ্যাপক ম্যাকডোনেল বা কেগির মতের খণ্ডন-ম্বরূপ বলিয়াছেন (-Vide Women in Rigveda, p. 97)</p>
+<p>যদি বলা যায়, সংহিতাকার মন্থর যুগে সতীদাহপ্রথা ব্যাপক ও বাধ্যতামূলকভাবে সমাজে দেখা দিয়াছিল, বৈদিক যুগে নয়; কিন্তু তাহাও ঠিক বলা যায় না। কারণ মন্থকে দেখা যায় যে, তিনি ব্রন্ধচারীদের ন্যায় নারীদের জন্স চিতাগ্নি আরোহণের পরিবর্তে পবিত্র বন্ধচর্ষরতের উপদেশ দিয়াছেন; যেমন: 'মৃতে ভত্তরি সাধনী স্ত্রী</p>
+<p>250 ব্রহ্মচর্যে ব্যবস্থিতা। স্বর্গং গচ্ছত্যপুত্রাপি যথা তে ব্রহ্মচারিণ: ॥’ মহুর এই পঞ্চম অধ্যায়ের ১৬০ শ্লোক ছাড়াও ১৫৭-১৫৯ শ্লোকগুলির মেধাতিথির ভাষ্য ও কুল্লুকভট্টের টীকা দ্রষ্টব্য। তবে দক্ষসংহিতায় ( ৩০°১৯-২০ ) কিন্ধু এই চিতারোহণের বিধি আবার স্পষ্টভাবে দেখা যায়; যেমন, 'মুতে ভর্তরি যা নারী সমারোহেদ্ধু তাশনম্। সা ভবেত্তু শুগুচারা স্বর্গলোকে মহীয়তে। * * সা পতিমুদ্ধত্য তেনৈব সহ মোদতে।’ কান্দ্বেই এখানে অন্নমান করা অসমীচীন হইবে না যে. সংহিতার যুগে যদিও চিতারোহণপ্রথা প্রচলিত ছিল, তথাপি তাহা বাধ্যতামূলক ছিল না। আর ইহাও নিছক সত্য যে, সার্বকালিক সমাজে সর্বত্র ঠিক একই আচার, ধর্ম বা প্রথা অথণ্ডভাবে চলিতে পারে না। ভিন্ন ভিন্ন জাতি, বিভিন্ন তাঁহাদের সমাজ, সমাজের খাতিরে শাসন বা সমাজতন্ত্র, কাজেই একই সময়ে বছরকম প্রথা, রীতিনীতি ধর্ম বা আচার-বিচারের প্রচলন থাকা মোটেই বিচিত্র নয় এবং সকল সময়ে তাহা ছিল। তবে কথা হইতে পারে প্রাধান্ত লইয়া, অর্থাৎ একই সময়ে বছরকম প্রথা বা নিয়মের প্রচলন থাকিলেও সমাজে তাহাদের মধ্যে প্রধান বা অপ্রধান কোনটি অবশ্রষ্ট থাকিত, অথণ্ড একরপ চিরদিন ‘ছিল’ বা ‘থাকিবে’ ইহা কথনই হইতে পারে না।</p>
+<p>ডা: আল্টেকর তাঁহার হুবিখ্যাত The Position of Women in Hindu Civilisation (1938) পুস্তকের চতুর্থ অধ্যায়ে ( প° ১০৫- ১৬৭) এসম্বন্ধে বিস্তৃতভাবে আলোচনা করিয়াছেন। সতীদাহপ্রথার উদ্ভব কেন—তাহার যুক্তিযুক্ত কারণ দেখাইয়া ডা: আলটেকর বলিয়াছেন "In prehistoric times there prevailed a belief in several societies that the life and needs of the dead in the next</p>
+<p>258 world are more or less similar to those in this existence. It therefore became a pious duty of surviving relations to provide a dead person with all the things that he usually needed when alive." তাহা ছাড়া কেবল প্রাচীন ভারতেই নয়, পৃথিবীর সমস্ত প্রাচীন সমাজে সতীদাহপ্রথার প্রচলন ছিল একথা তিনি উল্লেখ করিয়াছেন। তিনি বলিয়াছেন. যদিও প্রত্যক্ষ কোন প্রমাণ পাওয়া যায় না বটে, কিন্তু তথাপি বিভিন্ন ঘটনা হইতে জানা যায় যে, ইন্দো-ইউরোপীয়ান যুগে গল, গথ, নরউইজিয়ান, কেণ্ট, স্নাভ, সাইথিয়ান, থে দিয়ান প্রভৃতি জাতিদের ভিতরেও সম্ভবত এই প্রথার अठनन हिन-" * * but the fact that it was practised among the Gauls, the Goths the Norwegians, the Celts. the Slavs the Thracious would justify the inference that it was probably well-established among the Indo- Europeans. It was quite common among the Scythians. In China if a widow killed herself in order to follow her husband to heaven, her corpse was taken out in a great procession."</p>
+<p>ডা: আল্টেকর বলেন, স্থপ্রাচীন ঋগ্বেদে ও এমন কি আবেস্তায় সচমরণপ্রথার কোন উল্লেখ নাই। অধ্যাপক রাধাক্লফণ স্বীকার कात्राइन: "Regarding the practice of Sati, or self-immolation, there is no direct reference to it in Vedic literature. Grihya Sastras, * * are silent about it" (Vide Religion and Society, p. 179) বৈদিক যুগে তবে বিধৰা</p>
+<p>256 নারীর পুনবিবাহ দিবার রীতি ছিল। তিনি পুনরায় উল্লেখ করিয়াছেন "We do not find it mentioned in the Avesta. Nor is it referred to in the funaral hymns of the Rigveda, where it would certainly have been mentioned if it had been in existence. It is true that in the great controversy that raged after the legal prohibition of the Sati custom by Lord William Bentinck, it was argued that a stanza in one of the Vedic funeral hymns gives a canonical sanction to the custom. The case however, could be rendered plausible only by fraudulently changing the last word of the stanza from agre into agneh" ইহা ছাড়া তিনি বলিয়াছেন, বান্ধণ সাহিত্য ( ১৫০০ খৃষ্টপূর্ব- ৭০০ খৃষ্টপূর্ব ), গৃহুস্ত্রগুলি ( ৬০০--- ৩০০ খৃষ্টপূর্ব ), আরণ্যকাদি ও বৌদ্ধসাহিত্য প্রভৃতিতে সতীদাহপ্রথার কোন স্পষ্ট উল্লেখ নাই। ঐতিহাসিক মেগাস্থিনিস ও অর্থশাস্ত্রকার কৌটিল্য এই প্রথার কোন উল্লেখ করেন নাই। তবে মহাভারতে ইহার ইঙ্গিত পাওয়া যায়।</p>
+<p>৫৮। ভীমসিংহের পত্নী পদ্মিনী প্রভৃতি সাধ্বী কুললক্ষ্মীদের জ্বলস্ত অগ্নিতে জীবন-বিসর্জনের কাহিনী ভারতের ইতিহাসে অবশ্য স্বর্ণাক্ষরেই চিরদিন অঙ্কিত থাকিবে। বীর রাজপুত পুরনারীদের সেই আত্মাহুতিরূপ জহুরব্রতের পবিত্র স্মারক অন্নুষ্ঠান আজিও ভারতের কোন কোন স্থানে প্রতিপালিত হইয়া থাকে। তবে ইহা সত্য যে. উহা কখনই সতীদাহ- প্রথার পুনরভিনয় নয়।</p>
+<p>250</p>
+<p>৫৯। লর্ড ওয়েলেস্লী ভারতের শাসনকর্তা ছিলেন ১৭৯৮-১৮০৫ খৃ°। ইহার শাসনকালের শেষভাগে নির্মম সতীদাহপ্রথা নিবারণের প্রথম চেষ্টা হয়। লর্ড ওয়েলেস্লীর আদেশ অন্নসারে ডাওডেস্ওয়েল্ সাহেব ১৮০৫ থ্° ৫ জান্ময়ারী নিজামত আদালতের রেজিষ্টার গুড সাহেবকে এই সম্বন্ধে প্রথম পত্র লিখেন। তদহুসারে ১৮০৫ খৃ° ৪ মার্চ্চ গুড সাহেব সতীদাহ সম্বন্ধে শান্ত্রীয় বিধান জানিবার জন্স তদানীস্তন নিজামত আদালতের পণ্ডিত ঘনশ্রাম শর্মাকে পত্র লিথিয়া সমস্ত অবগত হন। ১৮০৫ খৃ° লর্ড কর্ণওয়ালিস দ্বিতীয়বার গভর্ণর জেনারল হইয়া ভারতে আদেন। পুনরায় ১৮০৫-১৮০৭ খু° জর্জ্জ বালে। শাসনকার্ষ পরিচালনা করেন। উভয়ের সময়েই সতীদাহ-নিবারণের বিশেষ চেষ্টা হয় নাই। পুনরায় ১৮১২ খৃ° এই প্রথার উচ্ছেদের জন্ত আন্দোলন উপস্থিত হয়। ১৮১২ থৃ° ৩ আগষ্ট আদালত হইতে গভর্ণর বাহাহুরকে জানান হইলে বিধি-নিষেধাত্মক ৫টা নিয়ম বিধিবদ্ধ হয়, কিন্তু বাধ্যতামূলক কিছই হয় নাই।</p>
+<p>১৮১৫-১৮২৩ খৃ° মারু ইস্ অব্ হেষ্টিংসের শাসনকাল। ১৮১৫ খৃ°<sup id="fnref:p166-1"><a class="footnote-ref" href="#fn:p166-1">5</a></sup> ১৮১৫-১৮২৮ থু° পর্যন্ত সমগ্র ভারতবর্ষের মধ্যে কলিকাতা, ঢাকা, মুর্শিদাবাদ, পাটনা, কাশী ও বেরিলিতে সহযুতার সংখ্যা মোট হইয়াছিল ৮২১৪ জন। ইহা ছাডা ঐতিহাসিক স্মিথ (Vincent A. Smith C. I. E.) তাঁহার Oxford History of India পুস্তকে (প° ৬৬৫) উল্লেখ করিয়াছেন, মুনিজ ( Nuniz ) এবং পরিব্রাজক নিকোলো কণ্টির (Nicolo Conti) বিবরণ হইতেও জানা যায়, বিজয়নগরের কোন রায় বা রাজার (১৪শ হইতে ১৬শ শতান্ধী) ৫০০ পত্নী এবং আর একজন রাজার ১২০০০ পত্রীর মধ্যে ২০০০ বা ৩০০০ পত্রী সহযুতা হইয়াছিলেন।</p>
+<p>বুটিশ সরকারের বিবৃতি চইতে জানা যায় যে, একমাত্র বাংলাদেশের (বাংলাদেশের মধ্যে তথন বিহার, উড়িয়া ও আসাম অন্তর্ভুক্ত ছিল) বিভিন্ন বিভাগগুলিতে সতীদাহ হইত</p>
+<p>১৮১৫—১৮২৮ খুষ্টাব্দ পর্যন্ত</p>
+<p>বিভাগগুলির নাম</p>
+<p>সতীদাহের সংখ্যা ১। কলিকাতা বিভাগ</p>
+<p>(বেশীর ভাগ হিন্দু রমণী)</p>
+<p>6000 ২। ঢাকা বিভাগ</p>
+<p>(বেশীর ভাগ মুসলমান রমণী)</p>
+<p>630</p>
+<p>মুর্শিদাবাদ বিভাগ</p>
+<p>( বেশীর ভাগ মুসলমান রমণী ).</p>
+<p>200</p>
+<p>পাট্না বিভাগ ( বেশীর ভাগ হিন্দু )</p>
+<p>902 বেরিলী বিভাগ</p>
+<p>220 ৬। বারানসী বিভাগ</p>
+<p>5366</p>
+<p>252 বৎসর</p>
+<p>সংখ্যা</p>
+<p>বৎসর</p>
+<p>সংখ্যা 3636</p>
+<p>995</p>
+<p>7255</p>
+<p>61-3 3630</p>
+<p>3620</p>
+<p>882 3639</p>
+<p>909</p>
+<p>72-58</p>
+<p>692 7676</p>
+<p>22-56</p>
+<p>604</p>
+<p>600 7479</p>
+<p>500</p>
+<p>78-54</p>
+<p>ሮ ን৮ \: 620</p>
+<p>625</p>
+<p>2239</p>
+<p>629 2452</p>
+<p>7858</p>
+<p>820</p>
+<p>866</p>
+<p>সমগ্র ভারতবর্ষে তথন সতীদাহপ্রথার বিরুদ্ধে আন্দোলন স্ঠেষ্ট হইলেও বাঙ্গালায় রাজা রামমোহনের প্রচেষ্টাই বিশেষভাবে প্রবল হইয়া উঠিয়াছিল। ১৮১৮ খৃ° তাঁহার ‘প্রবর্তক ও নিবর্তক’, ১৮১৯ খৃ° ও ১৮২০ থৃ° আরও ছইথানি সতীদাহের বিরুদ্ধে পুস্তক, ১৮২১ থৃৃ° ‘সংবাদকৌমুদী’ এবং ১৮২২ খৃ° তাঁহার ‘সমাচারচন্দ্রিকা’ পত্রিকাদ্বয়েও সতীদাহের বিরুদ্ধে তুমুল প্রতিবাদ চলিতে থাকে। ইহার পূর্বে ১৮১৭ খৃ° হিন্দুদের কয়েকজন আবার নিজামত আদালতের নিষেধবিধির বিরুদ্ধে গভর্ণর জেনারেল হেষ্টিংসের নিকট আবেদন করেন। ১৮১৮ খু° রাজা রামমোহনের উত্তোগে ঐ আবেদনের বিরুদ্ধে আর একটা আবেদন প্রেরিত হয়। ১৮২০ খু°—১৮২৮ খু: মার্চ পর্যস্ত লর্ড আমহাষ্টের শাসনকাল। এই সময়ের মধ্যে সতীদাহ বিষয়ে রাজনিয়ম বিধিবদ্ধ হয় এবং ১৮২৬ খু° ১২ আগষ্ট হামিন্টন সাহেব উক্ত আইন ধারা সাধারণে ঘোষণা করেন। ১৮২৮ খু° ১২ মার্চ লর্ড আমহাষ্ট শাসনকর্তার পদ পরিত্যাগ করিলে ঐ সালের ১৩ মার্চ হইতে ও জুলাই পর্যস্ত বেলি সাহেব (W. B. Bayley) গর্ভর্ণর জেনারল্ হন। ১৮২৮ খৃ° 8</p>
+<p>252 জুলাই—১৮৩৫ খু ২০ মার্চ পর্যস্ত লর্ড উইলিয়ম বেষ্টিকের শাসনকাল। এই সময়ে পুনরায় রাজা রামমোহন-প্রমুথ হিন্দুদের একাস্ত প্রচেষ্টায় লর্ড উইলিয়ম বেন্টির ১৮২৯ খু· ৪ ডিসেম্বর রেগুলেশন XVII অনুযায়ী অমামুষিক সতীদাহপ্রথা একেবারে ভারত হইতে উচ্ছেদ করিয়া দেন এবং ১৮৩০ খৃ° ১৬ জাহুয়ারী রাজা রামমোহন প্রভৃতি দেশনেতৃগণ গভর্ণরকে কলিকাতা টাউন্হলে একটী অভিনন্দন প্রদান করেন ( বিস্তৃত বিবরণ J. Paggs : India's Cries to British Humanity p. 665 দ্রষ্টব্য )।</p>
+<p>* Sir M. M. Williams : Brahminism and Hinduism, p. 482.</p>
+<p>৬১। নারীজাতির অবরোধপ্রথার ইঙ্গিত বৌদ্ধসাহিত্যেও দেখা যায়। ডা: এীবিমলাচরণ লাহা মহাশয় উল্লেখ করিয়াছেন: ধর্মপদখকথায় ( ২ খ° পৃ° ২১৭ ) আছে যে, ‘বিবাহের বয়ন প্রাপ্ত হইলে অবস্থাপন্ন পিতামাতা কন্সাকে সাততলা প্রাসাদের সর্বোচ্চ তলায় রাখিবার ব্যবস্থা করিতেন।’ তবে এই রীতির ব্যতিক্রম আবার ঐ বৌদ্ধসাহিত্যেই দেখা যায়; যেমন 'বিবাহের পর বিসাখা যখন শশুরালয়ে ষ্ণাগমন করেন তথন অনাব্নত রথে চড়িয়া তিনি প্রাবন্তীতে প্রবেশ করিয়াছিলেন।’ ধর্মপদখকথায় (১ খ° প° ১৯০-১৯১, ৩৩৮) আবার উল্লেথ আছে. সন্ত্রান্ত বংশের নারীরা সচরাচর কোথাও যাতায়াত করিতেন না; তবে উৎসবের সময় তাঁহারাও আবার সহচারিণীদের সহিত পদত্রজে নদীতে স্নান করিতে যাইতেন ( বৌদ্ধরমণী পৃ° ১৫ ভ্রষ্টব্য )।</p>
+<p>ভগিণী নিবেদিতা তাঁহার The Web of Indian Life পুন্তকে ( পৃ° ৭৭-৭৯ ) এই সম্বন্ধে আলোচনা করিতে গিয়া বলিয়াছেন : "The</p>
+<p>300 custom in its present rigour dates undoubtedly from the period of Moslem rule. Where that rule was firm and long established, it has sunk deep into Hindu habit.”—অর্থাৎ মুসলমান রাজত্বের শাসন যেখানে প্রবল ছিল সেখানেই হিন্দুদিগের ভিতর অধিকতরভাবে এই পর্দাপ্রথা প্রবেশ করিয়াছিল। অন্তান্ত স্থানে তত প্রবেশ করিতে পারে নাই।</p>
+<p>ভগিণী নিবেদিতা উল্লেখ করিয়াছেন : "But although it dates from the era of Ghazni or Ghor-cxcept where the Rajput made an independent introduction of the Purdah-there is nothing to show that the cloistering of women was spread in Hindostan by other means than by the force of fashion and imperial prestige". Tofa অন্থমান করিয়াছেন যে, ইসলামধর্মীরা আরবীয় সমাজ হইতে ঐ পর্দাপ্রথা ধর্মের একটি অঙ্গরূপে গ্রহণ করিয়াছিলেন। আবার কাহারো কাহারো মতে, মুদলমানেরা নিজেরাই ঐ প্রথা পারস্ত, চীন বা গ্রীদ হাইতে গ্রহণ করিয়াছিলেন। ভগিণী নিবেদিতা বলেছেন : 'Thus it becomes characteristic of conquering races, and among Hindus is imitated with marked energy by Bengal."-- जनानी छन শাসকজাতি মুসলমানদের নিকট হইতে রাজপুতদের পর বাঙ্গালাই বেশীর ভাগ ঐ অবরোধপ্রথা অন্মকরণ করিয়াছিল। কিন্তু এ-কথাও সত্য যে, কেবল মাত্র শাসকজাতিদের ভয়ে ঐ-প্রথা নৃতনভাবে হিন্দুদের ভিতর প্রবর্তিত হয় নাই, পূর্বেও তাহা প্রচলিত ছিল, কারণ তাহা না হইলে বৌদ্ধসাহিত্যেও উহার কথনই উল্লেখ পাওয়া যাইত না।</p>
+<p>202</p>
+<p>ঐতিহাসিক ভিনসেন্ট স্মিথের অভিমতও তাই। তিনিও 'than it used to be in ancient times' বলিয়া নারীজাতির অবরোধ- প্রথা যে সামান্তভাবে বা অন্ত আকারে হিন্দুসমাজে মোগল রাজত্বের পুর্বেও প্রচলিত ছিল এইকথার ইঙ্গিত করিয়াছেন। তবে তিনি বলিয়াছেন : যদিও কৌটিল্যের অর্থশাস্ত্র প্রভৃতিতে নারীদের অবরোধপ্রথার উল্লেখ কখনও কখনও দেখিতে পাওয়া যায় ('alludes occasionally'), তথাপি বর্তমানে ব্যাপকভাবে যে ঐ প্রথা ভারতীয় সমাজে প্রবেশ লাভ করিয়াছে তাহার প্রধান কারণই-প্রবল পরাক্রান্ত মোগল শাসকদের অত্যাচারের আশান্ধা ('The example of the dominant Muslims.'); বিদেশীয়দের হাত হইতে স্ত্রীলোকদের রক্ষা করিবার জন্য ('to give the female members * * every possible protection against the foreigners' )। হিন্দুবা নিজেরাই আবার ঐ প্রথা অধিকভাবে সমাজে প্রবর্তন করিয়াছিলেন---‘* * made the practice of living 'behind the curtain.' (Vide V. A. smith: The Oxford History of India. p. 261)। कारजहे স্বীকার করিতে হইবে যে, ঐ মুসলমান যুগেই সমগ্র বাঞ্চালায় ও ভারতের স্থানে স্থানে পর্দা বা অবরোধপ্রথা প্রকৃত স্থদুঢ় হইয়া উঠিয়াছিল। আর. পি. মাধানি (R. P. Masani) উল্লেখ করিয়াচেন : 'There was no 'purdah', not seclusion ; the burning of widows on their husband's funeral pyre was unknown' (Vide The Legacy of India, pp. 145-146) হুতরাং এ-কথা নিশ্চিত যে, ঋগবৈদিক যুগে পর্দা বা অবরোধপ্রথার প্রচলন ছিল না।</p>
+<p>205 er Sir M. M. Williams : Brahminism and Hinduism.</p>
+<p>৬৩। স্বামী অভেদানন্দ মহারাজ তাঁহার ‘মাদারছড অফ গডু’ (Motherhood of God, p. 10) পুস্তকে এই সম্বন্ধে উল্লেখ করিতে গিয়া বলিয়াছেন : ‘হিন্দুনারীদের অবস্থা সম্বন্ধে বছরকম গল্পই পাশ্চাত্যদেশবাসীর নিকট হইতে সকলে শুনিয়া থাকিবেন। এইগুলির বেশীর ভাগ অতিরঞ্জিত, কতকগুলি নিছক মিথ্যা এবং কতবস্তুলি হয়তো অর্ধসত্য হইতে পারে’।</p>
+<p>Lectures at Jamshedpur (pp. 7-8) পুন্তকেও স্বামী অভেদানন্দ এই সম্বন্ধে উল্লেগ করিয়াছেন. যেমন : 'বড়ই আশ্চর্যের বিষয় যে, সমুদ্র বা গন্ধার মোহানা হইতে আরম্ভ করিয়া তাহার উৎপত্তিস্থান পর্যন্ত আমি পরিভ্রমণ করিয়া দেখিয়াছি, কিন্তু একটা মাত্র কুন্তীরও কখন কোথায় দেখি নাই ! আর যদিই ইহা সত্য হয় যে, হিন্দুজননীরা তাঁহাদের শিশু-সন্তানগণকে গঙ্গাগর্ভে নিক্ষেপ করিয়া কুন্ডীরদিগকে খাইতে দিতেন তবে জিজ্ঞানা করি যে, তাহা হইলে আমার ত্যায় একজন হিন্দু-সন্তানের পক্ষে কিরপে এই স্থদূর আমেরিকায় আসা সন্তব হইল ? আমিও তো সেই হিন্দু সন্তানগণের মধ্যে একজন ? কাজেই একথা নিংসন্দেহেই বলা যায় না কি. এই সকল আজ্গুবি কাহিনী খুষ্টান প্রচারকদের নিজস্ব এবং উর্বর মন্তিষ্কেরই স্বষ্টবিশেষ ?’</p>
+<p>৬৪। স্বামী অভেদানন্দের 'জামসেদপুর বক্তৃতা' (Lectures at Jamshedpur ), 9° b se Sir M. M. Williams: Brahminism and Hinduism, p. 118.</p>
+<p>200</p>
+<p>991 P. Ramabai: High-caste Hindu Women, p. 26.</p>
+<p>৬৭। এখানে উল্লেখ করা অসমীচীন হইবে না যে, স্বামী অভেদানন্দ মহারাজ ‘হিন্দুধর্মে নারী’ সম্বন্ধে বক্তৃতাটী প্রায় ৩৭ বৎসর পূর্বে আমেরিকায় নিউইয়র্কে প্রদান করিয়াছিলেন। তথনকার হিন্দু- সমাজে স্ত্রীশিক্ষার প্রচলন বর্তমানের মত এত ব্যাপক ছিল না। বর্তমান ভারতে ইহার বিস্তৃতি ও উন্নতি যথেষ্ট হইয়াছে। ভারতের সর্বত্র এখন নারীদের জন্ত সকল রকম বিজ্ঞালয় ও কলেজ স্থাপিত হইয়াছে, অশিক্ষার আন্ধকার ক্রমশ: দুরীভূত হইতেছে বলিলেও অত্যুক্তি হয় না। সার্বজাতিক ভারতীয় নারীরাই এখন সকল রকম ভাষা ও জ্ঞাতব্য বিষয় দক্ষতার সহিত অন্থশীলন করিয়া বিশ্ববিভালয়ের পরীক্ষায় উচ্চস্থান অধিকার করিতেছেন। সাহিত্য, শিক্ষানীতি, অর্থনীতি, গণিতশাস্ত, বিজ্ঞান, দর্শন, ইতিহাস, চারুশিল্প, চিত্রকলা, ভাস্কর্য, সঙ্গীত প্রভৃতি সকল বিষয়েই মনীষার পরিচয় দিয়া সমগ্র বিশ্বের দৃষ্টিকে তাঁহারা আকর্ষণ করিতে সমর্থা হইয়াছেন। ভারতের বাহিরেও হিন্দুনারীর প্রশংসায় আৰু চতুদিক মুখ্যিত। ইংলাণ্ড, আমেরিকা, জার্মানি, ফ্রান্স প্রভৃতি পাশ্চাতোর বিখ্যাত বিশ্ববিত্যালয়গুলির সর্বোচ্চ উপাধি (Doctorate degree) লাভ করিয়া ভারতের জাতীয় গৌরবকে তাঁহারা সত্যই মহিমামণ্ডিত করিয়াছেন। গাগী, মৈত্রেয়ী, অপালা ও বিশ্ববারা প্রভৃতির অপূর্ব উদাহরণকে আবার তাঁহারা প্রাণবান করিতে সমর্থা হইয়াছেন। সমাজ-সংস্কারে, রাষ্ট্রীয় আন্দোলন ও অধিকারে, বৈজ্ঞানিক গবেষণায়, বিচার-বিভাগে, শিক্ষাকেন্দ্র, চিকিৎসায় ও দেশের সর্ববিধ দংগঠনে আজ নারীর অগ্রগামিতা ও অবদানকে ভারতের ভবিষ্যৎ ইতিহাস অবশ্বই স্মরণ রাখিবে; বর্তমান ভারতবাদীও সেইজন্ত</p>
+<p>208 নিজেদের গৌরবান্বিত মনে করে। স্বামী অভেদানন্দ মহারাজ চিরদিনই ছিলেন স্ত্রীশিক্ষার পক্ষপাতী এবং অমুক্ষণই ছিল নারীজাতির উন্নতি ও কল্যাণ-কামনার জন্ত তাঁহার আকাজ্ঞা ও অন্তরাগ। ৩৭ বৎসর পূর্বে তদানীস্তন স্ত্রীশিক্ষার সামান্ত ক্রতকার্যতা দেখিয়াই তিনি যে গর্ব ও আনন্দ অমুভব করিয়াছিলেন, আজিকার এই পরিপূর্ণতা ও গৌরব- সমুজ্জ্বল দিনের চিত্র বর্ণনা করিলে অবশ্রই তাঁহার অগ্নিময়ী বক্তৃতার প্রতিছন্দে ভারতীয় নারীর প্রশংসা আরও সহস্রগুণে মুখরিত হইয়া । তর্যীর্চ</p>
+<p>৬৮। বৈদিক ও বৌদ্ধ যুগে বিশেষ করিয়া স্ত্রীশিক্ষার প্রচলন যে যথেষ্টই ছিল তাহার প্রমাণ সেই সেই সাহিত্য হইতে পাওয়া যায়। দর্শন, পুরান, ইতিহাস, শিল্প, ভাস্কর্য, কলাবিন্তা, এবং ধর্ম ও আধ্যাত্মিকতা বিষয়েও পুরুষদের ত্তায় নারীজাতির অধিকার সমান ছিল। এমন কি কামশান্দ্রের অধ্যয়ন ও ব্যুৎপত্তি লাভেও নারীরা অকুষ্ঠিতা ছিলেন না। মহর্ষি বাৎস্থায়ন তাঁহার কামশান্ত্রে (৩ অ॰ ২ স্থ•) ম্পষ্টভাবে উল্লেখ করিয়াছেন : 'প্রাগ যৌবনাৎ স্ত্রী',--পিতৃগৃহে থাকিয়াই এমন কি নারীরা কামস্থত্র ও ‘তদঙ্গবিহ্যা’ অধ্যয়ন করিতে পারিতেন।</p>
+<p>টীকাকার যশোধরেন্দ্র তাহা সমর্থন করিয়া বলিয়াছেন : ‘প্রাগ্যোবনাং স্ত্রী কামস্ত্রং তদঙ্গবিদ্যাশ্চাধীয়ীত পিতুগৃঁহ এর তরুণ্যাঃ পরিণীতত্বাদস্বতস্ত্রায়াঃ কুতোহধ্যয়নম্ ?’ ইত্যাদি। বাৎস্থায়ন বলিয়াছেন : ‘প্রস্তা চ পত্যুরভি- প্রায়াৎ।’—( ১’৩’৪ ) প্রন্তা অর্থাৎ বিবাহিতা নারীরাও স্বামীর অন্থমতি লইয়া ‘তদঙ্গবিদ্যাশ্চ গীতাদিকাঃ’ শিক্ষা করিতে পারেন।</p>
+<p>পরবর্ত্তী সংস্কৃত সাহিত্য, নাটক ও কাব্য গ্রস্থগুলিতেও নারীশিক্ষার যথেষ্ট প্রমাণ পাওয়া যায়। নৃত্য, গীত, বান্ত ও অন্তান্ত কলাবিভাতেও</p>
+<p>300 প্রাচীনকালে নারীদের সম্পূর্ণ অধিকার ছিল। মহাকবি কালিদাসের রঘুবংশে (৮৬৭) দেখা যায়, কবি অযোধ্যার রাজ্ঞী ইন্দুমতীকে ললিতকলাবিত্যায় তাঁহার স্বামী মহারাজ অজের প্রিয়শিষ্যা বলিয়া বর্ণনা করিয়াছেন। যেমন, ‘গৃহিণী সচিব: সথী মিথ: প্রিয়শিষ্যা ললিতে কলাবিধৌ।' বিক্রমোর্বশী-নাটকে (৪র্থ অঙ্কে) আছে, চিত্রলেখা সহজন্তার সহিত অভিনয়মঞ্চে প্রবেশ করিয়া দ্বিপদিকা, খণ্ডধারা প্রভৃতি গীতি, ককুভরাগ ও থুরক নামক নৃত্য করিয়াছিলেন। ভারতীয় নাট্যশাস্ত্র ও সঙ্গীতরত্বাকর প্রভৃতি গ্রন্থে এই সমস্ত গীতি, রাগ ও নৃত্যের পরিচয় পাওয়া যায়। অভিজ্ঞান-শকুন্তলায় ( প্রন্থাবনা ) উল্লেখ আছে, স্ত্রধরের উত্তরে নটী ‘অধ কদমং উণ উহুং অধিকরি অ গাইস্সমৃ’—তবে কোন ঋতু অবলম্বন করিয়া আমি সঙ্গীত করিব জিজ্ঞাসা করিয়া পরে স্তত্রধরের ইঙ্গিতে ‘ইশীসিচুম্বিআইং * * * ’ ইত্যাদি গান করিয়াছিলেন। মালবিকাগ্নিমিত্রম্-নাটকে ( ৩ অঙ্ক ) দেখা যায়, বকুলা মালবিকাগ্নিকাকে নৃত্যের কথা বলিতেছেন। তাহা ছাড়া ভারতীয় নাট্যশান্ত্রেও পুরুষ ও নারীদের উপযোগী তাণ্ডব ও লাস্থ ভেদে নৃত্যকে হুইভাগে বিভক্ত করা হইয়াছে দেখা যায়। সঙ্গীত সম্বন্ধেও তাই। মহাদেব স্বৃষ্টির প্রভাতে অঘোরাদি পঞ্চমুখ দিয়া ভৈরবাদি পঞ্চরাগ স্বষ্ট করিলে পার্বতীও নটনারায়ণ নামে একটা অপূর্ব রাগের স্বষ্ট করিয়াছিলেন।</p>
+<p>নারীদের নৃত্যগীত অন্নশীলন বিষয়ে নট গাঙ্গো (গাঙ্গোক) রচিত কয়েকটা লোক সহজিকর্ণামৃতেও দেখা যায়। প্রাচীনকালে নৃত্য-গীত চর্চা বা নটবুত্তি যাহারা করিতেন সমাজে তাঁহারা নিন্দনীয়া ছিলেন না। জয়দেবপত্নী পদ্মাবতী যে নৃত্য-গীতে পারদর্শিনী ছিলেন তাহারও উল্লেখ আছে। সকন্তভোদয়ায় দেখা যায, লক্ষণসেনদেবের সভায় গালে। নটের</p>
+<p>وەد 🚺 পুত্রবধু বিত্যৎপ্রভা স্থমধুর সঙ্গীত করিয়াছিলেন। শাস্ত্রসঙ্গত রাগ- বাগিণীর পরিচয় তদানীস্তন সমাজে নারীরা ভালভাবে জানিতেন। রূপরাম তাঁহার ধর্মমঙ্গলে ‘তাগুব’ ও ‘নটীনৃত্য’-এর পরিচয় দিয়াছেন। অনেকের মতে তাহা অভিজাতবংশীয় নারীদের ভিতর নাকি প্রচলিত ছিল না। রূপরাম রাজদরবারে গৌড়নিবাসিনী সনকা নটীর নৃত্য- গীতের উল্লেখ করিয়াছেন (দীনেশচন্দ্র সেন : বাংলার ইতিহাস)। এ'ছাড়া ডা: আল্টেকর প্রণীত The Position of Women in 'Hindu Civilisation (1938) পু: ২১৩—২১৭ এবং স্বামী প্রজ্ঞানানন্দ প্রণীত “রাগ ও রূপ” পুস্তক দ্রষ্টব্য।</p>
+<p>ইহা ছাড়া নারীদের কলাবিত্যা ও শিল্পে যে সম্পূর্ণ অবিকার ও পাৱদর্শিতা ছিল তাহা বৈদিক সাহিত্যেও যথেষ্ট প্রমাণ পাওয়া যায়। শ্রদ্ধেয় শ্রীরাধাকুমুদ মুথোপাধ্যায় উল্লেখ করিয়াছেন : বেদ এবং সংহিতায় নারীদের শিল্পচাতুর্যের কথা আছে এবং তাঁহাদের সম্বন্ধে ‘রজয়িত্রী’— ছাঁচ নির্মাণকারিণী, ‘পেশস্কারী’—স্চীকর্মকুশলা, ‘কণ্টকীকারী’—কণ্টক নির্মানকারিণী এবং ‘বিদলকারী’--গৃহস্থালী ব্যবহার্য বস্তু নির্মাণকারিণী প্রভৃতি শব্দগুলি ব্যবহৃত হইয়াছে (Vide R. K. Mookerji: Hindu Civilization, p. 97) । সংস্কৃতির অর্ণময় যুগ বৌদ্ধযুগের কথা অবশ্য স্বতন্ত্র। ডাঃ বিমলাচরণ লাহা মহাশয় তাঁহার প্রসিদ্ধ ‘বৌদ্ধ- রমণী’ পুস্তকে (পৃ ৮২-৮৮) উল্লেখ করিয়াছেন : ‘বৌদ্ধযুগের অনেক রমণী শিক্ষা-দীক্ষায় তাঁহাদের পুরুষ-ভাতাদেরই সমকক্ষ ছিলেন।’ বৌদ্ধ- সাহিত্যে উল্লেখ আছে: থেরীগাথার অপূর্ব শ্লোকগুলি বিহুষী বৌদ্ধ নারীদের দ্বারা রচিত। ‘স্থকা নামী একজন ভিক্ষনী রাজগৃহের এক বৃহৎ জনতার সম্মথে ধর্ম সম্বন্ধে বক্তৃতা করিয়াছিলেন' ( সংযুক্তনিকায়,</p>
+<p>509 ১ খ', পৃ' ২১২-২১৩)। 'ক্ষেমা বিনয়গ্রন্থ উত্তমরূপে আয়ত্ত করিয়া- ছিলেন ' * * 'ভদ্ধা কুণ্ডলকেশা সংসার ত্যাগ করিয়া নিগঠ সম্প্রদায়ে প্রবেশ করেন। * * তর্কে সারিপুত্ত অন্ত কেহ তাঁহার সমকক্ষ ছিল না' ( থেরীগাথাভায়, প্: ১৯)। * * 'ধম্মদিয়া বৌদ্ধ- দর্শনে স্নপণ্ডিতা ছিলেন ( মঝুঝিম-নিকায়, ১ খ• )। তিনি বিনয়গ্রন্থও বিনয়গ্রন্থও বিশেষভাবে আয়ত্ত করিয়াছিলেন' ( দীপবংস ১৮ পর্ব )। * * শ্রাবন্ডীর জনৈক উপাসকের কন্সা লতা বিশেষ জ্ঞানী ও বুদ্ধিমতী ছিলেন (বিমানবথ ভাষ্য, পু ১৩১)। ‘সঙ্ঘমিত্তা ত্রিবিধ বিজ্ঞানে পারদর্শিনী ছিলেন। যাহবিছাতেও তাঁহার বিশেষ অভিজ্ঞতা ছিল’ ( দীপবৎস, ১৫ পর্ব)। * * ‘অঞ্চলি ছয়টী অলৌকিক গুণ এবং মহান দৈবশক্তির অধিকারিণী ছিলেন। বিনয়পিটকেও তাঁহার অসাধারণ ব্যুৎপত্তি ছিল। * * তিনি অন্তরাধাপুরে ১৬ হাজার ভিক্ষনীসহ গমন করিয়াছিলেন এবং বিনয়পিটক হইতে শিক্ষাদান করিয়াছিলেন।’ * * 'উত্তরা ত্রিবিধ বিজ্ঞান আয়ত্ত করিয়াছিলেন এবং যাহবিচ্চা সম্বন্ধেও তাঁহার গভীর জ্ঞান ছিল।’ * * ‘সীবলা এবং মহারুহা অনুরাধাপুরে বিনয়-পিটক, স্বত্ত-পিটকের পাঁচখানি গ্রন্থ এবং অভিধমের সাতথানি গ্রন্থের অধ্যাপনা করিতেন।’ * * ‘হেমা ত্রিবিধ বিজ্ঞানে পারদর্শিনী ছিলেন' ( দীপবংস ১৫ প°)।' * * 'অগ্গমিত্তা তিবিধ বিজ্ঞান আয়ত্ত করিয়াছিলেন। * * ‘চুলনাগা, ধল্লা, সোণা, মহাতিস্সা, চুলস্তমনা এবং মহাস্বমনা প্রভৃতি নারীগণ শিক্ষিতা * এবং শান্তজ্ঞা ছিলেন।’ * 'নন্দুত্তরা বিদ্যা ও শিল্পে পারদর্শিনী ছিলেন ( থেরীগাথাভাস্থ, পু ৮৭)।'<sup id="fnref:p177-1"><a class="footnote-ref" href="#fn:p177-1">6</a></sup> অগ গিমিতা, পদাদপালা, দোমা, গিরিদ্ধি দাসী, ধমা, স্থমনা, মহাদেবী, পত্না প্রভৃতি বিহুষী রমণীগণেরও উল্লেখ পাওয়া যায়। (বিস্তৃত विवर्ग ‘(रोफर्र्र्भगी’ उद्ये ) !</p>
+<p>৬৯। স্বামী অভেদানন্দ মহারাজ তাঁহার Doctrine of Karma পুন্তকে ( প° ৮৬) উল্লেখ করিয়াছেন: 'We can safely say that there is such a thing as absolute freedom, which will be attained sooner or later as the ultimate purpose of every human life.'- ইহা অতীব সত্য যে, পরমপুরুষার্থ বলিয়া সংসারে এক দিবাবস্তু আছে; শীঘ্রই হউক আরু বিলম্বেই হউক, মামুষ একদিন সেই মুক্তিরূপ চরমলক্ষ্যে উপনীত হইবে।</p>
+<p>প্রকৃতপক্ষে মুক্তির অধিকারী সকলেই, ইহার মধ্যে স্ত্রী-পুরুষ ভেদ বলিয়া কোন-কিছু নাই। উপনিষদে বলা হইয়াছে : 'নৈব স্ত্রী ন পুমানেষ ন চৈবায়ং নপুংসক:। যদযচ্ছরীমাদত্তে তেন স বক্ষাতে। ( শ্বেতাখতর ৫.&gt;•); অর্থাৎ প্রাণীমাত্রেই পারমার্থিকী দৃষ্টিতে স্ত্রীও নয়, পুরুষও নয়, কর্মারুদারে যে যে শরীর গ্রহণ করে, সেই সেই শরীরামুসারে তাঁহারা স্ত্রী-পুরুষ বলিয়া প্রতীত হয় মাত্র। খেতাখতর উপনিষদে (৪'৩) দেখা যায় : 'জ: স্ত্রী জ্বং পুমানসি জ্বং কুমার উত বা কুমারী।'---আত্মা স্ত্রী, পুরুষ, কুমার, কুমারী ও বুদ্ধ সবই। জীব আত্মা বা ব্রন্ধচৈতন্ত ছাড়া অন্ত কিছু নয়, ‘কালেনাত্মনি বিন্দৃতি’ --- যথাসময়ে বিশ্বতির গর্ভ হইতে নিজের শ্বরণকে সে চিনিতে পারিবে এবং এই প্রত্যাভিজ্ঞা বা জ্ঞানলাভ হিন্দুধর্ম কেন, সকল ধর্মেরই চরমলকা।</p>
+<p>গীতা, উপনিষদ প্রভৃতি সমন্ত ধর্মশান্ত্র নারীকে পুরুষের ক্সায়</p>
+<p>202 সমান অধিকার দান করিয়াছে। গীতায় আছে : ‘মাং হি পা ব্যাপার্শ্বিত্য যেহপি স্থা: পাপযোনয়:। দ্বিয়ো বৈশ্বান্তথা শুদ্রান্তেহপি যান্তি পরাং গতিম 🛯 ( ৯'৩২ )—‘হে পার্থ, যাহারা অসংকুলজাত, সেই সকল স্ত্রী, বৈশ্য ও শূদ্রগণও আমাকে আশ্রয় করিয়া পরাগতি লাভ করিয়া থাকে।' এখানে 'পাপযোনয়:' ( অন্ত্যজাদয়: ) বলিয়া পরবতী oo आां 'भूनर्वाञ्चनाः भूनााः' अर्था 'भूनार्यानयः' वनाय (वन এकट्रे বিচারবৈষম্য দেখানো হইয়াছে বলিয়া মনে হয়, কেননা স্ত্রী, শুন্ত, বৈশ্ত প্রভৃতিকে নিমন্তরে ফেলিয়া ব্রাহ্মণ, ব্রাঙ্কা, ঋষি প্রভৃতিকে পুণোর অধিকার দেওয়া হইয়াছে। কিন্তু এই বৈষম্য ঠিক নয়, কারণ ‘তথা স্তিয়: শুদ্রা:' বলিতে শ্রীধর স্বামী, মধুহুদন ও আচার্য শংকর প্রভৃতি সকলে ‘অধ্যয়নরহিতা:’. ‘বেদপাঠরহিতা:’ এইরপ অর্থ করিয়াছেন। পুনরায় ‘চেৎ স্নতরাচারো’ বলিয়া ৩১ শ্লোকে ‘ক্ষিগ্রুং ভববি ধর্মাত্মা শখচ্ছান্তিং নিগচ্ছতি’ প্রভৃতি কথার উল্লেখ করা হইয়াছে। এখানে সামাজিক বৈষমোর থাতিরে অধিকারী নির্দেশ করাই গীতার উদ্দেশ্স, নচেৎ ‘সর্বভূতস্থিতং’ যো মাং’ ( ৬৩১) ‘জীবনং সর্বভূতেষু’ ( (৭.৯), ‘বীজং মাং সর্বভূতানাং' ( ৭'১০), 'নারীণাং শ্বৃতির্মেধা ধ্বতি: ক্ষমা' ( ১০'৩৪), 'সর্বত: পাণিপাদং তৎ * * সর্বমারুত্য তিষ্ঠতি' ( ১৩'১৩ ) 'প্রকৃতিং পুরুষকৈব 🔹 🛪 রিদ্ধি’ ( ১৩.১৯ ), ‘ঈশ্বর: সর্বভূতানাং হুদ্দেশে’ ( ১৮.৬১ ) প্রভৃতি কথা কথনই শ্রীক্বফ গীতায় উল্লেখ করিতেন না, কেননা তিনি নিজেই আবার বলিয়াছেন : ‘সমোহহুং সর্বভৃতেষু’ (৯.২৯)—কি পুরুষে, কি নারীতে, এবং এমন কি সমস্ত জীবজগতে ঈশ্বর (আমি) সমান প্রকাশ- শীল—‘একন্তথা সর্বভূতাস্তরাত্মা রূপং রূপং প্রতিরূপ:’। কাহারো উপর আমার হিংসা বা বেশী ভালবাসা নাই—‘ন মে দ্বেগ্রোহন্ডি ন প্রিয়:। স্থতরাং</p>
+<p>180 খুষ্টান মিশনারীদের মতে, যদি নারীদের আত্মা বলিয়া কিছু না থাকে, তবে তাহা কাঠ, পাথরের ক্রায় বস্তুও হইতে পারে না, কারণ ‘যদিদং কিঞ্চ জগৎ সর্ব: প্রাণ এজতি নি:স্তম্প (কঠ তং২), মুখ্যপ্রাণ-রূপী আত্মা হইতে বিশ্বচরাচর উদ্ভত বা স্বষ্ট হইয়াছে ; ‘গুহহিতং গহ্বরেষ্ঠং পুরাণম’ (কঠ°২·১২)—নিখিল চরাচরের অন্তরে একমাত্র চৈতত্যময় আত্মাই বিরাজিত। এই আত্মাই চণ্ডীতে 'ত্বং স্ত্রী স্বমীশ্বরী ত্বং হ্রী: * * পরা পরাণাং পরমা অমেব পরমেশ্বরী’ (১৭৭৯, ৮২)। আব্যাই ‘ল্লিয়ঃ সমন্তা: সকলা জগৎস্থ' ( ১১.৬)---সমগ্র জগতের আন্তাশক্তিম্বরপিণী। স্নতরাং বিশের নারীজাতি জগৎকারণ পরমেশ্বর হইতে ভিন্ন নন, কিন্তু ‘আধারভূতা জগতন্থমেকা’ ( ১১’৪)—জগজ্জননী পরমেশ্বরী, সর্ব জগতস্বরপিণী। হিন্দুর চক্ষে জড় ও চৈতত্য-spirit এবং matter ভিন্ন নয়, একেরই চ্রই রূপ, শ্রীরামরুষ্ণের কথায—‘টাকার এপীঠ আর প্রপীঠ।' প্রাণময় ও চৈতন্তময় যখন বিশ্বচরাচর, তখন 'পূর্ণস্থ পূর্ণমাদায় পূর্ণমেবাবশিষ্যতে,'--অথণ্ডের অংশ কল্পনা করিলেও হিন্দুর অন্তৃতিপূর্ণ চক্ষে তাহা এক ও অথণ্ড, স্নতরাং চিরপবিত্রা নারীজাতি কেবল প্রাণহীনা, অনাত্মা এবং মুক্তির অনধিকারিণী একথা মোটেই যুক্তিসন্ধত নয়। হিন্দুধর্ম তাই চিরদিন নারীজাতিকে শ্রদ্ধা ও পূজার আগন দিয়া আসিয়াছে এবং ইহাই তাহার বৈশিষ্ট্য ও আদর্শ।</p>
+<p>৭০। মহাপ্রজাপতি গোতমী বুদ্ধের ধাত্রীমাতা। তিনি প্রব্রজ্যা গ্রহণের জন্স কপিলাবস্তুর নিগ্রোধ-আরামে বুদ্ধদেবের নিকট উপনীত হইলে ভগবান বুদ্ধ তাঁহাকে প্রতিনিবৃত্ত করেন। পরিশেষে প্রিয় শিষ্য আনন্দের অন্তরোধে বদ্ধদেব সন্মত হন. কিন্তু আনন্দকে উদ্দেশ করিয়া তিনি বলিয়াছিলেন: ‘হে আনন্দ, মহাপ্রজাপতি গোতমী যদি প্রধান আটটা অমুশাসন পালনের</p>
+<p>383 প্রতিশ্রুতি দান করেন তবে তিনি দীক্ষিতা হইয়াছেন মনে করা যাইতে পারে ৷’ ইহার পর মহাপ্রজাপতি গোতমী প্রধান আটুটী অন্তশাসন পালনে প্রতিশ্রুতা হইয়া বৌদ্ধখর্মে দীক্ষিতা হন এবং তাঁহার সহিত আরও পাঁচশত শাক্য রমণী বৌদ্ধসংঘে প্রবেশ করিয়া দীক্ষা গ্রহণ করেন। তাহার পর মহাপ্রজাপতি বুদ্ধের সন্মুথে গমন করিয়া এক পার্শ্বে দণ্ডায়মান হইলে ভগবান তথাগত তাঁহাকে ধর্ম সম্বন্ধে উপদেশ</p>
+<p>প্রদান করিলেন। মহাপ্রদ্বাপতি শীন্তই প্রাথমিক এবং বিশ্লেষাত্মক জ্ঞানের সহিত অর্হত্ত লাভ করিয়াছিলেন। অন্ত পাঁচ শত ভিক্ষণী নন্দকের উপদেশ শ্রবণ করার পর চয়টি শাখার প্রাথমিক জ্ঞান অর্জন করেন’ ( ७ा: भौविमनां हवन नाहा: 'वोकवमनी', 9. 202-200 छहेवा)।</p>
+<p>বৌদ্ধসাহিত্যে দেখা যায় যে, শাক্যবংশীয় আরও অনেক রমণী ষেমন, তিস্সা, ধীরা, মিন্তা ভদ্দা, উপসমা প্রভৃতি মহাপ্রজাপতির সহিত সংসার ত্যাগ করিয়া বৌদ্ধসংঘে প্রবেশ লাভ করিয়াছিলেন।</p>
+<p>অনেকের অভিমত যে, বৌদ্ধসংঘে নারীর প্রবেশলাভ বৌদ্ধ- ধর্মের অবনতির একটা প্রধানতম কারণ। পরবতী কালে ইহার জন্মই নাকি বৌদ্ধধৰ্ম ও সংঘে নানারপ দৈৱ ও মানি প্রবেশ করিয়াছিল (ভিক্ষণীপ্রতিমোক্ষ দ্রষ্টব্য)। এমন কি মহাপ্রজাপতি গোতমীকে সংঘ প্রবেশের অন্তমতি দিবার পর ভগবান বুদ্ধ নিষ্ণেই আনন্দকে ভবিষ্যদ্বাণী করিয়াছিলেন : ‘হে আনন্দ, যেহেতু রমণীরা সন্ন্যাস গ্রহণে অন্তমতি লাভ করিয়া সংঘে প্রবেশ লাভ করিল, সেইহেতু এই পবিত্র ধর্ম হাজার বংসরের পরিবর্তে পাঁচ শত বংসর মাত্র স্থায়ী লাভ করিবে’ ( বিনয়- পিটক, ৩ খ° পৃ ৩২৫-৩২৬ দ্রষ্টব্য )।</p>
+<p>ভগবান তথাগতের ভবিষ্যদ্বাণী সফল হইলেও অনেকে বলেন. বৌধ-</p>
+<p>285 সংঘে নারীরা প্রবেশ করার জন্তু ধর্ম ও সংঘের অসাধারণ প্রসারতা লাভ হইয়াছিল। ডা: এনিলিনাক্ষ দত্ত উল্লেখ করিয়াছেন : 'The part played by woman in the spread of Buddhism cannot be ignored or brushed aside as of little importance' (Vide Dr. N. K. Dutt: The Spread of Budhism. pp. 72-77); अर्था९ नादीता সংঘে প্রবেশ করিয়া বৌদ্ধধর্মের যতটক কল্যাণসাধন করিয়াছিলেন ভাহা একেবারে অস্বীকার করিলে চলিবে না। তিনি বলিয়াছেন, বহুক্ষেত্রে দেখা গিয়াছে, একমাত্র নারীদের প্রভাবেই তদানীস্তন সমগ্র পরিবার একেবারে বৌদ্ধর্ঘ্যে দীক্ষিত হইয়াছে। বিশাখা ও অম্বাপালীই তাহার জলস্ত নিদর্শন। অনাথপিগুকের কন্সার প্রভাবে সমগ্র অঙ্গদেশে বৌদ্ধধর্ম বিস্তার লাভ করিয়াছিল। উদেন পত্নী রাণী সমাবতার দৃষ্টান্তও তাই। এজন্য ডা: দন্ত স্বীকার করিয়াছেন: 'The Bhikkunis thus carried the light of the new religion from house to house and helped the spread of Buddhism far and wide' (Ibid., p. 77)। नादी (मन्द्र अग्रूट अक्रुड भक्रुड भक्रुड भक्रुड भक्रुड भक्रुड भक्रुड भक्रुड भक्र সমগ্র ভারতে এবং স্থদুর ভারতেতর প্রদেশে অতি শীঘ্র এত ব্যাপকভাবে প্রসারতা লাভ করিয়াছিল। পণ্ডিত কার্ণের অভিমতও তাই (Vide Kern: Mannual of Indian Buddhsim, pp. 37-38)। इंश চাডা ডা: দত্ত উল্লেখ করিয়াছেন : 'Not only did it afford relief to many a woman * * but it also recognised the dignified position in which the women had claim to be placed along with the men through the implication that they were as much eligible to the making of efforts</p>
+<p>180 for spiritual emancipation as the males' (Ibid. p. 77) ইহা সত্য যে, বৌদ্ধসংঘে নারীরা প্রবেশ লাভ করায় নৃতন করিয়া সমগ্র হিন্দুসমাজে আবার পুরুষের সহিত সর্ববিষয়ে নারীদের সমান অধিকারের<sup id="fnref:p183-1"><a class="footnote-ref" href="#fn:p183-1">7</a></sup> রামায়ন ও মহাভারত হইতে বহুলভাবে প্রমাণ করিতে পারা যায়। রামায়নের অরণ্যকাণ্ডে শ্রীমতী শবরীর উল্লেথ আছে। ইনি ‘চীরক্লফা- জিনাম্বরা’, ‘জটিলা’ (৭৪৩), ‘সিদ্ধা’, ‘সিদ্ধসম্মতা’ ‘বুদ্ধা’ ও ‘তাপসী’ ( ٩৪'১০ ) ছিলেন। * * * মহাভারতের অন্তশাসনপর্বে অষ্টাবক্ত-বুদ্ধা- সংবাদে জানা যায়, বুদ্ধা অষ্টাবক্রকে বলিতেছেন: 'কৌমারং ব্রহ্মচর্যং মে কত্যৈবাস্মিন সংশয়: । পত্নীং কুরুম্ব মাং বিপ্র লেদ্ধাং বিজহি মা মম ॥ মহাভাৱতে, শল্যপর্বেও (৫৫.৬-৭) দেখা যায়, মহাত্মা শান্তিলোর কন্সা কৌমারী ব্রহ্মচারিণী ছিলেন। এ শল্যপর্বেই (৫৩'৭,৯) আছে, মহর্ষি গ্যার্গের কন্তা ব্রহ্মচারিণী ছিলেন। শান্তিপর্ব ৩২৫ অধ্যায়ে ভিক্ষুকী স্থলভার নাম পাওয়া যায় এবং আশ্বলাহন-গৃহুস্তু ৩'৪'৪ দ্রষ্টব্য (শান্ত্রী: ভিক্ষু-ভিক্ষুণীপ্রাতিমোক্ষ, পৃ° ৫১-৫২)। শ্রদ্ধেয় শান্ধী মহাশয় বলিয়াছেন ‘ভিক্ষুণী অর্থাৎ শাক্য ভিক্ষুণীর স্ঠেষির পূর্বে যে অন্তান্ত সম্প্রদায়ের আরো সন্নাসিনী ছিল, * * ইহা স্পষ্টই জানা যাইবে। ত্রিপিটকেরই অন্তান্ত লিখায় ইহা আরো সমর্থিত হয়।' তিনি আবার উল্লেখ করিয়াছেন: জৈন-সন্ন্যাসিনীরা অজ্জা অর্থাৎ আর্যা বা আর্থিকা নামে প্রসিদ্ধা। আবার ভিক্ষুণী নামেও ই হারা প্রসিদ্ধা ছিলেন ( আচারাঙ্গস্তু, ২'১'১'১ ইত্যাদি)। জিনদেন ক্নত মহাপুরাণে পাওয়া যায়, প্রথম তীর্থকর ঋষভদেবের সময় ব্রাহ্মী ও স্থন্দরী নামী হুই ভগিনী সন্ন্যাস গ্রহণ করিয়াছিলেন। * * রাজা চেতকের কন্সা মহাবীরের শিষ্যা ও ব্রন্সচারিণী ছিলেন। ইনি আবার ৩৬০০০ সহস্র আর্যা বা ভিক্ষুণীর অধ্যক্ষা (গনিণী) ছিলেন। দ্বিতীয় তীর্থঙ্কর অজিতনাথের ৩২০,০০০ জন ভিক্ষুণী শিষ্যা ছিল। গুণভন্দ ব্লুত উত্তরপুরাণে অন্সান্স তীর্থম্বরদেরও এইরূপ অসংখ্য ভিক্ষুণীর উল্লেখ আছে।</p>
+<p>শ্রদ্ধেয় শ্রীরাধাকুমুদ মুথোপাধ্যায় মহাশয় বলেন, গ্রীক ঐতিহাদিকেরা এই সমস্ত হিন্দু-সন্ন্যাসিনীদের কথা অবগত ছিলেন। তিনি উল্লেখ করিয়াছেন: "A point of interest is that 'women are permitted to share in the philosophic life' with the ascetics on condition that they 'observe sexual continence like the men' [ Megasthens Fragment 40 ]. This is olso observed by Nearchus and Strabo [XV, C. 718]" -(Vide Mookerii: Hindu Civilization, p. 312))</p>
+<p>৭১। ইহার যুক্তিপূর্ণ কারণ সম্বন্ধে বলিতে গিয়া স্বামী অভেদানন্দ মহারাজ তাঁহার Motherhood of God পুন্তকে (প° 8-৫) উল্লেখ করিয়াছেন: ‘যত বেশী আমবা উপলন্ধি করিব যে, ঈশ্বর কেবল বিশ্বোতীর্ণ (transcendent) নন, তিনি বিশ্বভূত (immanent) এবং চরাচরাত্মক এই প্রকৃতিরূপে প্রকাশিত, ততই আমরা বৃঝিব যে, ঈশ্বর যেমন জগংপিতা তেমনি জগনাতাও বটে। যখন আমরা প্রত্যক্ষ করি. পুরুষ বা শ্রষ্টা ইহতে প্রকৃতি বা স্বৃষ্টি সম্পূর্ণ অভিন্ন-প্রকৃতি জড়া ও শক্তিহীনা নন, কিন্তু আন্তাশক্তিরপিণী তথনি বুঝি যে, ঈশ্বর পরিপূর্ণ, এক ও অন্বিতীয়; তিনি পুরুষ এবং ন্ত্রী চুই। এই স্বয়ংপ্রকাশ চৈতন্তই অনন্ত শক্তিম্বরপিণী প্রকৃতিরপে আমাদের জগজ্জননী।</p>
+<p>৭২। ছং স্ত্রী ড্বং পুমানসি ছং কুমার উত বা কুমারী।</p>
+<p>ত্বং জীর্ণো দণ্ডেন বঞ্চলি ত্বং জাতো ভবদি বিশ্বতে, थः ॥</p>
+<p>—শ্বেতাশ্বতর উ° ৪.৩</p>
+<p>৭৩। গীতার যিনি 'মম যোনির্মহন্ব হ্ন' (১৪.৩), তিনিই বিশ্বচরাচরের গর্ভস্বরূপা প্রকৃতি। চণ্ডীতে ই হাব্দেই রাজা স্থরত ‘কা হি সা দেবী</p>
+<p>286 মহাময়া' ( ১:৬০) বলিয়া জানিতে চাহিয়াছেন। মেধ্য ঋষি তাঁহারই পরিচয়ে বলিয়াছেন: ‘নিতৈব সা জগন্ম তিস্তয়া সর্বমিদং ততম’ (১.৬৪)। ইনিই বিশেশবী, জগদ্ধাত্রী ও ভগবতী ( ১'৭০-৭১ ), ইনিই স্বাহা, মধা ও বষ্টকারা (১:৭৩) এবং ইনিই মহাবিছা, মহামায়া (১:৭৭) ও প্রকৃতি (১.৭৮)। ই হাকেই চণ্ডীতে পরিপূর্ণভাবে উল্লেখ করা হইয়াছে: ‘সর্বাশ্রদ্রাখিলমিদং জগদংশভূতমব্যাকৃতা</p>
+<p>পত্রমা প্রকৃতিস্থমান্তা' ( ৪.৭)।</p>
+<p>এই প্রকৃতিই অদৈত বেদান্তের অব্যক্ত, প্রজ্ঞা ও বিশুদ্ধসত্বপ্রধান ঈশ্বর। তন্ত্রের ইনিই মহাময়া. ই হাকেই আবার অনির্বাচনীয়া বলা হইয়াছে। ঈশ্বর অব্যক্ত বা মহামায়া যখন স্থন্মাকারে ব্যক্ত÷ হন তথনি তিনি হিরণ্যগর্ভ ব্রহ্মা--প্রজাহুষ্টির অধিপতি; এইজন্স হিন্দুরা নিত্যা মহামায়াকে ব্রহ্মারও জননীরপে কল্পনা করিয়া থাকেন। চণ্ডীতে ই হাকে তাই বলা হইয়াছে ‘ত্বয়ৈব ধাৰ্যতে সৰ্বং ত্বয়ৈ তৎ সন্ধাতে জ্বগৎ। তয়ৈতৎ পাল্যতে দেবি' (&gt;'٩৫) এবং 'যন্থা: প্রভাবমতুলং ভগবাননস্তো, ব্রন্ধা হরশ্চ ন হি বক্তুমলং বলঞ্চ' ( ৪'৪),-ব্রন্ধা বিষ্ণু, শিবও যাহার শক্তি বর্ণনা করিতে পারেন না।</p>
+<p>981 5va 22.0-6</p>
+<p>৭৫। মহামায়ার এই প্রসন্নতা-লাভই গীতার 'প্রসাদমধিগচ্ছতি' (২.৬১), 'আপর্যমাণচলপ্রতিষ্ঠং' (২.৭০) 'স গুণান সমতীত্যৈতান ব্ৰহ্মভু র কল্পতে' (১৪·২৬) এবং 'ততো মাং তত্ত্বতো জ্ঞাত্বা বিশতে' (১৮·৫৫) প্রভৃতি কথার পরিপূর্ণতারূপ স্থিতপ্রজ্ঞত্ব-প্রাপ্তি। এই 'প্রসাদ'' লাভ হইলে 'সর্বতঃখানাং হানিরস্তোপজায়তে'--মাহুষের সমস্ত ড:খ বা বন্ধন দুর হইয়া যায় এবং ‘বুদ্ধি: পর্যবতিষ্ঠতে’---বুদ্ধি বা</p>
+<p>289 শুদ্ধসত্ত্বে প্রকাশ হয়। আচার্য শংকর এইজন্ত এখানে প্রসন্ন- চেতন:'-শব্দের অর্থ করিতে গিয়া বলিয়াছেন: 'স্বস্থাস্ত:করণস্থ'। এখানে মাহুষ 'আকাশম ইব 🗰 🗮 আত্মস্বরপেণ এব নিশ্চলীভবতি' ---উপশাস্ত হইয়া থাকে। প্রসন্নতার প্রকৃত অর্থ অস্তাকরণের স্বরূপ অবস্থায় স্থিতি। এই অন্ত:করণ একদিকে ঈশ্বর, চৈতন্ত, বুদ্ধি, প্রাণ, প্রজ্ঞা, অব্যক্ত, নাদ ও জীবরূপে প্রতিভাত এবং অন্তদিকে সর্বোপাধিবিহীন নিচ্চল পরত্রন্ধস্বরূপ। ইনিই সমষ্টিতে বিভা বা পরাপ্রকৃতি—'বিভা: সমস্তা:' এবং ব্যষ্টিতে পৃথিবীর নমন্ড নারীজাতি—‘স্তিয়: সমন্তা: সকলা জগৎস্থ।’ অন্ত:করণের বিশ্বুনিই रुष्टि ७ इ: थ धतः जाहात्रहे अनत्रजाय ना चक्र भावकांग्र हय खान लाख, শাস্তি ও মুক্তি। এজন্স মহামায়াকে এথানে বলা হইয়াছে—‘থং বৈ প্রসন্না ভূবি মুক্তিহেতু:,'--হে দেবী, আপনি প্রসন্না হইলে সকলে পরমা মক্তি লাভ করিয়া থাকে।</p>
+<p>286</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0116.jpg" alt="Page 116 of the scan: a picture, a plate or a page with little text." loading="lazy" width="519" height="754">
+<figcaption><strong>Scan page 116.</strong> Page 116 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0117.jpg" alt="Page 117 of the scan: a picture, a plate or a page with little text." loading="lazy" width="519" height="754">
+<figcaption><strong>Scan page 117.</strong> Page 117 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0188.jpg" alt="Page 188 of the scan: a picture, a plate or a page with little text." loading="lazy" width="519" height="754">
+<figcaption><strong>Scan page 188.</strong> Page 188 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0189.jpg" alt="Page 189 of the scan: a picture, a plate or a page with little text." loading="lazy" width="519" height="754">
+<figcaption><strong>Scan page 189.</strong> Page 189 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0190.jpg" alt="Page 190 of the scan: a picture, a plate or a page with little text." loading="lazy" width="519" height="754">
+<figcaption><strong>Scan page 190.</strong> Page 190 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0191.jpg" alt="Page 191 of the scan: a picture, a plate or a page with little text." loading="lazy" width="519" height="754">
+<figcaption><strong>Scan page 191.</strong> Page 191 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0192.jpg" alt="Page 192 of the scan: a picture, a plate or a page with little text." loading="lazy" width="519" height="754">
+<figcaption><strong>Scan page 192.</strong> Page 192 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 116–192 of the <a href="https://archive.org/details/in.ernet.dli.2015.357220">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p121-1">
+<p>হয় নাই তাহা কে অস্বীকার করিবে ? এ’ সম্বন্ধে ডা: এ. এস. আলটেকর প্রণীত The Position on Women in Hindu Civiliation ( 1938 ), প° ৩৯৮-৪•১ স্ত ষ্টব্য ৷&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-1">
+<p>বভূবিথ’—যন্তে স্ত্রীলোকও ব্রহ্মা হইতে পারিত। ব্রহ্মা অর্থে যজ্ঞকালে সর্ববেদীয় ঋষ্কিদের ভুল-ভ্রান্তি দেখাইবার বা সংশোধন করিবার জন্ত সর্বোপরি প্রধান ঋত্বিক। যজ্ঞকালে স্ত্রীলোকের স্থান থাকিত দক্ষিণদিকে 'শ্রাদ্ধে যজ্ঞে বিবাহে চ পত্নী দক্ষিণত: সদা' ( অত্রিসংহিতা ১০৮)। ন্ত্রী ব্যতীত পুরুষের যন্তে অধিকার ছিল না; এজন্ত ত্রেতাযুগেও দেখা যায়, শ্রীরামচন্দ্রকে স্বর্ণসীতা নির্মাণ করিতে হইয়াছিল।&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-1">
+<p>বুঝাইত ( ঋকৃ° &gt; &gt;&gt;&gt; १ : ২০, ৪ : ৫ : ৫, ৩ : ৫ : ৩ : ৯ : ৫ : ৫ : ৯ : ২৮ : ৪ )। ঋক্বেদে যে বিশ্বাবস্থ-স্বক্ত আছে ( ঋক্ ১০ ৩৪ ৫ ) তাহাতেও পরিণত বয়ন্ধ অবিবাহিত কুমারীর কথা উল্লিখিত আছে (ঋকৃ° ১'৫১' ১৩, ২'১৭.৭,&#160;<a class="footnote-backref" href="#fnref:p142-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>* * ন পুনরেনাং বিষ্ঠাগুণরহিতায় কদাচিৎ পিত্রাদির্দলাৎ ।’ মহুর ৯ ৯০ শ্লোকে বলা হইয়াছে: '* * উৰ্ধ: তু কালাদেতস্মাদিন্দেত সদৃশং পতিমৃ।’ শ্বতিকার বৌধায়ন বলিয়াছেন ( ৫'১'১৪ ) : ‘* * বিন্দেত সদৃশং পতিম্।’</p>
+<p>৫২। ব্রান্ধো দৈবস্তথৈবর্ষ: প্রজাপত্যন্তথাস্থর:।</p>
+<p>গন্ধর্বো রাক্ষসল্চৈর পৈশাচন্চাষ্টমোহধম: ॥ – মহ° ৩.২১</p>
+<p>330&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-1">
+<p>জান্নয়ারী গভর্ণমেণ্ট সার্কুলার অন্নযায়ী সতীদাহের একটা তালিকা সংগৃহীত হয় এবং পার্লেমেণ্ট মহাসভায় ( House of Commons ) ও ইষ্ট্ ইণ্ডিয়া কোম্পানীর ডিরেক্টারদের সভায় তাহা আলোচিত হয়। তদম্বনারে ১৮১৭ খৃ° ৯ সেপ্টেম্বর ব্যবস্থাপক সভার সভাপতি ঐ প্রথা সর্বতোভাবে নিষেধের জন্স নিজামত আদালত ম্যাজিষ্ট্রেট ও পুলিশ কর্মচারীদের একটা আদেশ প্রদান করেন। ১৮২৩ খৃ° পুলিশ রিপোর্ট অন্থযায়ী একমাত্র বাঙ্গালা প্রেসিডেন্সিতে দেখা যায়, চারিবর্ণের ৫৭৫ জন বিধবা সহমৃতা হইয়াছিলেন। ১৮২৭ খৃ° সংখ্যা ৬৩৯ জন এবং</p>
+<p>229&#160;<a class="footnote-backref" href="#fnref:p166-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-1">
+<p>* ইহা ছাড়া বৌদ্ধনাহিত্যে উপ্পলবন্না, সোভিতা, ইনিদাসিকা, বিসাথা, স্বলা, সঙ্যদাসী, नन्मा, থেরী উত্তরা, মলা, পবতা, ফেগুও ধমদাসী,</p>
+<p>300&#160;<a class="footnote-backref" href="#fnref:p177-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-1">
+<p>ভাব পুনকজ্জীবিত হইয়া উঠিয়াছিল।</p>
+<p>পরিশেষে উল্লেখ করা অপ্রাদঙ্গিক হইবে না যে. নারীদের প্রবজ্যা বা সন্ন্যাস গ্রহণেব অধিকার শুধু বৌদ্ধযুগে নয়, সকল সময়েই যে ছিল, তাহার স্বস্পষ্ট প্রমান পাওয়া যায়। ঘোষা, রোমশা, লোপামুদ্রা, বিশ্ববারা প্রভৃতি নারীরা ঋগ্বেদের বিশেষ বিশেষ নারী-ঋষি বা মন্ত্রদ্রষ্ঠী বলিয়া অভিহিতা। তাঁহাদের সম্বন্ধে 'ব্রন্ধবাদিনী' কথার উল্লেখণ্ড বহদ্দেবতা গ্রন্থে পাওয়া যায়; যেমন: ‘ব্রন্ধবাদিন্স ইরিতা’, এবং সায়নের অথর্বভায়ো (১১.৩.২৬) আছে- 'ব্রন্ধ বেদ:, * * ইতি ব্রন্ধবাদিন:, ব্রন্ধবিচারকা মহর্ষয়?। অথর্ব ১১.০.২৬ এবং ১৫.১.৮, তৈত্তিরীয়সংহিতা ৭.৪.১০.১-২ ও বৃহদারণ্য-কোপনিষদ ৩৬১, ৮১১২ প্রভৃতিও দ্রষ্টব্য। মহামহোপাধ্যায় শ্রীবিধুশেখর শান্ত্রী মহাশয় উল্লেখ করিয়াছেন: ধর্মশান্ত্রে বা গৃহুস্তব্রে ‘ব্রন্ধবাদিনী’ ও ‘ব্রন্ধচারিণী’ প্রভৃতি শব্দের উল্লেখ আছে। যেমন, হারীত (২১ ২৩) বলিয়াছেন: ‘স্ত্রীজাতি তুই প্রকার, ব্রহ্মবাদিনী ও সভোবধু। বন্ধবাদিনীদের উপনয়ন, অগ্নীন্ধন ( অগ্নিডে সমিদাধ্যান), বেদধ্যায়ন ও স্বগৃহে ভিক্ষাচর্যা’ বর্ত্তমান ছিল (—শান্ধী: ভিক্ষুণীপ্রাতিমোক্ষ, পৃ° ৪৮)। শ্রদ্ধেয় শান্ত্রী মহাশয় পুনরায় উল্লেখ করিয়াছেন: ‘ধর্মশান্ত্রকার যম ন্ত্রীলোকদের উপনয়নাদি সম্বন্ধেও ঠিক এই কথাই বলিয়াছেন: ‘পুরাকল্পে কুমারীণাং মৌঞ্চীবন্ধনমিয়তে। অধ্যাপনঞ্চ বেদানাং সাবিত্রীবাচনং তথা॥ ‘স্ত্রীলোকদিগের মধ্যে কেহ কেহ যে, পরিণীতা না হইয়া এবং সংসারশ্রমে না যাইয়া আজীবন ব্ৰন্ধচৰ্যাত্ৰত গ্ৰহণ ও ভিক্ষুজীবন যাপন করিতেন,</p>
+<p>288&#160;<a class="footnote-backref" href="#fnref:p183-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. সম্বৰ্বন">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. সম্বৰ্বন
+</div>
+</div>
+</a>
+<a href="../lib-in-ernet-dli-2015-357677-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

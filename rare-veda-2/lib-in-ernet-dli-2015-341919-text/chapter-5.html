@@ -1,0 +1,695 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-341919-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. द्वितीय अध्याय - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. द्वितीय अध्याय
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vedant Rahsya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+वेदान्त-रहस्य
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रकाशक का निवेदन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+विषय-सू
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. प्रथम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. द्वितीय अध्याय
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. द्वितीय अध्याय
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 द्वितीय अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीय अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थ अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. छठा अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सप्तम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अष्टम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. नवम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. दशम अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. एकादश अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. द्वादश अध्याय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. वेदान्त और वाल्मीकि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. वेदान्तिक समन्वय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. दर्शन-अनुसन्धान
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 द्वितीय अध्याय
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: द्वितीय अध्याय<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 द्वितीय अध्याय<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>द्वितीय अध्याय</p>
+<p>व्रह्म का स्वरूप</p>
+<p>इम ने टेख लिया है कि वेदान्त का मुख्य प्रतिपाद्य ब्रह्म ही है।</p>
+<p>तो इस ब्रह्म का स्वरूप कैसा है ?</p>
+<p>उपनिषद् में ऋषियों ने जिस प्रकार ब्रह्म के स्वरूप का परिचय दिया है उसकी सार-कथा यह है कि ब्रह्म 'नेति' 'नेति' है।</p>
+<p>खयातो आदेशो नेति नेति ।</p>
+<p>स एप नेति नेति आत्मा !</p>
+<p>तो इन उपदेश का क्या भाव है ? भाव यह है कि ब्रह्म यह नहीं है, यह नहीं है। ग्रर्थात् उसके सम्वन्ध में कुछ भी निर्देश नहीं किया जाता । सारांश यह है कि वह निर्विशेष, निर्विकल्प, निरुपाधि और निरजन है। इसी लिए जान पडता है कि ब्रह्म के निर्देशस्थान में उपनिपदु ने नकार से ग्रत्यधिक काम लिया है।</p>
+<p>तदत्तरं गार्गि वासणा श्रभिवदन्ति, अस्यूलम् अनणु श्रहस्वम् अदी- र्घम् अलोहितम् अरनेहम् अच्छायम् अतमः अवायु अनाकाशम् असहम् ग्ररसम् ग्रगन्धम् अचनुप्कम् अश्रोत्रम् अवाक् अमनः अतेजस्कम् अप्राणम् ग्रमुखम् ग्रमात्रम् अनन्तरम् अवाहाम् ।</p>
+<p>-- वृह, ३। ५। ५</p>
+<p>हे गार्गि ! त्रावण उम ग्रत्तर (ब्रह्म) का वर्णन इस प्रकार करते हैं----न तो वह स्यूल है, न ग्राणु, न नाटा है न लम्वा, न वह लाल है न चिकना, न वह छाया है न तम, न वायु है न आकाश, न वह रस है न शब्द, न गन्ध है न चत्तु, न ओत्र है न संग, न वाक्य है न मन, न तेज है न प्राण, न मुख है न मात्रा, न भीतर है त्रौर न बाहर । उपनिपदु ने ग्रन्यत्र कहा है---</p>
+<p>नान्त.प्रज्ञं न वहि.प्रज्ञ नोभयतःप्रज्ञं न प्रज्ञानघन न प्रज्ञं नाप्रज्ञं ग्रदृष्टम् भ्रव्यवहार्य्यमग्राहामलत्तरणमचिन्त्यमव्यपटेश्यम् एकारमप्रत्ययसारः प्रपञ्चोपशमं शान्तं शिवं श्रद्वेतम्, चतुर्थं मन्यन्ते । स आत्मा स विझेय ।</p>
+<p>सारहक्त ७</p>
+<p>जिसकी प्रज्ञान तो बहिर्मुख है न अन्तर्मुस ही और जो उभय मुख भी नही; वह अजान धन नहीं है, न तो प्रग है और न अपन ही, जो दर्शन के, व्यवहार के, प्रत्या के, लक्तण के ग्रोर सोचने-विचारने के भी श्रतीत है, जो निर्देश के भी श्रतोत है, किन्तु श्रात्मप्रत्ययमान मे छिड है, उस प्रपञ्चातीत ( निरुपाधि ) शान्त, शिय, अर्हत को तुरीय कहते हैं।</p>
+<p>खज्जदत्वस्पर्शं मुख्यम्ब्ययं</p>
+<p>तथारसं नित्यमगन्धवच यत् ।</p>
+<p>खनाचनन्त महतः परं ध्वम्</p>
+<p>निचाय्य तं मृत्युमुखात् प्रमुच्यने ॥------------------------------------</p>
+<p>उस ग्रराज्द ग्रसर्श ग्रन्प ग्रन्य ग्रग्म ग्रगमा ग्रता ( नित्य ) श्रनादि, श्रनन्त, महत् परात्तर वस्तु रो जान लेने से जीव मृत् फे मुँह से छुटकारा पा जाता है।</p>
+<p>निष्कलं निथित्य शान्त निरवर्धं निरक्षनम् ।</p>
+<p>श्चर्थात् व्रद्ध निर्मुण, निष्निय, निष्यल श्वीर निरझन ९ । इनी लिये उपनिपर् ने कहा है---</p>
+<p>धन्यम्र धर्मानन्यमाधर्मात् धन्यमान्मात् एनाएतात् ।</p>
+<p>सन्यत्र भूतात् च भच्याध-कठ, २ । १४</p>
+<p>यह धर्म ने प्रथम है, जागमं से लिए है, पार्र ने स्टाय है. मारण में बातिरित है, जातीत में तिनित्र मौर भरिषात में परे हैं।</p>
+<p>मरन दोगा कि बत बदि निर्दिगा, निर्दिणाम, किग्नां गौर निर्मे दे से उपनि रद् में उमें सन्तितानन्द स्वरण क्यी यत्राता !</p>
+<p>'विज्ञानमानन्दं ब्रह्म'</p>
+<p>रस सब उपदेश का उद्देश्य क्या है ? इम इस प्रश्न का उत्तर थथारथान देगे। किन्तु यहाँ पर हमारा ध्यान देने का विपय यह है कि ऋषियों ने जिस प्रकार ब्रह्म को सत् कहा है उसी प्रकार श्रसत् भी फहा है, अर्थात् न तो घह सत् है और न असत् ही।</p>
+<p>न सत् न चासत् शिव एव केवलः ।--- रवेतारवतर, ४ । १८</p>
+<p>वह सत् भी नहीं है, असत् भी नहीं है, वह एक और अद्वितीय शिव है।</p>
+<p>गीता में भी कहा है---</p>
+<p>श्रनाटिमस्परं ब्रह्म न सत्तन्नासदुप्यते (---गीता, १३। १२</p>
+<p>परव्रह्म का त्रारम्भ नहीं है, वह सत् भी नहीं है, असत् भी नहीं है।</p>
+<p>इसी तरह ब्रहा को चित् भी नहीं कहा जा सकता और अचित् भी उहाँ। हस लिये योगवाशिगठ का कथन है कि ब्रह्म चेतन होकर भी जङ् है----</p>
+<p>'करचेतनोऽपि पापागः'</p>
+<p>फिर श्रेन्यत्र कहा गया है कि ब्रह्म सुख भी नहीं है श्रौर दुःख भी नरी है।</p>
+<p>नेचं सर्प परं त्रहा निर्दु खमसुखन्न यत्।</p>
+<p>----महाभारत, वनपर्व, १८० । २२</p>
+<p>हे मर्प ! जो सुग्व भी नहीं है ग्रौर दुख भी नहीं है उसी को परव्रह्म समभतना ।</p>
+<p>उपनिपद् ने ब्रह्म को ज्रानन्द कहा है तो साथ ही साथ उमे नन्दना- त्तीत भी कह दिया है :---</p>
+<p>श्रांनन्द नन्दनातीतम् ।--- नेज, न</p>
+<p>स्कन्दपुराण के अन्तर्गत खुतसहिता में परव्रहा का नमस्कार-श्लोक पढने से इस सबन्ध में रत्ती भर भी सन्देह नहीं रह जाता। वह श्रोक यह है :---</p>
+<p>नमस्ते सत्यरूपाय नमस्तेऽप्रत्यरूपिगे ।</p>
+<p>नमस्तें बोधरूपाय नमस्तैऽवोधरूपिणे ।</p>
+<p>ममस्ते सुलरूपाय नमस्तेञ्सुलरूपियो ॥----३।३३, ३४</p>
+<p>तम्ही सत्यसरूप और तुम्ही असत्यस्वरूप हो, तुमको नमस्कार है; तम ज्ञानस्वरूप हो ग्रीर तुम्ही ग्रजान-स्वरूप हो, तुमको नमस्कार है; तम सुखस्वरूप हो और तुम्हां अमुख-स्वरूप हो, तुमको नमस्कार है।</p>
+<p>परब्रह्म जब सत् ग्रसत्, चित् जड, सुख दु ख, नाटा लम्या, स्थूल ग्रागु, कुछ भी नही है, जब वह निविंशेप, निर्दिकल्प, निरुपाधि, निरंजन है तब वह ग्रवश्य ही ग्रवाच्य ग्रीर ग्रनिर्वचनीय है। उपनिपद् ने इस बात का सह भाषा में उपदेश किया है :---</p>
+<p>यतो वाचो निवर्तन्ते घप्राप्य मनमा सह ।-----------------------------------</p>
+<p>मन समेत वाणी जिसको न पाकर लौट ग्राती है।</p>
+<p>न चतुपा गृहाते नापि वाचा नान्यै देवेस्तपसा कर्मगा वा ।</p>
+<p>सुराडक, ३।१।म</p>
+<p>नैव वाचा न मनसा प्रार्स् शक्यो न चतुपा ।---फठ, ३,१२</p>
+<p>वह कुतु से प्राह्य नहीं है, वाणी से प्राह्य नहीं है, इन्द्रिय से श्राह्य नहीं है, वह तपस्या श्रथवा कर्म से भी आह्य नहीं है।</p>
+<p>वाणी, मन ग्रौर चतु-किसी की ससयता से उसको प्राप्त नही किया जा सकता ।</p>
+<p>श्रीराजराचार्य इस सँवन्ध में एक प्राचीन ग्राख्यायिका का उल्लेख करके कहते हैं कि पहले समय में महर्पि वाध्व में जव वाध्वलि ने बार बार बहा के स्वरूप के विषय में प्रश्न किया तब उन्होंने मौनी रहकर ग्रावचन दारा ही बहा का निर्देश फ़िया। क्यांकि यहाँ पर भौन रहना ही ठीक-ठीक निर्वचन है। स होवाच श्रधीहि भो इति स तूप्गीं बभूव, तं ह द्वितीयें वा तृतीयें वा वचन उवाच वूमः खलु त्वं तु ना नासि उपशास्ते अमात्मा ।*</p>
+<p>वसस्त्र का शाङ्कर माप्य ३।२।१७</p>
+<p>व्रह्म न केवल अवाच्य ही है बल्कि वह अर्जेय (unknowable) मी है।</p>
+<p>मन के द्वारा जिसका मनन नहीं किया जाता वही ब्रह्म है।</p>
+<p>न तत्र चत्तुर्गच्छति न वाक् गच्छति न मनो</p>
+<p>न विद्यो न विजानीयो यर्थतदनुशिप्यात् ।--केन, ३</p>
+<p>वहाँ चच्नू नहीं जा सकता, वाणी नही जा सकती, मन नहीं ला सकता, बुद्धि नहीं जा सकती, उसे हम नहीं जानते । भला उसका उपदेश किस तरह किया जाय १</p>
+<p>इसी लिये उपनिषद् स्पष्ट भाषा में कहते हैं----</p>
+<p>अन्यदेव तद् विदिताद्, अथो अविदिताद् अधि ।</p>
+<p>अर्थात् ब्रह्म विदित नही है-उसे ग्रविदित भी नहीं कह सकते । इस पहेली की भाषा को तनिक और निविंड करके केन उप- निपद् ने कहा है---<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">1</a></sup></p>
+<p>थस्यामतं तस्य सतं मतं थस्य न वेद सः ।</p>
+<p>श्रविज्ञातं विजानतां विज्ञातमविजानताम् ॥</p>
+<p>-केन, २।३</p>
+<p>जो ( ब्रह्म को ) नहीं जानते हैं वही तो जानते हैं, ग्रौर जो जानते हैं वे नहीं जानते । जो जानते हैं उनके लिए ब्रह्म झजात है; झोर जो नहीं जानते हैं, उनके लिए ब्रह्म जात है।</p>
+<p>तो ब्रह्म क्यों अजेय है ? इसका उत्तर दो प्रकार का है। प्रथम उत्तर यह है कि ब्रह्म जब शाश्वत विषयी (Eternal Subject) है सय वह किसी दिन का विशय Object) नहां हो सकता।</p>
+<p>चेनेदं सर्वं विजानाति तं केन विजानीयात्</p>
+<p>विज्ञातारमरे केन विजानीयादिति।</p>
+<p>-वृह, २१४११४</p>
+<p>जिसके द्वारी यह संव जात होता है उसे किस तरह जात करोगे ? जो जाता ( जो द्रश्र, साद्धिमात्र ) है उसे किस तरह जानोगे ?</p>
+<p>त्रहा शाश्वत विपयी है, वह किसी दिन का विपय नही हो सकता । इस बात का उपदेश उपनिपद् ने इस प्रकार किया है---</p>
+<p>तद्वा एतदचर गागि अदर्ष दृष्ट्र अश्रुतं श्रोत् यमतं मन्त्र यविजातं विज्ञातृ नाम्यद् घतोऽस्ति द्रष्ट्र नाम्यदतोऽस्ति श्रोतृ नाम्यदतोऽस्ति मन्द्र मान्यदतोऽस्ति विज्ञात् ।</p>
+<p>---- वृह. ३१८१११</p>
+<p>हे गागि ! वह अत्तर (ब्रह्म) ग्रहए होकर भी द्रण्टा है, ग्रश्नुत होकर भी ओता है, ग्रमत होकर भी मन्ता हे और अविजात होकर भी विजाता है। उसके सिवा न कोई द्रप्या है, न ओता है, न मन्ता है श्रीर न विज्ञाता है।</p>
+<p>इमी वात का उपदेश उपनिपद ने दूसरी तरह मे, घ्रहा को चत्तुका चत्तु, श्रोत्र का श्रोत्र, वाक्का वाक्, मन का मन द्यौग मार्थ फा माण कहरुर, दिया है--- श्चचुपश्चच् • ।--केन, २ ।</p>
+<p>साराश यह कि जो दृष्टि का द्रष्टा, शृति का ओता, मति का मन्ता और विज्ञानि का विजाता है उसे किम तरह जानोंगे ?</p>
+<p>न इप्टेर्द्र्ष्टारं पश्चेर्न श्रुते. श्रोतारं श्रखुया. न मतेर्मन्तारं मन्वीया</p>
+<p>ग्रतएव जो ब्रह्म एकमात्र द्रप्टा ग्रौर एकमात्र शाख्वत विषयी (Subject) है वह कभी दृश्य, सीमित विपय ( Object ) नहीं हो सकता। वह तो ग्रजेय है।</p>
+<p>व्रह्म क्यो ग्रजेय है ? इस प्रश्न का दूसरा उत्तर यह है कि वह जव निरुपाधि ग्रार्थात् देश-काल-निमित्तात्मक त्रिविध उपाधि से निर्मक्त (Fice from the three categories of time, space and casuality) है तय वह कभी जान का विषय नहीं हो सकता । किसी पाश्चात्य दार्शनिक ने ठीक ही कहा है-To thin is to condition, to distinguish object and bring them into relation with one another अर्थात् किसी वस्तु को मनन का विषय वनाने के लिए उसे उपाधि द्वारा उपहित करना पड़ता है। वह उपाधि देश, काल ग्रोर निमित्त भेट से त्रिविव है। जिस वस्तु को इस त्रिविध उपाधि के सम्वन्ध द्वारा सापेत्त्, सम्वन्ध-युक्त नहीं किया जा सकता वह कभी जान का विपय नहां हो सकती। ब्रह्म जव निरुपाधि है तव वह ग्रवश्य ही देशातीत, कालातीत ग्रौर निमित्तातीत है।</p>
+<p>व्रह्म को ज्यो ही ज्ञनन्त कहा गया त्यांही सममत्ता होगा कि वह निष्कल (partless) ग्रर्थात देशातीत है।<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">2</a></sup></p>
+<p>अर्थात् ब्रहा एक और अनन्त है। वह पूर्व में अनन्त, पश्चिम में श्रनन्त, दक्तिए में श्रनन्त, उत्तर में श्रनन्त, ऊपर की श्रोर श्रनन्त, नीचे की ग्रोर ग्रनन्त ग्रीर सब ग्रोर ग्रनन्त है।</p>
+<p>स एव श्रथस्तात् स उपरिष्टात् स पश्चात् स पुरस्तात् स दत्तिणत. स उत्तरत' स एवेदं सर्वम् । छा० ७।२।१।१</p>
+<p>वह नीचे, वह ऊपर, वह पीछे, वह ग्रागे, वह दाहने, वह वाँये श्रौर वही यह सब कुछ है।</p>
+<p>व्रद्ध को जब ग्रनादि ग्रीर सनातन कहा जाता है तब उससे यह समका जाता है कि वह काल से भी परे है।</p>
+<p>गुखं वहा सनातनम् ।--- कठ १।४</p>
+<p>ग्रयांत पाश्चात्य दर्शन की भाषा में जिसको Fternal Now कहा जाता है वही वस्तु ब्रह्म है। इसी लिए कहते हैं कि वह ‘ग्रन्यत्र भूताच्च भव्याच्च’ है ( कठ, २।१४ )। साराश यह है कि वह 'परः त्रिकालात्' ग्रार्थात् काल से ग्रातीत है।</p>
+<p>ब्रह्म जिस प्रकार देश-काल से ग्रतीत है उसी प्रकार वह निमित्त से भी परे है। ग्रौर जो निमित्त से परे है उसमें भला विकार कैसे हो सकता है ? ब्रह्म निर्विकार है।</p>
+<p>अन्यत्रास्मात् कृताकृतात् ।---कठ, २।१४</p>
+<p>इसी से उसको मुव, शाश्वत, नित्य और पुराग कहा जाता है।</p>
+<p>ग्रर्थात् वह नित्य, शाश्वत श्रौर पुराण है। वह कूटस्थ, ग्रजर, ग्रमर और ग्रत्तर है।</p>
+<p>तदेतद् भ्रत्तरं वाहाणा विविदिपन्ति ।---- म्हदारण्यक</p>
+<p>साराश यह कि वह निमित्त से ऋतीत है। ग्रतएव ब्रह्म जव निरुपाधि है तव वह ग्रवश्य ही ग्रजेय है।</p>
+<p>किन्तु यह ग्रजेयवाद (Agnosticism वेदान्त की त्रन्तिम वात नहीं है। उपनिपद का कहना है कि ब्रह्म के निर्विशेष, निरुपाधि निर्विकल्य विमाव Aspect) के सिवा एक ग्रौर सविशेप मोपाधि सगुग भाव है। श्रीशङ्कराचार्य ने म्वय इस बात को स्वीकार किया है-</p>
+<p>द्विरूपं हि प्रहा ग्रवगम्यते, नामरूपमेदोपाधिविशिष्टं तद्विपरीतज्ञ सर्वोपाधिविवर्जितम् ।</p>
+<p>ब्रह्म के दो रूप बतलाये गये हैं---एक तो नामरूपमेदोपाधिविशिष्ट, श्रौर दूसरा उसके विपरीत, सारी उपाधियों से विवर्जित ।</p>
+<p>सन्ति उभयतिङ्गा. श्रुतथो यहाविपया. । सन्वंकर्मा सर्व्वकाम. सर्व्यगन्ध सर्व्यरस इत्येवमाद्या. सविशेपलिङ्गाः श्रस्थूलमनणु श्रहस्वम् अदीर्घम् इत्येवमाचाश्च निर्वित्ररोपलिङ्गाः ।</p>
+<p>अर्थात् ब्रह्म के विषय में दो प्रकार की श्रुतियाँ देख पड़ती हैं। एक मविशेपलिङ्ग श्रुति, जैमे, 'वह न तो सब्वंकम्मां, सब्वंकाम, सब्वं- गन्ध, सर्व्यरस है' इत्यादि । दूसरी निव्विशेपलिङ्ग श्रुति, जेसे, 'वह न तो स्यूल है त्रोर न सूदम, न वह नाटा है और न लम्वा' इत्यादि।</p>
+<p>किन्तु इस प्रसङ्ग में इमे श्रीशङ्कराचार्य की उक्ति के भरोसे रहने की ग्रावश्यकता नहीं है। ज्योंकि उपनिपदु ने म्वय इस सम्बन्ध में सप्र उपदेश दिया है----</p>
+<p>एतद् वे सत्यकाम परञ्च अपरज्ज ब्रह्म ।---प्रश्न, ४।२</p>
+<p>हे सत्यकाम 1 यह ब्रह्म पर भी है और अपर भी ।</p>
+<p>हे परव्रहाणी श्रभिधेये, शब्दश्च श्रशब्दश्च शब्दव्रहा परञ्च यत् ।</p>
+<p>-मैत्री, ६।२२</p>
+<p>द्विविध परव्रह्म का ध्यान करना चाहिए----शब्द श्रौर ग्रशब्द का, शब्टब्रह्म ग्रोंग परव्रहा का।</p>
+<p>हे वाव वहारणे रूपे मूर्त्तं चामूर्त्तंच, मर्त्यम् चामृतच,</p>
+<p>स्थितज्ज यत् च, सत् च त्यत् च।—वृह, २।३। १</p>
+<p>वहा दो प्रकार का है- मूर्च त्रौर त्र्रम्र्च, मर्स त्रौर त्रमृत, स्थिर ग्रौर ग्रस्थिर, सत् ग्रौर त्यत्।</p>
+<p>हे वाव खल्वेते ब्रह्मज्योतिपो रूपके ।---मैत्रायग्री, ६।३६</p>
+<p>व्रह्मज्योति के दो प्रकार के रूप हैं।</p>
+<p>यह जो निर्गुण ब्रह्म है, अर्थात् ब्रह्म का जो निर्विवशेष भाव है उसका निर्देश उपनिपद् 'तत्' शब्द द्वारा करता है। श्रीर जो सगुण वहा है अर्थात् बहाका जो सविशेप भाव है वह ‘स’ शब्द द्वारा निर्दिण्ड होता है। क्योंकि इस सविशेष श्रौर निर्विशेष भाव का भेद दिखलाने के लिए उपनिषद् एक सुपरिचित व्याकरण-छल का प्रयोग करता है, अर्थात् निर्विशेप भाव के निर्देशस्थल मे तो नपुसक लिङ्ग का श्रोर सविशेष भाव के निर्देश स्थान पर पुलिङ्ग का प्रयोग करता हूँ। ‘ग्रस्यूल ग्रनगु ग्रहम्वम् ग्रदीर्धम्’---यहाँ पर निर्विशेप ब्रह्म का निर्देश है, ग्रतएव नपुसकलिङ्गी प्रयोग है, श्रीर 'सर्व्यकर्म्मा सर्व्वकाम. मर्व्य- गन्ध. सर्व्यरस ' में सविशेष ब्रह्म का निर्देश है, अतएव पुलिङ्ग का प्रयोग है।</p>
+<p>कहने की ग्रावश्यकता नहीं कि पर श्रीर श्रपर ब्रह्म एक ही वस्तु है---निर्गुख ग्रीर सगुरा मे, निर्विशेष ग्रोर मविशेष में सिर्फ भाव मा प्रमेद है, वास्तव में कुछ मी मेद नहीं है। इसी से जान पडता है कि उपनिपद् ने कहीं-कहीं पर एक ही मन्त्र में पुलिङ्ग और नपुसक लिङ्ग दोनो का प्रयोग किया है। यथा-</p>
+<p>‘यत् तद् ग्रद्रेश्यम् ग्रग्राह्मम् ग्रगोत्रम् ग्रवर्ण्म् ग्रचतुः श्रोत्रम तद् ग्रपाणिपादम्'। यहाँ तक निर्विशेष त्रहा का निर्देश है, ग्रतएव नपुसक लिङ्ग का प्रयोग है। ‘नित्य विभु मर्व्वगत सुसूत्तम तद् ग्रव्यय यद्भूतयोनि परिपश्यन्ति धीरा.॥' यह सविशेप ब्रह्म का निर्देश हैं, इमलिए पुलिझ का प्रयोग है---मुण्टक, १।१।६</p>
+<p>‘स पर्य्यगात् शुक्रम् अकायम् त्रवर्णम् अस्नाविरम् शुद्धमपापविडम्’ यह निर्विशेप का लत्त्रण है, इसलिए नपुसक लिङ्ग है। 'कविर्मनीपी परिभू स्वयम्भुः याथातघ्यतोऽर्थान् व्यदघात् शाश्वतीम्यः समाभ्य.---</p>
+<p>शास्त्र में ग्रान्य स्थान पर भी इस वात का उपदेश है कि निर्गण ग्रीर सगुग एक ही वस्तु है---</p>
+<p>सगुर्णो निर्गुर्णो विष्णुः ।</p>
+<p>विष्णु सगुरा हैं तो निर्ग्रा भी हैं। लीलया वापि युझेरन् निर्गुणस्य गुणाः क्रिया. ।---भागवत, ३।७।२</p>
+<p>लीला के वश होकर निर्गुण बहा गुण और किया से युक्त हो जाता है।</p>
+<p>सन्वं त्वमेव सगुगो विगुग्ध्र भूमन् ।---भाग० ७। १। ४८</p>
+<p>हे सर्वंव्यापिन्, तुम्हीं सगुरा हो त्रौर तुम्ही निर्गण । तुम सव कुछ हो ।</p>
+<p>सदत्तरं वह्य य ईरवर पुमान्</p>
+<p>गुर्णोर्मिस्टिस्थितिकालसंलय. ।--- १। १। २</p>
+<p>जो प्रकृति की चोमजनित सुण्टि, स्थिति ग्रौर प्रलय का हेतुभूत गुरुप-ईश्वर है वही सत्, अत्तर ब्रहा है।</p>
+<p>इस सम्वन्ध में भागवत में ग्रान्यत्र यह कहा गया है---</p>
+<p>वटन्ति तत्तत्त्वविदस्तत्वं यज्ज्ञानमद्वयम्।</p>
+<p>वहोति परमात्मेति भगवान् इति यव्दते १।२।१</p>
+<p>उस ग्रद्वितीय चित् वस्तु को तत्त्वज्ञानी लोग तत्त्व स्राख्या प्रदान करते हैं। वही ब्रह्म, वही परमात्मा और वही भगवान् ( मगुरा ब्रह्म वा महेश्वर ) है ।</p>
+<p>निर्गुण ब्रह्म किस तरह सगुण हो जाता है, ब्रह्म का निविशेष भाव किम प्रकार सविशेष भाव में वदल जाता है, इसका उत्तर उपनिषद देता है----माया उपाधि ग्रङ्गीकार करके ।</p>
+<p>मायिनन्तु महेश्वरम् ।---- रवेत, ४ । १०</p>
+<p>सगुण ब्रह्म ही महेश्वर है, वही मायी ऋर्थात् माया-उपाधि-उपहित है। जिस तरह मकडी जाला तन कर उसमे ग्रापने ग्राप को घेर लेती है उसी तरह निर्गेश ब्रहा अपने आप को मायाजाल में आवृत करके सगुरण सोपाधि हो जाता है। माया मानो ब्रह्म की यवनिका है।</p>
+<p>यस्तूर्णंनाभ इव तन्तुभिः प्रधानजै.</p>
+<p>स्वभावतो देव एक स्वमावृणोत् ।--श्वेत, ६।१०</p>
+<p>इसी भाव की वात भागवत पुरार्या ने कही है----</p>
+<p>गृहीतमायोरुगुरा सर्गादावगुरा स्वतः ।—भागवत, २।६।२६</p>
+<p>ग्रर्थात् स्वय निर्गुण व्रह्म माया-उपाधि त्राङ्गीकार करके सगुण हो जाता है। उस दशा में उसे महे अर कहते हैं।</p>
+<p>तमीश्वराणा परम महेश्वरम् ।</p>
+<p>'वही परम ईश्वर महेश्वर है।' वही सचिदानन्द है।</p>
+<p>सत्यं ज्ञानं ग्रानन्त व्रह्म</p>
+<p>यह सगुए ब्रह्म के स्वरूप का लक्त्ए है। ग्रौर उसे जो 'तजलान' कहा जाता है, यह उसका तटस्य लच्च है।</p>
+<p>सन्वं खल्विदं व्रह्म तजलान् इति ।---छान्दोग्य २।४।१</p>
+<p>तजलान् का श्रर्थं है तज, तल, तदन। उससे जगत् उत्पन्न है, उमी में जगत् स्थित है, ग्रौर उसी में जगत् का लय हो जाता है। ग्रर्थात् वह सम्टि, स्थिति श्रौर लय का कारण है। वही सध्य है, वही पालक है श्रीर वही सहारक है। उपनिपद वही भाव वतलाता है---</p>
+<p>यतो वा इमानि भूतानि जायन्ते।</p>
+<p>येन जातानि जीवन्ति ।<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">3</a></sup></p>
+<p>जिससे सव प्राणी उत्पन्न होते हैं, उत्पन्न होकर जिसके द्वारा जीते-जागते हैं ग्रौर ग्रन्त समय में जिसमें विलीन हो जाते हैं--- यही ब्रह्म है।</p>
+<p>यह सगुण ब्रह्म या महेश्वर हमारे भजन करने की वस्तु है। इसीये उपनिषद् ने उसका "तद्वन" नाम रक्खा है। वह हमारी 'वनित'--- भजन करने की चीज है। वह 'सयद वाम' अर्थात् प्रेमास्पद है। वह 'वामनी' ऋर्थात् प्रार्णाराम ( Lord of Love ) हैं। वह रसस्वरूप है----रमो वै स. । वह विधाता, जीव का कर्म-फल-दाता है ।</p>
+<p>स वा एप महान् आत्मा वसुटानः ।---वृह, ४।४।२४</p>
+<p>वह धर्मावह, पापनुद, भगवान् है।</p>
+<p>धर्मावहं पापलुदं भगेशम् ।--- श्वेत, ६।६</p>
+<p>वह जगत का सेतुस्वरूप ग्रौर सब लोक की मर्यादा की विधृति है।</p>
+<p>श्रथ य श्रात्मा स सेतु विधतिरेपा लोकाना ग्रसन्तेदाय ।</p>
+<p>ন্তা০ দাখায়</p>
+<p>उसके सम्बन्ध में उपनिषद् ने अनेकानेक सुन्दर और गम्भीर मन्त्रो की रचना की है।</p>
+<p>अपाणिपादो जवनो गृहीता</p>
+<p>परयत्यचतुः स श्र्णोत्यकर्णः।</p>
+<p>स वेत्ति वेद्यं न च तस्यास्ति वेत्ता</p>
+<p>तमाहुरुम्यं पुरुप महान्तम् ।--- श्वेताश्वतर, ३।१६</p>
+<p>उसके हाथ नहीं, किन्तु ग्रहण करता है, पैर नहीं, किन्तु चलता- फिरता है, ग्रॉखे नहीं, किन्तु देखता है ग्रौर कान न होने पर भी सनता है। वह सर्वज है, किन्तु उसे कोई नहीं जानता। उसी को महान् पुरुप कहते हैं।</p>
+<p>नित्यो नित्यानां चेतनश्चेतनानाम---- कठ. ४।१३</p>
+<p>वह नित्य का नित्य ग्रौर चेतन का चेतन हे।</p>
+<p>थ्रणोरणीयान् महतो महीयान् ।---कठ, २।२</p>
+<p>वह ग्रगु से भी छोटा है ग्रौर महत् से भी वडा है।</p>
+<p>एप सन्वेंश्वर, एप भूताधिपतिरेप भूतपाल एप सेतुर्विधरण एपां लोकानामसम्भेदाय ।---बृहदारख्यक, ४।४।२२</p>
+<p>यह सन्वें अर, यह भूताधिपति और यही भूतपाल है, यह लोकों का विमाजक और धारक सेतु है।</p>
+<p>विश्वतश्चत्तुरुत विश्वतोग्रुखो, विश्वतोबाहुरुत विश्वतस्पात् ।</p>
+<p>सं वाहुम्यां धमति सम्पतत्रे. चावाभूमी जनयन्देव एक ॥</p>
+<p>-रवेताश्वतर, ३। ३</p>
+<p>उसके सब तरफ आँखे हैं, सब तरफ मुंह हैं, सब तरफ बाहु हैं श्रौर सब श्रोर उसकी गति है, उसने मनुष्य को मुजाश्रो से युक्त श्रोर पत्ती को पत्त्वयुक्त किया है, उसने ग्राकाश ग्रौर पृथिवी को वनाया है, वह ग्रदितीय है।</p>
+<p>मर्व्वत पाणिपादं तत्सर्व्वतोचिशिरोमुखम् ।</p>
+<p>सर्व्वत श्रुतिमन्नोके सर्व्वमावृत्य तिप्ठति ॥</p>
+<p>सन्वेन्द्रियगुणामास सम्वेन्द्रिय विवर्जितम् ।</p>
+<p>सर्व्वस्य प्रभुमीशानं सर्व्वस्य शरण बृहत् ॥</p>
+<p>--- श्वेताश्वतर, ३।१६-१७</p>
+<p>उसके सर्वत्र हाथ-पैर हैं, सर्वत्र सिर त्योर चाँखे हें, सब तरफ कान त्रौर मुँह हैं। वह सब को व्यात किये हुए है।</p>
+<p>उसके एक भी इन्द्रिय नहीं है, फिर भी वह सारी इन्द्रियों के गुणा मे युक्त है। वह मब का प्रभु, महेश्वर, और सब का बृहत् शरण है।</p>
+<p>ब्रहा का यह सविशेष भाव ग्रजेय नहीं है, सगुण ब्रहा या महेश्वर यद्यपि साधारण मन-बुढि से अगोचर है फिर मी वह शुद्ध मन, दिव्य बुद्धि श्रौर योग समाधि के द्वारा वेन्न है ।</p>
+<p>दरयते त्वग्रथया बुद्ध्या सूच्मया सूच्मद्रशिभिः ॥</p>
+<p>--कठ. ३।१२</p>
+<p>यह ग्रात्मा सव प्राणियों मे प्रच्छन है, प्रकट नही होता, किन्तु सूच्मदर्शी लोग इसे सूच्म सुतीच्ण बुद्धि के द्वारा देखा करते हैं।</p>
+<p>श्वध्यात्मयोगाधिगमेन देवं</p>
+<p>मत्वाधीरो हर्पशोकौ जहाति ॥---कठ, २।१२</p>
+<p>त्राध्यात्म योग ग्राधिगत होने पर, टेव को जानकर, धीर व्यक्ति सुख-दु.ख के पार हो जाते हैं।</p>
+<p>हदा मनीपा सनसाभिल्क्रप्तो</p>
+<p>य एतद्विद्रस्तुतास्ते भवन्ति ।---कठ,६।६</p>
+<p>हृदय की मननशील वुद्धि के द्वारा उसको जाना जाता है। चो लोग यह नानते हैं वे ग्रमर होते हैं।</p>
+<p>ज्ञानप्रसादेन विश्वद सच</p>
+<p>स्तनन्त तं परयते निष्कलं ध्यायसानः ॥</p>
+<p>-सुरहक, २११।म</p>
+<p>ज्ञानप्रसाद से विशुद्धचित्त ( साधक ) ध्यानयोग द्वारा निष्कल ( ग्रखएड ) परमात्मा के दर्शन करता है।</p>
+<p>परान्ति खानि व्यतृणत् स्वयम्भू-</p>
+<p>स्तस्मात्पराङ् पश्यति नान्तरात्मन् ।</p>
+<p>कश्चिद्धीर प्रत्यगात्मानमैचद्</p>
+<p>थावृत्तचतुरसृतत्वमिच्छन् ॥---कठ, ४। १</p>
+<p>‘स्वयम्भू’ (मगवान्) ने इन्द्रियो को बहिर्मुख कर दिया है। इसलिए जीव बहिविंपयो को तो देख लेता है, किन्तु अन्तरात्मा को नहीं देेख पाता । हाँ, कोई धीर व्यक्ति ग्रमरत्व की इच्छा करके ग्रावृत्त चत्तु, होकर ( वहिर्विपय से इन्द्रियो को लौटाकर ) प्रत्यगात्मा के दर्शन करता है ।</p>
+<p>शङ्का हो सकती है कि एक ही ब्रह्म का, एकाधार मे, सगुए और निर्गुण तथा सविशेष त्रौर निर्विशेष होना किस प्रकार सम्भव है। इसका उत्तर यह है कि बुद्धि के द्वारा यद्यपि इस समस्या का समाधान नहीं होता, किन्तु बुद्धि के जपर जो वोधि है, intellect के जपर जो Intuition है, उस बोधि के ज्ञागे यह ज्ञगम्य नहीं है। क्योंकि बहा में समस्त इन्द्रो का चिरसमन्वय है। * इसी लिए उपनिपद में देखा जाता है कि ब्रह्म मे सारे विरुद्ध धर्मों का ग्रारोप किया गया है। कुछ उदाहरण लीजिए—उपनिपद् का कहना है कि ब्रह्म अगु से भी छोटा श्रौर महान् से भी वडा है, ग्रणोरणीयान् महतो महीयान् । वह-</p>
+<p>अग्रीयान् बीहेर्वा यवात् वा सर्पपात् वा श्यामाकात् वा श्यामा- कतराहुलाद् वा * * * ज्यायान् दिवो ज्यायान् एभ्यो लोकेभ्य ।</p>
+<p>-छान्दोग्य, ३।१४।३</p>
+<p>वीहि की ग्रापेचा, जौ की ग्रापेचा, सरसो की ग्रापेचा श्रौर श्यामान-तरहुल की अपेत्ता छोटा है। यह हमारा आत्मा अन्तह दय में स्थित है। यह पृथिवी की अपेत्ता, अन्तरित्त की अपेत्ता, टिव की ग्रपेत्ता श्रीर सारे सुवन की श्रपेत्ता वडा है।</p>
+<p>फिर कहा गया है कि वह निमेप और कल्प हे अर्थात् चाणिक ग्रीर निरन्तन है।</p>
+<p>निमेप एक क कल्प क, कल्पोऽपि निमेषकः ।</p>
+<p>यह बात सममाने के लिए उपनिषद् ने कहा है कि वह मानां विजली का चमकना ग्रोर ग्रॉख की पलक का गिरना है।</p>
+<p>यदेतद् विद्युतो वादुतद् श्रा न्यमीभिपद् श्रा---केन, ४। ४</p>
+<p>* वह Supreme unity of all contradictions है।</p>
+<p>ग्रौर यह वात भी कही गई है कि---</p>
+<p>यस्माद् अर्वाक् संवत्सरः अहोभिः परिवर्त्तते ।--- मृह, ४।४।१६</p>
+<p>जिसे स्पर्श किये विना सवत्सर, दिन समेत, परिवर्त्तित होता है।</p>
+<p>उपनिपद् ने ऋौर भी कहा है कि वह दूर है ऋौर पास भो है, वह भीवर हे और बाहर भी है, वह चल भी है और अचल भी, इत्यादि।</p>
+<p>आसीनो दूरं वजति शयानो याति सर्वतः ।</p>
+<p>कस्तं मदामदं देवं मदन्यो ज्ञातुमईति ॥---कठ, २।२१</p>
+<p>छनेजटेकं मनसेा जवीयोे चैनहेवा आमुवन् पूर्व्वमर्पत्</p>
+<p>तद्वावतोऽन्यागत्येति तिष्ठत् तस्मिनपो मातरिश्वा दधाति ॥</p>
+<p>तदेञति तत्रैजति तद्दूरे तद्वन्तिके,</p>
+<p>तदन्तररय सर्व्वस्य तटु सर्व्वस्यास्य बाह्यतः ॥-ईश, धार,</p>
+<p>उस देव को मेरे सिवा ग्रौर कौन जान सकता है----वह देव सहर्ष और ग्रहर्ष है, वह वैठा-वैठा भी दूर चला जाता है और लेटा हुआ भी सव जगह भ्रमण करता है।</p>
+<p>वह ग्रचल होकर भी मन से भी अधिक वेगवान् है; उसमें गति नही, फिर भी वह सब से पहले गम्य स्थान में पहुँच जाता है। वह स्थिर रहकर भी सब गतिशीलों के आगे चलता है। मातरिश्वा ( प्रार्ग ) उसमे अप् ( कारणार्णंच ) को निहित करते हैं।</p>
+<p>वह चल होकर भी अचल है, वह दूर रहने पूर भी समीप है; वह सबके ग्रन्तर में है ग्रौर वाहर भी।</p>
+<p>अतएव त्रहा को, एक ही आधार मे, सगुए और निर्गुए, सविशेष ग्रौर निर्विशेष, सोपाधि ग्रौर निरुपाधि तथा सविकल्प ग्रौर निर्विकल्प वतलाकर उपनिपद् ने सत्र विरुद्ध धर्मो के समन्वय का विधान किया है। किन्तु स्मरण रखना चाहिए कि सगुण श्रौर निर्गुण, सविशेष श्रीर निर्विशेष कुछ तत्त्वान्तर नहीं है, एक ही बर्ब का भावान्तरमात्र है।</p>
+<p><em>Scan pages 18–34 of the <a href="https://archive.org/details/in.ernet.dli.2015.341919">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p22-1">
+<p>महाकवि गेटे का इसी आशय का एक वाक्य हमारे विशेष ध्यान देने योग्य है--- Who dare express Him? And who profess Him ? Who, feeling, seeing, Deny His Being ?</p>
+<p>Goethe's Faust Part I. Scene xvi.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>व्रह्य ह वा इदमग्र श्रासीटेकोऽनन्त प्रागनन्तो दृत्त्तिगतोऽनन्तः प्रतीच्यनन्त उटीच्यनन्त अद्र्ध्वं च ग्रवाक् च [Skt.] ६।१७&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>यत्प्रयन्त्यभिसंविशन्ति ।</p>
+<p>-त्तैत्तिरीय, ३।१&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. प्रथम अध्याय">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. प्रथम अध्याय
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. तृतीय अध्याय">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. तृतीय अध्याय
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

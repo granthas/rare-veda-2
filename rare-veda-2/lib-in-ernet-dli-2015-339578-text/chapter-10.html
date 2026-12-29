@@ -1,0 +1,573 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-339578-text/chapter-10.html">
+<link rel="prev" href="chapter-9.html">
+<link rel="next" href="chapter-11.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>পরিশিষ্ট - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+পরিশিষ্ট
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Philosophical Study Of The Rig-veda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philological-study-of-the-rig-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+PHILOLOGICAL STUDY OF THE RIG-VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভূমিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+গ্রন্থসূচী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. প্রথম অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. দ্বিতীয় অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. তৃতীয় অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. চতুর্থ অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. পঞ্চম অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ষষ্ঠ অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. সপ্তম অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+পরিশিষ্ট
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-10.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+পরিশিষ্ট
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+পরিশিষ্ট
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+বর্গান্থক্রম শব্দসূচী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+বিজ্ঞাপন
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+পরিশিষ্ট
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">পরিশিষ্ট<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">পরিশিষ্ট<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>বৈদিকতত্ত্বে ভাষাবিজ্ঞান</p>
+<p>পরিশিষ্ট en 991-</p>
+<p>বিভাবরি-বৈদিকযুগে যে মার্গে ভাবের অভিব্যক্তি হইয়াছিল প'রবর্ত্তি যুগের চেষ্টা তাহা হইতে বিভিন্নমার্গবেলম্বিনী হওয়ায় অনেক স্থলে বৈদিকযুগে যে অর্থে শব্দটী প্রচলিত ছিল পরবর্ত্তি যুগে তাহা হুইতে বিভিন্ন অর্থে তাহার প্রচলন হয়। আমরা দেখাইয়াছি কিরপে 'বিভাবরি' শব্দ বৈদিকযুগে প্রভাত বেলা বুঝাইত এবং কিরপেই বা আধুনিক যুগে রাত্রিবাচি হইয়াছে। ‘দম্পতি’ শব্দেরও ইতিহাস এই<sup id="fnref:p190-1"><a class="footnote-ref" href="#fn:p190-1">1</a></sup><sup id="fnref:p190-2"><a class="footnote-ref" href="#fn:p190-2">2</a></sup></p>
+<p>1 395 ] পরিশিষ্ট</p>
+<p>দম্পতি 'দন' শব্দের প্রচলন নাই। রাতীন (Latin) ভাষায় 'দোমস্' (Domus), জাঙ্গলন (English) ভাষার 'দোন' (Dome) এবং বৈদিকযুগের এই 'দম' একই শব্দ। অগ্নি আর্থাজাতিগ:ণর গৃহদেবতা (Tutelary deity) ছিলেন। ঋথেদে বহুত্বলে অগ্যিকে 'দম্পতি' বা 'গৃহপতি' বলা হটয়াছে। ১ম মগুল ১২৭ সুক্ত ৮ম মল্লে অগ্নিদেবের উদ্দেশ্রে বলা হইয়াছে-</p>
+<p>“সর্কাসাং সমানমু দম্পতিমু”</p>
+<p>“দঙ্গৰ আধ্যপ্ৰাতিগণের পক্ষে তুল্যরূপে ‘দম্পতি’ অর্থাৎ গৃহপতি।” ৫ম মগুন ২২ চি হুক্ত ৪র্থ মন্ত্রে অগ্নিদেবকে 'দম্পতে' বলিয়া সম্বোধন</p>
+<p>মওল</p>
+<p>শুক্ত</p>
+<p>380</p>
+<p>298</p>
+<p>२प्र</p>
+<p>ওয়ু</p>
+<p>৪র্থ</p>
+<p>Battfe</p>
+<p>[ 299 ] পরিশিষ্ট</p>
+<p>দম্পত্তি করা হইয়াছে। পরবর্ত্তি যুগে ‘গুরু’ আর্থে বৈদিক 'দম' শব্দ অপ্রচলিত 🛛 হইঃ। গেল কিন্তু ‘দম্পতি’ শব্দ প্রচলিত রহিল। বৈদিকযুগেই ‘গৃহ’ বাচিশব সকলের ঘারা 'জায়া' বা গৃহিণী এই অর্থ উদ্দিষ্ট হুইতে মারন্ত হয়। আমরা ৩য় মণ্ডণ ৫৩শং মুক্ত ৪র্থ মন্ত্রে দেখিতে পাই---</p>
+<p>“জায়া হঁৎ অন্তমু মহবন সা ইং উ যোনি:”</p>
+<p>· "হে মখবন ! জায়াই গৃহ, তিনিই ভবন।" এই ভাবই পরবর্ত্তি যুপের মনীবিগণের উক্তিত প্রতিধ্বনিত হইতেছে।</p>
+<p>“গৃৃিণী গৃঁ গিতাহে: ন গৃহমু গৃহমুচ্যতে।”</p>
+<p>“गृहिगी करे गृश् वाल, गृशक गृष्ट वाल ना " अर्था द गृष्ट गृहिगी নাই তাহা গৃহট নঙে। এইরণে 'দম্পতি' শাস্বর পূর্বাংশভূত 'দম' শব্দ গৃহবাচি হইণেও গৃহিনী বা জায়া উহার গৌণাভিযাক্তিরপে পরিকল্পিত হইন। জনশঃ 'গৃহ' অর্থে 'দন' শব্দ অপ্রচলিত হইয়া গেলে 'এই গৌণাভিব্য'ক্তই মুখ্যাভিব্যাক্তর স্থান অধিকার কারণ। শুধু তাহাই নহে। বৈয়াকরণগণ স্থির করিলেন যে ‘দন’ শব্দ জায়া শব্দের রাপান্তর সাত্র এবং স্তর করিলেন “পতি শব্দের সহিত সমাসে জাগ্না শব্দের বি পল্ল 'দম্' এইরপ হয়।" ধন্ত নিপাতন ! তুনি বৈয়াকরণের মকল বাধা বিদ্ব নিপাত করিখা চিরজীবি হও। বজতঃ 'দম' একটা স্বাধীন শব্দ। 'জায়া' শব্দের সহিত উহার ৰাহু কোন সম্পর্ক নাই।<sup id="fnref:p192-1"><a class="footnote-ref" href="#fn:p192-1">3</a></sup></p>
+<p>292 ] পরিশিক্ট</p>
+<p>অস্থ্যান -----অনস্থা &gt;지 위험 --</p>
+<p>अष्ट्यान, अनन्त्रा-- এই চুইটা मन अधिक नियाक छ मरख हुछे 211</p>
+<p>‘কো দদর্শ প্রথমমু জায়মানমু</p>
+<p>অহমতম মদনস্থা বিভর্তি।</p>
+<p>ष्ट्रभाः अञ्चः अरुग् आणा कविः</p>
+<p>কো বিদ্বাংসমৃ উপগাৎ গ্রষ্টুমেতৎ "</p>
+<p>১ম মণ্ডল ১৬৪ স্থুক্ত ৪র্থ মন্ত্র।</p>
+<p>(৫ম অধ্যায় ১৩৪ পৃষ্ঠা দেখ)</p>
+<p>"মন্টবান অর্থাৎ যাযাবরদিগের প্রথম উৎপত্তি কে দেখিয়াছিল ? অনন্থা অর্থাৎ স্থিতিশীলগন যথন প্রথম ভূমি ২ইতে রক্তমাংসের প্রষ্টি- সাধন এবং প্রাণধারণ করিতে আরম্ভ করিলেন তাহাই বা কে দেথিয়া ছিল ? নিদ্বান ব্যক্তির নিষ্ট কে এই প্রশ্ন জিজ্ঞাসা করিতে গিয়াছে ?” এই মন্তে 'অস্থান' এবং অনস্থা' এই শব্দবয় দ্বারা আর্যাগণের জাতীয় জীবনের ছইটী প্রধান যুগ--- য: যাবর যুগ এবং স্থিতিশাল ক্রষিগুগ--- উদ্দিষ্ট হইয়াছে। যে যুগে ছিতি নাই-যে যুগে আর্যগণ গতিশাল যায়বর বৃত্তিপর ছিলেন- হহাই 'অ হন্' শব্দের বাুৎপত্তি। 'মন্থন্' যাঁধার আছে তি'নই 'অস্থান্' অধাৎ যাযাবর। আবার 'অপ্তন্' যাঁহার নাই ভিনিই 'অনন্থন' বা 'অনস্থা' জর্থাৎ স্থিতিশাল। এই স্থিতিশীল যুগেই যে আর্ধ্যগণ স্কৃষিরৃতি অবশম্বন করিয়াছিলেন তাহা উদ্ধৃত সন্ত্রের তৃতীয় চরণ হইতে সমাকৃ প্রতীত হয়। গতিশীল যাযাবর যুগে যেরণ আর্যাগণ আপনাদিগের 'অগত:' 'আরব:' এবং 'অনবঃ' এই সকল নাগীকরণ</p>
+<p>[ 392 ] পরিশিষ্ট •</p>
+<p>অস্বহান —জনন্থা করিরাছিলেন, সেইরপ স্থিতিশীল কৃষিযুগে তাঁহারা আপনাদিগকে 'তত্ব:', 'বিবস্বতঃ', 'ক্লুষ্টার:', 'চর্ষণর:' এবং 'ক্লিতয়:' নামে অভিহিত করিখাছিলেন। পুর্বোক্ত যাযাবর যুগের নাম গুলিতে গতিবাচি 'গা', 'ষা' এবং 'অনু' ধাতুর প্রয়োগ দৃষ্ট হয়। স্থিতিশীল ক্রমিযুগের নাম- গুলিতে দ্বিতিবাচি 'স্থা', 'বস' এবং 'ফি' ধাতুর এবং কর্ষণাথক 'কৃষ্' ধাতুর সন্তা লক্ষিত হয়। অন্তএব মহামতি যাঙ্কের নিখণ্টু ২য় অধ্যায় ৩ধ বর্গপ্পত সমুষ্যবাচি শস্বগুলি পর্য্যলোচনা করিলেও আর্য্যগণের জাতীয় জীবনের ঐ চুইটা প্রধান যুগের কথা জানিতে পারা যায়। তবে উঃ। যে বৈদিকযুগের বহুপূর্ব্বে সংঘটিত হইয়াছিল তাহা উপরিশ্বত মন্ত্রটী হইতে প্রতীয়মান হয়। ৮ম মণ্ডণ ১ম স্থ্য ৩৪শং মন্ত্রে ‘অনস্থ’ শব্দ भृष्ठे रत्र। अञ्चणि এই-</p>
+<p>“অৰতা ভূরম্দদৃশে পুরস্তাৎ</p>
+<p>অনস্থ উক্ন রবরন্বমাণ:।</p>
+<p>শশতী নারী অভিচন্দ্য আহ</p>
+<p>স্তন্তম অগ্য ভোজনমু বিভৰি ॥"</p>
+<p>"ইহার পর মহীয়ান স্থিতিশীল স্থায়িবৃত্তি অনলম্বন ফরিয়া পুরোবর্ত্তি<sup id="fnref:p194-1"><a class="footnote-ref" href="#fn:p194-1">4</a></sup></p>
+<p>500 ] পরিশিন</p>
+<p>উণাদ্দিগৰ --- মগ পন্থা দেখিতে পাই রাছিলেন। তাঁচার প্রশন্তানা সহধস্মিণ্ট তাধা দেখিরা বলিলেন প্রভো! সুন্দর জীবিকা অবলম্বন করিয়াছেন।" আমরা পুর্বে দেখাইয়াছি যাযাবর যুগে আর্যাগণের ভবিষ্যং ব্রতির কিছু মাত্র নিশ্চ মতা ছিল না। এবং তল্লিবন্ধন তাঁহাদের অন্তঃকরণে নিত্য উদ্বেগ জাগরুক থাকিত। স্থায়ি ক্রষিযুগ প্রবর্ত্তি হইলে এই উদ্বেগ দুরাভূত হইল। অনি-চয়তার পরিবর্ত্তে ভবিষ্যং জীবনোপাগ তাঁহাদের मुष्टि ও गारधात्र विषयी छ ७ रहेग। देशहे 'मनुःम भूतछार'- 'भूत्रत्वार्डि পন্থা দেখিতে পাই মাছিলেন'-বলিয়া উক্ত হই যাছে। যাযাবর জীবনের দৈবলৰ অনিশ্চিত জীবিকার পরিবত্তে স্থায়ি কুষিযুগে হলকটা মেদিনী হৈতে স্বেচ্ছামত শতা সম্পদ্ ধার করায় বলা হইয়াছে “প্রতন্ত্রমু ভোজনম বিভাষ" -- 'সন্দর জাবিকা বা ভোজনরাত্ত অবলম্বন করিয়া- रइन।”</p>
+<p>२&gt; १४।- छनामितन</p>
+<p>ঈথর শন্ধ গিদ্ধ করিতে গিয়া উণাদিকার হুত্র করিয়াছেন "অশ্লোতে बाएक र्यानि वत्रहे 5" धवः वना इरेगाहि 'ठकात्रार छेलथात्राः झे दम्।" পামরা এই স্তরের অসার্থকতা এবং নিষ্প্রযোগনায়তা দেখাইয়াছি। আরও কত গুল উদাহ&lt;ণ দিয়া দেখাইব উণাদিগণের অনেক স্তুত্রই এইরপ। ‘নগ’ শব্দ থাৰিতে গিয়া উণাদিকার হুত্র করিলেন "দহে গো লোপো দশ্চনঃ" অর্থাৎ 'দহ' ধা হুর উত্তর 'গ' প্রত্যর হয়, ধাতুর অন্তা ‘হ’ বর্ণের লোপ হয় এবং ‘দৃ’ বর্ণ স্থানে ‘ন’ কার হয়। পাঠক ভাষা লইয়া এরপ যাতুক্রীড়া কি কখন দেখিয়াছ ? ‘দং’ ধাতুতে তুইটা মাজ প্রধান বর্ণ। তাহার একটীর লোপ করিতে হইল এবং অপর ধর্-</p>
+<p>[ 543 ] পরিশিষ্ট,</p>
+<p>উণাদিগণ- সিংহ টার স্থানে খিভিন্ন আর একটা বর্ণ আনিতে হইল। তবে ধাতৃটার আর রহিল কি? 'দহ' ধাতু না বলিয়া 'নহ' ধাত বলিলেই ত হইত। তালা হুইলে আর দ’ স্থানে ‘ন’কার আদেশ করিবার আবশ্রক হুইত না। ৰান্তবিক পক্ষে দহ ধাতুর সহিত ‘নগ’ শব্দের আকৃতি বা অভিব্যক্তি- খটিত কোন সাদৃশ্চই নাই। কেন যে উণাদিকার এরপ অসার সুত্তের অবতারণ। করিলেন তাহা বলা স্থকঠিন। নিষেধবাচি ‘ন’ শব্দের সহিত 'গম' ধাতুর সমধায়ে 'নগ' শব্দ সিদ্ধ হইয়াছে এবং বিকল্পে ইহার 'অগ' এই প্রকার রূপ ইহাই ‘নগ’ শব্দের সমীটান ও সঙ্গত ব্যুৎপৃত্তি।</p>
+<p>'সিংহ শব্দ সাধিতে গিয়া উণাদিকার এইরপ মায়াক্রীডা দেখাই হা- ছেন। উণাদিকার সূত্র করিলেন ‘‘সিচে: সংজ্ঞায়াম হনুমৌ কল্চ” অর্থাৎ সিচ্' ধাতুর উত্তর 'ক' প্রত্যায় চইবে, 'ট'কার স্থানে 'হ'কার ছইবে এবং অরুস্বারের আগস হটবে। গাসচ' ধাতুর অর্থ সিঞ্চন করা। সিংহ নাগক জন্তুর সহিত সেচনবাচি 'সিচ' ধাতর যে কি সম্বন্ধ তাহা ধারণার অতীত। 'চ'কার স্থানে 'হ'কার এবং অনুস্বারের আগম ষে কোন মায়াবলে করিলেন তাগাও বুদ্ধির অগন্য। উণাদিকার এইরপ অসার স্তুত্র না করিয়া একটা সাধারণ স্তুত্র করিতে পারিতেন যে 'বাপু হে ! চুরগ স্থলে তোমার যাহা ইচ্ছা একটা ধাতু লও এবং অসুকৃল বর্ণাগম, বর্ণবিকৃতি, বর্ণধ্বংগ প্রভৃতি করিয়া শব্দটা সিদ্ধ করিয়া লও। তাহা হইলে সৰ আপদ নিরন্তি হইড। উণাদিকারের 'দিংহ' শব্দের এই ব্যুৎপত্তি মনীষিগণ গ্রহণ করেন নাই তাহা নিমলিখিত শ্লোক হইতে প্রতিপন্ন হয়।</p>
+<p>"ভবেৎ বর্ণাগগাং হংস: সিংহোবর্ণবিপর্যয়াৎ।"</p>
+<p>[ 362 ] পরিশিষ্ট</p>
+<p>অন্থাঁং ‘নিংহ’ শব্দ ‘হিংন’ ধাতু হইতে বণবিপন্য ব্যায়া দিন্ধ হয়। ইহাই গণাচীন সিদ্ধান্ত। কারণ চলিত ভাষায় বর্ণবিপর্যায় দ্বারা নিতাই নুতন নৃতন শব্দ গঠিত হইতে দেখা যায়। ‘হিনস’ ধাঁতর সহিতও ‘সিংহ’ শব্দের প্রকৃতিগত অভিথাক্তির নিকট সম্বন্ধ আছে।</p>
+<p>"অভেনিচ্চ" অর্থাৎ 'ঝ' ধাতুর 'অত্য' এই প্রত্যায় হয় এবং তাহা 'নিৎ', এহ হুত্র করিয়া উণাদিকার 'অরণ্য' এই শন্ধ দিন্দ্র করেন। আমরা দেখাইয়াছি (তৃতার অধ্যায় ৬৭ পৃষ্ঠা দেখ) রমণীয় এই আর্থে ‘রণ।’ শব্দ প্রচলিত ছিল। যাহা ‘রণ্য’ অর্থাৎ রমণী ধনহে তাহাই 'बाद्रगा'।</p>
+<p>‘ক্ষীর’ শব্দ সাধিতে গিয়া উণাদিকার স্তুত্র করিলেন ‘‘ঘনেং কিচ্চ” অর্থাৎ 'মন্' ধাতুর উত্তর 'ঈরন্' প্রত্যার হয় এবং তাহার 'কিৎ' হয়। 'মস্' ধাতুর 'স' পারের লোপ করিতে হটবে এবং 'ম' বর্ণ স্থানে 'ক' ও ‘ষ’ আদেশ করিতে হইবে। তবে আর ‘অসৃ’ ধাতুর রহিল কি ? ইহাকে ষাহক্রীড়া ভিন্ন আর কি বলিব। আমরা দেখাইয়াছে 'উক্ষন' भरमत द्वीनिक 'का' এবং 'कोनी' এই इहे भक्त निष्मन इय (२व्र अधाव ২৬ ও ২৭ পৃষ্ঠা দেখ)। ‘ক্ষা’ শব্দ বৈদিক যুগে পৃথিবী বাচকত্বে প্রচলিত ছিল। এই 'কা' শন্দের সহিত প্রেরণার্থক 'ঈর' ধাতুর যোগে ক্ষীর' শব্দ নিশ্বর হয়। 'যাহা ক্ষা অর্থাৎ পৃথিবী কর্ত্তক প্রেরিত হয় তাহা ক্ষীর অর্থাৎ জল। আবার 'ক্ষা' শব্দ গাভিবাচি হইলে 'ক্ষীর' আর্থে তথ্য হয়।</p>
+<p>'অধ্বন' শস্ব সিদ্ধ করিতে গিয়া উণাদিকার হুত্র করিলেন ''আদের্ধ জ পর্থাৎ ওল্পার্থিক 'অদৃ' ধাতুর উত্তর 'কনিপ' প্রত্যায় হয় এবং অন্ত্য</p>
+<p>500 ] পরিশি ট</p>
+<p>উনাদিগণ-গোধম-ধান্স 'দ'কার হানে 'ধ'কার আদেশ হয়। 'দ'কার হানে 'ধ'কার জাদেশে কোন আপত্তি নাই। কিন্তু জিজ্ঞাসা করি কোন মন্ত্রবলে উণাদিকার ভক্ষণার্থক 'অদ' ধাত্ত হইতে মার্গবাচি 'অধ্যন' শদের হুটি নির্দেশ করিলেন। কল্পনার একটা সাঁনা আছে। কিন্তু উণাদিকারের মায়া- মগ্রপ্রস্ত হৃষ্টি কল্পনারও বহিভূঁত। আগরা দেখাইয়াছি নিষেধার্থক 'ন' শব্বের সহিত কম্পনবাচি 'ধু' ধাতু এবং গতিবাচি বৈদিক 'অন্' ধাতুর যোগে ‘অধ্যন’ শব্দ গঠিত ১ইয়াছে (দ্বিতীয় অধ্যায় ৩২ পৃষ্ঠা দেখ)। ‘যেখানে গমনে কম্পিত বা বিচলিত হইতে হয় না’ ইহাই ‘অধ্বন্’ শব্দের বাংপন্তি। রাজপথ বা নির্দ্ধিষ্ঠ মার্গ সাধারণের ব্যবহার্যা। 'ঐ স্থান দিয়া গমনে কেংই বিচলিত করিতে বা বাধা দিতে পারে না' ইহাই ‘অধ্বনু’ শব্দের সহজলত্য অর্ধ। বৈদিক ভাষায় ‘অধ্বন্’ শব্দ অন্তরিক্ষও বুঝাইত। সেইস্থলেও এই ব্যুৎপত্তির ব্যাহাত হয় না।</p>
+<p>“গোগ্রুম’ শক্ষ সাধিতে গিয়া উণাদিকার স্থা করিলেন “গুধে রম্” অর্থাং ‘গুন্’ ধাতুর উত্তর “ঊন” প্রত্যয় হয়। এইরপ পদসাধনা ‘ঘটকচুড়ামনি’ হলে ‘ঘটক + চূড়াখনি’ এইরপ না পড়িয়া ‘ঘট + কচু + ড়ামনি' পড়ার আয়। বাস্তবিক ‘গোধূম' শব্দ ‘গো' শব্দের সহিত কম্পনার্থক ‘ধৃ’ ধাতুর সমধায়ে গঠিত হইয়াছে। এখনও গেবলীবর্দ্ধাদি ধারা ধাধান্তাদি শস্ত মর্ক্তি করতঃ ওষধিশার্ষ হইতে বিচ্ছিন্ন করা হইয়া থাকে। চলিত ভাষায় উহাকে ‘মাডাই’ করা বলে।</p>
+<p>এইরপ "দধাতের্থৎ কুট চ" বলিয়া 'ধা' ধাতুর 'যৎ' প্রত্যয় করিয়া 'কুট' আগম করত: 'ধাত্র' শক্ষ দিছ করিবার কোন প্রধোজন ছিল না। কারণ "র ধন লি ধাতে" এই বৈদিক 'ধন' ধাতৃ ধাতার্থে এলিছ ছিল।</p>
+<p>568 ] পরিশিষ্ট</p>
+<p>উণাদিগণ —অমিত্র — গরু আন্ আবার "অমে ধিষভিচিৎ" বলিয়া শত্রু অর্থে 'অম' ধাতুর উত্তর 'অ' প্রভায় করিয়া 'অমিত্র' পদ সিদ্ধ করিণার কোন সার্থকও। ছিল না। নিষেধার্থক ‘ন’ শব্দের সহিত বন্ধুবাচি ‘মিত্র’ শব্দের সমবায়ে ‘অমিত্র’ শব্দ গঠিত হই রাছে। সতা, অমিত্র শব্দ পুংলিন্দ এবং 'মিত্র' পব্দ জীবলিঙ্গ। এই লিঙ্গাবশেষত ব্যবহারজনিত মাত্র। তাহার জয় . অস্বাভাবিক স্তু স্ঠি করিবার কোন প্রযোজনই লগিত হয় না। এইজন্তুই আমরা উপোদ্যাত অধ্যায়ে বলিয়াছি “অত্মদেণীয় মনীধিগণ ভাষাব্যবচ্ছেদে যেরপ অভৃতপুর্ব পারদর্শিতা দেখাইয়াছেন কিরপে সেই ভাষার গঠন ও পরিপুষ্টি সাধি চ হইল তদ্বিষয়ে সেরপ লক্ষা রাখেন নাই। (১ম অধ্যায় ১৩শ পৃষ্ঠা দেখ)। ० भर शर्छा-</p>
+<p>যাযাবর আর্থাদিগের ভাবরাজ্যে গতিক্রিয়ার প্রবল আদিপত্য হেতৃ ভাঁহাদের ভাষার গতিবাচি 'গা' এবং 'অনু' ধাতুর প্রভাব।---আমরা পরিশিষ্টে এই সম্বন্ধে চুইটা মাত্র শক্ষের পর্য্যালোচনা করিব --.</p>
+<p>গরুত্বং এবং নর। অমরকোবে আমরা পাই---</p>
+<p>"গরুস্থান গরুড় স্তাক্ষ্যো বৈনতেয়: ধগেধর:"</p>
+<p>"गक्षचान, गरूए, जांगां, देवनट्वत धवः थात्रधत धहे करती भव সমাৰ্থবাচি।" অতএৰ আমরা গরুত্বানু বিনতার পুত্র এবং যাবতীয় পঞ্চিগপের রাজা ইহা দেখিতে পাই। পুরাণে এই বিনতানন্দন গরুত্মানের জন্মবৃত্তান্ত, বাঙ্গালীলা ও পরাক্রন এবং বংশা গলির কথা জলস্তভাষায় মতি বিশদভাবে বণিত আছে। পাঠকের ইচ্ছা হহলে</p>
+<p>[ 34e ] পরিশিষ্ট</p>
+<p>গরুত্মান রামায়ণ মহাভারত মণবা যে কোন পুরাণ হইতে জানিতে পারিবেন। আরও দেখিতে পাইবেন এই গরুত্মান্টা বিষ্ণুদেবের বাহন। ডাকাডাকি ইাকাহাঁকির হাসামা নাই। বিষ্ণুদেবের অরণ মাত্রেই হালির হইতে হইবে এবং বিষ্ণুদেৰও স্থদক্ষ অধ্যরোহির ক্লায় তাহার স্বন্ধে চাপিয়া ৰসিবেন। গৰুত্বানু তাহার বিশাল পক্ষদ্বয় বিস্তার করিয়া গগনমার্গে উড্ডীন হইবে এবং শত সহত্র যোষন নিমেষমধ্যে অতিক্রম করিবে। অহো গরুত্বনৃ ৷ তোমার অবস্থান ক্রীতদাসেরও শুষ্ক অধরে হাঁসি আদে, তাহার টৈরাগ্র কঠেরি নয়নকোনে কর্মণাক্রকণার আধির্ভাব হয়। কিন্তু সভাই কি ইংগ গতাই কি বিশ্বব্যাপি মধীয়ান পরমপুরুষ পরমান্মস্বরূপ বিষ্ণুদেব গরুত্মানু নামক পক্ষিবিশেষের সাহায্য অপেক্ষা करत्रन? भूतालंत शक्ष क्र क्रनाव कान देवींहक छिछि आहि किना দেখা যাকু। ঋথেদ ১ম মণ্ডল ৮৫তি স্তত ৭ম মন্তে রাহুগণ গোতম ঋষি মক্তংগণের উদ্দেশ্রে বলিতেছেন-</p>
+<p>“বিষ্ণু যঁৎ ধাৰৎ বুষণম্ম দচ্যতম্।</p>
+<p>बाग न भीवन अधि बहिषि खिरा ॥" •</p>
+<p>‘দনোজ্ঞ অন্তরিক্ষে পক্ষীর ত্রায় অধিষ্ঠান করিয়া বিষ্ণুদেব বলশালি এবং মদস্রাবি মরুংগণকে ধাবিত করিলেন।" পুরাণ তাঁহার যাত্রস্ত্র- · বলে অন্বটন ন্টনা করিলেন---বিষ্ণুদেবকে পক্ষির স্বন্ধে বসাইয়া দিলেন।<sup id="fnref:p200-1"><a class="footnote-ref" href="#fn:p200-1">5</a></sup></p>
+<p>1 360 ] পরিশিষ্ট</p>
+<p>গরুত্রান এখন দেখা থাক গরন্থান শব্দের প্রকৃত অর্থ কি ? উদ্ধে যাহা বলিলাস পুরাবে উহার অধিক আর কিছু পাওরা যায় না। এ ঘিষয়ে উপাদিকার কি বলেন একবার দেখা যাক। উণাদি স্ত্রে আমরা পাই 'মৃত্রো দ্রতিঃ'' অর্থাৎ সরণার্থক 'মু' ধাতু এবং নিগরণার্থক 'গু' ধাতুর উত্তর 'छेडि' ना 'छेर' खठाद्र कत्रिश 'मरूर' &amp; 'गरूर' मंस गिछ इब धनर শেষোক্ত শব্দের অর্থ 'পক্ষ'। বৈয়াকরণগণ যদি ভাষার হুষ্টি করিতেন ডাহা হইলে আমাদের বলিবার কিছু ছিল না। কিন্তু বৈয়াকরণ কর্তৃক কখন ভাষার হুষ্টি হয় নাই, হইবেও না। তাঁহারা ব্যবচ্চেদ করিয়া ভাংর গঠন প্রণালি বুঝাইয়া দেন এবং কিরুপে বিশুদ্ধভাবে ভাষা আরম্ভ করা ষাইতে পারে তাহার ব্যবস্থা করেন। ‘গরুৎ’ শব্দ হলে উণাদিকাৰ যে ব্যবস্থা করিলেন তাহা কিন্তু সমীচীন বানয়া বোধ হয় না। যে অর্থে 'গরুৎ' পন্থ নির্দ্ধেশ করিলেন অতি কষ্ট কলনা ব্যতিরেকে 'গু' ধাতুর অভিব্যক্তির সহিত তাহার সম্বন্ধ স্থাপন করা যায়না। 'গরুত্মানু' শন্ধটী আর্যাজাতীয় শন্ধ ভাণ্ডারের একটা অতি প্রাচীন শন্ধ। এই শব্দটা অবিকৃতাব খায় আবেজা ও বেশিদাদ গ্রন্থে বহুছলে দৃষ্ট হয়। তথায় কিন্তু উहाর অথ অগ্ররপ। 'অহর মাজ্দা' (अञ्चत महर) रुईक নিলের এবং নিজের পারিষদবর্গের জন্ত স্ট উচ্চতম স্বর্গলোক এই অর্থে আবেস্তা ও তাহার বোন্দদাদ অধ্যায়ে ‘গরুত্মানু’ শঙ্গ প্রযুক্ত ছইয়াছে। আগরা বর্ত্তগান গ্রন্থের তৃতীয় অধ্যায়ে দেখাইয়াছি বেদে 'অমুর' শব্দ দেবতাগণের উদ্দেশ্যে কিরপ বহুলভাবে ব্যবসূত হুইয়াছে। বৈদিক এবং আধৈদিক যুগে ‘অহ্বর’ শব্দ যে দেববাচি ছিল তাঁছময়ে কোন সন্দেহ নাই। অতএব 'অহর মাজ্যা' বা 'অত্র মহৎ' শব্দ</p>
+<p>[ 369 ] পরিশির্ষ</p>
+<p>পক্ষজান আর্থাদিগের সর্বত্রেষ্ঠ দেবতার উদ্দেশ্রে প্রবুক্ত হইরাছিল। ‘গরুরানৃ’ नामक आईछम चर्म गिरे मर्का के प्रते वर छौहांत भाविषलान কর্তুক মধ্যুষিত। ইহাই দেবাদিদেব ভগবান নারারণ এবং তাঁহার পারিবদগণ কর্তৃক অধ্যুষিত 'গোগক'। অতএব আবেস্তা ও বেন্দিদাদ প্রছে ‘গরুয়ানৃ’ শব্দ যে অর্থে প্রচলিত আছে তাহা হইতে প্রতিপন্ন হর 'गक्त्यान्' এবং গোলক' একই পদার্থ। এই 'গরুত্মান্' লোক ভগবান নারায়ণের দৈব আধার। এই ভাব লইয়া পুরাণ নারায়ণের বাংনভুত অন্তুত পক্ষিটীর ত্রজন করিয়াছেন। আমরা দেখাইরাছি ‘গৌ’ বা ‘গে।’ শব্দে 'পৃথিণী' বুঝায়। 'উৎ' শব্দের অর্থ 'উদ্ধ' দেশ এবং প্রশংসার্থে 'মতুণ' প্রতায় হয়। অতএব গরুত্মান' শব্দে 'প্রশংসিত উর্দ্ধলোক' এই মভিব্যক্তি ৰাড়িত রহিয়াহে।</p>
+<p>নর' শব্দ বেদে মুখ্যভাবে চুইটা অর্থে প্রযুক্ত হইয়াছে ‘ ‘অশ্ব’ এবং 'মহুষ্য'। নিষ্ট্ ১ম অধ্যায় ১৪শ বর্গে অশ্ববাচি শব্দ তালিকায় এবং ২ স্ব অধ্যায় ৩ গ্ন বর্গে ন সুয়বাচি শব্দ সমূহের মধ্যে ‘নর’ শব্দ দৃষ্ট হয়। এখন দেখা যাক কি সাধারণ ভাবের অভিব্যক্তির জন্ত ‘লখ’ এবং ‘সমূষ্য’ এই উভয় পদার্থ বাচকদ্বে ‘নয়’ শব্দের স্থষ্টি হইয়াছিল। ‘নর’ শব্ধ ‘নৃ’ শব্বের সাম্প্রসারণিক রূপ মাত্র। ‘নৃ’ শব্দ আবার গতিবাচি 'অন্' এবং 'ঝ' ধাতৃর সমবারে গঠিত। বর্ণাত্যয় (ablaut) ৻ হতু আদি ‘জ বর্ধের লোগ হইয়া ‘জন্’ এই শব্দ হইতে আ শরা ‘নৃ’ শব্দ পাই। পুৰ্বে বণিয়াছি ক্ৰিয়ায় ক্ৰণ্ডম্ব বা পূৰ্ণত্ব জ্ঞাপনেয় অন্ত সমাৰ্থক ছইটী ক্ৰিয়ার গ্রয়োগ বা একই ক্রিয়ার বীপ্পা হইয়া থাকে। অত হৰ গণ্ডি- বাচি ‘জন’ (নিষ্ণ্টু ২য় অধ্যায় ১৪শ বর্গে গতিকর্ণ্মবাচি শব তাশিকা</p>
+<p>[ 200 ] পরিশিক্ত</p>
+<p>নর-চুরেবাঃ-দৃভি। অমা-Home দেখ) এবং ‘ঝ’ ধাঁহুর প্রয়োগ দ্বারা ‘চ্রেত গতিশীল’ এই অভিব্যক্তি লকিত হইতেছে। এই 'দ্রুতগমনশীলতার' অঙ্কনে অভিত হইয়াই 'ন' শব্দের হৃষ্টি ও এচলন হইয়াছিল। দ্রুতগমনশীল বলিয়াই বেলে অখকাচকত্বে ‘নর’ শব্দের প্রয়োগ দেখিতে পাওয়া যায়। আবার .আসরা দেথাইয়াছি যাযাবর যুগে গতিশীলভাই সানবের প্রাণমিক ও প্রধান ধর্ম বলিয়া বিবেচিত হইত। এইজ্রেট মনুষ্যবাচকত্বে নু'বা ‘নর’ শব্দের প্রয়োগ সার্থক হইয়াছিল।</p>
+<p>(b 9/01-</p>
+<p>"সা ছরেবা: উত্তরমু স্থয়মু উন্নশন"</p>
+<p>দুরেবা: — এই শন্ধটী অতি প্রাচীন শব্দ। ইহা জেন্দ এবং পহলব উভয় ভাষাতেই দৃষ্ট হয়। জেন্দ ভাষায় এই শব্দটী ‘দ্রিভি’ এবং পহ্লাব ভাষায় 'স্ত্রীকে:' এই আকারে পাওয়া যায় এবং তথায় উৎার মর্থ इक्मा' ना 'टेडका'।</p>
+<p>99 981-</p>
+<p>‘‘অন্য’ শব্দ---গৃহণচী ‘অমা’ শক্টাও আহাজাতীয় শব্দ ভাণ্ডারে একটী অতি প্রাচীন শন্ধ। যদি ‘গৃহ’ অর্থে বর্ত্তমানে সংস্কৃত ভাষায় 'অমা' শব্দের নিরপেক্ষ প্রচলন নাই কিন্তু অঙ্গিলস (English) ভাষায় এই শব্দটা ‘গোম’ (Home) এই আকারে প্রচলিত আছে। কিন্তু অফিলস ভাষায় ‘খোম’ শব্দ হইতে বুঝা যায় না যে কেন 💩 শব্দ গৃহ- ৰাচকত্বে প্ৰযুক্ত হইয়াছিল। ‘হোম’ (llome) শব্দে ভাৰের অভিব্যক্তি জঙিশয় অসপষ্ট হইয়া গিয়াছে। কিন্তু আগরা দেথাইয়াছি বে ধাদও</p>
+<p>[ 223 ] পরিশিক্ট</p>
+<p>অবাৰিৎ গৃহণাটি বৈদিক 'অমা' শাসর নিরপেক প্রযোগ অগ্রচলিত হটরা গিরাছে কিন্তু এখনও উহার গঠনে তানের অতিব্যক্তি স্পষ্ট বিগান্ধ করিতেছে। আমরা দেখাইয়াতি বেধানে 'মা' অর্থাৎ নিষেধের অভাব ত হাই ' শনা'। এবং তাহাই অঙ্গিনগ ভাষায় 'হোম' (Home)।</p>
+<p>&gt;08 951-</p>
+<p>"অর্বাবতো ন: আগহি অণো শত্রু পরাবত:।</p>
+<p>উ লোকো যন্তে অদ্রিব: ইন্দ্রেহ ওত আগহি॥"</p>
+<p>৩য় মণ্ডল ৩৭শৎ হ'ক ১১শ মন্ত্র।</p>
+<p>" এর্ব(বৎ" শব্দের অর্থ 'অশ্ববছল প্রদেশ' এই রাপ বলিয়াছি। ব্যারণ নিঘটুতে 'অর্বন্' বা 'অর্বা' শব্দ অখবাচি শব্দ তালিকায় দৃষ্ট হয় এবং ঐ শব্দ বেদে বছস্থলে অধ্ববাচকত্বে প্রাযুক্ত হইয়াছে। জেন্দ এবং ু পহলব ভাষাগ ‘ শর্বস্তান’ বা ‘অর্বস্থান’ শব্দের প্ররোগ পাই। পাশ্চত্য পণ্ডিত উপাধ্যায় দার্মেন্ডেতার (!'rof. Darmesteter) বলেন যে এই শস্ব ধারা তুগ্র্যা (Tigris) নদার উৎপত্তি তান লক্ষিত হইয়াছে কারণ জেন্দ ভাষায় ‘অর্বন্দ’ শব্দ ছারা তুগ্রা (Ligris) নদী বুরায়। জেন্দ ভাষায় 'রংহ' শব্দে 'সমুদ্র' বুঝায় এট জন্য উপাধ্যায় বুনসেন (Bunsen) এবং হগ (Haug) বলেন 'অর্বস্থান' অর্থে 'সমুদ্রের বেলা ভূমি' এবং তাহাদের মতে এই শব্দ ধারা 'কাশ্রপ ব্রাদর (Caspian Sea) বেলাভূমি' বুঝার। উপাধ্যার দার্মেন্তেতারের অন্থমানই সমীচীন বলিয়া মনে হয়। "পরাবত: অর্বাবত: আগহি" অর্থাৎ "দুর অর্বাবত প্রদেশ হইতে আগমন কলন ” ইছা ঘারা তুগা। (Tigris) নদীর উৎপত্তি স্থান কাজপ</p>
+<p>1 220 ] পরিশিষ্ট</p>
+<p>অবর্ণবৎ—তুর্গ্র — Tigris ছদের নিৰটবর্ত্তি প্রদেশকে বুঝাইতেছে এইরণ মনে হয়। বেদে অখিন হুক্ত সমূহে বহুছলে 'তুগ্র' নামক নরপতির উল্লেখ্র পাওয়া যায়। অধিনযুগৰ তাঁহাকে শতারিত্র পোত্র্যারা জল নিসজ্জন হইতে রক্ষা ক্রিয়াছিলেন (১ম মণ্ডল ১১৬শ স্তুত ৩র হইতে ৫ম মন্ত্র দেখ)। সন্তৰতঃ এই তুগ্ৰ নরপত্তির নাম হইতেই তুগ্রা (বর্ত্তমান Tigris) নদীর নামীকরণ হইরাছিল। এই তুগ্র রাজাই অশ্বিনযুগলের কুপার সমুদ্র- গমনক্ষম শতারিত্র পোতের আবিষ্ণার ও নির্মাণ করেন। এইজন্তই বোধ হয় বেদে ভূয়োভুয়: ইঁহার উল্লেখ দেখিতে পাই।</p>
+<p>উর্দ্ধে যাহা বণিলাম ভম্বারাও প্রতীয়মান হয় যে কাশ্রপ হদের পূর্ন্ম ছকিণ প্রান্তস্থিত পার্বত্য প্রদেশ আর্যাগণের আদি আবদথ ছিল।</p>
+<p>কাশ্রণ হদ (Caspian Sea)--- আবেস্থা গ্রন্থে এই হদ ‘বউর কশ’ নামে অভিহিত হইয়াছে। জেল ভাষায় ‘বউর’ শবে ‘প্রশস্ত’ বা ‘বিস্তুভ’ বুঝার। ইহাবে সংস্কৃত ভাষার ‘ভূরি’ শব্দের প্রতিরণ মাত্র তৰিষয়ে কোন সন্দেহ গাই। ‘কশ’ অর্থে জেন্দ ভাষায় ‘বেলাভূমি’ বুঝার। কাশ্রপ হদের 'বউর কশ' বা 'প্রশন্ত বেলাভামযুক্ত' এই সংলা ধারা তরিকটবর্ত্তি স্থানে যে আর্যাগণের আবসথ ছিল এই অনুসান সমর্থিত হয়। কাশ্রুপ শ্রুদ প্রাচীন আধ্যগণের নিকট অভি পবিত্র ষলিয়া বিবেচিত হইত। কারণ আবেস্তা গ্রন্থ হইতে পাওরা যায় বে 'গউকরেণেমৃ' (সংস্থত ভাষায় 'গোকণী') নামক পবিত্ত বুক্ষবিশেষ এই কাশ্তণ হদের মধ্যতবো অবস্থিত ছিল এবং তাহা 'দর' নামক এক বিশান্ত ভয়ম্ব মৎস্ত ধারা রন্দিত হইত। অন্তমান হয় জেল ভাষার পরিশিষ্ট 'কর' শক্ষের ভীতিবাচি এই গৌণাভিব্যক্তি সংস্কৃত ভাষার 'করাল' শক্ষে এখনও রক্ষিত আছে। পহলব ভাষ্যকারগণ জেন্দ 'গউফরেশেম' (সংস্কৃত 'গোক নী') বুক্ষকে খেত 'হাতদ' বা খেত সোম বলিয়া ব্যাখ্যা করিয়াছেন।</p>
+<p>284 931-</p>
+<p>আফ্রিকা মহাদেশ—‘আফ্রিকা’ শব্দ ‘অপরিকা’ এই শব্দের রপান্তর মাত্র। 'অপরিকা' এই নামের ছায়া বোধ হয় 'অখীয়া' (Asia) এবং 'इतियू भोवा' (Europe) महारम अভियानেत अत्र এই महारम आई- গণের অভিযান হটরাছিল।</p>
+<p>বৈদিকতত্ত্বে ভাষাবিজ্ঞান</p>
+<p>বর্গান্থক্রম শব্দসূচী</p>
+<p>পত্রাঙ্ক</p>
+<p>শব্দ</p>
+<p>পত্ৰাক</p>
+<p>ು, ೦೦, ೦8, ೮೫ चाहेतित्रन वरत्रत्वा</p>
+<p>&gt;৬&gt; অন</p>
+<p>৫০ অনব:</p>
+<p>07, 725, 244.08 শগন্তা</p>
+<p>85, 550-8 অন্বিশ ন্দার</p>
+<p>&gt;08 अनू (Huns) NTI P</p>
+<p>202 ন্দ্রিয়া</p>
+<p>অন্ব</p>
+<p>209 আলিলন্ (English)</p>
+<p>১৫০-১ অনন্থা</p>
+<p>2, 596</p>
+<p>8, ०२ अयूग्र (Hungary)</p>
+<p>303 অতলান্ত্রিক (Atlantic) &gt;৪৬ অপরিকা (Africa)</p>
+<p>122 অতি</p>
+<p><em>Scan pages 190–206 of the <a href="https://archive.org/details/in.ernet.dli.2015.339578">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p190-1">
+<p>রপ। বৈদিক 'দম' শব্দের অর্থ গৃহ। বর্ত্তমানে সংস্কৃত ভাষায় ঐ অর্থে&#160;<a class="footnote-backref" href="#fnref:p190-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-2">
+<p>নিঘটো ওয় অধ্যায় ৪খ বগে 'দম' ইতি গৃহনামত্ম পঠ্যকে। গৃহ অর্থে 'দম' শব্দের প্রয়োগ বর্ষেদ বহুল মন্ত্রে দৃষ্ট হয়। নিমে করেকটী মন্ত্র নিদ্দেশ করিতেছি।</p>
+<p>মণ্ডল</p>
+<p>[Skt.]</p>
+<p>165</p>
+<p>255&#160;<a class="footnote-backref" href="#fnref:p190-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-1">
+<p>‘পায়া’ শব্দের কোন প্রকার বিক্তৃতি দ্বারা ‘দন’ শব্দের উৎপত্তি হইতে পারে না। 'দম' শব্দের 'রায়া' অর্থে গৌণাভিব্যক্তিই মুখ্যাভিব্যক্তি- রপে করিত হইয়া 'দম্পাত' শব্দ 'জায়াগণ্ডি' অর্থে প্রযুক্ত হইয়াছে। 'कांग्रा' मक्ष जत्य 'क्रम' आत्मात्र किंग अध्यात्रम वा गार्थकजी नाहे।&#160;<a class="footnote-backref" href="#fnref:p192-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-1">
+<p>হুরম্--- হুলং স্থিতিম্বীলমিতার্থ:। পুরস্তাৎ--পুরোবর্তিনিমার্গে, ভবিষ্যৎজীবিকারাম্। অনহ--- হিতিশীল। ন ডিষ্ঠতীতি অহন গতিশীল: তম ইতি অনহ। णगत्रवागः--- जरतप्रानः । গৰতী--- শংশমানা ইতাৰ্থঃ। ভোজনম্-জীবিকা, বুজি: 1&#160;<a class="footnote-backref" href="#fnref:p194-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-1">
+<p>वृष्णम -- वलरखम् ।</p>
+<p>बरः-गको।</p>
+<p>সীপন -- তিঠন ।</p>
+<p>वर्हित-जछतिरक।</p>
+<p>ે ૨ 8&#160;<a class="footnote-backref" href="#fnref:p200-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. সপ্তম অধ্যায়">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. সপ্তম অধ্যায়
+</div>
+</div>
+</a>
+<a href="chapter-11.html" class="md-footer__link md-footer__link--next" aria-label="Next: বর্গান্থক্রম শব্দসূচী">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+বর্গান্থক্রম শব্দসূচী
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

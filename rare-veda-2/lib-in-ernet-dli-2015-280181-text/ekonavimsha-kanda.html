@@ -1,0 +1,582 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-280181-text/ekonavimsha-kanda.html">
+<link rel="prev" href="ashtadasha-kanda.html">
+<link rel="next" href="vimsha-kanda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>19. Ekonavimsha Kanda - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#191-ekonavimsha-kanda" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+19. Ekonavimsha Kanda
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Atharvaveda Sanhita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atharvaveda-samhita.html" class="md-nav__link">
+<span class="md-ellipsis">
+Atharvaveda Samhita
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prathama-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Prathama Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dvitiya-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Dvitiya Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tritiya-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Tritiya Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chaturtha-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chaturtha Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="panchama-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Panchama Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shashtha-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Shashtha Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="saptama-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Saptama Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ashtama-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Ashtama Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="navama-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Navama Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dashama-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Dashama Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ekadasha-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Ekadasha Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dvadasha-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Dvadasha Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trayodasha-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Trayodasha Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chaturdasha-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Chaturdasha Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="panchadasha-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Panchadasha Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shodasha-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Shodasha Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="saptadasha-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Saptadasha Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ashtadasha-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Ashtadasha Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+19. Ekonavimsha Kanda
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="ekonavimsha-kanda.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+19. Ekonavimsha Kanda
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191-ekonavimsha-kanda" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 Ekonavimsha Kanda
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="vimsha-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Vimsha Kanda
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191-ekonavimsha-kanda" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 Ekonavimsha Kanda
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-19-ekonavimsha-kanda">Chapter 19: Ekonavimsha Kanda<a class="headerlink" href="#chapter-19-ekonavimsha-kanda" title="Permanent link">&para;</a></h1>
+<h2 id="191-ekonavimsha-kanda">19.1 Ekonavimsha Kanda<a class="headerlink" href="#191-ekonavimsha-kanda" title="Permanent link">&para;</a></h2>
+<p>त्र्रथेकोनविंशं काण्डम् ॥</p>
+<p>11 १ 11 सं सं स्रेवन्तु नुद्य !: सं वाताः सं पंतुत्रिर्णः । यज्ञमिमं वर्धयता गिरः संस्थाच्येण इविषां जुहोमि ॥ १ ॥ इमं होमां युइमंवतेमं संस्नावणा जुत । य- ज्ञमिमं वर्धयता गिरः संस्नाव्येण हविषां जुहोमि ॥ २ ॥ कृपंरूंषं वयोवयः संर- भ्येनं परिं ष्वजे । यहमिमं चत्रंसः प्रदिशों वर्धयन्तु संखाव्येण हविषां जुहोमि ॥३॥</p>
+<p>॥ २ ॥ शं त आपो हैमवतीः शम्रं ते सन्तूत्स्यांः । शं ते सनिष्यदा आपः शर्म ते सन्त बृष्याः ॥ १ ॥ शं त आपों धन्वन्यार्थः शं ते सन्त्वनूष्याः । शं ते खानेत्रिमा आपः शं याः कुम्भेमिराभृताः ॥ २ ॥ अनुभ्रयः खनमाना वित्रां ग- म्भीरे अपसंः । भिषगभ्यों भिषक्तंग आपो अच्छा वदामसि ॥ ३ ॥ अपामहं दिव्यानामपां स्रोत्स्यांनाम् । अपामई प्रणेजनेश्वां भवथ वाजिनः ॥ ४ ॥ ता अपः शिवा अपोयंक्ष्मंकरणीरपः। यथ्येव दृष्यते मयुस्तास्त आ हुत्त भेषुजीः ॥५॥</p>
+<p>11 ३ 11 दिवस्पृंथिव्याः पर्यन्तरिंचार् वनुस्पतिभ्यो अध्योषधाभ्यः । यत्र- यत्र विभूंतो जातवेदास्ततं स्तुतो जुषमांणो न एहि ॥ १ ॥ यस्ते अप्स महिमा यो बनेषु य त्रीर्षधीषु प्रशुष्वप्स्वर्यन्तः । अग्ने सवींस्तुन्वर्यः संरभस्व ताभिर्नु ए- हिं द्रविणोदा अर्जसः ॥ २ ॥ यस्तें देवेषुं महिमा स्वर्गों या तें तनूः पितृष्वांवि- वेर्श । पुष्टियां तें मनुष्येषु पम्थेग्ने तयां रयिमस्मासुं घेहि ॥ ३ ॥ अत्कर्षाय कवये वेद्यांय वचोभिर्वाकैरुपं यामि रातिम् । यतो भयमर्भयं तन्नो झुस्त्ववं देवा- नौं यज हेडों अग्ने ॥ ४ ॥</p>
+<p>॥ ४ ॥ यामाहुति मथ्यमामर्थवा या जाता या हव्यमई खोज्जातवेदाः । तां तं पतां प्रथमो जोहवीमि ताभिष्टुप्तो वंहतु हव्यमग्निर्ग्नये स्वाहां ॥१॥ आकूति देवीं सुभगौ पुरो दंधे चित्तस्य माता सुइवां नो अस्तु । यामाशायेंमि केवेसी सा में अस्तु विदेयमेनां मनसि मविष्टाम् ॥ २ ॥ आर्युत्या नो बहस्पत आर्युत्या न छ० १. मू० ७। ५२३. एकोनविंशं काग्रडम् ।</p>
+<p>233 उपा गंहि । अथो भगंस्य नो धेहाथों नः सुहवों भव ॥ ३ ॥ बृहस्पतिर्म आकूं- तिमाङ्गिरसः प्रतिं जानातु वार्चमेताम् । यस्यं देवा देवताः संबभूवुः स सुप्रणी- ताः कामो अन्वेत्वस्मान ॥ ४ ॥</p>
+<p>॥॥।इन्द्रो राजा जगतक्वर्षणीनामधि जमि विषुरूपं यदस्ति। ततो ददाति डाशुषे वसूंनि चोदद् राध उपस्तुतरिचद्वीक् ॥ १ ॥</p>
+<p>11 ६ ।। सहस्रंबाहुः पुरुंषः सहस्रात्तः सहस्रंपात्। स भूमिं विश्वतौ वृत्वार्श्व- तिष्ठद् दशाङ्गुलम् ॥ १ ॥ त्रिभिः पद्भिर्धामरोहत् पार्दस्येहाभेवत् पुनः । तथा च्यंक्रामुर् विष्वंङशनानशने अनुं ॥ २ ॥ तार्वन्तो अस्य महिमानस्ततो ज्या- याश्च पूर्रेषः । पादोस्य विश्वां भूतानि त्रिपार्दस्यामृतं दिवि ॥ ३॥ पुरुष प्रवेदं सर्वे यद् भूतं यर्च माव्यम् । उतार्मृतत्वस्यंश्वरो यद्वन्येनार्भवत् सह ॥ ४ ॥ यत् युईषं व्यदेधुः कतिधा व्यंकल्पयन् । मुखं किर्मस्य किं बाहू किमूरू पादां उच्यते । ४ ।। बाद्यणोस्य मुर्खमासीद् बाहू रांजन्योभवत् । मध्यं तदंस्य यद् वैश्यंः पद्भयां शूद्रो अंजायत ॥ ६ ॥ चन्द्रमा मनसो जात्वचचोः सूर्यी अजायत । मु- स्वादिन्द्रेश्र्याग्निश्चं प्राणाद् वायुर्रजायत ॥ ७ ॥ नाभ्यां आसीदन्तरित्तं श्री- ष्णों द्यौः सर्मवर्तत । पुद्रचां भूमिदिंगः श्रोत्रात् तथा लोकाँ अंकल्पयन् ॥ = ॥ विराडये समंभवद् बिराजो अधि पूर्रपः । स जातो अत्यंरिच्यत परचाद् भूमि- मथो पुरः ॥ ६ ॥ यत् पुरुषिण द्विषां देवा यज्ञमतेन्वत वसन्तो अस्यासीदाज्यं श्रीष्म इध्मः शरुद्धविः ॥ १० ॥ तं युइं प्राष्टषा मौचन् पुरुषं जातमंत्रशः । तेनं देवा श्रंयजन्त साध्या वसंवश्च ये ॥ ११ ॥ तस्मादश्वां अजायन्त ये च के चों- भयादतः । गावों इ जज्ञिरे तस्मात् तस्माजाता अजावयः ॥ १२ ॥ तस्मांद् य- ज्ञात् संर्वदुत् ऋचः सामानि जज्ञिरे । छन्दों इ जज्ञिरे तस्माद् य जुस्तस्मदिजायत ॥ १३ ॥ तस्मदि यज्ञात् संबद्धतः संभृतं पृषटाज्यम् । प्यूँस्तांरचके वायव्यानार- ख्या श्राम्याश्च ये ॥ १४ ॥ सप्तास्यांसन् परिधयुत्तिः सप्त समिर्धः कृताः । देवा यद् यज्ञं तंन्वाना अर्वध्नुन् पुरुषं पुशुम् ॥ १५॥ मूध्नों देवस्य बृहतो क्रुंशवंः सप्त सेप्ततीः। राज्ञः सोर्मस्याजायन्त जातस्य पुरुषादार्धि ॥ १६ ॥</p>
+<p>॥ ७ ॥ चित्राणि माकं दिवि रोचनानि सरीमृपाणि भुवंने जवानि । तु- मिशे सुमतिमिच्छमनो अहानि गीभिः संपूर्यामि नाकंम् ॥ १ ॥ सुहर्वमग्ने क्र- चिका रोहिंगी चास्तुं भद्रं मुगशिरः शमाद्री । पुनेर्वस् सूतृता चारु पुष्यो भातु- रशिलेवा अर्यनं मघामें ॥२॥ पुरायं पूर्वा फल्गुंन्ये। चात्र हस्तंशित्वत्रा शिवा स्वाति सुखों में अस्तु । राधे विशाखे सुहवांतुराधा ज्येष्ठां सुनत्तंत्रमरिष्ट मूलंग् ॥ ३ ॥ अन्ने पूर्वी रासतां मे अषाढा जजी देव्युत्तरा आ वंहन्तु । अभिजिन्में रासतां पु एर्यमेव अर्वणः अविष्ठाः कुर्वतां सुपुष्टिम् ॥ ४ ॥ आमे महच्छ्तभिष्ग् वरीय आ में द्या मोष्ठंपदा सुशर्म। आ देवतीं चाश्वयुजी भगं मु आ में गुर्ये भरंएय आ वंहन्तु ॥ ५ ॥</p>
+<p>II = ॥ यानि नर्सत्राणि दिव्यांन्तरित्ते अप्सु भूमौ यानि नगेषु दिन्नु । मकेल्पयंश्चन्द्रमायान्येति सर्वाणि ममैतानि शिवानि सन्तु ॥१॥ अष्टाविंशानि शि- वानि शाग्मानि सह योगे भजन्तु मे । योगं प्र पंद्ये सेमं च सेमं प्र पंद्ये योगं च नमोंहोरात्राभ्यांगस्तु ॥२॥ स्वस्तितं मे सुमातः सुंसायं सुंदिवं सुंमृगं सुंशकुनं मे अस्तु । सुहर्वमग्ने स्वस्त्यर्भमत्थं गृत्वा पुनरायांभिनन्दंन् ॥ ३ ॥ अनुह्वं परिहुवं परिवादं परिजवम् । सैंधर्मे रिक्तकुम्भान् परा तान्त्संवितः सुव ॥ ४ ॥ अपूर- पापं परिचतं पुरायं भर्त्तीमहि त्तर्वेम् । शिवा ते पाप नासिकां पुरायंगश्चाभि मे हताम् ॥ ५ ॥ इमा या त्रंखणस्पते विष्ंचीर्वात ईरंते । सधीचीरिन्द्र ताः कृत्वा महा शिवर्तमास्क्रथि ॥ ६ ॥ स्वस्ति नो अस्त भयं नो अस्तु नमोहोरात्रा भ्या- मस्तु ॥ ७ ॥</p>
+<p>॥ ६ ॥ शान्ता चौः शान्ता पृथिवी शान्तमिदमुर्चेन्तरित्तम् । शान्ता उद- न्वतीरार्षः शान्ता नंः सन्त्वोर्षधीः ॥ १ ॥ शान्तानि पूर्वछपाणि शान्तं नों अ- स्तु कुताकृतम् । शान्तं भूतं च भव्यं च सर्वेमेव शर्मस्तु नः ॥ २ ॥ इयं या प- रमेछिनी बाग् देवी ब्रह्मसंशिता । ययेव संसूत्रे घोरं तयेव शान्तिरस्तु नः ॥३॥ इदं यत् परमेछिनं मनौ वां ब्रह्मसंशितम् । यैनैव संसृजे घोरं तेनैव शान्तिरस्तु नः ॥ ४ ॥ इमानि यानि पञ्चेन्द्रियाणि मनःषष्ठानि मे हृदि ब्रह्मणा संशि- तानि । यैरेव संसृजे छोरं तैरेव शान्तिरस्तु नः ॥ ४ ॥ शं नीं सित्रः शं वर्रुणः शं विष्णुः शं मजापतिः । शं न इन्द्रो बृहस्पतिः शं नें भवत्वर्यमा ॥ ६ ॥ शं नें मित्रः शं वर्षणः शं विवस्त्रांञ्चमन्तेकः । उत्पाताः पार्थिवान्तरित्ताः शं नो दिविर्च- रा ग्रहाः ॥ ७॥ शं नो भूमिर्वेप्यमाना शमुल्का निईतं च यत् । शं गावो लो- हिंतक्षीगाः शं भूमिरवं तीर्धेतीः ॥ ⊏ ॥ नत्तंत्रपुल्काभिईतं शर्मस्तु नः शं नो- भिचाराः शर्षु सन्तु कृत्याः । शं नो निर्खाता वुल्गाः शमुल्का देशोषसगाः शर्म नो भवन्तु ॥ ६ ॥ शं नो ग्रहांश्वान्द्रण्साः शर्मादित्यर्थ राहणा । शं नो अ० २. मू० १०। ४२६. एकोनविंशं काएडम् ।</p>
+<p>२३५ मृत्युर्धूमकेतुः शं रुद्रास्तिग्मतेजसः ॥ १० ॥ इं रुदाः शं वर्सवुः शर्मादित्याः श- मुग्नर्यः । शं नें महर्षयों देवाः शं देवाः शं बृहस्पतिः ॥ ११ ॥ ब्रह्म प्रजापति- र्धाता लोका बेदाः संप्तऋषयोग्नयंः । तैमें कृतं स्वस्त्ययं नुमिन्द्रों मे शर्म यच्छतु बुह्मा मे शर्म यच्छतु । विश्वें मे देवाः शर्म यच्छन्तु संवें मे देवाः शर्म यच्छन्तु ॥१२॥ यानि कानि चिच्छान्तानि लोके संप्तऋषयों विदुः । सर्वाणि शं भंवन्तु मे शं में ऋस्त्वर्भयं मे अस्तु ॥ १३ ॥ पृथिवी शान्तिरन्तरिंचं शान्तियौंः शान्तिरायः शान्तिरोषंधयः शान्तिर्वनस्पतंयः शान्तिर्विश्वं मे देवाः शान्तिः सर्वं मे देवाः शा- नितः शान्तिः शान्तिः शान्तिभिः । ताभिः शान्तिभिः सर्वे शान्तिभिः शर्मया- मोहं यदिइ घोरं यदिह कूरं यदिइ पापं तच्छान्तं तच्छिवं सर्वेमेव शर्मस्तु नः॥१४॥</p>
+<p>।। इति प्रथमोऽनुवाकः ।।</p>
+<p>Il १० II रां नं इन्द्राग्नी भंवतामवों भिः रां न इन्द्रावर्रणा रातहेव्या । शमिन्द्रासोमां सुविताय शं योः शं न इन्द्रांपूषणा वार्जसातौ ॥ १ ॥ शं नो भगः शर्मु नः शंसों अस्तु शं नः पुरैधिः शर्मु सन्तु रार्यः । शं नंः सत्यस्यं सु- यमस्य शंसः शं नों अर्धेमा पुरुजातो अस्तु ॥ २ ॥ शं नों धाता शमुं धर्ती नों अस्तु रां ने उरूची भंवतु स्वधाभिः । रां रोदसी बृहती रां नो अदिः रा नों देवानी सुहवानि सन्तु ॥ ३ ॥ शं नी खुग्निज्योंतिरनीको अस्तु शं नों मि- त्रावर्हणावरिवना शम् । शं नंः सुकृतां सुकृतानि सन्तु शं नं इषिरो अभि वांतु वातीः ॥ ४ ॥ शं नो द्यावापृथिवी पूर्वहूंतो शमन्तरित्तं इशये नो अस्तु । शं न त्रोर्षधीर्वनिनों भवन्तु शं नो रर्जमस्पतिरस्तु जिप्गुः ॥ ४ ॥ शं न इन्द्रो व- सुंभिर्देवो अस्तु शमादित्येभिर्वरुणः सुशंसः । शं नो रुद्रो रुद्रेभिर्जलामः शं न स्त्वष्टा ग्नाभिर्टिह श्रृंगोतु ॥ ६ ॥ शं नुः सोमौ भवतु ब्रह्म शं नुः शं नो ग्रावा खाः शम् सन्तु यज्ञाः । शं नः स्वरूणां मितयो भवन्तु शं नेः मुस्वर्यः शम्वस्तु वे- दिः ॥ ७ ॥ शं नः सूर्य उड्वचा उदेतु शं नो भवन्तु मदिशर्चतंस्रः । शं नुः पर्वता ध्ववयों भवन्तु शं नः सिन्धंनः शमुं सन्त्वार्यः ॥ ८ ॥ शं नो अदितिर्भ- वतु ब्रतेमिः शं नो भवन्तु मुरुतंः स्वर्काः । शं नो विष्णुः शर्मु पूषा नो अस्तु शं नो भवित्रं शम्वंस्तु वायुः ॥ ६ ॥ शं नो देवः संविता त्रायमाणुः शं नो भ वन्तूषसों विभातीः । शं नंः पूर्जन्यों भवतु मुजाभ्युः शं नुः चेत्रेस्य पतिरस्तु श्रंभः ॥ १०॥ 345</p>
+<p>Il ११ II रां नंः सत्यस्य पत्रं यो भवन्तु रां नो अर्वन्तः रामुं सन्तु गावंः । शं नं ऋभवंः सुकृतंः सुहस्ताः शं नों भवन्तु पितरो हवेषु ॥ १ ॥ शं नों देवा विश्वदेवा भवन्तु शं सरेस्वती मह धीभिरंस्तु। शर्मभिषाचः शर्मु रातिषाचः शं नौ दिव्याः पार्थिताः शं नो अप्याः ॥२॥ शं नो अज एकपाद् देवो अस्तु शमहितु- ध्न्य र्थः शं संमुद्रः । शं नो ऋपां नपति पेरुर्रस्तु शं नः पृश्चिर्भवतु देवगोपा ।। ३ ।। अादित्या रुद्रा वर्सवो जुषन्तामिदं ब्रह्म कियमां यां नवींयः । शृएवन्तुं नो दिव्याः पार्थिवासो गोजांता उत ये यज्ञियांसः ॥ ४ ॥ ये देवानांमृत्विजां यज्ञियासो म- नोर्यनंत्रा अमृत ऋतुज्ञाः । ते नों रासन्तामुरुगाय मद्य यूर्य पति स्वस्तिभिः सदा नः ॥ ४ ॥ तदंस्तु मित्रावरूणा तदंग्ने शं योग्स्मभ्यमिदमस्तु शास्तम् । अशी- महिं माधमुत प्रतिष्ठां नमो दिवे बृंहते सादनाय ॥ ६ ॥</p>
+<p>॥ १२ ॥ उषा अप स्वसुस्तमः सं वंर्तयति वर्त्ननिं सुंजाततां । अया वाजें देवहितं सनेम मदेम ग्रातहिमाः सुवीराः ॥ १ ॥</p>
+<p>।। १३ ।। इन्द्रंस्य बाहू स्थावेंग्रौ हर्षाणौ चित्रा इमा हंष्यमौ परियिष्णू । तौ योंने प्रथमो योग आगते याभ्यां जितमसुंराणां स्वर्ध्यत् ॥ १ ॥ आशुः शि- श्रीनो हष्मभो न भीमो धनायनः कोभणरचर्षेणीनाम्। संक्रन्दनोनिमिष एकवीरः शतं सेनां अजयत् माकमिन्द्रंः ॥ २ ॥ संक्रन्दंनेनानिमिषेणं जिष्णुनयोध्येनं दुरच्यवनेनं धृष्णुनां । तदिन्द्रेण जयतु तत्संहध्वं युधों नगु इर्षुहस्तेन दृष्णां ॥ ३ ॥ स इषुंहस्तैः स निष्किर्भित्रेशी संस्रंध स युध इन्द्रों ग्रेणेने । संमृष्टजित् सोंमुपा बहिशार्ध्यु प्रधन्वा प्रतिहिताभिरस्तां ॥ ४ ॥ बलुविज्ञायः स्थर्विरः भवीरः सहंस्वान् बाजी सहंमान खुग्रः । अभिवीरो अभिषत्वा सहोजिज्जे- त्रंगिन्द्र रथ्यमा तिष्ठ गोविदन ॥ ४ ॥ इमं गीरगनुं हर्षध्वमुग्रभिन्द्रं सखायो अ- नु सं रंभध्वम् । य्रामूजितं गोजितं वर्जवाहुं जयन्तुमज्मं प्रमृणन्तुमोर्जसा ॥ ६ ॥ अभि गोत्राणि सहमा गाहमानोदाय उग्रः शतमन्युरिन्द्रः । दुश्च्यवनः पृतना- षाईयोध्यो श्रमाकं सेनां अवतु प्र युत्सु ॥ ७ ॥ बहर्षस्पते परि दीया रथेन रत्तो- हामित्राँ ऋष्वार्थमानः । मुभुब्जंबत्रूंन् प्रमुणन्नुमित्रांनस्माकंमेध्यविता तनूनांम् 11 = 11 इन्द्रे एषां नेता बृहस्पतिर्दर्चिणा युद्रः पुर एतु सोमः । देवसेनानांगभि- भञ्जतीनां जयन्तीनां मुख्तों-यन्तु मध्ये ॥ ६ ॥ इन्द्रंस्य रुष्णो वर्षणस्य राह्र आदित्यानां मुरुतां राधे जुग्रम् । महामेनसां भुवनच्युवानां घोषो देवानां जयता- मुदंस्थात् ॥ १० ॥ अत्रस्माक्रमिन्द्रः समृतेषु ध्वजेष्वस्माकं या इर्षवस्ता जयन्तु । अस्माकं बीरा उत्तरे भवन्त्वस्मान देवासोवता हवेषु ॥ ११ ॥</p>
+<p>॥ १४॥ इद्मुच्छ्रेयों वसानमार्गं शिवे मे द्याव पृथिवी अभूताम् । अम- पूतनाः मदिशों में भवन्तु न वे त्वां दिष्मो अर्भयं नो अस्तु ॥ १ ॥</p>
+<p>॥ १५ ॥ यत इन्द्र भयांमहे ततों नो अभयं कृधि । मधवंछग्धि तब त्वं न ऊतिभिवि डिषो वि मधो जहि॥ १॥ इन्द्रं वयमंतूराधं हंवाम्हेन्रं राध्यास्म डिपदा चतुष्पदा । मा नः सेना अर्ररुषोरुपं गुविंर्षचीरिन्द्र दुहो वि नांशय ॥ २ ॥ इन्द्रेस्त्रातोत हंत्रहा पंरस्फानो वरेंग्यः। स रेचिता चरम्तः स मध्यतः स प्रचात् स पुरस्तान्नो ग्रस्तु ॥ ३ ॥ उहं नो लोकमनुं नेषि विद्वान्त्स्वर्ध्यज्ज्योति्रभयं स्वुस्ति । उग्रा तं इन्द्र स्थविंरस्य बाह् उपं चयेम शर्णा बृहन्तां ॥ ४ ॥ अर्भयं नः करत्यन्तरिजन्मभयं द्यावांपृथिवी उमे हमे । अभयं पुरुचादभयं पुरस्तदिज्ज- रादधरादभयं नो अस्तु ॥ ५ ॥ अभयं मित्रादभयममिष्ठादभयं बातादभयं पुरो यः। अभयं नक्तमभयं दिवां नः सर्वो आशा मर्म मित्रं भवन्तु ॥ ६ ॥</p>
+<p>Il १६ Il अस्मपत्नं पुरस्तति प्रचान्नो अर्भयं कृतम् । सविता मां दत्ति- गत उत्तरान्मा श्चीपतिः ॥ १ ॥ दिवो मोदित्या रचन्तु भूम्या रचन्तवग्नयः। इन्द्राग्नी रंचतां मा पुरस्तांदुश्विनांदुभितः शर्मे यच्छताम् । तिर्श्चीनुघन्या रंचतु जातवेदा भूतकृतों मे सर्वतंः सन्तु वर्षे ॥ २ ॥</p>
+<p>।। १७ ।। अगिनमी पातु वर्सुभिः पुरस्तात् तस्मिन् क्रमे तरिमंछ्ये तां पुरं मैं । स मा रत्नतु स मा गोपायतु तस्मा आत्मानं परि दर्डे स्वाहा ॥ १॥ वा- युर्मान्तरित्तेण्येतस्यां दिशः पांतु तस्मिन् क्रमे० । ० ॥ २ ॥ सोमों मा छद्रैर्दत्ति- राया दिशः पतिु० १० ॥ ३ ॥ वर्छणो मादित्येरेतस्यां दिशः पतिु० १० ॥४॥ सूर्यों मा द्यावांपृथ्विवीभ्यां प्रतीच्यां दिशः पांतु ० ।० ॥ ४ ॥ आणि मौर्षधीम- तीरेतस्या दिशः पान्तु तासुं कमे तासुं अये तां पुरं प्रैमि । ता मां रत्तन्तु ता मां गोपायन्तु ताभ्य आत्मान् परि दर्वे स्वाहां ॥ ६ ॥ विश्वकंर्मा मा सप्तऋषि- भिरुदींच्या दिशः पांतु तस्मिन् क्रमे०० ॥ ७ ॥ इन्द्रों मा मुरुत्वानितस्यां दिशः पति । । = । मजापतिमी मजननवान्त्मह मतिष्ठीया धुवायां दिशः पांतु ० १० ॥ ६ ॥ बृहस्पतिमा विश्वैदेवेर्छ्य्वायां दिशः पांतु तस्मिन क्रमे तस्मि- इये तां पुरं मैंमिं। स मां रचतु स मां मोपायतु तस्मां झोत्मानं परि दरे स्वाहा ।।१०।।</p>
+<p>Sec. えるこ</p>
+<p>॥ १८ ॥ अर्जित ते वसुंवन्तमृच्छन्तु । ये मधायबुः प्राच्यां विशोभिदासांत् ॥ १॥ वायुं तेईन्तरिक्षवन्तमृच्छन्तु। ये माधायव पूतस्यां दिशों भिदासांत् ॥२॥ सोमं ते खुद्रव- न्तम् च्छन्तु। ये मांघायवो द्तिंणाया दिशोभिदासांत्।।३।। वर्षणं त आदित्यवन्तमृ- च्छन्तु। ये माधायवं प्तस्यां दिशोंभिदासांत् ॥४॥ सूर्ये ते द्यावापृथिवीवन्तमृच्छन्तु । ये मांग्रायवंः मतीच्यां दि्शोभिदासांत् ॥ ५ ॥ अपस्त ओर्षधीमतीई्राच्छन्तु । ये मधिायत्रं एतस्यां दिशोभिदासात् ॥ ६ ॥ विश्वकंर्माणं ते संप्तऋषिवन्तम्- च्छन्तु । ये मांघायव उदींच्या दिशों भिदासांत् ॥ ७ ॥ इन्द्रं ते मुरुत्वन्तमृ- च्छन्तु । ये मांघायवं एतस्यां दिशोभिदासांत् ॥ = ॥ मुजापतिं ते मुजनेनवन्त- मुच्छन्तु । ये मांघायवों धुवायां दिशोंग्रिंदासांत् ॥ ६ ॥ बृहस्पतिं ते विश्वदेव- वन्तमूच्छन्तु । ये मांघायवं ऊर्ध्वायां दिशोभिदासांत् ॥ १० ॥</p>
+<p>।। १९ ।। मित्रः पृथिव्योदंक्रामत् तां पुरं प्र र्यायामि वः । तामा विंशत तां प्र विंशत सा वः शर्म च वर्म च यच्छतु ॥ १॥ वायुरन्तरिचेणोदंकामृत् तां०।० ।। २ ।। सूर्यी दिवोर्दकामुत् तां०।० ।। ३ ।। चन्द्रमा नर्चत्रैरुदंकामृत् तां ०।० ॥ ४ ॥ सोम त्रोपंधीभिरुद्कामत् तां०।० ॥ ५ ॥ युज्ञो दर्त्तिणाभिरुद्का- मत् तां०।० ॥ ६ ॥ समुद्रो नदीभिरुदंकामत् तां०।० ॥ ७ ॥ ब्रह्म ब्रह्मचारिभि- रुदंक्रामुत् तां०।० ।। ⊏ ।। इन्द्रों वीर्यें⊴ेणोदंक्रामुत् तां० । ० ।। ६ ।। देवा अपू- तेनोद॑काम॒ंस्तां०।०।। १०।। प्रजाप॑तिः प्रजाभिरुद॑काम॒त् तां पुर॒ं प्र ्॑यामि वः । तामा विंशत तां म विंशत सा वः शर्म च वर्म च यच्छतु ॥ ११ ॥</p>
+<p>॥ २० ॥ अगु न्यधुः पौर्रुषेयं वधं यमिन्द्राग्नी धाता संविता बृहस्पतिः । सोमो राजा वर्रुणो ऋश्विनां युमः पूषास्मान् परि पातु मृत्योः ॥ १ ॥ यानि चकार भुवनस्य यस्पतिः मुजापतिर्मातृरिश्वां मुजाभ्यः । प्रदिशो यानि वसते दि- श्रंश्च तानि मे वर्माणि बहुलानि सन्तु ॥ २ ॥ यत् ते तनूष्वनंद्यन्त देवा द्यरां- जयो देहिनंः । इन्द्रो यचक्रे वर्म तदस्मान् पांतु विश्वतंः ॥ ३ ॥ वर्म मे द्यावां- पृथिवी वर्षाहर्वर्मे सूर्यः । वर्षे मे विश्वे देवाः कन् मा मा प्रार्थन् प्रतीचिका ॥४॥</p>
+<p>॥ इति द्वितीयोऽनुवाकः ॥ 🔬 ॥ २१ ॥ गायत्र्यु धिणगंतुष्टुव बृंहती पद्किकस्त्रिष्टुव जर्मत्ये ॥ १ ॥ 👘 📖</p>
+<p>।। २२ ।। आङ्गिरसानांमाद्यैः पश्चांनुनाकैः स्वाहां ।। १ ।। षष्ठाय स्वाहां ॥ २ ॥ सम्वमाष्ट्रमाभ्यां स्वाहां ॥ ३ ॥ नीलनखेभ्यः स्वाहां ॥ ४ ॥ हरितेभ्यः स्वाहां ।। ५ ।। क्षुद्रेभ्युः स्वाहां ।। ६ ।। पुर्यायिकेभ्युः स्वाहां ।। ७ ।। मुथमेभ्यः श्रह्वेभ्यः स्वाहां ॥ = ॥ द्वितीयेभ्यंः शह्वेभ्यः स्वाहां ॥ ६ ॥ तृतीयेभ्यंः शह्वेभ्यः स्वाहां ॥ १० ॥ जगेत्तमेभ्यः स्वाहां ॥ ११ ॥ जत्तमेभ्यः स्वाहां ॥ १२ ॥ जत्त- रेभ्यः स्वाहां ॥ १३ ॥ ऋषिभ्युः स्वाहां ॥ १४ ॥ शिखिभ्युः स्वाहां ॥ १५ ॥ गुर्गोभ्युः स्वाहां ॥ १६ ॥ महागुणेभ्युः स्वाहां ॥ १७ ॥ सर्वेभ्योङ्गिरोभ्यो वि- दगुरेगेभ्यः स्वाहां॥ १८॥ पृथुक्महस्राभ्यां स्वाहां ॥ १९॥ ब्रह्मणे स्वाहां ॥२०॥ ब्रह्मेज्येष्ठा संभूता वीर्याणि ब्रह्माये ज्येष्ठं दिव्मा ततान। भूतानां यहा प्रथमोत जब्रे तेनहिति ब्रह्मणा स्पर्धितुं कः ॥ २१ ॥</p>
+<p>॥ २३ ॥ आथ्वर्णानां चतुर्ऋचेभ्यः स्वाहां ॥१॥ प्रञ्चर्चेभ्यः स्वाहां॥२॥ ष्ठ्वचेभ्यः स्वाहां ॥ ३ ॥ सुप्तुर्चेभ्यः स्वाहां ॥ ४ ॥ अष्टर्चेभ्यः स्वाहां ॥ ५ ॥ नुर्वेभ्युः स्वाहां ॥ ६ ॥ दुश्वर्वेभ्युः स्वाहां ॥७॥ एकाइशर्वेभ्युः स्वाहां॥ ८ ॥ ह्याद्रश्चचेंभ्यः स्वाहां ॥ ६ ॥ त्रयोद्शर्चेभ्यः स्वाहां ॥ १०॥ चतुर्द्रशर्चेभ्यः स्वाहां ॥ ११ ॥ पुञ्चदृश्वर्चेभ्युः स्वाहां ॥ १२ ॥ षोड्श्वर्चेभ्युः स्वाहां ॥ १३ ॥ सम्- दृश्चेंभ्यः स्वाहां ॥ १४ ॥ अष्टादृश्चेंभ्यः स्वाहां ॥१४॥ एकोनविंशतिः स्वाहां ॥ १६ ॥ विंशतिः स्वाहां ॥ १७ ॥ महत्काएडाय स्वाहां ॥ १८ ॥ तृचेभ्यः स्वाहां ॥ १६ ॥ एकचेंभ्यः स्वाहां ॥ २० ॥ चुद्रेभ्यः स्वाहां ॥ २१ ॥ एकानृ- चेभ्यः स्वाहां ॥ २२ ॥ रोहितेभ्यः स्वाहां ॥ २३ ॥ सूर्याभ्यां स्वाहां ॥२४ ॥ वात्याभ्यां स्वाहां ॥ २४ ॥ माजापत्याभ्यां स्वाहां ॥ २६ ॥ विषासद्ये स्वाहां ॥ २७ ॥ मङ्गुलिकेभ्यः स्वाहां ॥ २८ ॥ ब्रह्मर्ग्रो स्वाहां ॥ २६ ॥ ब्रह्मज्येष्ठा संभूता बीयांणि ब्रह्माश्रे ज्येष्ठं दिव्रमा ततान । भूतानां व्रह्मा श्रंथमोत जंज्रे तेना- ईति ब्रह्मणा स्पर्धितुं कः ॥ ३०॥</p>
+<p>॥ २४ ॥ येन डेवं संखितारं परि देवा अर्थारयन् । तेनेमं ब्रेग्रणस्पते परि राष्ट्रायं घत्तन ॥ १ ॥ पर्रोममिन्द्रमायुंषे मुहे जत्रायं घत्तन । यथैनं जरसे नयां- ज्योक् चत्रेधि जागरत् ॥ २ ॥ पर्गीमं सोममायुंषे महे श्रोत्रांय धत्तन । यथैनं ज- रसे नयां ज्योक ओत्रेधि जागरत् ॥ ३ ॥ परि धत्त धत्त नो वर्चमेमं जरामृत्युं करणुत द्ीर्घमार्युः । बृहस्पतिः प्रायंच्छद् वासं एतत् सोमांय राज्ञे परिधातवा उ</p>
+<p>श्रथर्ववेदसंहिता । 280 ॥ ४ ॥ ज़रां सु गंच्छ परि धत्स्व वासो भवां गृष्टीनामंभिशस्तिपा उं। शतं च जीवं शरदः पुरुची रायरच पोर्षमुपसंव्यंयस्व ॥ ५ ॥ पर्टीदं वासौ त्र्राधिथाः स्व- स्तयेभूंवाधीनामंभिशस्तिपा उं । शतं च जीवं शरदः पुरूचीर्वसूंति चारुविं भे- जासि जीवन् ॥ ६ ॥ योगेयोगे तवस्तंरं वाजेवाजे हवामहे । संखाय इन्द्रंमूत्ये ॥ ७॥ हिर्रएयवर्णो अजर्रः सुवीरो जरामृत्युः भूजया सं विंशस्व । तद्गिनराह तदु सोम त्राह बृहस्पतिः सविता तदिन्द्रेः ॥ द ॥</p>
+<p>॥ २५ ॥ अश्रीन्तस्य त्वा मर्नसा युनर्जिम प्रथमस्यं च । उत्कूलमुद्धहो भे- चारुह्य प्रतिं धावतात् ॥ १ ॥</p>
+<p>।। २६॥ अन्नेः प्रजांतं परि यद्धिरेएयमुमृतं दुधे अधि मत्सेषु । य एंनुद् वेद स इदेनमईति जरामृत्युभवति यो बिभति ॥ १ ॥ यदिर्रण्यं सूर्येण सुवर्धी मु- जावेन्तो मनेवः पूर्व ईषिरे । तत् त्वां चन्द्रं वर्चेसा सं संजात्यायुष्मान् भवति यो बिभर्ति ॥ २ ॥ श्रायुंषे त्वा वर्चसे त्वौर्जसे च बलाय च । यथा हिरण्यतेर्जसा विभासांसि जनाँ अनुं ॥ ३ ॥ यद् वेद राजा वर्षणो वेद देवो घृटस्पतिः । इन्द्रो यर् हंत्रहा वेद तत् तं आयुष्यं भुवत् तत् तें वर्चस्यं भुवत् ॥ ४ ॥</p>
+<p>॥ इति तृतीयोऽनुवाकः ॥</p>
+<p>।। २७ ।। गोभिष्ट्वा पात्रुष्भो रुषां त्वा पातु वाजिभिः । वायुष्ट्वा ब्रह्म- णा पात्विन्द्रेस्त्वा पात्विन्द्रियेः ॥ १ ॥ सोर्मस्त्वा पात्वोषधीभिर्नत्तेत्रैः पातु मूर्यः । माङ्रचस्त्वा चन्द्रो हेत्रहा वातः प्राणेनं रक्षतु ॥२ ॥ तिस्रो दिवस्तिमः र्षथिवीस्तीरुयन्तरित्ताणि चुतुर्रः समुद्रान् । त्रिवृतं स्तोमै त्रिवृत् आपं आहुस्ता- स्त्वा रत्तन्तु त्रिवृता त्रिवृद्धिः ॥ ३ ॥ त्रीन्नाकांस्रीन् संमुदांस्तीन् बध्नांस्रीन् वैष्ट्रपान् । त्रीन् मोत॒रिश्व॑नुस्त्रीन्त्सूर्यीन् ग्रोप्नॄन् क॑ल्पयामि ते ।। ४ ।। घृतेन॑ त्वा सर्मुज्ञाम्यग्न आज्येन वर्धयेन् । अन्नेश्चन्द्रस्य सूर्यस्य मा मार्गा मायिनी दभन् 11 ४ 11 मा वैः प्राएं मा वोणनं मा हरों मायिनों दभन् । भ्राजन्तो विश्ववेंदसो टेवा दैव्येन धावत ॥ ६ ॥ प्रार्खेनुर्गिन सं स्टंजति वार्तः प्रार्खेन संहितः । या- रोने विश्वतोमुखं सूरी देवा अजनयन् ॥ ७॥ आयुंषायुःकृतां जीवायुंष्मान् जीव मा म्याः । माणेनोत्मन्वतां जीव मा मृत्योरुदंगा वर्शम् ॥ = ॥ देवानां निहितं निधि यमिन्द्रोन्वविन्दत् प्थिभिदेंवयनिः । आप्री हिर्रएयं जुगुपुस्त्रिहद्भिस्तास्त्वां रक्षन्तु त्रिवृतां त्रिवृद्धिः ॥ १ ॥ त्रयंसिंशर् देवतास्त्रीणिं च वीर्याणि पियायमा णा जुगुपुरुप्स ! नतः । असिंमश्चन्द्रे अधि यदिरंण्यं तेनायं कृणवर् नीयांणि ।। १० ।। ये देवा हिव्येकांदर स्थ ते देवासो हविरिदं जुषध्वम् ॥ ११ ॥ ये देवा ऋन्तरित्त एकदिश स्थ ते देवासो हविटिदं जुंषध्वम् ॥ १२ ॥ ये देवाः पृ- थिव्यामेकदिश स्थ ते देवासो हविरिदै जुंषध्वम् ॥ १३ ॥ अमगुरनं पुरस्तति प- आत्रो अभयं कृतम् । मविता मां दत्तिणत उत्तरान्मा शचीपतिः ॥१४॥ दिवा मोदित्या रंचन्तु भूम्या रक्षन्त्वग्नयः । इन्द्राग्नी रंचतां मा पुरस्ताद्श्विनाव- भितः शमी यच्छताम् । तिर्श्चामुघ्न्या रंत्ततु जातवेदा भूतकृतों मे स्वितः सन्तुं वर्म ॥ १४ ॥</p>
+<p>।। २८ ।। इम बंधामि ते मुणि दीर्घायुत्वाय तेत्रसे । दुर्भ संपत्नदम्भनं हि- षतस्तर्पनं हुदः ॥ १ ॥ बि्बतस्तापयंन् हुदः श्र्यूणां तापयन् मनेः । दुर्हार्दुः सर्वेस्त्वं देर्भ धर्म ईवाभीन्त्संताप रंन् ॥ २ ॥ धर्म ईवाभितर्पन् दर्भ बिष्तो ति- तर्षन् मणे । हृदः सुपत्नांनां भिन्द्रीन्द्रं इव विष्ठ् नं बला हा । ३ ॥ भिनिद्ध दंभे सपत्नांनां हर्द्यं द्विषतां मंगे । ज्यन् त्वचमिन भूम्याः शिरं प्षां वि पतिय ॥ ४ ॥ भिनिद्ध दंभ सपतनान मे भिनिद्ध में पृतनायतः । भिनिद्ध मे सवीन दु- इदिं भिनिद्ध में बिषतों मंगे ॥ ४ ॥ छिनिद्ध देभे ० । ० ॥ ६ ॥ बुश्च दंभे । ०।। ७।। कृन्त द॑भै ०। ०।। ८।। पिं्श द॑भै ०। ०।। १ ँ।। विध्य॑- दर्भ सपत्नान् मे विध्यं मे पृतनायुतः । विध्यं मे सवीन् दुर्हार्द्रो विध्यं मे द्विष्रता मंगे 11 १० 11</p>
+<p>॥ २६ ॥ नित्तं दर्भ सपत्रांन् में नित्तं में पृतनायतः । नित्तं में सर्वान् दु- होर्द्रो नित्तं मे दिष्तो मंगो ॥१॥ तुन्दि दंर्भ०। ० ॥२॥ छन्दि दंर्भ०।०॥३॥ मृत्य दंभेव। वा ४॥ मन्यं दर्भव। वा ४॥ प्रिसिट दंभेवा व ॥ ६॥ ग्रीषुं दर्भ० । ० ॥ आ दहं दर्भ० । ० ॥ ८ ॥ जाहि दर्भ सपत्नान् मे जहि में पुरानायतः । जाहि मे सर्वी दुहादे जाहि में बिभुतो मंगे ॥ ६ ॥</p>
+<p>II ३० || यत् ते दर्भ जरामृत्युः शतं वर्षसु वर्भ ते । तेनेमं वर्षिणं कृत्वा सपत्रां जहि बीये: ॥ १ ॥ शतं ते दर्भ वर्गाणि सहस्रं बीर्याणि ते। तमस्मे विश्वे<sup id="fnref:p251-1"><a class="footnote-ref" href="#fn:p251-1">1</a></sup> इदः । मुणि क्षत्रस्य वर्धनं तनूपानं क्रणोमि ते ॥ ४ ॥ यत् समुद्रो अभ्यक्रेन्दत् पुर्जन्यों बिद्युती सह । तती हिर्एययों बिन्दुस्तती दुर्मो अजायते ॥ ५ ॥</p>
+<p>॥ ३१॥ औदुंम्बरेख मुणिना पुष्टिकामाय वेधसां । पुशूनां सर्वेषां स्फाति गोछे में सबिता करत् ।।१।। यो नो अगिनगीहिंपत्यः पशूनामधिपा असंत । औदु- म्बरो टर्षा माणिः सं मां स्टजतु पुष्ठचा ॥ २ ॥ कर्राषिर्णी फलंवतीं स्वधामिरां च नो गृहे । और्दुम्बरस्य तेर्जसा धाता पुष्टिं दंधातु मे ।। ३ ।। यद् हिपाच चर्तु- ष्पाद्य यान्यन्नति ये रसाः । गृह्णे इं त्वेषां भूमानं विभूदौदुंम्बरं मणिम् ॥ ४॥ षुष्टिं पंशूनां परिं जग्रभाहं चतुंष्पदां द्विपदां यच्चं धान्यम् । पर्यः पशूनां रसमो- षंधीनां बृहस्पतिः सविता मे नि यंच्छात् ॥ ४ ॥ अहं पंशूनामंधिपा असानि म- यि पुष्टं पुंष्टपतिर्दधातु । मह्यमैादुम्बरो मुणिर्द्रविणानि नि येच्छतु ।। ६ ।। उप- मौदुम्बरो मुणिः प्रजयां च धनेन च । इन्द्रेण जिन्वितो मुणिरा मांगन्त्मुह वर्च- सा ॥ ७ ॥ देवो मुणिः संपत्नहा धनुसा धनसातये । पृशोरत्रस्य भूमानुं गवौ स्फ़ातिं नि य॑च्छतु ।। ⊏ ।। यथाये॒ त्वं व॑नस्पते पुष्टचा स॒ह ज॑ति॒षे । प॒वा धन॑- स्य मे स्फ्रातिमा दंघातु सर्रस्वती ।। ६ ।। त्रा मे घनुं सर्रस्वती पर्यस्फाति च घा- न्यंम् । सिन्नीवाल्युपो वहाद्यं चौदुंम्बरो मुसिः॥ १०॥ त्वं मंग्रीनामंधिपा दृषांसि त्वयिं पुष्टं पुंष्टपतिर्जजान । त्वयीमे वाजा द्रविंखानि सर्वौर्दुम्बरः स त्वमस्मत् संहस्वारादरातिमर्मतिं जुर्धं च ॥ ११ ॥ यामर्णारेसि प्रामणीरुत्थायाभिषि- कोभि मां सिञ्च वर्चसा । तेजोमि तेजो मयि धारयाधि डयिरंसि रायें में धेहि ॥ १२ ॥ पुष्टिरंसि पुष्ट्या मा सर्मङ्ग्धि गृहपेतिं मा कृणु । और्दु- म्बरुः स त्वमुस्मासुं घेहि र्ायं चं नः सर्ववीरं नि यंच्छ रायस्पोषांय प्रति सुञ्चे छहं त्वाम् ॥ १३ ॥ छपमौर्दुम्बरो मुणिर्दीरो वीरायं बध्यते । स नंः मुनिं मर्धु- मतीं क्रणोतु र्यों च नः सर्ववीरं नि येच्छात् ॥ १४ ॥</p>
+<p>॥ ३२ ॥ शतकांग्रडो दुरच्यवनः सहस्रंपर्णे उत्तिरः । दर्भो य उग्र आेष- धिस्तं ते बधाम्यायुंषे ॥ १ ॥ नास्य केशान् प्र वंपन्ति नोरंसि ताडमा ध्नेते । यस्मां अच्छित्रप्रोंनं दर्भेण शर्मं यच्छति ॥ २ ॥ दिवि ते तूलंमोषधे पृथिव्या- मैसि निष्ठितः । त्वयां सहस्रकाण्डेनायुः प्र वर्धयामहे ॥ ३ ॥ तिस्रो दिवो अ- संतरणत् तिस इमाः पृथिवीछत। त्वयाहं दुईदिं जिह्यां नि तरंणचि वचांसि ॥ ४ ॥ स्वर्ममि सहमानोहमसिंग सहस्वान् । उभी सहस्वन्ती भूत्वा सुपत्नान् सहिषी- महि ।। ५ ।। सहंस्व नो अभिमांति सहंस्व पृतनायतः । सहंस्व सवीन दुर्हार्देः सुहादों मे बहून क्रंधि ॥ ६ ॥ दुर्भेण देवजातेन दिवि ष्टम्भेन शरबदित । ते- नाहं शरवतो जनाँ असंनं सनवानि च ।।७।। प्रियं मां दर्भ क्रणु बब्धराजन्याभ्यां शूद्राय चार्यीय च । यस्मै च कामयांमहे सर्वस्मै च विपश्यंते ॥ = ॥ यो जायं- मानः पृथिवीमहंहद् यो अस्तभनादन्तरिंचं दिवं च । यं बिभ्रंतं चनु पाप्मा वि- वेदु स नोयं दुर्भो वर्रुणो दिवा कैः ॥ ६ ॥ सपुत्नहा शतकणिडः सह- स्वानोर्षधीनां प्रथमः सं बंभूव । स नोयं दर्भः परिं पातु वि्रवतुस्तेनं साचीय पृतंनाः पृतन्युतः ॥ १० ॥</p>
+<p>II ३३ II सहस्रार्घः शतकांग्रहः पर्यस्त्रान्पामग्निर्वारुधां राज्रसूर्यम् । स नो- यं दर्भः परिं पातु बिश्वतों देवो मणिरायुंषा सं संजाति नः ॥ १॥ घृतादुल्लुंसो मधुंमान् पर्यस्वान् भूमिद्वंहोर्च्युतश्च्यावयिष्णुः । नुदन्त्मुपत्नानर्घरांश्च कृषवन् दर्भा रोह महतामिन्द्रियेणे ॥२॥ त्वं भूमिमत्येष्योर्जमा त्वं वेद्यां सीदमि चार्थर- ध्वरे । त्वां पवित्रमुपयो भरन्त त्वं पुनीहि दुरितान्यस्मत् ॥ ३ ॥ तीच्णो राजां विषासही रेचोहा विश्वचेर्षणिः । त्रोजी देवानां बलसुप्रमेतत् तं ते बध्नामि ज़रसे स्वस्तये ॥ ४ ॥ दुर्भेषा त्वं क्रणवद् वीर्याणि दुर्भे विभ्रंदात्मना मा व्य-<sup id="fnref:p253-1"><a class="footnote-ref" href="#fn:p253-1">2</a></sup></p>
+<p>II ३५ II इन्द्रेस्य नामं गृह्लन्त ऋषयो जङ्गिडं देवुः । देवा यं चुकुर्भेषुज- मग्रे विष्कन्धदूर्षणम् ॥ १ ॥ सं नो रत्ततु जङ्गिडो धनपालो धनेव । देवा यं चकुत्रीद्यणाः परिपार्यमराति्हम् ॥ २ ॥ दुईार्दुः संघोरं चत्तुः पापकुत्वान- मागमम् । तांस्त्वं संहस्रचत्तो प्रतीबोधेनं नाशय परिपाणोसि जङ्गिडः ॥ ३ ॥ परिं मा दिवः परिं मा पृथिव्याः पर्यन्तरिं चात् परिं मा वीरुक्रचंः । परिं मा भू- तात परि मोत भव्याद विशादिशो जङ्गिडः पत्विस्मान् ॥४॥ य ऋष्णवी दे- षक्रुता य उतो वंवृतेन्यः । सर्वास्तान् विश्वभेषजोर्गां जंङ्गिडस्कंरत् ॥ ५ ॥</p>
+<p>॥ ३६ ॥ शतवारो अनीनशत् यच्यान् रत्तांसि तेर्जसा । आरोहन् वर्चसा सह मुसिईियामिचातनः ॥ १ ॥ शृङ्गाभ्यां रत्तो नुदते मूलेन यातुधान्यः । म- ध्येन यच्में वाधते नैन पुष्पाति तत्रति ॥ २ ॥ ये यच्यसो अर्भेका मुहान्तो ये च श्विद्नंः । सची दुर्णामुद्दा मुखिः श्वत्वारो अनीनशत् ॥ ३ ॥ श्वतं वीरानंज- नयच्छतं यच्मानपावपत् । दुर्णाम्नः सवीन् हत्वान रत्तांसि धूनुते ॥ ४ ॥ हि- र्रेएयशृङ्ग ऋषुभः श्रतिवारो ऋयं मुणिः । दुर्णाम्नः सर्वीस्तृड्द्वाव रत्तांस्यक्रमीत् ।। ५ ।। शतमुद्दं दुर्णोम्नीनां गन्धवाष्मिरसां शतम् । शतं रश्यिन्वतीनां शतवी- रेण वारये ॥ ६ ॥</p>
+<p>।।३७।। इदं वचें अग्रिननां दत्तमागून् भगों यशः सह आजो वयो बलेम्। मयेखिशाद् यानि च वीर्याणि तान्यग्निः म ददातु मे ॥ १ ॥ वर्च आ धेहि मे तुन्बां ! सह चोजो वयो बलेम् । इन्द्रियायं त्वा कर्मेणे वीयींय पति यहामि शतशांरदाय ॥ २ ॥ ऊर्जे त्वा बलांय त्वोजेसे सहसे त्वा । अभिभूयाय त्वा राष्ट्रभूंत्याय पर्यूहामि शतशांरदाय ॥ ३ ॥ ऋतुभ्यंष्ट्वार्तवेभ्यों मार्भ्यः संवत्स- रेभ्यंः । धात्रे विधात्रे सुमधें भूतस्य पतंये यजे ॥ ४ ॥</p>
+<p>11 ३८ ।। न तं यच्मा अर्थन्धते नैनं श्रपथे अश्तुते । यं भेषु जस्य गुल्गुलोः सुंरभिग्रेन्धो अंश्नुते ॥ १ ॥ विष्वंञ्चुस्तस्माद् यत्त्मां मृगा अश्वां इवेरते । यद् गुंज्गुलु सैन्ध्वं यद् वाप्यासि समुद्रियम् ॥२॥ डभयौरग्रभं नामास्मा अरि- ष्ठततिये ॥ ३ ॥</p>
+<p>II ३६ II ऐतुं देवस्तार्यमाणः कुछो हिमवंतस्परि । तुक्मानं संवी नाशय स- षीरच यातुधान्येः ॥ १ ॥ त्रीणि ते कुष्ठु नामानि नद्यमारो नद्यारिषः ⊥ नद्यायं पुरुषो रिषत् । पस्मैं परिब्रवीमि त्वा मायंप्राटरथो दिवा ॥ २ ॥ जीवला नाम ते माता जीवन्तो नाम ते पिता । नद्यायं पु० । ० ॥ ३ ॥ उत्तमो श्रास्यो र्षधीनामनुङ्गान् जर्गतामिव व्याघ्रः श्वपंदामिव । नयायं पुरुषो रिषत् । यस्मै परिव्वतीमि त्वा सायंपातरथो दिवा ॥ ४ ॥ त्रिः शाम्बुभ्यो अङ्गिरेभ्यस्त्रिरादि- त्येभ्यस्परि । त्रिर्जातो विश्वदेवेभ्यः । स कुष्ठों विश्वभेषजः । साकं सोमेन ति- ष्ठति । तुक्मानं संवी नाशय सवीश्च यातुधान्यंः ॥ ५ ॥ अर्थवत्थो देवसदेनस्तू- तीर्यस्यामितो दिवि । तत्रामृतंस्य चर्त्तां ततः कुष्ठो अजायत १० ॥६॥ हिर्एययो नौरंचरदिरंग्यवन्धना दिवि । तत्रामृतंस्य चर्चणं ततुः कुष्ठो अजायत०।०।।७। यत्र नार्वप्रभ्रंशनं यत्रं हिमर्वतः शिरंः । तत्रामृतस्य चर्त्तणं ततः कुष्ठो अजायत । स कुष्ठो विश्वभेषजः साकं सोमेन तिष्ठति । तुक्मानं सवी नाशय सवीश्च या- तुधान्यः ॥ ८ ॥ यं त्वा वेद् पूर्व इच्चाको यं वा त्वा कुष्ठ काम्यः । यं वा वसो यमात्स्युस्तेनासि वि्रवभेषजः ॥ ६ ॥ शुर्षित्नोकं तृतीर्यकं सद्रन्दिर्यश्च हायुनः । तुक्मानं विश्वधावीर्याधराञ्चं परां सुव ॥ १० ॥</p>
+<p>II ४० II यन्में छिद्रं मनसो यर्च वाचः सर्रस्वती मन्युमन्तं जगामं । वि- श्वैस्तद् देवैः सह संविदानः सं दंधातु बृहस्पतिः ॥ १ ॥ मा न त्रापों मेधां मा बद्ध प्र मंथिष्टन । शुष्युदा यूर्य स्यन्दध्वमुर्पदूनोहं सुमेर्घा वर्चस्ती ॥ २ ॥ मा नों मेधां मा नों दीत्तां मा नों हिंसिष्टं यत्त् तर्पः । शिवा नः शं सन्त्वायुंषे शिवा भेवन्तु मातरुः ॥ ३ ॥ या नः पीपरदाधिना ज्योतिष्मती तर्भस्तिरः । तामस्मे रा- सतामिषम् ॥ ४ ॥</p>
+<p>॥ ४१ ॥ भद्रमिच्छन्त ऋषयः स्वर्वित्रस्तपों दीत्तामुंपूनिषेदुरग्रे । ततो राष्ट्रं बलुमोर्जरच जातं तदस्मै देवा उपसंनमन्तु ॥ १ ॥</p>
+<p>॥ ४२ ॥ ब्रह्म होता ब्रह्म युज्ञा बर्मणा खरेवो मिताः । अध्वर्युर्व्रह्मणो जातो ब्रह्मणोन्तहितं हविः ॥ १॥ ब्रह्म खुचौ घृतर्वतीर्व्वक्रणा वेदि्रुद्धिता । व्रह्म यहस्य तत्त्वं च ऋत्विजो ये हंविष्कृतः । श्रमिताय स्वाहां ॥ २॥ अंहोगुचे म भेरे मनी- षामा सुत्राव्णे सुमृतिमादृणानः । इममिन्द्र प्रति हव्यं ग्रेभाय सत्याः सन्तु यर्ज- मानस्य कार्माः॥ शा अहोमुच हष्भं युद्रियांनां विराजन्तं प्रथमपेध्वराणांम् । अपा नपतिम्थिनां हुने थियं इन्द्रियेखं त इन्द्रियं दंत्रुमोर्जः ॥ ४ ॥</p>
+<p>॥ ४३ ॥ यत्रं ब्रह्मविदो यान्ति दीत्तया तर्पसा सह । अग्रिमर्मा तत्रं नय- त्वग्निर्मेधा दंधातु मे । अग्ने स्वाहां ॥ १ ॥ यत्र ० । बायुर्मा तत्रं नयतु वायुः माणान् दंधातु मे । वायवे स्वाहां ।। २।। यत्रं० । सूर्यों मा तत्रं नयतु चचुः सूर्यों दधातु मे । सूर्यीय स्वाहां ।।३ ।। यत्रं० । चुन्द्रो मा तत्रं नयतु मर्नरचन्द्रो दंधातु मे । चुन्द्राय स्वाहां ॥ ४ ॥ यत्रं० । सोमों मा तत्रं नयतु पयुः सोमों द्धातु मे । सोमांय स्वाहां ॥ ४ ॥ यत्रं० । इन्द्रों मा तत्रं नयतु बल्लमिन्द्रों दधातु मे । इन्द्रांय स्वाहां ॥६॥ यत्रं । आपो मा तत्रं नयत्वमृतं मोर्पतिष्ठतु । अन्नचः स्वाहां ॥७॥ यर्च ब्रह्मविद्रो यान्ति दीत्तया तर्पसा सह । ब्रह्मा मा तत्रं नयतु ब्रह्मा ब्रह्म दधातु मे । ब्रह्म गो स्वाहां ॥ = ॥</p>
+<p>॥ ४४ ॥ आयुंषोसि मतरंगां विमं भेषुजमुंच्यसे । तदाञ्जन त्वं शंताते शमापो अर्भयं कृतम् ॥ १ ॥ यो हंग्मा जायान्योंक्रभेदो विसल्पंकः। संव ते य- च्ममङ्गेभ्यो बहिनिर्हन्त्वाञ्जनम् ॥ २ ॥ आञ्जनं पृथिव्यां जातं भद्रं पुरुष्जीवे- नम् । कृणोत्वर्थमायुक्तं रथंजूतिमनांगसम् ॥ ३ ॥ प्रार्ण प्राणं त्रायुस्वामो असंवे मुड । निर्ऋते निर्ऋत्या नः पारोभ्यो मुञ्च ॥ ४ ॥ सिन्धोगेभीसि विद्युतां पु- ष्पंम् । वातंः माणः सूर्येश्चचुंर्द्विस्पयंः ॥ ४ ॥ देवांञ्जन त्रैकंकुदं परि मा पाहि विश्वतः । न त्वां तर्ग्न्त्योर्षधयो बाह्याः पर्वतीयां उत ।।६।।बीर्धदं मध्यमवास्टिपद् रच्चोहामीवचातेनः । रांजन वरुणार्टतमाह पूरुंषः । तस्मांत् सहस्रवीर्य मुझ्च नुः पर्यहंसः ॥ = ॥ य- दापों अध्न्या इति वर्छणोति यद्चिम । तस्मति सहस्रवीर्य मुञ्च नः पर्यर्हसः ॥६॥ मित्ररचं त्वा वरुणरचानुप्रेयंतुराञ्जन।तौ त्वांनुगत्यं दूरं मोगाय पुनरोहंतुः ॥१०॥</p>
+<p>II ४५ II ऋषाद्रणमिव संनयंन् क्रेत्यां क्रेत्याकृतों गृहम् । चर्त्तुर्मन्त्रस्य दुर्हादेः पृष्टीरपि शृणाञ्जन ॥ १ ॥ यद्म्मासुं ढुष्वप्न्यं यद् गोषु यत्त्रं नो गृहे । अनीमगुस्तं च दुर्होदेः श्रियः मति मुञ्चताम् ॥ २ ॥ अपामूर्ज स्रोजसो वाद्य- धानमुग्नेर्जातमधि जातवेदसः।चतुर्वारं पर्वतीयं यदाञ्जनं दिशः मुदिशः कर्रुदिच्छि- वास्ते ॥ ३ ॥ चतुंचीरं बध्यत आञ्जनं ते सर्वा दिशो अर्भयास्ते भवन्तु । ध्रुव स्तिष्ठासि सवितेव चार्य इमा विशो आभि हंरन्तु ते बुलिम् ॥ ४ ॥ आच्वैकं मरिएमेकै कृणुष्व स्ताह्येकेना पिंवैकेमेषाम् । चतुंवीरं नैऋतेभ्यंश्चतुभ्यों प्राह्य व- स्वेभ्यः परि पात्वस्मान् ॥४॥ अग्निमीग्निनवितु माणायापानायायुषे वर्चम त्रो- जसे तेजेसे स्वस्तये सुभूतये स्वाहां॥ ६ ॥ इन्द्रों मेन्द्रियेणांवतु पाणायांश्रा ७ ॥ सोमी मा सौम्येनावतु० ॥ ≈ ॥ भगों मा भगेनावतु० ॥ ६ ॥ मुरुतों मा गुणैरे- वन्तु पार्णायापानायायुंधे वर्चम ओर्जमे तेर्जमे स्वस्तये सुभूतये स्वाहां ॥ १० ॥</p>
+<p>।। इति पञ्चमोऽनुवाकः ॥</p>
+<p>।। ४६ ।। प्रजापतिष्टा बझात् प्रथममस्तृतं वीर्याय कम् । तत् ते बध्नाम्यायुष्टे वर्चम त्रोजेसे च बलांय चास्तृंतस्त्वाभि रंत्ततु ॥ १॥ ऊर्ध्वास्तिष्ठतुरचन्नर्भमा- दुमस्तृतेमं मा त्वां दभन् पुरायों यातुधानाः । इन्द्रं इव दस्यूनवं घूनुष्व पृतन्युतः सर्वोछत्रून वि षंह्रस्वास्तृंतस्त्वा० ॥ २ ॥ शतं च न महर्रन्तो निघुन्तो न त- स्तिरे । तस्मिनिन्द्रः पर्यदत्त चत्तुंः प्राणमथो बल्तमस्तृत० ॥ ३ ॥ इन्द्रंस्य त्वा वर्मणा परि धापयामो यो देवानांमधिराजो बभूवं ।पुनंस्त्वा देवाः प्र र्णयन्तु सर्वे- स्तृंत० ॥ ४ ॥ अस्मिन मुणावेकंशतं वीयीणि सहस्रं मुाणा अस्मित्रस्तृते । व्याघ्रः शत्रूंनुभि तिष्ठु सर्वान् यस्त्वां पृतुन्यादर्धरः सो अस्त्वस्ततंत्र ॥ ५ ॥ घृतादुल्लुंग्रो मधुंमान् पर्यस्वान्त्सहस्रंत्राणः शतयोनिर्वयोधाः । शंभूश्चं मयो- गूश्रोजेस्वांश्च पर्यस्वांश्चा स्तृंत०।। ६ ।। यथा त्वर्षुचरोसों सजातानांमसद् बशी तथां त्वा सबिता कंरदस्तृंतस्त्वाभि रंत्ततु ॥ ७ ॥</p>
+<p>11 ४७ ।। आ रांत्रि पार्थिवं रजंः पितुरंपायि धार्मभिः । दिवः सदांसि बहती वि तिष्ठस आ त्वेषं वर्तते तर्मः ॥ १ ॥ न यस्याः पारं द्दंशे न योयुं- वुद् विश्वंमुस्यां नि विंशते यदेजति । अरिंष्टासस्त उर्वि तमस्वति रात्रि पारम- शीमहि भद्रे पारमंशीमहि ॥ २ ॥ ये ते रात्रि नृचर्त्तसो द्रष्टारों नवतिर्नवं । अ- श्रीतिः सन्त्यष्टा उतो ते सुप्त संघतिः ॥ ३ ॥ षृष्टिश्च षद् चं रेवति पञ्चाशत् पश्चं सुम्नयि । चत्वार्रश्चत्वार्रिंश्च त्रयंस्विंश्च वाजिनि ॥ ४ ॥ द्वौ च ते विं- शतिश्चं ते रात्र्येकादशावमाः । तेभिनीं ख़य पायुमिर्नु पहि दुहितदिवः ॥ ५ ॥ रत्ता मार्किनों छघरांस ईशत मा नों दुःशंस ईशत । मा नों छघ गवां स्तेनों मावीनां इन ईशत ॥ ६ ॥ माश्वानां भद्वे तस्कंरो मा नृणां योतुधान्येः । परमे- भिः पथिभि स्तेनो धावतु तस्केरः । परेंगा दत्वती रज्जुः परेणाघायुर्रर्षतु ॥ ७ ॥ अर्थ रात्रि तृष्टर्धूममश्रीर्षाणमहिं छुणु । इन् हर्कस्य जम्भयास्तेनं तं ईपदे जहि II = II त्वयिं रात्रि वसामसिं स्वपिृष्यामंसि जागृहि I गोभ्यों मः शर्म यच्छाश्वेभ्यः पुरुषेभ्यः ॥ ६ ॥</p>
+<p>11 ४८ 11 अथो यानिं च यस्मां ह यानिं चान्तः पंरीएहिं । तानि ते परिं दबासि ॥ १॥ रात्रि मातंरुपसे नः परि देहि। उपा नो अहने परि दवात्वहस्तुभ्ये विभावरि ॥ २ ॥ यत् किं चेदं पतयति यत् किं चेदं संरीसृपम् । यत् किं च पर्वे तायासत्वं तस्मात् त्वं रात्रिपाहिनः ॥ ३ ॥ सा पृश्चात् पाहि सा पुरः सोचरादधराः डुत गुोपार्य नो विभावरि स्तोतारंस्त इह स्मांसि ॥४॥ ये रात्रिमनुतिष्ठन्ति ये च भूतेषु जाग्रति । पुशून् ये सर्वान् रत्तंन्ति ते न झात्मसुं जाग्रति ते नेः पुशुषुं जा ग्राते ॥ ५ ॥ वेद वे रांत्रि ते नाम घृताची नाम वा असि । ता त्वां भरद्वांजो वेव सा नों वित्तेधिं जाग्रति ॥ ६ ॥</p>
+<p>॥ ४६ ॥ इषिरा योषां युवतिर्दर्मुना रात्री देवस्यं सवितुर्भगंस्य । अध्यवन्त्रभा सुहवा संभूतश्रीरा पंत्रों द्यावांपृथिवी मंहित्वा ॥ १ ॥ अति विश्वान्यरुहव गः म्भोरो वर्षिष्ठमरुहन्त अधिष्ठाः । उग्रती रात्र्यनु सा भद्राभि तिष्ठते मित्र ईव स्वधाभिः ॥ २ ॥ वर्धे वन्दे सुभंगे सुजांत आर्जगून् रात्रि सुमना इह स्याम् । अ स्मांस्रायस्व नयीणि जाता अथो वानि गव्यानि पुष्टचा ॥ ३ ॥ सिंहस्य रा- ज्युंशती पींषस्य व्याघर्म द्वीपिनो वर्चे आ देदे । अश्वर्यस्य ब्रधं पुरुषिस्य मायुं पुरु रूपाणि ऋगुषे विभाती ॥ ४ ॥ शिवां रात्रिमनुसूर्यं च हिमस्य माता सहनां नो अस्त । अस्य स्तोपंस्य सुभगे नि बोध येनं त्वा बन्दे विश्वांसु दित्तु ॥ ४ ॥ स्तोमेस्य नो विभावरि रात्रि राजेव जोषसे । असांम सर्ववीरा भवांम सर्ववेदसो ब्युच्छन्तीरनुषसंः ॥ ६ ॥ शम्यां ह नामं दधिषं मन दिप्संन्ति ये धनां । रात्री हि तानसुतुपा य स्तेनो न विद्यते यत् पुनर्न विद्यते ॥७॥ अदासि रात्रि चयुसो न विष्टो विश्वं गोरूपं युवतिबिभर्षि । चत्तुं अपती मे उश्वती वर्षूंषि प्रति त्वं दि व्या न त्तामंमुक्थाः ॥ ८ ॥ यो अद्य स्तेन आयंत्यग्रायुर्मत्यी रिपुः । रात्री तस्य मतीत्य म मीवाः म शिरों हनत् ॥ ६ ॥ म पाद्यों न यथायति म इस्तौ न यथा शिषत् । यो मंलिम्लुरुपायति स संपिष्टो अपायति । अपायति स्वपायति शुष्के स्थागावपांयति ॥ १० ॥</p>
+<p>II ५० II अर्थ रात्रि नृष्टर्भूममशीर्षाणमहिं कुणु । अन्ते वर्त्तस्य निर्जेखाः स्तेन तं हुंपदे जीह ॥ १ ॥ ये ते राज्यनद्वाहस्तीचर्णमूत्राः स्वाश्वाः । तेभिर्नो श्चय पांट्याति दुर्गासि विश्वहां ॥ २ ॥ रात्रिरात्रिमरिष्यन्तरतरेम तन्वा वयम् । गम्भीरमर्छना इन न तेरेयुररतियः ॥ ३ ॥ यथां शाम्यार्कः प्रपतेत्रव्वान् नानु- चिद्यते । एवा रात्रि म पतिय यो अस्माँ अभ्यघायति ॥ ४ ॥ अप स्तेनं वासो गोझजमुत तस्कंरम् । अथो यो अवतः शिरोमिधाय निनीषति ॥ ५ ॥ यद्दद्या रांत्रि सुभगे विभजन्त्ययो वसुं । यदेतदस्मान् भाजय यथेदन्यानुपार्यसि ॥६॥ ड्र परिं देहि सर्वान् रात्र्यनागर्सः । ड्रषा नो अद्वेत्रा भंजादहस्तुभ्यं वि- भावरि ॥ ७ ॥</p>
+<p>11 ४१ 11 अयुत्तीहमयुतो म आत्मायुतं मे चचुरयुतं मे आत्रमयुतो मे मा- णोयुंतो मेपानोयुंतो मे व्यानोयुंतोई सवीः ॥ १ ॥ देवस्य त्वा सचितुः प्रस्तवे- श्विनोर्बाद्वभ्यां पूष्णो इस्तांभ्यां प्रसूत आ रंभे ॥ २ ॥ मेन बहुता सयोंनी रायस्पोषुं यर्जमानाय धेहि ॥ १ ॥ त्वं कांमु सहसासि पति- ष्ठितो विभुर्विभावां सख त्रा संखीयते । त्वमुग्रः पृतंनासु सासहिः सह त्रोजो यंजमानाय धेहि ॥ २ ॥ दूरार्चकमानार्य प्रतिपाणायात्त्रेये । आस्मा अशृण्वन्ना- शाः कामेनाजनयुन्त्स्वैः ॥ ३ ॥ कामेन मा कामु आगुन् हृदयाङ्दयं परि । य- दमीर्षामदो मनस्तदैतूप मामिह ॥ ४ ॥ यत्काम कामयमाना इदं कुएमसि ते ह- विः । तत्रः सर्वं समूध्यतामथैतस्यं हविषें वीहि स्वाहां ॥ ४ ॥</p>
+<p>॥ ५३ ॥ कालो अन्वों वहति सप्तर्रश्मिः सहस्रान्तो अजरो भूरिरेताः । त- मा रोंहन्ति कवयों विपश्चितस्तस्यं चक्रा भुवंनानि विश्वां ॥ १ ॥ सप्त चक्रान् वंहति काल एष सप्तास्य नाभीरमृतं न्वत्ताः । स इमा विश्वा भुवनान्यञ्जत् कालः स ईयते प्रथमो नु देवः ॥ २ ॥ पूर्णः कुम्भोधि काल आहितस्तं वै पश्यामो ब- हुधा नु सन्तः। स इमा विश्वा भुवेनानि प्रत्यङ्कालं तर्माहुः पर्मे व्योमन् ॥ ३ ॥ स एव सं भुवेनान्याभेरत् स एव सं भुवेनानि पर्येत् । पिता सन्नभवत् पुत्र ए- षां तस्माद् वै नान्यत् परमस्ति तेर्जः ।। ४ ॥ कालोमूं दिवमजनयत् काल इ- माः पृंश्विवीष्टत । काले ई भूतं भव्यं चेषितं ह वि तिष्ठते ॥ १ ॥ कालो भू- तिमेस्रजत काले तपति सूर्यः । काले ह विश्वां भूतानि काले चचुविं पश्य- ति ॥ ६ ॥ काले मनंः काले माणः काले नामं समाहितम् । कालेन सवीं न- न्दन्त्यागैतेन मुजा इमाः ॥ ७ ॥ काले तर्पः काले ज्येष्ठं काले ब्रह्म सुमाहि- तम् । कालो इ सर्वस्येश्वरो यः पितासीत् मजापतेः ॥ = ॥ तेनें पितं तेन जातं लः मुजा अंग्रजत कालो अग्रें मुजापतिम् । स्वयंभूः कृश्यपंः कालान् तपंः का- लादंजायत ॥ १० ॥</p>
+<p>॥ ४४ ॥ कालादापः समंभवन् कालाद् ब्रह्म तपो दिर्शः । कालेनोदेति सू- र्थः काले नि विंशते पुनः ॥ १ ॥ कालेन वातः पवते कालेन पृथिवी मही । द्यों मेही काल आहिता ॥ २ ॥ कालो हं भूतं भव्यं च पुत्रो अंजनयत् पुरा । कालाइचः समेभवन् यर्जुः कालादंजायत ॥ ३ ॥ कालोय् इं समैरयद्देवेभ्यों भा- गमक्षितम् । काले गेन्धर्वाप्मरसंः काले लोकाः प्रतिष्ठिताः ॥ ४ ॥ कालेयम- क्रिंरा दैवोर्थर्वा चाधि तिष्ठतः । इमं च लोकं पेरमं च लोकं पुर्ण्याश्च लोकान् विधृंतीरच पुएयांः । सचील्लोकानंभिजित्य ब्रह्मणा कालः स ईयते प- रमो नु देव ॥ ५ ॥</p>
+<p>।। इति षष्ठोऽनुवाकः ।।</p>
+<p>॥ ५५ ॥ रात्रिंरात्रिमर्पयातं भग्न्तोश्वांयेव तिष्ठंते घासमस्मै । रायस्पोर्थ- ए समिषा मदन्तो मा ते अग्ने मतिवेशा रिषाम ॥ १ ॥ या ते वसोर्वात इषुः सा ते एषा तयां नो मृड । रायस्पोर्षेण समिषा मर्दन्तो मा ते अग्ने प्रतिवेशा रिषाम ॥ २ ॥ मायंसीयं गृहपतिनों झाग्निः यातः श्रांतः सौमनसस्य दाता । व- वसोविसोवसुदानं एधि वयं त्वेन्धांनास्तुन्वं पुषेम ॥ ३ ॥ झातःमातग्र्रेहपंतिर्नो आगिः सायंसयि सौमनसस्य दाता । वसोर्वसोर्वसुदानं प्रधीन्धांनास्त्वा शतं- हिंमा ऋधेम ॥ ४ ॥ अपश्चा दुग्धार्त्रस्य भूयासम् । अन्नादायात्रपतये खद्राय नमों ऋग्नयें । सुभ्यः सुभां में पाहि ये च सुभ्याः संभासदाः ॥ ५ ॥ त्वमिन्द्रा पुरुद्तु विश्वमायुव्येश्नवत्। अहंरहर्वेलिमिक्ते हर्न्तोश्वयिव तिष्ठंते घासमंग्ने।।६।।</p>
+<p>भ्रद्द ॥ यम्रस्य लोकाद्ध्या बंभूविथ प्रमंदा मत्युनि म युनचि धीराः । ष्टकांकिनी सुरथे यासि बिद्वान्त्स्वप्नुं मिर्मानो असुंरस्य योनौं॥ १॥ बन्धस्त्वाग्रे विश्वचंया अपश्यत् पुरा रात्र्या जर्नितोरेके अद्वि । ततंः खप्नेदमध्या बंभूविय भिषगभ्यो क्रुपमेप्रगृहमानः ॥ २ ॥ बृहद्रावासुरेभ्योधि देवानुपावर्तत महिमानेमि- च्छन् । तस्मै खप्नीय दधुराधिपत्यं त्रयस्त्रिशामः स्वरानशानाः ॥ ३ :॥ नैतां विदुः पितरो नोत देवा येषां जल्पिश्चर्रत्यन्तुरेदम् । त्रिते स्वप्नमद्धुराष्त्ये नर</p>
+<p>एकोनविंशं काण्डम् । ञ्च० ७. मू० ४६। ४७४.</p>
+<p>248 आदित्यामो वर्षयोनानुशिष्टाः ॥ ४ ॥ यस्यं कूरमर्भजन्त डुष्कुतोखप्नंन सुकुतः पुण्यमायुंः । स्वंभेदसि पर्मेणं बन्धुनां तृप्यमानस्य मन्सोधिं जज्ञिषे ॥ ५ ॥ विद्य ते सवीः परिजाः पुरस्तांद् विद्य स्वंप्न यो अधिपा इहा ते । यशस्त्रिनो नो यशंसेह पाद्याराद् द्विषेभिरपं याहि दूरम् ॥ ६ ॥</p>
+<p>II ५७ II यथां कलां यथां शफं यथर्णं संनयंन्ति । एवा दुष्वप्न्यं सर्वमर्मि- ये सं नेयामसि ॥ १ ॥ सं राजांनो अगुः समृणान्यंगुः सं कुष्ठा अगुः सं कुला अंगुः । समस्मासु यदुष्वप्न्यं निद्धिषतेदुष्वप्न्यं सुवाम ॥ २ ॥ देवानां पत्नीनां गर्भ यमस्य कर यो मद्रः स्वेप्न । समम यः पापस्तद्विषते म हिएमः । मा तृष्टानामसि कुष्णाशकुनेर्मुखंम् ।। ३ ॥ तं त्वां स्वप्न तथा सं विश्व स त्वं स्वप्नार्श्व इव कायमर्थं इव नीनाहम् । अनास्माकं देवपीयुं पियांठं वप् यद्स्मासुं दु- ष्वप्न्यं यद् गोषु यचं नो गृहे ॥ ४ ॥ ऋनास्माकस्तद् देवपीयुः पियोरुर्निष्क- मित्र मति मुञ्चताम् । नवार्ट्त्नीनपंमया अस्माकं ततः परि । दुष्वप्न्यं सवे द्विषते निद्यामसि ॥ ५॥</p>
+<p>॥ ४८ ॥ घृतस्यं ज़ूतिः सर्मना सदेवा संवत्सरं हविषां वर्ध्वयन्ती । श्रोत्रं चर्त्तुः प्राणोचिछन्नो नो अस्त्वचिछन्ना वयगायुंषो वर्धसः ॥ १॥ उषास्मान् माणो ह्वयतामुर्प वयं माणं हवामहे । वर्ची जग्राह पृथिव्य ! न्तरिंचं वर्चः सोमो मृहस्पतिर्विधेचा ॥ २ ॥ वर्चसो द्यावांपृथिवी संग्रहेणी वभूवधुवर्ची गृहीत्वा पृ- थिवीमनु सं चंरेम । यशमं गावो गोपतिमुपं तिष्ठन्त्यायतीर्यशॉ ग्रहीत्वा पृथिवी- मनु सं चरेम ॥ ३ ॥ वजं क्रेणुध्वं स हि वो नृपाणो वमी सीव्यध्वं बहुला पृ- थूनि । पुरेः क्रणुध्वमार्यसारघृष्ट्रा मा वेः सुस्रोचमसो दंहता तम् ॥ ४ ॥ यहस्य चचुः मर्भृतिर्मुखं च वाचा ओत्रेण मनंसा जुहोमि । इमं युइं वितेतं विश्वकर्मणा देवा यन्तु सुममस्यमानाः ॥ ४ ॥ ये देवानामृत्विजो ये च यज्ञिया येभ्यो हव्यं कियते भाग्धेयम् । इमं यज्ञं सह पत्नीभिरेत्य यार्वन्तो देवास्तवि्षा मदियन्ताम् ।।६ ।।</p>
+<p>॥ ५६ ॥ त्वमंग्ने बतुषा असि देव आ मत्येंष्वा । त्वं येन्नेष्वीडर्चः ॥ १ ॥ यद् बो ब्यं प्रमिनामं वृतानि बिदुषां देवा अचिंदुष्टरासः । अग्निष्टद् विश्वादा पृंगातु विद्वान्त्सोमंस्य यो बांधरणाँ आविवेश ॥ २ ॥ आ देवानामापि पन्यांम- गन्म यच्छन्नवाम तदंनुप्रवोद्धम् । अग्निर्विद्यान्त्स र्यजात् स इद्वौता सीध्वरान्त्स ऋतून् केल्पयाति ॥ ३ ॥</p>
+<p>श्रथर्ववेदसंहिता । 242</p>
+<p>ग्र० ७. मू० ६८ । ५८४.</p>
+<p>॥ ६० ॥ वाङ्मं ऋासन्नुसोः पूरणश्चचुंरुच्योः ओत्रं कर्ययोः । अर्पलिताः केशा अशौणा दन्तां बहु बाहोर्वलंम् ॥ १॥ ऊर्वोरोजो जङ्घयोर्जवः पादंयोः । मतिष्ठा अरिष्टानि में सर्वात्मानिभृष्टः ॥ २॥</p>
+<p>॥ ६१ ॥ तनूस्तन्वां मे सहे दतः सर्वमायुंरशीय । स्योनं में सीद पुरुः पृंणस्व पर्वमानः स्वर्गे ॥ १ ॥</p>
+<p>॥ ६२ ॥ प्रियं मां छुणु देवेषु प्रियं राजसु मा कृणु । पियं सर्वस्य पश्यत जुत शूद्र जुतारें ॥ १ ॥</p>
+<p>॥६३॥ उत् तिष्ठ ब्रह्मणस्पते देवान् युज्ञेने बोधय । आयुंः पूर्णं पूजांपुशून् कीर्ति यजमानं च वर्धय ॥ १ ॥</p>
+<p>॥ ६४ ॥ अग्ने समिधमाहां बृहते जातवेदसे । स में अदां च मेधां च जातेवेदाः म यंच्छतु ॥ १ ॥ इध्मेनं त्वा जातवेदः ममिधां वर्धयामसि । तथा त्व- मस्मान वर्धय पूजयां च धनेन च ॥ २ ॥ यदंग्ने यानि कानि चिदा ते दार्रुणि दुध्मसि । सर्वे तदंस्तु मे शिवं तज्जुंषस्व यविष्ठच ॥ ३ ॥ एतास्ते अग्ने समिध- स्त्वमिडः समिद् भेव । आयुंरस्मासुं धेह्यमृत्त्वमांचार्यीय ॥ ४ ॥</p>
+<p>॥ ६५ ॥ हरिः सुपूर्णो दिवृमारुंहोर्चिषुा ये त्वा दिप्संन्ति दिवंमुत्पतंन्तम् । अब तां जहि हरसा जातवेदोविभ्यदुग्रोचिंषा दिवमा रोह सूर्य ॥ १ ॥</p>
+<p>॥ ६६ ॥ अयोंजाला असुंरा मायिनोयुस्मयैः पाशैंटक्किनो ये चर्रन्ति । तांस्ते रन्धयामि हरसा जातवेदः सहस्रंऋष्टिः सपत्नान् प्रमृणन् पाहि वर्ज्ञः ॥ १ ॥</p>
+<p>II ६७ II पश्येम शरदारं शतम् ।। १ ।। जीवेम शरदार शतम् ।।२ ॥ बुध्येम श- रदंः शतम् ॥ ३ ॥ रोहेंम शरदंः शतम् ॥ ४ ॥ पूर्षेम शरदंः शतम् ॥ ५ ॥ भवेम शारदः शतम् ॥ ६ ॥ भूयेम शारदः शतम् ॥ ७ ॥ भूर्यसीः शारदः शतात्॥ = ॥</p>
+<p>11 ६ = 11 अन्यंसरच न्यचंसरच बिलं वि ष्यामि माययां । ताभ्यांमुद्धत्य वेदमथ कमीणि छएमहे ॥ १ ॥ द्य० ७. सू० ७२। ५८८. एकोनविंशं काण्डम् ।</p>
+<p>243</p>
+<p>II ६९ II जीवा स्थं जीव्यासं सर्वमायुंजीव्यासम् ।। १ ।। उपजीवा स्थोपं जीव्यासं सर्वे ०।।२।। संजीवा स्थ संजीव्यासं सर्वे० ॥ ३ ॥ जीवृता स्थं जीव्यासं सर्वमार्युजीव्यासम् ॥ ४ ॥</p>
+<p>।।७०।।इन्द्र जीव सूर्ध जीव देवा जीवां जीव्यासंग्रहम्। सर्वमार्युजीव्यासम् ।।१।।</p>
+<p>॥ ७१ गा स्तुता मया वर्दा वेदमाता प चोंदयन्तां पावमानी द्विजानांम् । त्रायुः प्रार्ण प्रजां प्र्युं कीर्ति द्रविणं ब्रह्मष् चिसम्। मही दृत्त्वा त्रेजत ब्रह्मलोकम् ॥१॥</p>
+<p>।। ७२ ।। यस्मात् कोशांदुदर्भराम् वेदं तस्मिन्नन्तरवं दध्म एनम् । कृतमिष्टं ब्रह्मंणो वीर्येण तेन मा देवास्तपंसावतेह ॥ १ ॥</p>
+<p>॥ इति सप्तमोऽनुवाकः ॥</p>
+<p>।। एकोनविंशं काएडं समाप्तम् ।।</p>
+<p><em>Scan pages 242–263 of the <a href="https://archive.org/details/in.ernet.dli.2015.280181">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p251-1">
+<p>स्वां देवा जरसे भर्तवा अंदुः ॥ २ ॥ त्वामांहुर्देव्ववर्षे त्वां देर्भे ब्रबेणस्पतिम् । र्वामिन्द्रंस्याहुर्वर्म त्वं राष्ट्राणि रत्तसि ॥ ३ ॥ मुण्डत्वर्यणं दर्भ द्विषठतस्तर्पनं&#160;<a class="footnote-backref" href="#fnref:p251-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-1">
+<p>॥ इति चतुर्थोऽनुवाकः ॥</p>
+<p>।। ३४ ॥ जङ्गिडोंसि जङ्गिडो रत्तिंतासि जङ्गिडः । द्विपाचर्तुष्पावस्माकं संवे रत्ततु जङ्गिडः ॥ १ ॥ या गृत्स्यंस्त्रिपञ्चाशीः गातं कृत्याकृतंश्चं ये । सवीन् विनकु ते जसोर्मा जेङ्गिडस्कंरत् ॥ २ ॥ अर्म कृत्रिमं नादर्मर्माः मृप्त विस्नंसः । अपेतो जेङ्ग्डिामंतिमिषुमस्तेव शातय ॥ ३ ॥ कृत्यादूर्षण एवायमथों अराति- दूर्षणः । अथो सहस्वाञ्जङ्गिडः म ण आर्यूषि तारिषत् ॥ ४ ॥ स जङ्गिडस्य महिमा परि णः पातु विश्वतः । विष्कंन्धं येनं मासद्द संस्कंन्धमोज् त्रोर्जसा ॥ ५ ॥ त्रिष्ट्रां देवा अंजनयन् निष्ठितं भूम्यामर्धि । तमु त्वाङ्गिरा इति बाह्यणाः पूर्व्या विदुः ॥ ६ ॥ न त्वा पूर्वी त्रोपंधयो न त्वा तरन्ति या नर्वाः । विवाध उग्रो र्जङ्गिुडः परि॒पार्साः सुमङ्गर्छः ।। ७ ।। त्राथों पदान भगवो जङ्गिुडार्मि- तवीर्थ । पुरा ते उग्रा ग्रेसत उपेन्द्रों वीर्थ ददौ ॥ = ॥ उग्र इत् ते वनस्पत इन्द्र अोजमानुमा दंधौ । अमीनाः सर्वाश्चातयं जहि रक्षांस्योषधे ॥ ६ ॥ आशंरीकं विशंसीकं बलासं ष्रृष्टचाम्यम् । तक्मानं विश्वशांस्दमर्मा जंङ्ग्रिडस्कंरत् ॥ १० ॥&#160;<a class="footnote-backref" href="#fnref:p253-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="ashtadasha-kanda.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 18. Ashtadasha Kanda">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+18. Ashtadasha Kanda
+</div>
+</div>
+</a>
+<a href="vimsha-kanda.html" class="md-footer__link md-footer__link--next" aria-label="Next: 20. Vimsha Kanda">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+20. Vimsha Kanda
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

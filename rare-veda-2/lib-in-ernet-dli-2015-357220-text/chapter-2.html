@@ -1,0 +1,455 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-357220-text/chapter-2.html">
+<link rel="prev" href="chapter.html">
+<link rel="next" href="chapter-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>অবতরণিকা - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+অবতরণিকা
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu Nari (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+বিষয়
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+অবতরণিকা
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+অবতরণিকা
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+অবতরণিকা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. হিন্দুধর্মে নারী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. শিক্ষা ও নারী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. সম্বৰ্বন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+পরিশিষ্ট
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+অবতরণিকা
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">অবতরণিকা<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">অবতরণিকা<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>হিন্দুসমাজে নারীর অধিকার, শ্রদ্ধা, সন্মান, শিক্ষা, প্রব্রজ্যা, বিবাহ প্রভৃতি সকল বিষয়ই স্বামী অভেদানন্দ মহারাজ তাঁহার 'হিন্দুনারী' পুন্তকে আলোচনা করিয়াছেন। এই নৃতন সংস্করণে তাঁহার লিখন ও বিকাশভঙ্গীকে আরও বিচিত্র ও উজ্জ্বল করিবার জন্ত আমরা অবতরণিকা, পাদটীকা ও পরিশিষ্ট সংযুক্ত করিয়াছি।</p>
+<p>হিন্দুসমাজে নারীজাতির উপনয়ন-সংস্কার বৈদিক যুগ হইতে প্রচলিত ছিল। ‘হিন্দুনারী’-র পরিশিষ্টে আমরা ইহার</p>
+<p>সামার উল্লেখ করিয়াছি। ‘স্মৃতিচন্দ্রিকা’ ( &gt; খ্ব° পৃ° ২৪) এবং ‘সংস্কারপ্রকাশ’ বইয়ে (পৃ° ৪৯২) দেখা যায়, হারীতের মতে, নারীগণ ব্রন্ধবাদিনী ও সন্তোবধ এই হুই শ্রেণীতে বিভক্ত ছিলেন--‘তত্ত ব্রন্ধবাদিনী- নামুপনয়নমগ্লীবন্ধনং বেদাধ্যয়নং স্বগৃহে চ ভিক্ষাচর্যেতি। সভোবধুনাং তু উপস্থিতে বিবাহে কথং চিহুপনন্ননমাত্রং ক্বম্বা বিবাহ: কার্য: ॥’ উভয় শ্রেণীর মধ্যে ব্রন্ধবাদিনীদের উপনয়ন হইত; তাঁহারা সকলে অগ্নিচয়ন, বেদাধায়ন ও ভিক্ষাচর্যা করিতেন। সত্যোবধুদিগের বিবাহের পূর্বে উপনয়নমাত্র সম্পন্ন হইয়া বিবাহ হইত। গোভিলগৃহুস্তত্রে (২'১'১৯) আছে: 'প্রাবৃতাং যজ্ঞাপবীতিনীমত্যুদানয়ন জপেৎ সোমো দদলান্ধর্বা- যেতি',--বিবাহের বধু যজ্ঞাপণীতের ত্যায় উত্তরীয়কে বন্ধন করিলে বর ঋগ্রেদের 'গন্ধর্বায়েতি' ( ১০ ৮৫ ১৪১) মন্ত্রটী পাঠ করিবেন। স্ত্রভাষ্যকারও ‘ন তু * যুক্তং স্ত্রীণাং যজ্জোপবীতধারণাম্পপত্তে: (সংস্কারতত্ব, পৃ° ৮৯৫) বলিয়া নারীদের যজ্ঞস্ত্রধারণ শান্ত্রীয় হিসাবে অন্থমোদন করিয়াছেন। গোভিলের মতে, উপনয়নের চিহ্নরপে</p>
+<p>এগারো করেন নাই। কিন্তু মহাভারতে (বনপর্ব° ৩•৫'২০) আমরা উল্লেখ দেখিতে পাই: 'ততন্তামনবতাক্লী' গ্রাহয়ামাস স দ্বিজ:। মন্ত্রগ্রামা তদা রাজরথর্বশিরসি শ্রুতম ॥’—একজন ব্রাহ্মণ পাণ্ডবজননী কুস্তীকে অথর্বশির হইতে পবিত্র সাবিত্রীমন্ত্র প্রদান করিয়াছিলেন। হারীতও 'প্রাগ্রজন: সমাবর্তনম' বলিয়া নারীর যজ্ঞস্তুত্র-ধারণের অধিকার সমর্থন করিয়াছেন। যম বলিয়াছেন: 'পুরাকল্পে কুমারীণাং মৌঞ্জীবন্ধনমিয়তে। অধ্যাপনং চ বেদানাং সাবিত্তীবাচনং তথা।।’ মহযি মন্ন ইহা অন্তপ্রকারে স্বীকার করিয়াছেন. কিন্ধ তিনি উদারতা রক্ষা করিতে পারেন নাই। তিনি ইহার উল্লেখ করিয়া বলিয়াছেন: ‘অমন্ত্রিকা তু कांगाः 'क्वीनामांत्रमत्मयङः, এवः 'दिवाहित्का विधिः ज्वीनाः मःस्रादा বৈদিক: শ্বত:। পতিসেবা গুরৌ বাসো গৃহার্থোহগ্নিপরিজিয়া॥’ (২.৬৬-৬৭)। পণ্ডিত কানে তাঁহার History of Dharmasastra পুন্তকে এসম্বন্ধে উল্লেখ করিয়া বলিয়াছেন : 'Manu seems to have been aware of this usage as prevalent in ancient time if not his own,' fag 'in the day of the Manusmriti, Upanayana for women had gone out of practice, though there were faint glimmerings of its performance for women in former days' (p. 295)। মহুর সময়েই নারীর উপনয়নপ্রথা একরকম লুপ্ত হইয়া গিয়াছিল। তবে স্মৃতিচন্দ্রিকা, নির্ণয়সিন্ধকার প্রভৃতি স্পষ্ট করিয়া বলিয়াছেন যে, নারীদের যজ্ঞস্তত্রধারণে অধিকার এককালে ছিল। পণ্ডিত কানে কাদম্বরী হইতে ‘ব্রহ্মস্তুত্রেণ পবিত্রীকুতকায়াম.'—এই উদাহরণটী উদ্ধত করিয়া দেখাইয়াছেন যে. পণ্ডিত বাণভট্রের সময়েও নারীদিগের উপনয়নপ্রথা বর্তমান ছিল।</p>
+<p>বারো অধিকার ছিল তাহার প্রমাণের অভাব নাই। মহাভারতের আশ্রমবাসী- পর্বে ( ১৯ অ° ) দেখা যায়, অস্করাজা ধৃতরাষ্ট্র তাঁহার পত্নী গান্ধারীর সহিত অভিনবাস এবং মুগচর্ম পরিধান করিয়া বনে গমন করিয়াছিলেন। পরাশরমাধ্বীয় ( ১খ°, ২অ°, পৃ• ১০৯) মন্তুর ৬অ° ২ শ্লোক সম্বন্ধে মন্তব্য করিতে গিয়া নারীদের বানপ্রস্থাশ্রমের কথা স্বীকার করিয়াছেন। মহাভারতের মৌষলপর্বে ( ৭.৭৪) দেখা যায়: 'সত্যভামা তথৈবাত্যা দেব্য: রুষ্ণস্থ সংমতা: । বনং প্রবিবিশু রাজংস্তাপন্থে রুতনিশ্চয়া: ॥'--- শ্রীরুষ্ণ শরীর ত্যাগ করিবার পর সত্যভামা প্রভৃতি অন্সান্স মহিষীরা প্রব্রুা গ্রহণ করিয়াছিলেন। আদিপর্বেও (১২৮ ১২-১৩) আছে, পাণ্ডুরাজের মৃত্যুর পর সত্যবতী বনে গমন করিয়াছিলেন। শান্তিপর্বে (১৪৭'১০) এবং আশ্রমবাসীপর্বেও (৩৭'২৭-২৮) ইহার দৃষ্টাস্ত পাওয়া যায়।</p>
+<p>নারীজাতির প্রতি হিন্দুসমাজ প্রায় সকল সময়ে ঠিক একভাবে প্রদ্ধা ও সম্মান দিয়া আদিয়াছে। মহাভারতে ইহার দুষ্টাস্ত দেখা যায়; যেমন: ‘ন গৃহং গৃহমিত্যার্ছ গৃহিণী গৃহমুচ্যতে। গৃহং তু গৃহিণীহীনমরণ্যসদৃশং মতম '---- ( শান্তিপর্ব ১৪৪'৬ )। ‘নান্তি ভার্যাসমো বন্ধ: নান্তি ভার্যাদমো লোকে সহায়ে। ধর্মসংগ্রহে'---( শান্তিপর্ব ১৪৪'১৬)। বাৎস্থায়ন তাঁহার কামস্তরে (৩০ ২) নারীজাতি সম্বন্ধে বলিতে গিয়া উল্লেখ করিয়াছেন: 'কুস্থমধর্মাণো হি যোষিত:'—নারীরা কুস্থম তুল্য পবিত্র। আপন্তম্বধর্মস্তরে (১'৪'১৪'১৮) দেখা যায়: ‘পতিবয়স: দ্বিয়:'--স্বামীর বয়সান্সসারে পত্নীকেও প্রদান করিবার নির্দেশ রহিয়াছে। বাশিষ্ঠসংহিতাও (১২'৪২-৪৩): 'যে চৈব পাদগ্রাহান্ডেষাং ভাগা গুরান্চ। মাতাপিতরৌ চ’ বলিয়া নারীদিগের প্রতি শ্রদ্ধার ইন্দিতকে সম্পূর্ণ</p>
+<p>তেরো জাতির-বিচারেই বেশী জোর দিয়াছেন দেখা যায়। ‘সংস্কারপ্রকাশ’ বইয়ে (পু ৪৭১) দেবল ও ঔশনদ : ‘মাতা মাতামহী গুবী পিতুর্মাতৃক্ষ সোদরা:। খশ্রু: পিতামহী জ্যেষ্ঠা ধাত্রী চ গুরুব: স্তিয়:।।’ বলিয়া নারীজাতির অধিকারে বেশ ঔদার্ষ দেখাইয়াছেন। তবে গৌতম ও হরদত্ত কেবল ছাত্রদিগের পক্ষেই ‘আচার্যতৎপুত্রস্ত্রীদীক্ষিতনামানি’— আচার্য এবং আচার্যের পুত্র ও পত্নীর প্রতি শ্রদ্ধা করিতে নির্দেশ দিয়াছেন। অভিবাদননিয়মে মহু: 'নামধেয়স্ত যে কেচিদভিবাদং * * ন্ত্রিয়: সর্বান্তথৈব চ’ ( ২’১২৩ ) স্ত্রীলোকদিগকেও অভিবাদন করা কর্তব্য বলিয়া উল্লেখ করিয়াছেন। মেধাতিখি বলিয়াছেন—‘স্তিয়োহপ্যেবনেব। সর্বগ্রহণং গুরুপত্নীনাং সংস্কৃতপ্রয়োগজ্ঞানামপি।’ কল্পকভট্ট ‘স্তিয়: সর্বান্তথৈব ত্রুয়াং’ বলিয়া নারীজাতির প্রতি শ্রদ্ধা প্রদর্শন স্বীকার করিয়াছেন। আপন্তম্বধর্মস্তত্রে (১ ৪ ১ ৪ ২ ০ - ২২) উল্লেখ দেখা যায়: 'সর্বনায়। স্তিয়ো রাজন্তবৈশ্রী চ। ন নায়া। মাতরমাচার্যদারং চৈকে।'</p>
+<p>নারীজাতির শিক্ষা সম্বন্ধে ‘হিন্দুনারী’-র বিষয়বস্তুতে এবং পরিশিষ্টে আলোচিত হইয়াছে। ঋগ্বেদে আত্রিবংশীয়া বিশ্ববারা (ঋকৃ° ৫'২৮), অপালা (ঋকৃ° ৮-৯১) কাক্ষীবতী ঘোষা (ঋকৃ° ১০-৩৯), মৈত্রেয়ী ও গাগী (বৃহ° উ° ২'৪'), ৩'৬-৮) প্রভৃতির কথা উল্লিখিত হইয়াছে। বৈদিকযুগে সর্ববিত্তায় নারীজাতির অধিকার ছিল। ‘শ্বৃতিচন্দ্রিকা’ বইয়ে বৃহস্পতি (২ অ°, পৃ° ১৯৫) উল্লেখ করিয়াছেন : ‘বিজ্ঞানমূচ্যতে শিল্পং হেমকুপ্যাদিসংস্কৃত। নৃত্তাদিকং চ ষৎপ্রাপ্ত: কর্ম কুর্যাদ গুরোগৃহে ॥’ যাজ্ঞবন্ধাটীকায় মিতাক্ষরাও (২ অ° ১৮৪) নারীদিগের পক্ষে শিল্প- শিক্ষায় আয়ুর্বেদশান্ত্র অধ্যয়নের নির্দেশ দিয়াছেন। বুহদারণ্যক উপনিষদে ( ৫.৪.১৭ ) দেখা যায়: 'অথ য ইচ্ছেৎ পুত্রো মে পণ্ডিতো বিগীত:</p>
+<p>চৌদ্দ সর্শিষন্তলীয়াতাম্ * ।’ অর্থাৎ স্থপণ্ডিত ও সভা-সমিতিতে স্থভাষিত পুত্র লাভ করিতে ইচ্ছা করিলে আন্নের সহিত বলিষ্ঠ বুষের মাংস রন্ধন করিয়া পত্নীকে খাওয়াইবার বিধি যেমন প্রবর্তিত ছিল, কন্থার সম্বন্ধেও সেরপ উল্লেখ করা হইয়াছে: অথ য ইচ্ছেদ তুহিতা মে পণ্ডিতা জায়েত * * তিলৌদনং প্যচয়িত্ব। সপিলস্তমশ্লায়াতাম * *।’ অর্থাৎ ‘আমার তুহিতা স্থপণ্ডিতা ও আয়ুম্মতী হউক’ এরপ যদি কেহ ইচ্ছা করেন তবে তিনি তৈলের সহিত অন্ন বন্ধন করিয়া ঘুত সহ তাহা পত্নীকে ভোজন করাইবেন (৬.৪.১৭)। এবিষয়ে ভাষ্যকার শংকর ঠিক উদারতা রক্ষা করিতে পারেন নাই। তিনি বলিয়াছেন : 'তৃহিতু: পাণ্ডিত্যং গৃহতদ্ববিষয়মেব, বেদে২নধিকারাৎ।'--- তুহিতার 'পাণ্ডিতা' শব্দে গার্হস্থান্দ্রবিষয়ক বিছাই বুঝিতে হইবে, কাবণ স্ত্রীলোকদিগের বেদে অধিকার নাই। তাঁহাকে অন্থসরণ করিয়া টীকাকার আনন্দগিরি মন্তব্য করিয়াছেন ‘দেশবিদেশাপেক্ষয়া বা মাংসনিয়ম:।’ আচার্য শংকর এবং আনন্দগিরির অভিমত অবশ্চই বিচার্য বিষয়, কারণ আরণাকের সময়ও যে নারীদিগের সর্ববিষয়ে স্থশিক্ষার ব্যবস্থা ছিল তাহা অস্বীকার করিবার উপায় নাই।</p>
+<p>সংহিতাকার হারীত ও যম ‘অধ্যাপনং চ বেদানাং সাবিত্র বাচনং তথা’ (সংস্কারপ্রকাশ, পু· ৪০২-৪০৩) বলিয়া নারীজাতির বেদ, উপনয়ন ও গায়ত্রীমন্ত্রে অধিকার দান করিয়াছেন। পাণিনির ৪.১০.৫১ এবং ৩''৩২১ হুত্রের উপর কাশিকারুত্তি ‘আচার্য’ ও ‘উপাধ্যায়’ শব্দ চুইটি সম্বন্ধে বলিতে গিয়া তাহাদের নারীশিক্ষক অর্থ করিয়াছে: যেমন: ‘ৰাশকুন্সিনা প্ৰোক্তা মীমাংসা কাশকুৎন্সী কাশকুৎস্নীমধীতে কাশকুৎস্না ব্রাহ্মণী’। প্রাচীনকালে ব্যাকরণশান্ত্রে বিশেষ ব্যুৎপন্না নারীশিক্ষকেরা যে বিন্তমান ছিলেন তাহাই কাশিকাবৃত্তি প্রতিপন্ন করিয়াছেন। মহাভাস্যকার</p>
+<p>পনেবো ‘আপিশলমধীতে ব্ৰাহ্মণী আপিশলা ব্ৰাহ্মণী।’ ‘আপিশলা’ অৰ্থে যে নারীরা আপিশলির ব্যাকরণ অধ্যয়ন করিডেন তাঁহারা। পতঞ্জলি তাঁহার মহাভায়ে: 'উদমেধ্যায়াশ্চাত্রা উদমেধা:' কথার উল্লেখ করিয়াছেন। ‘উদমেধা:’ অর্থে যে নারীরা নারীশিক্ষয়িত্রীর নিকট শিক্ষা গ্রহণ করিতেন তাঁহারা। গোভিলগৃহুস্থরে (২০১১৯-২০) উল্লিখিত আছে 'পশ্চাদরো: সংবেষ্ঠিতম ' এবং বধুকে বর 'প্র মে পতিযান: পস্থা: কল্পতাম ' বেদের এই মন্ত্র পাঠ করাইবেন। কাঠকগৃহ্যে উল্লিখিত আছে যে, বর ও বধু হুইজনেই বেদোক্ত ‘সরস্বতি প্রেদমবে’ এই মন্ত্র উচ্চারণ করিবেন। পণ্ডিত কানে বলিয়াছেন : 'All this shows that women could recite Vedic mantras in the sutra period' ( p. 367 ),- স্তত্রযুগে সমস্ত নারীর বৈদিক মন্ত্র উচ্চারণে অধিকার ছিল। কামস্তত্রে ( ১.২.:-৩) বাংস্থায়ন ৬৪ কলা শিক্ষা করিবার জন্ম নারীদের উপদেশ দিয়াছেন। পরবর্তী সংস্কৃত সাহিত্য, কাব্য এবং নাটকে ইহার উদাহরণ পাওয়া যায়। কালিদাস এই বিষয়ে শকুন্তলার উদাহরণ দিয়াছেন যে. শকুন্তলা তাঁহার প্রিয়তমকে পত্র লিখিয়া পাঠাইতেছেন। মালতীমাধবে ভবভৃতি উল্লেখ করিয়াছেন, পিতামাতাগণ তাঁহাদিগের যৌবনাবস্থায় আচার্যদিগের সমীপে কামন্দকীসহ বিত্যাভ্যাস করিতেন।</p>
+<p>পণ্ডিত কানে উল্লেখ করিয়াছেন: 'But gradually the position of women became worse and worse. In the Dharmasutras and Manu woman is assigned a position of defence and even women of higher classes came to be looked upon as equal to Sudras so far as Vedic study * *' ( p. 367 )। বান্তবিক দেখা যায়, জৈমিনি তাঁহার</p>
+<p>যোল সমান অধিকার দান করিয়াছেন, কিন্তু ৫'১'২৫ স্তত্রে তিনি আবার সে উদারতা ঠিক রক্ষা করিতে পারেন নাই। তিনি বলিয়াছেন: ‘তস্তা যাবহুক্তমাশীব্র ন্ধচর্যমতুল্যত্বাৎ'—নারী যজ্ঞকার্যে যোগদান করিলেও স্বামীর সহিত একত্রেই কার্ষ করিবেন—বিশেষ করিয়া ‘আর্ষ’ প্রভৃতি কয়েকটী নিদিষ্ট মন্ত্র উচ্চারণের সময়; কারণ পুরুষের তুলনায় নারীর মর্যালা এক নয়। ভাষ্যকার শবর স্বামীও আচার্যের অমুসরণ করিয়াছেন, যেমন: 'অতুল্যা হি স্ত্রী পুংগা। যজমান: পুমান বিদ্যাংশ্চ পত্নী স্ত্রী চাবিতা চ’। শবর স্বামী যজমানকে পুরুষ ও বিদ্বান বলিয়াছেন, কিন্তু ষজ্ঞমানের পত্নীকে সেই অধিকার হইতে বঞ্চিতা করিয়া ‘অবিদ্যা’ আখ্যা দিয়াছেন। তাহার পর 'ভবৎ পূর্বং চবেদ্রৈক্ষমুপনীতো * *' ( ২'৪৯ ) মন্থর এই শ্লোকটীর উপর মন্তব্য করিতে গিয়া ভাষ্যকার মেধাতিথি বেশ একটু চাতুর্য দেখাইয়াছেন। নারীদের পক্ষেও উপনয়নের পর ভিক্ষা করিবার সময় ‘ভবতি ভিক্ষাং দেহি’ এই বৈদিকবাক্য উচ্চারণ করিবার বিধি আছে, কিন্তু তথাপি তাঁহাদিগকে বেদে অধিকার দেওয়া হয় নাই; কাজেই অনধিকারিণী হইয়াও নারীরা বেদের মন্ত্র উচ্চারণ কেন করিবেন ইহার কারণ নির্দশ করিতে গিয়া মেধাতিথি বলিয়াছেন: ‘স্বল্লাক্ষরং চৈতৎপদত্রয়ং সর্বত্র প্রসিদ্ধং স্ত্রীভিরপি স্তজাতম,'-- এ বেদ মন্ত্র অল্লাক্ষর বলিয়া নারীদের পক্ষে উচ্চারণে দোষ নাই। কিন্তু এই সিদ্ধান্ত কতটুকু সমীচীন তাহা বিচার্য।</p>
+<p>ইহা ছাড়া ঋষেদের ৮.৩০.১৭ মন্ত্রে নারীদিগের নিন্দাও করা হইয়াছে, যেমন: 'ইন্দ্রান্টিদ্ধা তদত্রবীৎ স্ত্রিয়া অশাস্তং মন:। উতো অহ ক্রতুং বস্থম ॥'---ইন্দ্র বলিলেন, নারীদের মন দমন করা যায় না, তাহারা বুদ্ধি এবং শক্তিহীন। পুনরায় ১০ ৯৫ ১৫ - ঝকে বলা হইয়াছে: ‘ন বৈ</p>
+<p>সতেরো করায় কোন সার্থকতা নাই, কেননা স্নীলোকদের হৃদয় ব্যাঘ্রতুল্য ক্রুর। শতপথব্রান্ধণে ( ১৪·১·১·৩) উল্লিপিত হইয়াছে, মধুবিন্থা যাঁহারা অধ্যয়ন করিবেন তাঁহারা নারী, অমঙ্গলম্বরপ শৃদ্র, কুরুর এবং রুষ্ণবর্ণ পক্ষী প্রভৃতি দর্শন করিবে না।</p>
+<p>সভা ও সমিতির কথা বেদ, ব্রাহ্মণ ও সংহিতা প্রভৃতিতে উল্লিখিত আছে দেখা যায়। সেই সমন্ত সভা, সমিতি বা পরিষদে পুরুষদের ত্যায় নারীরাও যোগদান করিতেন। ঝগ্বেদে ( &gt;• ৩৪ %) 'সভা' এবং ( ১০ ৯ ৭ ৬) ‘সমিডি’ কথার উল্লেখ দেখিতে পাওয়া যায়। বহুদারণ্যক উপনিষদে ( ৬'8'&gt; ) আছে: '* * পুত্রো * * সমিতিংগম:' এবং ৬.২.১ শ্লোকে বলা হইয়াছে ‘শ্বেতকেতুর্হ আরুণেয়: পাঞ্চালানাং পরিষদমাজগাম।’ ছান্দোগ্য উপনিষদে (৫.০.১) দেখা যায়, পাঞ্চাল- সমিতিতে প্রবাহন জৈবলি খেতকেতু আরুণেয়কে দর্শন সম্বন্ধে পাঁচটী রহশ্তপূর্ণ প্রশ্ন জিজ্ঞানা করিয়াছিলেন—'শ্বেতকেতৃর্হারুণেয়: পঞ্চালানাং সমিতিমেয়ায়। তং হ প্রবাহণো জৈবলিরুবাচ * * ।' গৌতমীয় (২৮.৪৬) এবং আপস্তধর্মস্তুত্তে ( ১.৩.১১.৩৪ ) ‘পরিষদ’-কথার উল্লেখ আছে। ঐ সম্বন্ধে বৌধায়ন (১'১'88-8৫) এবং বলিষ্টধর্মস্তত্র (১'১৬) দ্রষ্টব্য। গৌতমীয়হুত্রে (২৮.৪৬-৪৭) দেখা যায় : 'আল্রমস্থান্ত্রয়ো মুখ্যা: পর্যদেষাং দশাবরা',—পরিষদ ১০ জন সভ্যকে লইয়া গঠিত হইবে। বাজসনেয় ( ৩:২০ ), বৌধায়ন ( ১:১'৮ ), পরাশর (৮:২৭) এবং আঙ্গিরস প্রভৃতিতে সভা ও পরিষদের কথা উল্লিখিত হইয়াছে। তাহার পর সন্ন্যাস সম্বন্ধে উল্লেখ করিতে গিয়া পরাশর (৮০১৩) বলিয়াছেন: ‘বেসব্রতেষ্ প্লাতানামেকোপি পরিষদ ভবেৎ।’ আঙ্গিরস বলিয়াছেন: ‘শিরোত্রতেন স্মাতানামেকোপি পরিষদ ভবেৎ।’</p>
+<p>আঠারো নারীজাতির বিবাহ সম্বন্ধে ঋগ্নেদে স্থনির্দিষ্ট একটা সময়ের ব্যবস্থা আছে তথাপি পরিণত বয়স বা তদুর্ধ কাল পর্যন্ত তাহাদিগকে অবিবাহিত থাকিতে দেখা যাইত ( ‘হিন্দুনারী’-র পরিশিষ্ট দ্রষ্টব্য )। পণ্ডিত কানে তাঁহার History of Dharamasastra পুস্তকে ঋক° ১০:২৭:১২ সম্বন্ধে মন্তব্য করিতে গিয়া বলিয়াছেন: 'The shows that girls were grown-up enough to select their husbands' (p. 439)। ঋক° ১.১২৪.৭ ২.১৭.৭ ১০.১২৪.৭ এবং অথ্ব° ১.১৭.১ মন্ত্রেও এ দৃষ্টান্ত পাওয়া যায়। ঝক° ১০'৮৫' ২৬-২৭ এবং ৪৬ মন্ত্র অন্নসারে দেখা যায়: ‘সম্রাজ্ঞী খণ্ডরে ভব সম্রাজ্ঞী খখ্যাং ভব, ননান্দরি সম্রাজ্ঞী ভব সম্রাজ্ঞী অধি দেবুষু’ ( ঋক্° ১০ ৮৫ ৪৬),— বালিকারা বিবাহকালে পরিণতবয়স্কাই থাকিত। কিন্তু ১:১১৬'১-ঋকে আবার উল্লিখিত দেখা যায়, নাসত্যগণ যথন বিমদার বিবাহ দিয়াছিলেন তথন তিনি ‘অর্ডগ’ অর্থাৎ অপরিণত বন্ধস্কা ছিলেন: ‘যাবর্তগায় বিমদায় জায়াং সেনাজুবা ন্যুহতু রথেন।’ ১০১৬৬-৭ ঋক চুইটীও ঐ অপরিণত বয়স্কা বালিকা-বিবাহের ইঙ্গিত বলা যায়। ১°৫১'১৩-ঝকে পুনরায় আছে, ইন্দ্র বন্ধ কাক্ষীবতকে বুচয়া নাম্বী অর্ভা অর্থাং বালিকা- কন্সা সমর্পণ করিয়াছিলেন। ছান্দোগ্য উপনিষদে উষন্তি ঋষির বালিকা- বধু-বিবাহের আর একটা উদাহরণও পাওয়া যায় ( ‘হিন্দুনারী’, পরিশিষ্ট স্তুষ্টব্য)। পণ্ডিত কানে এসম্বন্ধে বলিয়াছেন: 'On the whole. one may conclude that in the period of the Rigveda girls were probably married at any age (either before puberty or after puberty) and sometimes remained spinsters all their life' ( p. 440 ) । নথিকা, অনগ্নিকা প্রভৃতি</p>
+<p>উনিশ বিবাহ সম্বন্ধে পণ্ডিত কানে মন্তব্য করিয়াছেন : 'From about 600 B. C. to about the beginning of the Christian Era it did not matter at all if a girl was married a few months or few years after puberty. But by about 200 A. D. (when the Yai. Smriti was composed) popular feeling had become insistent on pre-puberty marriages' ( þ. 443 )। সম্বর্তসংহিতায় ( ৬৪ এবং ৬৭ শ্লোক ) বালিকা-বিবাহের কথা উল্লেখ করা হইয়াছে। লৌগাক্ষিগৃহুস্ত্রে (১৯.২) দেখা যায়: ‘দশবার্ষিকং ব্রহ্মচর্যং কুমারীণাং দ্বাদশবার্ষিকং বা।’ বৈথানসে ( ७ ১২ ) আছে: 'ব্রান্মণো ব্রান্সণীং নগ্রিকাং গৌরীং বা কন্সাং * * বরয়েৎ। অষ্টবর্ষাদাশশাররিকা।’ মহাভারত, অরণ্যকাণ্ডে ( ৪৭'১০-১১ ) আচে, শ্রীরামচন্দ্রের বয়স যখন ১৩, তখন তিনি ৬ বৎসর বয়স্কা সীতা দেবীকে বিবাহ করিয়াছিলেন। পণ্ডিত কানে এই অংশকে ‘passage appears to be an interpolation.' (p. 445), অর্থাৎ প্রক্ষিপ্ত বলিয়াছেন।</p>
+<p>ইহা ছাড়া অসবর্ণ-বিবাহও হিন্দুসমাজে প্রচলিত ছিল। শতপথব্রান্ধনে (৪') ৫) দেখা যায়, ভুগু বা আঙ্গিরস বংশীয় ঋষি চ্যবনের সহিত মন্তুর বংশধর শর্যাতের কন্সা স্থকন্সার বিবাহ হইয়াছিল। বৃহদ্দেবতা ( ৫.৫. ) ঋথেদের ৫.৬১.১৭-১৯ মন্ত্রগুলির উল্লেখ করিয়া মন্তব্য করিয়াছে যে.—অব্রাহ্মণ রাজা রথবীতি দারভোর কন্তার সহিত বিবাহ হইয়াছিল।</p>
+<p>প্রাচীন হিন্দসমাজে আট রকম বিবাহপদ্ধতির প্রচলন ছিল। তাহাদের মধ্যে পিশাচ, রাক্ষস ও আহুর বিবাহকে অনেকে অপরিণত সামাজিক পদ্ধতি বলিয়া মন্তব্য করিয়াছেন। গান্ধর্ব বা পরস্পর ভালবাসাজনিত</p>
+<p>কুডি আপন্তম্বধর্মস্তত্র পিশাচ-বিবাহকে অশান্ত্রীয় বলিয়াছেন। তাহাদের মতে, গান্ধর্ব, রাক্ষস ও আস্থর এই তিন প্রকারের কোন বিবাহই প্রশংসনীয় নয়।</p>
+<p>রাক্ষস-বিবাহকে অনেকে ক্ষাত্রবিবাহ নামে উল্লেখ করিয়াছেন; স্মৃতিতেও এ’কথার নজির পাওয়া যায়। ক্ষাত্রবিবাহ বলিবার উদ্দেশ্য— নারীরা যেন যুদ্ধজ্ঞয়ের উপঢৌকন-রূপে এক সময়ে ক্ষত্রিয়সমাজে গণ্য ছিলেন। যুদ্ধজয়ী বীর কন্তাকে বলপূর্বক লইয়া গিয়া বিবাহ করিতেন। মহাভারতে ইহার উল্লেখ পাওয়া যায়। এই বিবাহের কারণ সম্বন্ধে ডা: আলটেকর উল্লেখ করিয়াছেন: "In this marriage the victor carried away the bride and married her. The fight was necessary either because women offered real resistence on account of the ill-treatment which they received from their husbands in primitive society, or because parents were unwilling to lose the services of their daughters, or because it was regarded as a point of honour for a warrior that he should have for his wife a women, whom he could point out also as a trophy of war" ( -The Position of Women tn Hindu Civilisation, p. 44)। মহাভারতে (১।২৪৫।৫-৬) ক্ষাত্রবিবাহকে প্রশংসা করা<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">1</a></sup> ছাড়া ঋথেদে (১)১১৬) পাওয়া যায়, বিমদ যুদ্ধ জয় করিয়া পত্নীলাভ করিয়াছিলেন। এই ক্ষাত্রবিবাহ কিন্ধু খুষ্টপর্ব তৃতীয় শতকে ক্ষত্রিয়- রাজগণ কতৃকি ক্রমশ অনাদত হয় ( — "It is clear that though the Kshatra marriage continued to be recognised by Smritis and Epics, it had ceased to be approved even by enlightened Kshatriya in 3rd century B. C.")</p>
+<p>আন্থরবিবাহে পুরুষ নারীকে বিবাহ করিত পণ বা অর্থের বিনিময়ে। অবশ্য এই পণগ্ৰহণপ্ৰথা আধুনিক সমাজেও প্ৰচলিত আছে, যাহা প্রশংসনীয় বলিয়া কখনই গণ্য হইতে পারে না। তবে আস্করবিবাহ ক্ষাত্র বা গান্ধর্ববিবাহ হইতে যে অনেকাংশে ভাল তাহা স্বাকীর্য। বৈদিক সমাজেও আহুর বিবাহের উল্লেখ আছে, কিন্তু এই বিবাহ বিশেষ গৌরবন্ধনক বলিয়া বিবেচিত হইত না। পালিসাহিত্যে ইহার উল্লেখ পাওয়া যায়। থেরীগাথা (১২ এবং ১৫৩ ক্লোক) ও ধর্মপাদে (২১৫ শ্লোক ও তাহার ভায়) এই বিবাহের ইঙ্গিত আছে। প্রবাণে কৈকেয়ী, গান্ধারী, মাদ্রী প্রভৃতির আস্থরবিবাহের উল্লেখ আছে।</p>
+<p>কিন্তু ধর্মশান্দ্রে এই ধরণের বিবাহকে যথেষ্ট নিন্দা করা হইয়াছে। বৌধায়ণ वनिशाहन: "कोजा उत्तान शा नाती मा न भुद्री विधीय्वा, मां न रेमरव ন সা পিত্র্যে দাসীং তাং কবয়ো বিদ্যু:" (বৌবীয়ণধর্মস্থত্র ১০১১০-২১)। অত্রিসংহিতায়ও ( ৩৮৪ শ্লো°) আছে: "ক্রুয়ক্রীতা চ যা কন্সান সাপত্নী বিধীয়তে, তস্থাং জাতা: স্থতান্তেষাং পিতৃপিণ্ডো ন বিছতে”। পদ্মপুরাণে এই কন্তাবিক্রয়ের বিবাহকে নিন্দা করা হইয়াছে—“কন্তাবিক্রয়িণাং ব্রহ্ময় পশোষদনং বৃধः” ( २०, ७ झा° )।</p>
+<p>গান্ধববিবাহ শান্তবিধিসংগত। এই বিবাহ সম্বন্ধে বৌধায়ণধর্মস্তত্ত</p>
+<p>বাইশ গতত্বাৎ”। কামন্যত্রে ( ৩৫।৩০) এই পদ্ধতির যথেষ্ট প্রশংসা করা হইয়াছে: “অমুৱাগাত্মকত্বাচ্চ গান্ধৰ্ব: প্ৰবরো মত:”।</p>
+<p>মহাভারত ( ১০188 ) এবং মন্থসংহিতা ( ৩২৩-২৫ ) গান্ধর্ববিবাহকে গ্রহণযোগ্য বলিয়া মন্তব্য করিয়াছে। মহাভারতে ৪।&gt;৪।৬০ লোকে ক্ষত্রিয়দের পক্ষে গান্ধর্ববিবাহকে শ্রেষ্ঠ বলা হইয়াছে— "ক্ষত্রিয়স্ত তু গান্ধর্বো বিবাহ: শ্রেষ্ঠ ত্যাবর্থ</p>
+<p>ম্মার্তকারেরা ব্রাহ্ম, দৈব, প্রাব্ধাপত্য ও আর্ষ এই চারিপ্রকার বিবাহকে শাস্ত্রসন্মত বলিগ্নাছেন। বিবাহের বয়স, প্রথা, বিচ্ছেদ ইত্যাদি সম্বন্ধে বিস্তৃত আলোচনা ডা: এ. এস. আলটেকর প্রণীত The Position of Women in Hindu Civilisation (1938), pp. eb-soe এবং অধ্যাপক রাধাকুফন: Religion and Society (1947), pp. 165-167 उहेरा।</p>
+<p>স্বয়ম্বর-বিবাহ সম্বন্ধে ‘হিন্দুনারী’-তে আলোচিত হইয়াছে। ধর্মশান্ধে ইহার উল্লেখ অত্যন্ত কম দেখা যায়। যাজ্ঞবল্ক্যন্মতির (১.৬১) উপর বীরমিত্রোদয়টীকা হইতে জানা যায়: ‘জ্বং মে পতিস্থং মে ভার্যেত্যেবং কন্তাবরয়ো: পরস্পরং নিয়মবদ্ধাৎ পিত্রাদিকত কদান- নিরপেক্ষাডো বিবাহঃ স গান্ধর্ব ইত্যর্থ:। * * এবং চ স্বয়ং বরোপি গান্ধর্ব-বিবাহ এব।' ধর্মশান্ত্রে যে গান্ধর্ব-বিবাহের উল্লেখ আছে, স্বয়ন্ধর বিবাহ প্রকৃতপক্ষে তাহারই নামান্তর মাত্র। বাজসনেয়ধর্মস্তুত্র ( ১৭.৬৭-৬৮), মহু° ( ৯.৯০), বৌধায়নধর্মস্ত্র ( ৪.১.১০) প্রভৃতিতে যে স্বয়ম্বর-বিবাহের উল্লেখ পাওয়া যায়, তাহাতে বছদিন অশ্বেষণ করিয়াও বর পাওয়া না গেলে তবে ঐ প্রথা অনুষ্ঠিত হইত। যাজ্ঞবন্ধ্যায়তি ( ১.৬৪) প্রত্যেক মাতাপিতাহীন অনাথা বালিকার পক্ষে স্বয়ং পতি-</p>
+<p>তেইশ সকল বর্ণের বালিকার জন্স বিহিত ছিল। কিন্তু মহাভারতে (আদিপর্ব ১০২'১৬) দেখা যায়: ‘স্বয়ংবরং তু রাজন্তা: প্রশংস্ক্র্যপযান্তি চ। প্রমথ্য তু হৃতামার্চ্জ্যায়সীং ধর্মবাদিন: " কিন্তু রাজতবর্গ এই শ্বয়ম্বরপ্রথা পরবর্তীকালে অন্সসরণ করিতে পারেন নাই। যেমন, ভীম্ম কাশীবান্ধের তিন কন্সাকে বলপূর্বক হরণ করিয়াছিলেন</p>
+<p>এবং তাহাদিগের মধ্যে অম্বিকা ও অম্বালিকার সহিত বিচিত্রবীর্যের বিবাহ দিয়াছিলেন। সাবিত্রী রথারোহণে গমনকালে নিজ মনোমত পতি নির্বাচন করিয়াছিলেন। সীতা বা দ্রৌপদীর স্বয়ন্বরসভা অনুষ্ঠিত হুইলেও তাঁহাদিগকে মনোমত পতি-নির্বাচনের স্থযোগ দেওয়া হয় নাই। একমাত্র দময়ন্তী ও ইন্দুমতীর স্বয়ম্বরই তাঁহাদের স্বাধীন ইচ্ছার অন্স্লারে হইয়াছিল।</p>
+<p>ঋথিদিক যুগে যদিও পুরুষদিগের পক্ষে একটা মাত্র বিবাহ (monogamy) প্রচলিত ছিল, তথাপি বছবিবাহও সমাজে অমুষ্ঠিত হইত। পণ্ডিত কানে এসম্বন্ধে উল্লেখ করিয়াছেন: 'Though monogamy seems to have been ideal and probably the rule, the Vedic literature is full of references to ploygamy' (b. 550)। তিনি বলিয়াছেন: ঋথেদের &gt;•'&gt;৪৫ হুক্ত এবং অথর্ববেদের ৩'১৮ মন্ত্র তাহার নিদর্শন। ১০'১৫৯ঝকে ইন্দ্রণতী শচী এবং ১'১০৫'৮-ঋকে ত্রিতের উদাহরণ উল্লেখযোগ্য। আপন্তমন্ত্রপাঠ ( ১'১৬), তৈত্তিরীয়সংহিতা ( ৬'৬'৪'৩), ঐতরেয়ব্রাহ্মণ ( ১২'১১), তৈত্তিরীয়ব্রাহ্মণ ( ৩'৮'8), শতপথব্রাহ্মণ ( ২৩'8'১'৯) এবং বুহদারণ্য- কোপনিষদেও ( ৪৫.&gt;-২, ২'৪.&gt; ) পুরুষের বহুবিবাহের দৃষ্টাস্ত পাওয়া যায়। যেমন-- ‘অসপত্না সপত্নশ্লী জয়স্তাবিভবরী * *’ (ঋকৃ° ১০ ১৫৯--</p>
+<p>চব্বিশ ‘আদিৎপতিমরুণুতং কনীনাম্’ ( ঋক্° ১০ ১১৬১০) ; ‘যদেকস্মিন্ যুপে দ্বে রশনে পরিবায়তি তম্মাদেকো দ্বে জায়ে বন্দতে জন্নৈকাং রশনাং দ্বয়োর্যুপয়ো: পরিব্যয়তি তম্মাদ্রৈকা দ্বৌ পতি বিন্দতে’ (তৈত্তি° স° ৬.৯.৪.০); 'তম্মাদেকো বহ্বীর্জায়া বিন্দডে' তৈত্তি স° ৬.৫.১০.৪); ‘তম্মাদেকস্থ বহেরা) জায়া ভবস্তি নৈকস্মৈ বহুব: সহপতয়:’ ( ঐতরেয় বা° ১২'১১); ‘পত্রয়োহতাঞ্জন্তি। শ্রিয়া বা এতদ্রপং যংপত্রয়:’ (শতপথ ব্রা° ১৩.২০৬.৭); 'চতম্রো জায়া উপরুপ্না ভবস্তি মহিষী বাবাতা পরিবুক্তা পালাগলী’ (শতপথ ব্রা° ১৩·৪·১·৯) প্রভৃতি। এই সম্বন্ধ খদ্বেয় সত্যত্রত সামধামী প্রণীত 'ঐতরেয়ালোচনম' -(প° ৮৪-৮৫) স্তর্টব্য। সংহিতার যুগে পুরুষের পক্ষে যে বছবিবাহ প্রচলিত ছিল তাহা দেবলের এই: ‘এক। শুদ্রস্থ বৈশ্বস্থ দে তিশ্রং ক্ষত্রিশ্বস্থাচ। চতশ্বো ব্ৰাহ্মণস্থ স্থাৰ্ভাৰ্যা ব্যক্ষেত যথেচ্ছত: ॥’ প্ৰভৃতি বাক্য হইতেই বুঝিতে পারা যায়। কাজেই সামাজিক রীতিনীতি সকল যুগে একেবারে অপ্রচলিত অথবা সর্বদাই প্রচলিত ছিল এরপ নয়, পরস্ক কম বা বেশী সময়াম্লসারে ছিল ইহাই বলিতে হইবে।</p>
+<p>একটি পতি থাকিতে নারীর পক্ষে বছপতি নির্বাচনের রীতি ছিল। এসম্বন্ধে পঞ্চপাণ্ডবপত্নী দ্রৌপদী, সপ্তপতীসহচারিণী জটিলা গোতমীর উদাহরণ পাওয়া যায়। বার্কষীর নিদর্শনও অস্বীকার করা যায় না। মহাভারতের টীকাকার নীলকণ্ঠ ‘কথং তহি দ্রৌপড়া: পঞ্চপাণ্ডবা মারিষায়াশ্চ দশ প্রচেত্তসা * *’ ( আদি প° ১০৪'৩৫ ) ইত্যাদি আলোচনা করিয়া উল্লেখ করিয়াছেন যে, তাঁহার সময়েই শুস্তজাতিদের মধ্যে নারীরা তুই বা তিন জন পর্যন্ত পতি গ্রহণ করিত।</p>
+<p>বিধবা-বিবাহ সম্বন্ধে অথর্ববেদের ৫.১৭.৮-৯ এবং ৯.৫.২৭-২৮ মন্ত্র-</p>
+<p>পঁচিশ must be admitted that remarriage of women was not prohibited in the time of the Atharvaveda' (p. 615) অথর্ববেদের ৯.৫.২৭-২৮ মন্ত্রগুলিতে উল্লিখিত হইয়াছে : ‘যা পূর্বং পতিং বিত্বহথাক্য বিন্দেতেহপরম। পঞ্চৌদনং চ তাবজ্ঞ দদাতো ন বি যোষত: ॥ সমানলোকো ভবতি পুনর্ভুবাপর: পতি:। যোহজং পঞ্চোদনং দক্ষিণা- জ্যোতিষং দদাতি "--যে কোন নারী যদি প্রথম বিবাহের পর দিতীয় পতি গ্রহণ করেন, তবে পতি ও পত্নী উভয়েই পাঁচ সরা চাটলের সহিত একটি ছাগ কাহাকেও দান করিলে তাঁহাদের মধ্যে কোনরূপ বিচ্ছেদ হইবে না। পুনরায় দ্বিতীয় স্বামী ঐ পাঁচ সরা চাউলের সহিত একটি ছাগ ও কিছু মূল্য যদি কাহাকেও দান করেন তবে মৃত্যুর পর তাঁহার বিবাহিতা পত্নীর সহিত তিনি একই লোকে গমন করিতে পারিবেন। অথর্ব° (') গ'৮-৯ মন্ত্রগুলিতে বলা হইয়াছে: 'উত যৎ পতয়ো দশ স্ত্রিয়া: পর্বে অব্রাহ্মণা:। ব্রহ্মা চেদ্ধন্তমগ্রহীৎ স এব পতিরেকধা। ব্রাহ্মণ এব পতির্ন রাজন্যোন বৈশ্য: । তৎ স্বর্য: প্রক্রবন্নেতি পঞ্চভো মানবেড্যে: ॥' -- যদি কোন নারী প্রথমে ক্ষত্রিয় বা বৈশ্তকে বিবাহ করেন এবং সেই পতির মৃত্যুর পর পুনরায় ব্রাহ্মণকে বিবাহ করেন তবে বুঝিতে হইবে সেই ব্রাহ্মণই তাহার প্রকৃত পতি। তৈত্তিরীয়সংহিতায় (৩২১ ৪) 'দৈধিষব্য' অর্থাৎ 'বিধবার পুত্র' শব্দেরও উল্লেখ আছে। পণ্ডিত কানে रालन: 'The Grihyasutras are silent about remarriage; so probably by that time it had come to be prohibited generally, though sporadic instances might have occurred' ( p. 615 )। ঋগ্বেদে বিধবা-বিবাহের প্রসঙ্গ 'হিন্দুনারী'-র পরিশিষ্টে আলোচিত হইয়াছে।</p>
+<p>চাব্বিশ করিয়াছি। পণ্ডিত কানে এসম্বন্ধে বলিতে গিয়া উল্লেখ করিয়াছেন: বিবাহ সম্বন্ধে ১০ ৮৫ ৩০ ঋক্মন্ত্রে আমরা দেখি, নবপরিণীতা বধৃকে দর্শন করিবার জন্স দর্শকগণ আগমন করিত। আখলায়নগৃহুস্ত্রে ( ১'৮'৭) উল্লিখিত আছে, নববধু পতিগৃহে আসিবার কালে পথের মাঝে মাঝে সমবেত দর্শকমণ্ডলীকে দর্শন দান করিবার পূর্বে ‘স্থমঙ্গলীরিয়ং বধুরিমাং সমেত পশ্ঠত। সৌভাগ্যমস্রৈ দন্তায়াথান্ডং বিপরেতন। ( ১০ ৮৫ ৩০ ) এই ঋক্মন্ত্রটী আবৃত্তি করিতেন। পণ্ডিত কানে বলেন 'This shows that veil was worn by the bride and she appeared in public without one. * * But in the Grihva and Dharmasustras there is no reference to any veil for women when moving in public' (p. 597) 1 Milia তাহার অষ্টাধ্যায়ীতে ( ৩.২.৩৬) ‘অস্র্যম্পশ্র্যা’ শব্দ ব্যবহার করিয়াছেন, কিন্তু তাহাও কেবলমাত্র রাজমহিযীদিগের সম্বন্ধে ব্যবহৃত হইয়াছে। শতপথব্রান্ধণে ১'৭'৩'১২) ‘অস্তর্ধানং’ বা ‘পর্দা’ কথায় উল্লেখ দেখা যায়, কিন্তু উহা 'পত্নীসংযাজ' নামক যাগের অংশ-বিশেষ; সোম, ত্বষ্টা ও দেবপত্নীগণ উহাতে যাগ করিতেন। দেবপত্নীগণের যাগের সময় গার্হপত্যাগ্নির পূর্বদিকে পর্দা দেওয়া হইত এবং তাহাতে পুরুষগণের নিকট হইতে অন্তর্হিত হইয়া দেবপত্নীগণ ভোজন করিতেন। কাত্যায়ন- শ্রৌতস্থরে (৩.৭.১) ‘তৃতীয়েংস্কর্ধানং পুরস্তাৎ’ এবং ঐ শ্রৌতিবৃত্তিতেও ‘তৃতীয়ে পত্নীদংবাকে কটাদিনা অন্তর্ধানং করোতীতি’ কথাগুলির উল্লেখ আছে। উহা কিন্তু অবরোধপ্রথা নয়। তবে রামায়ণে ( অযোধ্যাকাণ্ড ১১৬.২৮) উল্লেখ দেখা যায়: ‘ব্যদনেষু ন কল্ছেষু ন যুদ্ধেষু স্বয়ংবরে। ন ক্রতৌ নো বিবাহে বা দর্শনং দৃষ্যতে স্নিয়:।'</p>
+<p>সাতাশ লোকসম্মুধে গমন করিতে পারেন। কিন্তু ইহাতে নারীদিগের পক্ষে আবার নিষেধেরও ইন্সিত রহিয়াচে বলিয়া মনে হয়, কারণ নির্দিষ্ট বিধিতে মাত্র 'দর্শনং ন দুয়ুতে' বলায় বিধিভিন্ন সময়ে অবশ্রুই হুষণীয় চিল বলা যায়।</p>
+<p>সতীদাহ সম্বন্ধে ‘হিন্দনারী’-র পরিশিষ্টে আলোচিত হইয়াছে। পণ্ডিত কানে তাঁহার History of Dharmasastras (pp. 624-636) পুন্তকে ইহার বিস্তুত আলোচনা করিয়াছেন। বৈদিকযুগে সতীদাহপ্রথা সম্বন্ধে পণ্ডিত কানে বলিয়াছেন: "There is no Vedic passage which can be cited as incontrovertibly referring to widow-burning as then current, nor is there any mantra which could be said to have repeated in very ancient times at such burning nor do the ancient Grihyasutras contain any direction prescribing the proceedure of widow-burning' (p. 625) ৷ বৈদিক বা স্ত্রযুগে সতীদাহপ্রথার উল্লেখ কোথাও পাওয়া যায় না। এইজন্স কানে বলিয়াছেন: 'It therefore appears probable that the practice arose in Brahmanical India a few centuries before Christ' ( p. 625 ).</p>
+<p>নারায়ণীয়োপনিষদের ৮৪ অন্মবাকে উদ্ধত তৈত্তিরীয়সংহিতার ঔধ্যশাধায় যে মন্ত্রগুলি আছে তাহাকেই অনেকে সতীদাহের স্বপক্ষে স্বস্পষ্ট প্রমাণ বলিয়া উল্লেখ করিয়া থাকেন। মন্ত্রগুলি এই : “অগ্নে ব্রতানাং ব্রতপতিরসি পত্নামুগমব্রতঃ চরিয়ামি তচ্চকেয়ং তন্মে রাধ্যতাম। ইহ আ আগ্নে নমসা বিধেম স্নবর্গন্থ লোকন্থ সমেত্রৈ।</p>
+<p>আটাশ পণ্ডিত কানে এই মন্ত্রগুলির সম্বন্ধে উল্লেখ করিতে গিষ্বা বলিয়াছেন: 'These, to say the least, are of doubtful authenticity' ( p. 625 )। মন্ত্রগুলির প্রামাণ্য সম্বন্ধে আমরাও পণ্ডিত কানের সহিত একমত। আন্ধেয় কানে আরও বলিয়াছেন: 'None of the Dharmasastras except Vishnu contains any reference to Sati. The Manusmriti is entirely silent about it.' তবে মহাভারতের কালে কিন্তু সহমরণের নিদর্শন পাওয়া যায়। যেমন 'তব্রৈনং চিতাগ্নিস্থং মাদ্রী সমন্বারুরোহ' ( আদি পর্ব ৯৫'৬৫); 'রাজ্ঞ: শরীরেণ সহ মমাপীদং কলেবরম। দগ্ধব্যং স্থপ্রতিচ্ছন্নমেতদার্যে প্রিয়ং কুরু’ ( আদি পর্ব ১২৫ ২৯ ); ‘দৈরন্ধ্যা: স্ততপুত্রেণ সহ দাহং বিশাং পতি:' (বিরাট পর্ব ২৩ ৮); 'পতিরতা সংপ্রদীপ্তং প্রবিবেশ হুতাশনম' (শান্তি পর্ব ১৪৮.১০) প্রভৃতি। ইহা ছাড়া মৌষলপর্বে (৭.১৮) দেখা যায়, বস্থদেবের চারি পত্নী দেবকী, ভস্তা, রোহিণী প্রভৃতি চিতাগ্নিতে প্রবেশ করিয়াছিলেন। আঁরুফ্ণের শরীর ত্যাগের পর রুক্নিণী, গান্ধারী, শৈব্যা, হৈমবতী, জাম্ববতী প্রভৃতি পত্নীগণ চিতাগ্নিতে আরোহণ করেন এবং সত্যভামা তপস্থার জন্ম অরণ্যে গমন করিয়াছিলেন। ধতরাষ্ট্রের মৃত্যুর পর গান্ধারীও স্বামীর অন্থগমন করেন।</p>
+<p>এখানে উল্লেখযোগ্য যে, মনীষী মোক্ষমলার, রমেশচন্দ্র দত্ত প্রভতির অভিমতকে পণ্ডিত কানে ঠিকঠিক সমর্থন করিডে পারেন নাই। মোক্ষমূলার প্রভৃতির অভিমত ‘হিন্দুনারী’-র পরিশিষ্টে আমরা আলোচনা করিয়াছি। পণ্ডিত কানের মতে, কোন ব্রাহ্মণ বা স্মার্ত রঘুনন্দন ‘আবোহন্ত জনযো যোনিং অগ্রে' ঋগ্বেদের এই ১০·১৮·৭ মন্ত্রটীর স্থানে ‘যোনিং অগ্নে:' শব্দ পরিবর্তন করেন নাই। তিনি বলিয়াছেন : 'But this charge is</p>
+<p>উনত্তিশ actually is, was held to refer to widow burning centuries before Raghunandana * *' ( p. 634 )। পণ্ডিত কানের এই মস্তব্য কতটুকু সমীচীন তাহা অবশ্য বিচার্ষ বিষয়।</p>
+<p>‘হিন্দনারী’-তে স্বামী অভেনানন্দ এই সমস্ত বিষয়ই উল্লেখ করিয়াছেন। ‘হিন্দুনারী’-র অধিকাংশ উপাদান স্বামী অভেদানন্দ আমেরিকায় থাকা কালে বক্তৃতার আকারে দিয়াছিলেন। ইহা তাঁহার পাশ্চাত্য জগতের সামনে ভারতীয় নারীজাতির অত্যুজ্জল আদর্শের প্রামাণ্য বর্ণনা মাত্র। 'ভারতীয় সংস্কৃতি' (India and Her People) নাম দিয়া যে পাণ্ডিত্যপূর্ণ তথ্যগুলি 'ক্রকলিন ইনষ্টিটিউট'-এ (খৃ° ১৯০৬) ধারাব।হিকরপে বর্ণনা করিয়াছিলেন তাহারই মথবন্ধে তিনি উল্লেখ করিয়াছেন: 'My main object has been to give an impartial account of the facts from the standpoint of an unbiased historian, and to remove all misunderstandings which prevail among the Americans concerning India and her people' (p. 5) ৷ সম্পূর্ণ নিরপেক্ষ ঐতিহাসিকের দৃষ্টিভঙ্গী লইয়া পাশ্চাত্যবাদীর নিকট ভারতের সভ্যতা, সমাজ ও শিক্ষার বিরুদ্ধে যে অমূলক কলঙ্ককাহিনী স্থ্পীকৃত হইয়াছিল স্বামী জভেদানন্দ তাহারই উচ্ছেদকারী মনীযাপূর্ণ প্রতিবাদ করিয়াছিলেন।</p>
+<p>‘হিন্দুনারী’ সম্বন্ধেও স্বামী অভেদানন্দের ঐ এক কথা। ভারতের কল্যাণকামী যেমন অনেকে আছেন, ভারতের দোষান্থদর্শন করিবার লোকেরও সেরপ অভাব নাই। খৃষ্টান মিশনারীরাই তাহার জলস্ত নিদর্শন। ভগবান শ্রীরামক্বষ্ণ অবতীর্ণ হইবার পূর্বে স্থশিক্ষিত থুষ্টান মিশনারীগণ ভারতীয় ( হিন্দু ) সমাজ ও ধর্ম্মের বিরুদ্ধে আন্দোলন স্থষ্টি</p>
+<p>তিশ হইলেও স্বামী বিবেকানন্দ যেদিন চিকাগো ধর্ম-মহাসন্মিলনে ভারতের বিজয়বাণী ঘোষণা করিলেন সেই দিনই থষ্টান মিশনারীদের প্রতি- কুলতার বিরুদ্ধে প্রথম অভিযান স্বরু হইল। স্বামী অভেদানন্দ মহারাজ অন্তভাবে তাহা স্বীকার করিয়াছেন: 'Since, the Parliament of Religions at the World's Fair in Chicago in 1893. the educated men and women of this country (America) have cast aside all such erroneous notion.'--সমগ্ৰ পাশ্চাতা নর-নারীর দৃষ্টি ভারতীয় আদর্শের প্রতি ধীরে ধীরে আবার আরুষ্ট হটতে লাগিল। বাংলায় ব্রাহ্মসমাজের ও পাঞ্চাবে আর্থসমাজের কল্যাণ অভ্যদয়ও সে সময়ে ভারতীয় রুষ্টি ও ধর্মকে বাঁচাইয়া রাখিবার যথেষ্ট সহায়তা করিয়াছিল।</p>
+<p>স্বামী বিবেকানন্দের পর পাশ্চাত্য দেশে অসংখ্য প্রতিকুলতা ও প্রশংসা এই তুইকে সমভাবে বরণ করিয়াছিলেন বিশেষ করিয়া স্বামী অভেদানন্দ। ১৯০৬ সালে ভারতের হইয়া ‘ভারতীয় সংস্কৃতি’ (India &amp; Her People) সম্বন্ধে আমেরিকাবাসীর সম্মুথে ভারতের প্রাচীনতা, মহত্ব, গৌরব, ত্যাগ, তপস্থা, বিষ্থা, শিল্প, ভাস্বর্য, সামাজিক রীতিনীতি. ধর্ম, আধ্যাত্মিকতা সকলকেই যখন তিনি মহান ও সমুন্নত বলিয়া প্রতিপন্ন করিলেন তখনই বলিতে হইবে তাহা পাশ্চাত্যের বিরুদ্ধে সমগ্র প্রাচ্য সভ্যতাও গৌরবের মহিমময় দ্বিতীয় অভিযান। সমগ্র পাশ্চাত্য ধারণার জগতে ভারত সম্বন্ধে আবার নবজাগরণের যোত নৃতন করিয়া তিনি প্রবাহিত করিয়াছিলেন এবং সেই তরন্ধের প্রতিঘাত শুধু পাশ্চাত্যেই নয়, ভারতের উপকুলে আসিয়াও এক নব উন্মাদনার স্থষ্ট করিয়াছিল।</p>
+<p>একত্রিশ উপাদানের পরিচয় সম্বন্ধে পৃথক করিয়া আর এখানে আমরা উল্লেখ করিব না। স্বামী অভেদানন্দের নির্ভীক ও জ্ঞানপ্রদ লেখনীর প্রত্যেকটি ছন্দই তাঁহার নিজস্ব বৈশিষ্ট্যের ভাব স্থপরিক্ষৃট করিবে। পুন্তকের পাদটীকা ও পরিশিষ্ট প্রণয়ন করিবার জন্ত যে সব ইংরাজী ও বাংলা পুন্তকের সহায়তা গ্রহণ করা হইয়াছে তাহাদের গ্রন্থকারগণের নিকট আমরা বিনীতভাবে নিজেদের রুতজ্ঞতা স্বীকার করিতেছি। শ্রীরামকৃষ্ণ বেদান্ত মঠ ১৯বি. রাজা রাজকুষ্ণ ষ্ট্রীট,</p>
+<p>স্বামী প্রজ্ঞানানন্দ</p>
+<p>কলিকাতা</p>
+<p>বত্তিশ</p>
+<p>যত্রৈতান্তু ন পূজ্যন্তে সর্বাস্তর্ত্রাফলা: ক্রিয়া: ॥</p>
+<p>শোচন্তি জাময়ে। যত্র বিনশ্রস্ত্যান্ড তৎকুলং।</p>
+<p>ন শোচন্তি তু যত্রৈতা বর্দ্ধতে তদ্ধি সর্বদা ॥› ষেখানে নারীজাতি সম্মানসহকারে অবস্থান করেন, সেই পরিবারের প্রতি দেবতারা প্রসন্ন হন। কিন্তু যেখানে তাঁহাদের সম্মান রক্ষিত হয় না সেইস্থানে সর্ববিধ পুণ্যকার্যানুষ্ঠান নিক্ষল হয়, তাহা কোনদিন স্বফল প্রদান করিতে পারে না। যে-পরিবারে নারীগণ অশান্তিতে দিন যাপন করেন সে-পরিবারের কোন- দিনই মঞ্চল হয় না. বরং তাহা ধ্বংদের দিকে অগ্রসর হয়। কিস্তু ষেখানে নারীরা স্থথে অবস্থান করেন, এবং ধে-সংসার তাঁহাদিগকে পবিত্র জানিয়া তাঁহাদের সম্ভোষ বিধান করেন, সে-সংসারের সর্বদা শ্ৰীবুদ্ধি হইয়া থাকে। হিন্দুখমে নাৱী স্থপ্রসিদ্ধ ফরাসী গ্রন্থকার লুই জ্যাকোলিও (Louis Jaccoliot ) তাঁহার ‘ভারতে বাইবেল’ গ্রন্থে লিখিয়াছেন</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0040.jpg" alt="Page 40 of the scan: a picture, a plate or a page with little text." loading="lazy" width="519" height="754">
+<figcaption><strong>Scan page 40.</strong> Page 40 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 18–41 of the <a href="https://archive.org/details/in.ernet.dli.2015.357220">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p28-1">
+<p>হইয়াছে —</p>
+<p>“ক্ষত্রিয়াণাং তু বীর্যেণ প্রশন্তং হরণং বলাৎ,</p>
+<p>অতঃ প্রসন্থ হতবান কর্যাং ধর্মেণ পাগুবঃ।" মহাভারতে দেখা যায়, অন্ধুন বলপূর্বক স্নভন্ত্রাকে, ভীন্ম কাশীরাজের</p>
+<p>একশ&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: বিষয়">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+বিষয়
+</div>
+</div>
+</a>
+<a href="chapter-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. হিন্দুধর্মে নারী">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. হিন্দুধর্মে নারী
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

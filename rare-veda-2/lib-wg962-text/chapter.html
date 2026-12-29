@@ -1,0 +1,1144 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-wg962-text/chapter.html">
+<link rel="prev" href="title-pages-and-contents.html">
+<link rel="next" href="chapter-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>विषयाः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+विषयाः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1896 -Nyayasutras (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+विषयाः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+विषयाः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+विषयाः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+श्रीगणेशाय नमः || / श्रीसरस्वत्यै नमः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. न्यायभाष्यं
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. प्रमेयपरीक्षाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. व्यक्ताद् व्यक्तोत्पत्तिनिरासः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+विषयाः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">विषयाः<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">विषयाः<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>अत्यासाख्य स्वीपत्रम् ।</p>
+<p>विवयाः ।</p>
+<p>विषयाः । SES</p>
+<p>श्रज्ञानलत्ताम् ।</p>
+<p>श्रवयविसाधनम् । अ भ्रतीतानागतकालसिद्धेः परस्परा-</p>
+<p>६ श्रवयधिने। अयवभ्ये। ऽधान्तरत्वे</p>
+<p>नपेत्तत्वम् ।</p>
+<p>योक्तः ॰ श्रधिकरणसिद्धान्तनद्यगम्।</p>
+<p>४ अवयविन्यात्तेपपरिहारे। ३ अधिकलत्तग्रम् ।</p>
+<p>४ श्रवयविसत्तोपपादनम् ।</p>
+<p>232 282 ९६ अनन्भाषगालसग्रम् ।</p>
+<p>९३ श्रवयविसदमावापपादनम् । ९ अनित्यसमनिराकरग्राम् । 243</p>
+<p>६ अवयव्यनभ्यूपगमे प्रत्यत्तानुपपतिः। ९९ अनित्यसमलत्तग्रम्। 242</p>
+<p>४ अवयव्युपलम्भाषपादनम् ।</p>
+<p>355 ९ अनिमित्ततो भावोत्यत्तिनिरासः। 202</p>
+<p>५ ऋविज्ञातार्यलत्तग्रम्।</p>
+<p>REQ ५ अन्त्यत्तिसमनिराकरग्राम् । 285</p>
+<p>१७ श्रविशेषसमनिराकरगाम्।</p>
+<p>382 ३ अन्त्यत्तिसमलत्तराम् । ZSE</p>
+<p>११ अविग्रेषसमलत्तगाम्।</p>
+<p>382 ९ अनुपलब्धिसमनिराकरग्रम् । 242</p>
+<p>१० अहेतुसमनिराकरणम् ।</p>
+<p>285<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">1</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">2</a></sup><sup id="fnref:p42-3"><a class="footnote-ref" href="#fn:p42-3">3</a></sup><sup id="fnref:p42-4"><a class="footnote-ref" href="#fn:p42-4">4</a></sup><sup id="fnref:p42-5"><a class="footnote-ref" href="#fn:p42-5">5</a></sup><sup id="fnref:p42-6"><a class="footnote-ref" href="#fn:p42-6">6</a></sup><sup id="fnref:p42-7"><a class="footnote-ref" href="#fn:p42-7">7</a></sup><sup id="fnref:p42-8"><a class="footnote-ref" href="#fn:p42-8">8</a></sup><sup id="fnref:p42-9"><a class="footnote-ref" href="#fn:p42-9">9</a></sup><sup id="fnref:p42-10"><a class="footnote-ref" href="#fn:p42-10">10</a></sup><sup id="fnref:p42-11"><a class="footnote-ref" href="#fn:p42-11">11</a></sup><sup id="fnref:p42-12"><a class="footnote-ref" href="#fn:p42-12">12</a></sup><sup id="fnref:p42-13"><a class="footnote-ref" href="#fn:p42-13">13</a></sup><sup id="fnref:p42-14"><a class="footnote-ref" href="#fn:p42-14">14</a></sup><sup id="fnref:p42-15"><a class="footnote-ref" href="#fn:p42-15">15</a></sup><sup id="fnref:p42-16"><a class="footnote-ref" href="#fn:p42-16">16</a></sup><sup id="fnref:p42-17"><a class="footnote-ref" href="#fn:p42-17">17</a></sup><sup id="fnref:p42-18"><a class="footnote-ref" href="#fn:p42-18">18</a></sup><sup id="fnref:p42-19"><a class="footnote-ref" href="#fn:p42-19">19</a></sup><sup id="fnref:p42-20"><a class="footnote-ref" href="#fn:p42-20">20</a></sup><sup id="fnref:p42-21"><a class="footnote-ref" href="#fn:p42-21">21</a></sup><sup id="fnref:p42-22"><a class="footnote-ref" href="#fn:p42-22">22</a></sup><sup id="fnref:p42-23"><a class="footnote-ref" href="#fn:p42-23">23</a></sup><sup id="fnref:p42-24"><a class="footnote-ref" href="#fn:p42-24">24</a></sup><sup id="fnref:p42-25"><a class="footnote-ref" href="#fn:p42-25">25</a></sup><sup id="fnref:p42-26"><a class="footnote-ref" href="#fn:p42-26">26</a></sup><sup id="fnref:p42-27"><a class="footnote-ref" href="#fn:p42-27">27</a></sup><sup id="fnref:p42-28"><a class="footnote-ref" href="#fn:p42-28">28</a></sup><sup id="fnref:p42-29"><a class="footnote-ref" href="#fn:p42-29">29</a></sup><sup id="fnref:p42-30"><a class="footnote-ref" href="#fn:p42-30">30</a></sup><sup id="fnref:p42-31"><a class="footnote-ref" href="#fn:p42-31">31</a></sup><sup id="fnref:p42-32"><a class="footnote-ref" href="#fn:p42-32">32</a></sup><sup id="fnref:p42-33"><a class="footnote-ref" href="#fn:p42-33">33</a></sup> १ इन्ट्रियागां भातिकत्वसाधनम् । 982</p>
+<p>छलनत्याम्। १० इन्द्रियागामाव्यक्तिकत्वनिरासः। GAS</p>
+<p>२० छलविभागः ।</p>
+<p>९ इन्द्रियार्थनिरूपराम् ।</p>
+<p>जन्यनत्ताम । १० इन्द्रियार्थरंनिकर्षपदीपादाने</p>
+<p>२४० ८ जन्यवितगडवाः धयागावसरनिद</p>
+<p>युक्तिः ।</p>
+<p>यगाम । १२ इन्द्रियैकर्त्वनिरासः। 940</p>
+<p>थ जातिमात्रस्य पदयाच्यत्यपूर्वपदः</p>
+<p>128 ७ इन्ट्रियेजत्वपूर्वपत्तः । 389</p>
+<p>१९ जातिनत्तगम्। १३ इन्ट्रियैकत्वसाधकहेत्वन्तरनिरासः। ९५२</p>
+<p>७ वातिलतग्रम्।</p>
+<p>926 ९ ईश्वरस्वरूपनिरूपणम्। 200</p>
+<p>४ जात्युत्तरविभागः।</p>
+<p>286 ९४ उच्चारगात्माक् जब्दाभावः । 209</p>
+<p>१० जालव्यपदार्थनिरूपगम्। ३ उत्कर्षसमादिनिराकरणम् । 288</p>
+<p>४ जानगतव्यक्तत्वाव्यक्तत्ववेत्तिरूप-</p>
+<p>929 ७ उत्कर्षसमादिलत्त्तराम् । 283</p>
+<p>राम्। &lt; उदाहरगलत्तगम्।</p>
+<p>ज्ञानद्यागपद्यनिरासः ।</p>
+<p>339 ११ उपचारकललतराम् ।</p>
+<p>१० ज्ञानस्य मनागुगात्यनिराष्ठः।</p>
+<p>925 ६ उपनयलत्राम्।</p>
+<p>३ ज्ञानस्यात्मगुग्रत्वे। प्रतंहारः ।</p>
+<p>900 ९५ उपपत्तिसमनिराकरग्राम्। 240</p>
+<p>२० ज्ञानेच्छाद्वेपादीनामेकगुणत्वम् ।</p>
+<p>ECP १९ उपपत्तिसमलत्तराम् । 240</p>
+<p>224</p>
+<p>९५ तत्त्वज्ञानफलम् । २ उपमानफलम्।</p>
+<p>६ तत्त्वज्ञानविषयविचारः । &lt; उपमानलत्त्राम्।</p>
+<p>228</p>
+<p>११ तत्वज्ञानस्यापवर्गे कमेरोगियोगः । &lt; उपमानसाधनम् । ३ उपमानसिद्धा प्रदंगदाः ।</p>
+<p>९४ तत्वज्ञानायायकयनम् ।</p>
+<p>230 १७ उपमानस्यानुमानवैलत्त उयापपाद-</p>
+<p>तर्कनिकपणावयागः।</p>
+<p>१२ तर्कलत्तग्रम् ।</p>
+<p>नम्। १३ उपमानस्यानुमानान्तर्भावाचेपः।</p>
+<p>७ तकांघयोगनिरुषणम् । ३ उपलब्धिसमनिराकरणम् । 249</p>
+<p>४ दुःखपरीता।</p>
+<p>२९५ २२ उपलब्धिसमलत्तगम्। 240</p>
+<p>३ टूःखल तराम् । ९ एकत्वमहत्त्वप्रत्ययाभ्यामवयवि-</p>
+<p>ह दुःखस्य सुखाभावमात्रत्वनिराषः।</p>
+<p>SVE</p>
+<p>सिद्धिः ।</p>
+<p>ंट्रष्टान्तलत्तग्रम् / १० येका अस्यनिरासे युक्तिः। 229</p>
+<p>२ देाषन्त्रित्वव्यवस्यापनम् ।</p>
+<p>१९४ १ ऐतिद्यादीनां प्रमागचतुष्टयान्त- 909</p>
+<p>१२ देंापलचाराम्।</p>
+<p>भावः ।</p>
+<p>. निगसनलत्ताम् । ७ ऐतिह्यादीनां प्रसागान्तरत्वाचेपः। 900</p>
+<p>/ निग्रहस्यानवहुत्वम् । / कार्यसमनिराकरणम्। 248</p>
+<p>निग्रहस्थानलचग्राम् । र्थप्र कायसमलत्तराम् ।</p>
+<p>९७ निगहस्यानविभागः ।</p>
+<p>240 कालातीतलत्तराम् ।</p>
+<p>निर्णयलचगम्। ४ र्ताणकत्ववादे ऽनुपपतिः । 988</p>
+<p>१९ निर्गाये farmingrange. ९ र्हाणकभावनिराकरणम्।</p>
+<p>सवंत्र QEY गन्धादीनामाग्रयनिरूपग्रम्।</p>
+<p>त्वम Q48</p>
+<p>९६ नित्यसमनिराकरणम् ।</p>
+<p>243 १ ग्राहकत्वग्राह्यत्वसमावेग्रीदाहर-</p>
+<p>९३ नित्यसमलचग्रम् ।</p>
+<p>243</p>
+<p>यम्।</p>
+<p>४ नित्यसुरवाभिष्यक्तिनिरासः । ९९ घागाटी रंगन्धादिग्रहरासामर्थ्यम्। QYE</p>
+<p>१५ नित्यसुरवाभ्यपगमे माळानुपपनिः ( १४ घारोनां स्वगतगुणायाहेकत्वम्। 640</p>
+<p>९६ निरनुयाच्यानुयागलखणम्।</p>
+<p>283 चतुर्रान्ट्रं यस्यैकत्वम् । EEP _ भद ४ क्लद्वित्वाचेपपरिहारी।</p>
+<p>९ निर्ण्यकलवणम् ।</p>
+<p>289</p>
+<p>९८ न्यूनलसराम् ।</p>
+<p>ह प्रसेयविभागः । ९ पञ्चावयवप्रयोजनम्।</p>
+<p>१७ प्रयोजनलतताम्। ९५ पदलच्याम्। 656</p>
+<p>३ प्रवृत्तिदेाषयरीता ।</p>
+<p>୧େଥ ध पदार्थानां प्रातीतिकमात्रत्वनि- SEG</p>
+<p>९ प्रवृत्तिलत्ताम ।</p>
+<p>रासः ।</p>
+<p>११ प्रसङ्गप्रतिदृष्टान्तउमनिराकरग्रम्।</p>
+<p>२४५ ९ पढार्थानां प्रातीतिकमात्रत्वनिरासे 385</p>
+<p>३ प्रसङ्गप्रतिदृष्टान्तसमलचगो।</p>
+<p>284</p>
+<p>युक्तिः ।</p>
+<p>१० प्राप्त्यप्राप्तिसनिराकरणम् ।</p>
+<p>288 ९२ घर्यन्ये। ज्योपेत्तरालत्तराम् । E B F</p>
+<p>११ प्राप्त्यप्राप्तिसनलत्तरो ।</p>
+<p>288 ९ परमागुनिरवयवत्वे श्रात्तेपः। 536</p>
+<p>९ प्रामागययहोगायप्रमागफलनिरूप- ह परमासुसावयवत्वाभ्यूपगमे युत्तिः । 235</p>
+<p>राम् । ६ परमागुस्वरूपनिरूपग्रम्। 530</p>
+<p>२० प्रामागयप्रतिषेधानुपपतिः। ९ परमागूनां साव यवत्वनिरासः। EES</p>
+<p>९ प्रामागयप्रमेयत्वसमावेशः ।<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">34</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">35</a></sup><sup id="fnref:p44-3"><a class="footnote-ref" href="#fn:p44-3">36</a></sup><sup id="fnref:p44-4"><a class="footnote-ref" href="#fn:p44-4">37</a></sup><sup id="fnref:p44-5"><a class="footnote-ref" href="#fn:p44-5">38</a></sup><sup id="fnref:p44-6"><a class="footnote-ref" href="#fn:p44-6">39</a></sup><sup id="fnref:p44-7"><a class="footnote-ref" href="#fn:p44-7">40</a></sup><sup id="fnref:p44-8"><a class="footnote-ref" href="#fn:p44-8">41</a></sup><sup id="fnref:p44-9"><a class="footnote-ref" href="#fn:p44-9">42</a></sup><sup id="fnref:p44-10"><a class="footnote-ref" href="#fn:p44-10">43</a></sup><sup id="fnref:p44-11"><a class="footnote-ref" href="#fn:p44-11">44</a></sup><sup id="fnref:p44-12"><a class="footnote-ref" href="#fn:p44-12">45</a></sup><sup id="fnref:p44-13"><a class="footnote-ref" href="#fn:p44-13">46</a></sup><sup id="fnref:p44-14"><a class="footnote-ref" href="#fn:p44-14">47</a></sup><sup id="fnref:p44-15"><a class="footnote-ref" href="#fn:p44-15">48</a></sup><sup id="fnref:p44-16"><a class="footnote-ref" href="#fn:p44-16">49</a></sup><sup id="fnref:p44-17"><a class="footnote-ref" href="#fn:p44-17">50</a></sup><sup id="fnref:p44-18"><a class="footnote-ref" href="#fn:p44-18">51</a></sup><sup id="fnref:p44-19"><a class="footnote-ref" href="#fn:p44-19">52</a></sup><sup id="fnref:p44-20"><a class="footnote-ref" href="#fn:p44-20">53</a></sup><sup id="fnref:p44-21"><a class="footnote-ref" href="#fn:p44-21">54</a></sup><sup id="fnref:p44-22"><a class="footnote-ref" href="#fn:p44-22">55</a></sup><sup id="fnref:p44-23"><a class="footnote-ref" href="#fn:p44-23">56</a></sup><sup id="fnref:p44-24"><a class="footnote-ref" href="#fn:p44-24">57</a></sup><sup id="fnref:p44-25"><a class="footnote-ref" href="#fn:p44-25">58</a></sup><sup id="fnref:p44-26"><a class="footnote-ref" href="#fn:p44-26">59</a></sup><sup id="fnref:p44-27"><a class="footnote-ref" href="#fn:p44-27">60</a></sup><sup id="fnref:p44-28"><a class="footnote-ref" href="#fn:p44-28">61</a></sup><sup id="fnref:p44-29"><a class="footnote-ref" href="#fn:p44-29">62</a></sup><sup id="fnref:p44-30"><a class="footnote-ref" href="#fn:p44-30">63</a></sup><sup id="fnref:p44-31"><a class="footnote-ref" href="#fn:p44-31">64</a></sup><sup id="fnref:p44-32"><a class="footnote-ref" href="#fn:p44-32">65</a></sup><sup id="fnref:p44-33"><a class="footnote-ref" href="#fn:p44-33">66</a></sup><sup id="fnref:p44-34"><a class="footnote-ref" href="#fn:p44-34">67</a></sup><sup id="fnref:p44-35"><a class="footnote-ref" href="#fn:p44-35">68</a></sup><sup id="fnref:p44-36"><a class="footnote-ref" href="#fn:p44-36">69</a></sup><sup id="fnref:p44-37"><a class="footnote-ref" href="#fn:p44-37">70</a></sup><sup id="fnref:p44-38"><a class="footnote-ref" href="#fn:p44-38">71</a></sup><sup id="fnref:p44-39"><a class="footnote-ref" href="#fn:p44-39">72</a></sup><sup id="fnref:p44-40"><a class="footnote-ref" href="#fn:p44-40">73</a></sup><sup id="fnref:p44-41"><a class="footnote-ref" href="#fn:p44-41">74</a></sup><sup id="fnref:p44-42"><a class="footnote-ref" href="#fn:p44-42">75</a></sup><sup id="fnref:p44-43"><a class="footnote-ref" href="#fn:p44-43">76</a></sup><sup id="fnref:p44-44"><a class="footnote-ref" href="#fn:p44-44">77</a></sup><sup id="fnref:p44-45"><a class="footnote-ref" href="#fn:p44-45">78</a></sup><sup id="fnref:p44-46"><a class="footnote-ref" href="#fn:p44-46">79</a></sup><sup id="fnref:p44-47"><a class="footnote-ref" href="#fn:p44-47">80</a></sup><sup id="fnref:p44-48"><a class="footnote-ref" href="#fn:p44-48">81</a></sup> 686</p>
+<p>७ वैधर्म्यादाहर एल तएाम्।</p>
+<p>न्तरम्। १० मानुवधरीराणां पार्थिवत्वसाध-</p>
+<p>१८९ ३ व्यक्ताय्यकेत्पत्तिनिरासः। 980</p>
+<p>५ व्यक्तिमात्रस्य पदनाच्यत्वपूर्वपत्तः।</p>
+<p>922</p>
+<p>नस्।</p>
+<p>११ व्यक्तिलच्याम् ।</p>
+<p>मिथाज्ञानल्ड कपफले।</p>
+<p>924</p>
+<p>४ व्यक्तवार्क्तात्रातीनां पदवाच्यत्यम्।</p>
+<p>5 मुक्तेरनन्तरं ग्ररीराभावे हेतुः। ESP</p>
+<p>१२५ २३५ १० मोत्तटशायामपि ज्ञानापत्तिपूर्ध-</p>
+<p>र शब्दनित्यत्वहेते। व्यभिचारः ।</p>
+<p>990</p>
+<p>१ शब्दनित्यत्वहेत्वन्तरनिरासः।</p>
+<p>992</p>
+<p>पत्तः ।</p>
+<p>४ शब्दनित्यत्वे ऽन्पपत्तिः । ९९ मोत्तप्रतिपाटकभ्रुतिनिरूपग्रम् । 220</p>
+<p>663 ९ मोचस्वरूपनिरूपराम् ।</p>
+<p>२ प्राव्दनित्यत्वे हेत्वन्तरम् । 385</p>
+<p>498 २२३ १५ मोत्ते क्रेंगसन्तत्युच्छेदः।</p>
+<p>५ शब्दप्रमार्यानरूपराम्। २२२ १५ मोत्ते क्रेग्रानुबन्धविच्छेदउदाहर-</p>
+<p>१० शब्दविभागः ।</p>
+<p>७ ग्रब्द मंताने त्यति प्रतिबन्धक निरू-</p>
+<p>998</p>
+<p>राम् । ९५ मोचे पूर्वपत्तः । 260</p>
+<p>पणम् । ४ मोचे पूर्वपत्तनिरासः। 295</p>
+<p>७ शब्दस्याकाशगुगात्वम् ।</p>
+<p>९९५ ४ मोत्तोपपतिः। 939</p>
+<p>५ शब्दस्यान्मानात्पार्थक्वम् । ७ योगजधर्मस्य नित्यत्वनिरासः ।</p>
+<p>र ग्रब्दस्यानुमानत्वात्तेषः । ९ रूपेापलब्धिहेतुनिरूपग्रम्। 688</p>
+<p>१४ शब्दस्यानुमानत्वे युक्तिः । ९५ वर्णविकारत्वेायगमे ऽनुपपत्त्यन्त-</p>
+<p>१३ श्रखानित्यत्वसाधनम् ।</p>
+<p>808</p>
+<p>१४ शब्दानित्यत्वहेते। द्यभिचारग्रहा।</p>
+<p>रम्।</p>
+<p>90E द वर्णानां नित्यत्वे अनित्यत्वे च 398</p>
+<p>६ प्रब्दानित्यत्वहेताव्यंभिचारनि-</p>
+<p>COP</p>
+<p>विकारत्वाभावे युक्तिः ।</p>
+<p>रासः । ५ वर्णानां विकारत्वनिरासः । 666</p>
+<p>. शब्दार्थव्यवस्थायाः समयकारित- ९ वर्णानां विकारत्वहेत्निरासः । 99C</p>
+<p>त्वस् । १ वर्णे विकारत्वादेशत्वसंग्रयः। 3PP</p>
+<p>शब्दार्यसंबन्धसाधनम् । ९८ वर्तमानकालसाधनम्।</p>
+<p>९० शब्दार्थसंबन्धात्तेगः। ११ वर्तमानकालसाधनेापसंहारः।</p>
+<p>१३० द गरीरचैतन्यनिरासः। ९३ वर्तमानकालात्तेपः।</p>
+<p>६ शरीरचेतन्यनिरासः। delta C 3 ३ वर्तमानकालानभ्युपगमे सर्वप्रमा-<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">82</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">83</a></sup><sup id="fnref:p45-3"><a class="footnote-ref" href="#fn:p45-3">84</a></sup><sup id="fnref:p45-4"><a class="footnote-ref" href="#fn:p45-4">85</a></sup><sup id="fnref:p45-5"><a class="footnote-ref" href="#fn:p45-5">86</a></sup><sup id="fnref:p45-6"><a class="footnote-ref" href="#fn:p45-6">87</a></sup><sup id="fnref:p45-7"><a class="footnote-ref" href="#fn:p45-7">88</a></sup><sup id="fnref:p45-8"><a class="footnote-ref" href="#fn:p45-8">89</a></sup><sup id="fnref:p45-9"><a class="footnote-ref" href="#fn:p45-9">90</a></sup><sup id="fnref:p45-10"><a class="footnote-ref" href="#fn:p45-10">91</a></sup><sup id="fnref:p45-11"><a class="footnote-ref" href="#fn:p45-11">92</a></sup><sup id="fnref:p45-12"><a class="footnote-ref" href="#fn:p45-12">93</a></sup><sup id="fnref:p45-13"><a class="footnote-ref" href="#fn:p45-13">94</a></sup><sup id="fnref:p45-14"><a class="footnote-ref" href="#fn:p45-14">95</a></sup><sup id="fnref:p45-15"><a class="footnote-ref" href="#fn:p45-15">96</a></sup><sup id="fnref:p45-16"><a class="footnote-ref" href="#fn:p45-16">97</a></sup><sup id="fnref:p45-17"><a class="footnote-ref" href="#fn:p45-17">98</a></sup><sup id="fnref:p45-18"><a class="footnote-ref" href="#fn:p45-18">99</a></sup><sup id="fnref:p45-19"><a class="footnote-ref" href="#fn:p45-19">100</a></sup></p>
+<p>विषयाः । mathbf{V} cdot</p>
+<p>चिषयाः । ३ संशयसमनिराकरणम्। 280</p>
+<p>११ साधम्यंवैधम्यंसमलत्तरो ।</p>
+<p>PSS ९३ संग्रयसमल सगम्। ZXE</p>
+<p>९३ साध्यसमलत्तराम्। १६ संशयात्तेपपरिद्वारः।</p>
+<p>९४ धामान्यक्तलतत्ताम् । ३ संग्रयादिनिरूपग्रापयागपदर्भनम्।</p>
+<p>९४ सिद्धान्तलत्तराम्। १२ संश्रयान्पपतिः।</p>
+<p>५ सिद्धान्तविभागः। ८ सर्वतन्त्रसिद्धान्तल दाग्रम्।</p>
+<p>९ स्मतिहेत्निरूपराम्।</p>
+<p>309 ११ सर्वनित्यत्वनिरासः। 203</p>
+<p>द समत्ययागपद्यहेन्वन्तरनिरासः।</p>
+<p>009 ९ सर्वनित्यत्वनिरासे हेतुः। 208</p>
+<p>१८ समत्ययागपटाहेत्निरूपणम्।</p>
+<p>202 ३ सर्वनत्यत्वनिरासे हेत्वन्तरम् । DOT</p>
+<p>९ स्मत्या अत्मस्यदेववसाधनम्।</p>
+<p>8EP ५ सर्वपृथत्तवनिरासः । SOE</p>
+<p>११ हेत्नत्तराम्। ९४ सर्वानित्यत्वनिरासः। 202</p>
+<p>१४ हेत्वन्तरलत्तराम् ।</p>
+<p>345 ३ सर्वाभावत्वनिरासः । 209</p>
+<p>र हेत्वाभासविभागः। ४ सर्वभावत्वनिरासे युक्तिः । 202</p>
+<p>१६ हेत्वाभासानां निग्रहस्थानत्वम् ।</p>
+<p>SES ९२ सर्याभचारलन्ताम् ।</p>
+<p>५ हेयेग्वादेयभावनानिरूपणभू।</p>
+<p>228 १३ साधम्यंवैधम्यंसमनिराकरणम्। 282</p>
+<p>शुद्धम् ।</p>
+<p>भाषुद्धन् । श्वशुद्धम्</p>
+<p>सुखन्। ९२ निः श्रेयसा</p>
+<p>निःश्रेयसा</p>
+<p>Taga d3C</p>
+<p>यवय</p>
+<p>जन्मा-</p>
+<p>सन्तुः</p>
+<p>१३५ २९ मनः</p>
+<p>चित्रामू ये व्यक्ति</p>
+<p>632</p>
+<p>कया यु</p>
+<p>कय 1य च्चा सत्य ष्या</p>
+<p>९३९ ३९ नि दर्गन</p>
+<p>निउर्रान</p>
+<p>याठान्तरम् ।</p>
+<p>सितगवचनमि-</p>
+<p>वित्रतिपत्ते</p>
+<p>९४० २६ विप्रतिपते १० लचगमिति</p>
+<p>, तिपाठान्तरम् ९४५ २८ नु छ + 14 · . 4</p>
+<p>स्यय</p>
+<p>[दर्थज्ञानाच वि-</p>
+<p>१४७ २९ ट्रज्यस्य-</p>
+<p>安的母 दर्यज्ञानं विग्रि-</p>
+<p>যিঅন হুনি</p>
+<p>१४६ १६ व्याष्ट्रत</p>
+<p>व्याहन ष्यते ut. 1</p>
+<p>988 29 UTU</p>
+<p>DID</p>
+<p>रर से रज्</p>
+<p>१४६ २६ ग्रहारन् श्रब्दार्थव्याध-</p>
+<p>ग्रब्दानुव्याध-</p>
+<p>माषपणी</p>
+<p>९५८ ९९ तुतीस्या</p>
+<p>त्तीयस्वा ९ राषपगो</p>
+<p>वेदनीयस्य<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">101</a></sup><sup id="fnref:p47-2"><a class="footnote-ref" href="#fn:p47-2">102</a></sup><sup id="fnref:p47-3"><a class="footnote-ref" href="#fn:p47-3">103</a></sup><sup id="fnref:p47-4"><a class="footnote-ref" href="#fn:p47-4">104</a></sup><sup id="fnref:p47-5"><a class="footnote-ref" href="#fn:p47-5">105</a></sup><sup id="fnref:p47-6"><a class="footnote-ref" href="#fn:p47-6">106</a></sup><sup id="fnref:p47-7"><a class="footnote-ref" href="#fn:p47-7">107</a></sup><sup id="fnref:p47-8"><a class="footnote-ref" href="#fn:p47-8">108</a></sup><sup id="fnref:p47-9"><a class="footnote-ref" href="#fn:p47-9">109</a></sup><sup id="fnref:p47-10"><a class="footnote-ref" href="#fn:p47-10">110</a></sup><sup id="fnref:p47-11"><a class="footnote-ref" href="#fn:p47-11">111</a></sup><sup id="fnref:p47-12"><a class="footnote-ref" href="#fn:p47-12">112</a></sup><sup id="fnref:p47-13"><a class="footnote-ref" href="#fn:p47-13">113</a></sup><sup id="fnref:p47-14"><a class="footnote-ref" href="#fn:p47-14">114</a></sup><sup id="fnref:p47-15"><a class="footnote-ref" href="#fn:p47-15">115</a></sup><sup id="fnref:p47-16"><a class="footnote-ref" href="#fn:p47-16">116</a></sup><sup id="fnref:p47-17"><a class="footnote-ref" href="#fn:p47-17">117</a></sup></p>
+<p>सरीडमं।</p>
+<p>युख्म्।</p>
+<p>अयुद्धम् ।</p>
+<p>र्रोदर्भ ।</p>
+<p>२३८ ६ अस्वत</p>
+<p>ग्रास्वेत</p>
+<p>भहुपहूर ।</p>
+<p>चपुष्ठ वहा ग</p>
+<p>कार्या</p>
+<p>२५६ ७ लाब्धः</p>
+<p>सचिधः</p>
+<p>हर मे- ३१</p>
+<p>Å. 33</p>
+<p>220</p>
+<p>ह दनात्</p>
+<p>टानात्</p>
+<p>९०३ ग्रा. १</p>
+<p>९ विषययात्</p>
+<p>RER</p>
+<p>विषयंयात्</p>
+<p>660 JC-85</p>
+<p>88-3E</p>
+<p>२६४ ३ सते</p>
+<p>सता</p>
+<p>38-E8 39P</p>
+<p>88-88</p>
+<p>BLE CD R3C</p>
+<p>यदि</p>
+<p>BC E3P</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0047.jpg" alt="Page 47 of the scan: a picture, a plate or a page with little text." loading="lazy" width="955" height="1400">
+<figcaption><strong>Scan page 47.</strong> Page 47 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0048.jpg" alt="Page 48 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1338" height="1400">
+<figcaption><strong>Scan page 48.</strong> Page 48 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 42–48 of the <a href="https://archive.org/details/wg962">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p42-1">
+<p>अन्यलव्धिसमलतत्याम् । 246</p>
+<p>श्रहेत्समलत्तराम् ।</p>
+<p>285&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>अनुमानप्रामागयात्तेयः।&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-3">
+<p>श्राकृतिमात्रस्य पदवाच्यत्वपूर्वपत्तः।</p>
+<p>653&#160;<a class="footnote-backref" href="#fnref:p42-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-4">
+<p>अनुमानप्रामागयाचेपनिरासः ।</p>
+<p>श्राकतिलत्तुराम् ।&#160;<a class="footnote-backref" href="#fnref:p42-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-5">
+<p>2E श्रन्मानलत्तराविभागे।&#160;<a class="footnote-backref" href="#fnref:p42-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-6">
+<p>श्रात्ममनःसंयोगस्य</p>
+<p>909</p>
+<p>यरोरान्तः-&#160;<a class="footnote-backref" href="#fnref:p42-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-7">
+<p>अनुवादपुनरुक्तयेविंलचगयोपपाद-</p>
+<p>स्यत्वम् ।</p>
+<p>नम् ।&#160;<a class="footnote-backref" href="#fnref:p42-7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-8">
+<p>आत्मनित्यत्वहेतावात्तेयः।</p>
+<p>[Skt.]</p>
+<p>श्रनुवादलत्तगाम् ।&#160;<a class="footnote-backref" href="#fnref:p42-8" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-9">
+<p>भ्रात्मनित्यत्वे युत्तवन्तरम् ।</p>
+<p>3EP&#160;<a class="footnote-backref" href="#fnref:p42-9" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-10">
+<p>अपवर्गनिरूपगाम्।</p>
+<p>. श्रात्मनित्यत्वे हेत्वन्तरम् ।</p>
+<p>63C&#160;<a class="footnote-backref" href="#fnref:p42-10" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-11">
+<p>ऋषसिद्धान्तलव्याम् । [Skt.]&#160;<a class="footnote-backref" href="#fnref:p42-11" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-12">
+<p>भ्रात्मनेा देहादिर्व्यातरिक्तत्वम्।</p>
+<p>Q Z C&#160;<a class="footnote-backref" href="#fnref:p42-12" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-13">
+<p>भ्रायार्थकलत्तग्राम् । [Skt.]&#160;<a class="footnote-backref" href="#fnref:p42-13" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-14">
+<p>श्रात्मने। वेद्यादिव्यतिरिक्तत्वे</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p42-14" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-15">
+<p>अप्रतिभालत्तगाम् । 2E3</p>
+<p>युक्तिः 22Q&#160;<a class="footnote-backref" href="#fnref:p42-15" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-16">
+<p>अप्राप्तकाललत्तग्रम्।&#160;<a class="footnote-backref" href="#fnref:p42-16" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-17">
+<p>आत्मनेा नित्यत्वहेतः।</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p42-17" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-18">
+<p>अभावपामागयात्तेपः । 603</p>
+<p>आत्मना नित्यत्वे ऽपि हिंसादेा-</p>
+<p>929 [Skt.]&#160;<a class="footnote-backref" href="#fnref:p42-18" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-19">
+<p>श्रभावस्य वस्तृत्वव्यवस्थापनम् ।</p>
+<p>येापपत्तिः।&#160;<a class="footnote-backref" href="#fnref:p42-19" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-20">
+<p>श्रभावाद भावात्पत्तिनिरासः। 238</p>
+<p>श्रात्मानुमाप्रकानि । ( श्रास्यवगमसिद्धान्तलच्याम् ।</p>
+<p>श्रावरगनिरामः।</p>
+<p>990 रह २० प्रार्थवादविभागः।&#160;<a class="footnote-backref" href="#fnref:p42-20" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-21">
+<p>श्रावरगात्तेपः।</p>
+<p>309&#160;<a class="footnote-backref" href="#fnref:p42-21" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-22">
+<p>अर्थान्तरलचगाम् । [Skt.]&#160;<a class="footnote-backref" href="#fnref:p42-22" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-23">
+<p>इन्द्रियचेतन्यनिरासः।</p>
+<p>[Skt.] &lt; अर्थापतिप्रामागयपतिषेधानुपपतिः। 902&#160;<a class="footnote-backref" href="#fnref:p42-23" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-24">
+<p>इन्ट्रियचेतन्यपूर्वपत्ततिवरासे।&#160;<a class="footnote-backref" href="#fnref:p42-24" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-25">
+<p>अर्थापनिसमनिराकरणम्। 385&#160;<a class="footnote-backref" href="#fnref:p42-25" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-26">
+<p>इन्द्रियपञ्चत्वसाधनम्।</p>
+<p>949&#160;<a class="footnote-backref" href="#fnref:p42-26" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-27">
+<p>अर्थापत्तिसमलचयाम्। 282&#160;<a class="footnote-backref" href="#fnref:p42-27" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-28">
+<p>इन्द्रियपरिगगानम् ।&#160;<a class="footnote-backref" href="#fnref:p42-28" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-29">
+<p>अर्थायत्तेरपामाययात्तेयः। 209&#160;<a class="footnote-backref" href="#fnref:p42-29" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-30">
+<p>इन्द्रियभातिकत्वे युक्तिः।</p>
+<p>r.Rb&#160;<a class="footnote-backref" href="#fnref:p42-30" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-31">
+<p>अर्थायनेरप्रामाययाचेपपरिष्ठारः । 909&#160;<a class="footnote-backref" href="#fnref:p42-31" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-32">
+<p>इन्ट्रियदिभुत्वे ऽनुपर्वतः ।</p>
+<p>[Skt.] द अवयवनिभागः ।</p>
+<p>ह इन्ट्रियागां प्राप्यकारित्यम् ।</p>
+<p>389&#160;<a class="footnote-backref" href="#fnref:p42-32" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-33">
+<p>भयपविनि पूर्वपतः।</p>
+<p>ध इन्द्रियागां प्राप्यकारित्वे आचेप-</p>
+<p>680 र भवयचिनि पूर्वपतः।</p>
+<p>निराखः ।&#160;<a class="footnote-backref" href="#fnref:p42-33" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>परिगामवादनिरासः। 339&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>प्रामाययात्त्रेपपरिष्ठारः । 262</p>
+<p>पुनरत्तल त्राम् ।&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-3">
+<p>प्रत्यभाषपरीचा।</p>
+<p>339&#160;<a class="footnote-backref" href="#fnref:p44-3" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-4">
+<p>पूर्ववदन्मानेवाहरयाम्।&#160;<a class="footnote-backref" href="#fnref:p44-4" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-5">
+<p>प्रेत्यभावलत्तराम् ।&#160;<a class="footnote-backref" href="#fnref:p44-5" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-6">
+<p>प्रकारणसमनिराकरणम् । 580</p>
+<p>फलपरोत्ता ।</p>
+<p>595&#160;<a class="footnote-backref" href="#fnref:p44-6" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-7">
+<p>प्रकरग्रसमलत्तग्रम् ।&#160;<a class="footnote-backref" href="#fnref:p44-7" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-8">
+<p>फललत्ताम्।&#160;<a class="footnote-backref" href="#fnref:p44-8" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-9">
+<p>प्रकरगासमलत्तगम्। 280&#160;<a class="footnote-backref" href="#fnref:p44-9" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-10">
+<p>फलस्य सत्वासत्वतत्यमयनिरासः।</p>
+<p>263&#160;<a class="footnote-backref" href="#fnref:p44-10" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-11">
+<p>प्रतिज्ञान्तरलचयाम्। 272&#160;<a class="footnote-backref" href="#fnref:p44-11" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-12">
+<p>फलस्ये ग्वरमात्र हेतुक त्वनिरासः ।</p>
+<p>33P &lt; प्रतिज्ञालत्तग्रम् ।&#160;<a class="footnote-backref" href="#fnref:p44-12" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-13">
+<p>फलस्यात्यतेः प्रागतत्वव्यवस्थाप-</p>
+<p>563&#160;<a class="footnote-backref" href="#fnref:p44-13" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-14">
+<p>प्रतित्ताविरेधलत्तग्राम्। 348&#160;<a class="footnote-backref" href="#fnref:p44-14" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-15">
+<p>प्रतिज्ञासंन्यासलचराम् । 345</p>
+<p>ख्चिनित्यत्वपूर्वपत्तः।</p>
+<p>349 ৎ মনিরাস্তানিলল্লযান্। 240&#160;<a class="footnote-backref" href="#fnref:p44-15" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-16">
+<p>खुद्धिनिढवरान् ।&#160;<a class="footnote-backref" href="#fnref:p44-16" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-17">
+<p>प्रतितन्वसिद्धान्त जत्त्व गम् ।&#160;<a class="footnote-backref" href="#fnref:p44-17" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-18">
+<p>खुद्धिपरोचाऽरमः।</p>
+<p>945&#160;<a class="footnote-backref" href="#fnref:p44-18" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-19">
+<p>प्रत्यचलत्तराम्।&#160;<a class="footnote-backref" href="#fnref:p44-19" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-20">
+<p>खुद्धिसन्तानमात्रचेतन्यनिराषः ।</p>
+<p>20p&#160;<a class="footnote-backref" href="#fnref:p44-20" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-21">
+<p>प्रत्यचलचग्रम्।</p>
+<p>खुद्धेरनित्यत्वम् ।</p>
+<p>029&#160;<a class="footnote-backref" href="#fnref:p44-21" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-22">
+<p>प्रत्यत्तनत्त ग्रन्तस्य र उक्त यम्।&#160;<a class="footnote-backref" href="#fnref:p44-22" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-23">
+<p>खुद्धेरनित्यत्वेषमंद्वारः ।</p>
+<p>229&#160;<a class="footnote-backref" href="#fnref:p44-23" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-24">
+<p>प्रत्यत्तलत्तराम् त्रस्थपटरूत्यम् ।&#160;<a class="footnote-backref" href="#fnref:p44-24" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-25">
+<p>झाइनगवाक्वविभागः।&#160;<a class="footnote-backref" href="#fnref:p44-25" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-26">
+<p>प्रत्यचलच्या मूत्रस्य प्रदक्तयम् ।&#160;<a class="footnote-backref" href="#fnref:p44-26" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-27">
+<p>भावानां चणिकत्वाचेपतविरासः।&#160;<a class="footnote-backref" href="#fnref:p44-27" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-28">
+<p>प्रत्यचनचगाचे ः ।&#160;<a class="footnote-backref" href="#fnref:p44-28" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-29">
+<p>भावानां स्वभावचिद्धावाचेपपरि-</p>
+<p>305&#160;<a class="footnote-backref" href="#fnref:p44-29" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-30">
+<p>प्रत्यचलचगाचेपपरिषारः।</p>
+<p>दारे।। अ प्रत्यतनत्वे हेत्वन्तरान्ताव्य-&#160;<a class="footnote-backref" href="#fnref:p44-30" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-31">
+<p>भूतगुर्यानियमेग्वपादनम्।</p>
+<p>९५५</p>
+<p>पतिः ।</p>
+<p>ह भूतचेतन्यपूर्ववनिराषः ।</p>
+<p>8eP&#160;<a class="footnote-backref" href="#fnref:p44-31" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-32">
+<p>प्रत्यचरानुमानत्वनिरासः।&#160;<a class="footnote-backref" href="#fnref:p44-32" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-33">
+<p>भूतचेतन्ये उनुवर्षात्तः ।</p>
+<p>294&#160;<a class="footnote-backref" href="#fnref:p44-33" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-34">
+<p>प्रत्य तस्यानुमानत्वा त्वेवः ।&#160;<a class="footnote-backref" href="#fnref:p44-34" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-35">
+<p>भूतपरिगणनम्।&#160;<a class="footnote-backref" href="#fnref:p44-35" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-36">
+<p>प्रमाग्यराचाग्रसः।&#160;<a class="footnote-backref" href="#fnref:p44-36" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-37">
+<p>भूतमात्राच्छरीरारम्भे दूवराम्।</p>
+<p>539&#160;<a class="footnote-backref" href="#fnref:p44-37" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-38">
+<p>प्रमागमात्रानभ्युपगमे प्रतिषेधत्या-&#160;<a class="footnote-backref" href="#fnref:p44-38" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-39">
+<p>मतानुज्ञाल च राम्।</p>
+<p>र्यह</p>
+<p>प्यनुपपतिः ।</p>
+<p>263</p>
+<p>अ मतान्जालतणम् । प्रमागविभागः।&#160;<a class="footnote-backref" href="#fnref:p44-39" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-40">
+<p>मनभ्वेतन्यपूर्वपद्यः ।</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p44-40" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-41">
+<p>प्रमागादिप्रतीर्तर्मिष्यात्वनिराषः। [Skt.]</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p44-41" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-42">
+<p>मनस एकत्वम् ।&#160;<a class="footnote-backref" href="#fnref:p44-42" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-43">
+<p>प्रमाग्तेः प्रमाग्रसाधने ऽनवस्या।&#160;<a class="footnote-backref" href="#fnref:p44-43" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-44">
+<p>मनसञ्चेतन्यनिरासः ।</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p44-44" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-45">
+<p>प्रमाग्निवेशाभ्युपगमे प्रामाग्यमा-&#160;<a class="footnote-backref" href="#fnref:p44-45" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-46">
+<p>मनता ध्यात्वम् ।</p>
+<p>32p</p>
+<p>त्राचेपार्ससवः।&#160;<a class="footnote-backref" href="#fnref:p44-46" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-47">
+<p>मनाऽनुमापकनिरुपणम् । प्रमेयपरीवारमाः । 979&#160;<a class="footnote-backref" href="#fnref:p44-47" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-48">
+<p>मानसप्रत्वनिष्ययम्।&#160;<a class="footnote-backref" href="#fnref:p44-48" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>७ गारीरचेतन्यपूर्वपत्तः । 922 र्णावलापापतिः। १०' ग्रारीरचैतन्याभावे हेत्वन्तरम् । 928&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>वाक्छललत्तराम् ।&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-3">
+<p>शरीरलत्तराम् ।&#160;<a class="footnote-backref" href="#fnref:p45-3" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-4">
+<p>वादलत्तराम्।&#160;<a class="footnote-backref" href="#fnref:p45-4" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-5">
+<p>घरीराणां कर्जनिमित्तकत्वम् । 922&#160;<a class="footnote-backref" href="#fnref:p45-5" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-6">
+<p>विद्वेपलत्तराम्। 283 धरीराणां कर्मनिमित्तकत्वे उप- 039&#160;<a class="footnote-backref" href="#fnref:p45-6" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-7">
+<p>वितराडायाः प्रयोजनविचारः ।</p>
+<p>पतिः । वितराडालतराम्।&#160;<a class="footnote-backref" href="#fnref:p45-7" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-8">
+<p>शरीराणां प्रत्यात्मनियतत्वे शेतुः । 329 E १९ विधिलत्तराम् ।&#160;<a class="footnote-backref" href="#fnref:p45-8" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-9">
+<p>शरीरात्यत्तिविचारः। 658&#160;<a class="footnote-backref" href="#fnref:p45-9" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-10">
+<p>विप्रतिपत्तेः संगयाहेतुत्वम् ।&#160;<a class="footnote-backref" href="#fnref:p45-10" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-11">
+<p>शास्त्रप्रवृत्तेस्त्रेविध्यम्।&#160;<a class="footnote-backref" href="#fnref:p45-11" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-12">
+<p>विरुद्धलत्तग्रम्।&#160;<a class="footnote-backref" href="#fnref:p45-12" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-13">
+<p>ग्रेषवदनुमानलचग्रीदाचरगो।&#160;<a class="footnote-backref" href="#fnref:p45-13" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-14">
+<p>वृत्तिनानात्वाभावपूर्वपत्तः । 962&#160;<a class="footnote-backref" href="#fnref:p45-14" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-15">
+<p>षद्यचीनिरूपणम्। 244&#160;<a class="footnote-backref" href="#fnref:p45-15" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-16">
+<p>वृत्तिवृत्तिमतारभेदनिरासः। 920&#160;<a class="footnote-backref" href="#fnref:p45-16" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-17">
+<p>संख्येकान्तनिरासः । 290&#160;<a class="footnote-backref" href="#fnref:p45-17" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-18">
+<p>वृत्तीनामन्तः करणधर्मत्वनिराषः । 939&#160;<a class="footnote-backref" href="#fnref:p45-18" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-19">
+<p>संख्येकान्तनिरासहेतावासेपः। 299 वेदप्रामारायात्तेपः ।</p>
+<p>संययपरोदा ' वेदप्रामागयाचेपपरिहारः। संगयपरीचेापसंशारः । ^ बेदमामाग्यावगसोपायः। संग्रायलच्याम् ।&#160;<a class="footnote-backref" href="#fnref:p45-19" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>९३ वेदनायस्य</p>
+<p>९९४ ९९ साधेय</p>
+<p>साधये&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 101 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-2">
+<p>९७ घटादिवद्रागा</p>
+<p>घटादिवव् ट्रागा</p>
+<p>मनेा वर्ध</p>
+<p>९९४ २४ मनायध&#160;<a class="footnote-backref" href="#fnref:p47-2" title="Jump back to footnote 102 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-3">
+<p>९५ दिर्थः।</p>
+<p>दित्यर्थः</p>
+<p>ध्यस्यं</p>
+<p>१९७ २७ धम्य</p>
+<p>९७० २८ वींग्राविक&#160;<a class="footnote-backref" href="#fnref:p47-3" title="Jump back to footnote 103 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-4">
+<p>२ विकल्पतद्ति</p>
+<p>वशीयक</p>
+<p>वकल्पतद्ति</p>
+<p>९७९ ९३ रसिमती</p>
+<p>रसिप्रभुती&#160;<a class="footnote-backref" href="#fnref:p47-4" title="Jump back to footnote 104 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-5">
+<p>३५ समन</p>
+<p>स्त्रम</p>
+<p>तन्त्रसिद्धः&#160;<a class="footnote-backref" href="#fnref:p47-5" title="Jump back to footnote 105 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-6">
+<p>९ तन्त्रामिद्धः</p>
+<p>१८२ २२ दित्येन</p>
+<p>दित्यनेन&#160;<a class="footnote-backref" href="#fnref:p47-6" title="Jump back to footnote 106 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-7">
+<p>५ हीनेवितगडा</p>
+<p>हीने। वितराडा</p>
+<p>vite</p>
+<p>628&#160;<a class="footnote-backref" href="#fnref:p47-7" title="Jump back to footnote 107 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-8">
+<p>प्रारार&#160;<a class="footnote-backref" href="#fnref:p47-8" title="Jump back to footnote 108 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-9">
+<p>१९ सिद्ध</p>
+<p>१८४ १६ र्राच्चेतना</p>
+<p>चिद्ध-</p>
+<p>म्याचेतना</p>
+<p>१६० ९७ त्यातः</p>
+<p>त्यतिः</p>
+<p>नायम-पा-&#160;<a class="footnote-backref" href="#fnref:p47-9" title="Jump back to footnote 109 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-10">
+<p>९३ नहाय&#160;<a class="footnote-backref" href="#fnref:p47-10" title="Jump back to footnote 110 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-11">
+<p>खनिता ऽयं</p>
+<p>जनिता या पा-</p>
+<p>९६९ ६ निमिस</p>
+<p>नितिलं</p>
+<p>१६२ ह स्पता</p>
+<p>त्यत्ता</p>
+<p>स्य संप्रतिपत्ति-</p>
+<p>९१४ ८ प्रवर्तते</p>
+<p>प्रवर्तन्से</p>
+<p>ग्रब्दे समाख्या '</p>
+<p>हरू १० स्य समाख्या</p>
+<p>१६६ १९ बहुस्यां</p>
+<p>वत् स्यां</p>
+<p>हर ९५ प्रतिषेध्यते</p>
+<p>२२० ३५ वासा</p>
+<p>प्रतिषिध्यते</p>
+<p>arter</p>
+<p>२०९ २३ मुकम्या&#160;<a class="footnote-backref" href="#fnref:p47-11" title="Jump back to footnote 111 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-12">
+<p>नमपि</p>
+<p>ख्यानमपि</p>
+<p>नुकम्पा</p>
+<p>বর্যনান্&#160;<a class="footnote-backref" href="#fnref:p47-12" title="Jump back to footnote 112 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-13">
+<p>९३ दृशनात्</p>
+<p>२०३ ९७ यस्यलिर्पात</p>
+<p>तस्यात्यति&#160;<a class="footnote-backref" href="#fnref:p47-13" title="Jump back to footnote 113 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-14">
+<p>२६ साता</p>
+<p>सोता</p>
+<p>२०७ ५० प्रतिज्ञाभावे</p>
+<p>परित्रा भावे</p>
+<p>इति&#160;<a class="footnote-backref" href="#fnref:p47-14" title="Jump back to footnote 114 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-15">
+<p>স্থান</p>
+<p>२०६ १३ टर्दीर्घ</p>
+<p>खीर्घ-</p>
+<p>र २३१ प्रत्येत्वे</p>
+<p>प्रत्यत्ते</p>
+<p>२९२ २८ यहि</p>
+<p>ufæ</p>
+<p>भ्यासेने</p>
+<p>भ्यासे ने</p>
+<p>२९३ ९७ त्पत्तर्विदा</p>
+<p>त्पर्शविय&#160;<a class="footnote-backref" href="#fnref:p47-15" title="Jump back to footnote 115 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-16">
+<p>मैवे</p>
+<p>मेवे</p>
+<p>२९४ २ रितियागु</p>
+<p>रिति पागु</p>
+<p>९१० ९४ नागुर्नित्य</p>
+<p>नागुनित्य</p>
+<p>२२२ ९६ तुःखनु</p>
+<p>दुःखासु</p>
+<p>२२६ १३ र्सजाप्रहा</p>
+<p>र्शचा पत्ता</p>
+<p>र्दत स्रारम्य ५३</p>
+<p>२३३ २१ वेचाख&#160;<a class="footnote-backref" href="#fnref:p47-16" title="Jump back to footnote 116 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-17">
+<p>899</p>
+<p>र्द्रस्याहयः ४३</p>
+<p>[Skt.]</p>
+<p>पर्यन्तम्</p>
+<p>पर्यन्तम् ।</p>
+<p>२३४ २३ भोदोपि</p>
+<p>स्वेत्तीय</p>
+<p>[Skt.] 60 [Skt.]</p>
+<p>र विषयायामि</p>
+<p>साच</p>
+<p>234</p>
+<p>facata</p>
+<p>षाखास</p>
+<p>[Skt.] 69 [Skt.]</p>
+<p>जाराष</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p47-17" title="Jump back to footnote 117 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="title-pages-and-contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Title Pages and Contents">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Title Pages and Contents
+</div>
+</div>
+</a>
+<a href="chapter-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: श्रीगणेशाय नमः || / श्रीसरस्वत्यै नमः।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+श्रीगणेशाय नमः || / श्रीसरस्वत्यै नमः।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

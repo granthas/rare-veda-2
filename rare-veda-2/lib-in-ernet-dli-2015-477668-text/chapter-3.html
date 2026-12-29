@@ -1,0 +1,526 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-477668-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. দ্বিতীয়ঃ খণ্ডঃ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. দ্বিতীয়ঃ খণ্ডঃ
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sama Veda Samhita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-page.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Page
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+সামবেদ-সংহিতা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. উত্তরাচ্চিকে—দশমোহধ্যায়ঃ
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. দ্বিতীয়ঃ খণ্ডঃ
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. দ্বিতীয়ঃ খণ্ডঃ
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 দ্বিতীয়ঃ খণ্ডঃ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. তৃতীয়ঃ খণ্ডঃ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. পঞ্চমঃ খণ্ডঃ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 দ্বিতীয়ঃ খণ্ডঃ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: দ্বিতীয়ঃ খণ্ডঃ<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 দ্বিতীয়ঃ খণ্ডঃ<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>( 10 10, 2011</p>
+<p>חותנזה-חו לבשון</p>
+<p>মরাত্তর্গত ‘কজানঃ’ পদ-দয়ত্বে একটু আলোচনা করা প্রয়োজন। ‘বজানঃ’ পদের অর্থ - 'উৎপত्यमानः', 'बायमानः' अर्थार गरा छेरगत रहेत्राहि । अर्थात अर्थ रहेड गाद - গুৰুসৰ উৎপত্মান হয় কিরপে ? তাহা তো বতঃবর্ত্তমান। তগবৎশক্তি গুৰুদৰ্বে ভো উৎপত্তি বিনাশ নাই, তবে তাহা আবার জ'লবে ফিরপে ? আরও একটা প্রার্থ বারা এই প্রপ্লের উত্তর দেওরা যার। জ্ঞান তো অনাদি অনত, উহাও তো খতাবর্তবান। ভবে কাছারও মধে জ্ঞানলঞ্চারের কথা কিরুপে বলা যাইতে গারে ? পর্বতায় লগা জ্ঞান নিতা বর্ত্তমান আছে সতা ; মাতুষের ব্রদায়েও তাহার বীজ নিহিত আছে সতা ; বিস্ত বে গণ্য জ না দেই জান্বীৰ অগবা গৃহতাৰ পরিস্ফুট হয়, যে পর্যান্ত না তাহা সাধকের হালয়ে বিকাশসাত করে, দেই পর্যাস্ত তাহা ধারা সাধকের কোন উপকারই শাঁধিত হয় না। সম্বভাব সক্ষা ৰতগান থাকিলেও তাহা জোনও দিশিই সাধকের মনে নৃতনভাবে বিভাশসাভ করে वनिहारे जरनवत्त्र 'वळांगा' नन लगुक रहेत्राइ धवर जनानि जनव रहेत्मल मच्चाव-नगरक এই পদ অনম ভবিষাৎকাল পর্যান্তও বাবহুত হটতে পারিবে : কারণ অনম অভীভকাল হইতে লোক ধেনন নাধনার ব্যাপৃত হইতেছে, অনস্ত ভবিবাতেও তেমনি হইবে। আর अछाक बाकिन कोरागहे तरहे अक बड़ेना, आत्माहब मबछाताहब, आध्मित्र हे</p>
+<p>ত্মতরাং উহা যেমন নিত্রপুরাতন, তেমনি চিরনুতন। এখানেই গন্দু হ হৈছে। मच्छार नवरक 'सकान.' गापर गार्वकर्छा ।</p>
+<p>किन-अठीनक महाविरक वहे मात्रत रव कार्वावनवात्र प्रक्रियारक, कार्व निरमाहर अठनिक रणाक्षराव रहेरक गतिग्छ हे हहेरत : (गई अक्षरावही धारे, - "धरे रहक्षी- (गांवहे बाखवात्व वज्र উৎণাদন করিয়া ও অভিযুক্ত হইয়া ধারারণে করিছ হয়।" ( ১০০ - ১৭ - ২৫ - ১০গা)।•</p>
+<p>দিতীয়ঃ খণ্ডঃ।</p>
+<p>214गर गाम।</p>
+<p>( विडोगः बंखः । अर्थमर प्रकरः ।</p>
+<p>(I RIN 141 814 1)</p>
+<p>বিয়া</p>
+<p>শূরো রথেভিরাশুন্তিঃ</p>
+<p>যাতাগ্বা</p>
+<p>গচ্ছনিন্দ্রন্থ নিষ্কৃতম্ ॥ ১ ॥</p>
+<p>এই গাম মন্ত্রটা পথেদ-সংহিতার লগম মণ্ডলের তৃতীয় হুক্তের গশনী বিষ্ণু । বর্ষু ব সপ্তম অধ্যায়, একবিংশ বর্গের অন্তর্গত)।</p>
+<p>Busifieri j 57. 58(1</p>
+<p>मर्पादनादिन-गांथा।</p>
+<p>'मुझ' ( रेक्वाडा, अपूर्ण्याक्वमलातः ) 'at:' ( पझ, धनिषः - ७६गवः हेकि'वां १६ ) 'aqii' ( 29 541 ) 'fisi' ( 351, 99 34351 2514: ) 'uile' ( dittile niter ইতি বাবৎ); তথা 'পাওতিঃ' (পাওবুজিবায়কৈঃ) 'রখেতিঃ' (সৎকর্ষরিঃ) 'ইলস্ব निङ्गर' (.कत्ररकः गांगेगार) 'अञ्चन' (अञ्चलि, आर्थाकि)। निकागणावृत्रकः भार यहा। गांवण्ड अद्ययः ग्राज्य, जन्द छर्छद्वनप्रक्षणात्र जगवरनायीनाः कांध्र क्रि- हेि भागाव ( ३० म---२५--- ७२ -- ७७१ )।</p>
+<p>বঙ্গান্থবাদ।</p>
+<p>প্রস্তৃতগক্তিগম্পার প্রশিদ্ধ শুদ্ধগন্ধ সুক্ষাবুদ্ধি মর্থাৎ পাতৃগ্রহবুদ্ধির দ্বারা গাধককে প্রাপ্ত হরেন; এবং আশুমুক্তিদায়ক সংকর্পের দ্বারা ভগৰৎসামীপা লাভ করেন। ( মন্ত্রটী নিঙ্যগভামুলক। ভাৰ এই যে,--- শাধকগা ভদ্ধগন্থ লাভ করেন, তার পর দেই ভদ্ধগন্ধ-প্রভাবে ভগবৎ गानी ना आख ररत्रन)।। ( ३० म-२ थे- ७ मू-७ मा )।</p>
+<p>7119-01811 'এবঃ' বোগঃ 'শুঃ।' বিজ্ঞানতঃ 'লব।' অন্তৃগা অভিযুক্তঃ 'বিহা' কর্মনা অভিসৃষ্ঠি। कोष्ट्रमार ? देखि केर्डाड -'देखक' 'हिइडर' चांगर वर्ताचार नाडि 'बाखलि:' मेहनाविकिः 'तरन्छिः' बहेनः 'ग्रेष्ट्न' देर्त्यन इर्ष्ट्रयाना च-हान-स्वतालूना। चडिष्वानानः नन् रहाय- ষারা মরিং গদ্ভতীভার্বনে ( ১০ম - ২৭ - ১ হ - ১ সা ) ।<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">1</a></sup></p>
+<p>714249-728011</p>
+<p>5.4,24 কাৰ্যাকরী হইবা ধাকে। এই পত্যকে গদ্য করিয়াই মত্তে বলা হইবাছে -- তত্বত 'পুৰ বিষায়তে'-প্রস্ত পরিমাণ গবুতি, দংগ্রান্তির উল্লেষ করিয়া বেনা অবীধ ওক্সাঁবে अर्छातरे गारक गयुदि गाठ करवन। নিয়ে একটা প্রচলিত বলাছবাদ উদ্ধত হইলা। ভাছা হইতেই নালে প্রচলিত ভাব অৰগত হওয়া ঘাইবে। “বে বৃহৎ বজে দেশগৰ ৰাণ করেন, পেই বজে লোম বইল · 주석 夏略( 平(성위 / ( ) - - ૨૫ · )것 -- ૨위 ) 1 및</p>
+<p>তৃভীয়ং দাম।</p>
+<p>(विठीमः थक्षः। अधमर श्रेक्षर। कृठीमर नागः)<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">2</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">3</a></sup></p>
+<p>উত্তরাচিক:। 34. 3411]</p>
+<p>기 : 이 - 1 : 1</p>
+<p>'बांद्ररा' मञ्च्रणाः वविद्यः 'এउर' गामर 'मव्द्रार' 'উপमुक्ति' निम्नीएवडीहार्बर । कुत १ '(जारनन' (जानकनामन । कोष्ट्रमर ? 'मशे: हेर:' महाखात्रांनि '215कांगर' क्र्सांगर अछ्ड- রণ-আবিগমিক্তার্থঃ। ( ১০ জ - ২খ - ১ন্থ ৩গা )।</p>
+<p>তৃতীয় ( ১২৬৬) সামের মর্মার্থা।</p>
+<p>मात मच्चारवत्र धानाल जरमचास अवकी विल्लयगनन अगुछ रहेब्राह - 'मर्ख्यार' नवीर মার্ক্সনীয়, শোধনীয় - যাগাকে শোধন করিতে হটবে অথবা যাহা শোধন করার যোগ্য। ভাস্তকার এই বিশেষণটীকে সোমরসের বিশ্লেষণরণে গ্রহণ করিয়াছেন, এবং তৎতুসারে সমগ্র মন্ত্রটির আব কিরা হইরাছে। নিয়ে উদ্ধত একটী বঙ্গানুবাদ হইতে মন্ত্রের প্রচলিত অর্ধের. লম্বরে একটা আতাৰ পাওরা যাইবে। বক্লাওবালটা এট, - "মণ্ড গণ এই মার্জ্জনীয় সোমকে জোণকললে নিন্দীড়িত করিতেছে, ইনি প্রভূত রণ প্রদান করিতেছেন।" এই ব্যাখাতে একটা সম্প্রার উদ্বয় হইডেছে। ব্যাথাকার স্পইতাই মন্ত্রকে সোমর্গ প্রস্তিত-প্রশানীর বর্ণনারপে প্রহণ করিছাছেন। কিন্তু প্রচলিত মতামুসারেই সোমরণ প্রস্তাঙের যে প্রশালীর উল্লেখ পাওরা যার, এই বর্ণনার সহিত তাহার দঙ্গতি হুইতেছে না। সোমকে প্রস্তেরফলক ষয়ের মধ্যে নিশ্বীষ্টিত করা হর, তাহার পর সেই নিশ্পীড়িত গোমণতা হইতে রগ থারি করা শারকথা। কিন্তু বর্ত্তমান মরের ব্যাথাার অন্তবাদকার বলিভেছেন— “লোমকে তোগকরুলে নিঙ্গীড়িত করিডেছে " " দ্রোণকলনে নিষ্ণীড়িত করিবে কিরণে ৷ কলসের ভিতর দি গোমলঙাকৈ নিপ্রীডিত করা হয় 🕴 মুতরাং আমরা দেবিতেছি যে, প্রচলিত মতবাদের দিক দিয়াও মন্ত্রাৰ পদত হয় নাই। ভার্ত্টারও এক পথই অন্তুসরণ করিয়াছেন। কালে কালেই উতন্ন ব্যাখ্যাতেই অনুস্তি দোষ দুষ্ট হয়। এই স্পিয় জিলা আধান কারণ মত্রে লোমরসের অধ্যাহার। মৃলে সোমরবের কোন আগক মাই এবং গ্রন্থ প্রকাশ কোন আনক আনিতেও গারে মা। ভাই বর্তনাম হলে মন্ত্রের ব্যাধায় প্রচলিত মতাছুলুারেও অসঙ্গতি দোব দুই হয়। লোমরলের অধ্যাহার করার মন্ত্রাকাত অভার্ত পদেরও অর্থ-বিপর্যায় ঘটাইতে হইয়াছে। শামাদের ব্যাখ্যা সহক্ষে আলোচনা করা বাউক। 'মহীঃ ইয়' পদৰদে মহৎসিত্বি পৰাৰ মোককে লক্ষ্য করিভেছে। যে লেই পরগবন্ত দান করিতে পারে, ভাহাকেই মরে লক্ষ্য করা ' বইমাছে। সোমমস कि बांध्रवत्क धाक धारांग कतिर्फ शांतां ? 'জোবের' পদে गांवत्कत ইগ্রুকাপ পার্রেকেই সক্ষ্য করিছেছে। সম্বভাব সাগুবের্গ ব্যবহাই অবহিত থাকে। সাধনা ষারা তাহাকে পরিতর - বিশুস্ক করিতে হয়। মাছবের মধ্যে কেবলমাত্র পুরুতাবই বাকে</p>
+<p>月内-ビ （159）</p>
+<p>সামবেল-সংহিতা।</p>
+<p>[ 3+4, 441 না, তাহার সহিত রব: ও তম: মিশ্রিত থাকে। সেই রব: ও তমাকে লাখনবলে নিরুক্ত করিতে হয়। ব্যবহা মলিনতা দুরীভূত করিতে পারিলে দাধক শুভদন্বের অধিকারী হুলেন। শাধকের শাধনার এই তম্বই নয়ে বিব্বত হইরাছে। (১০ম – ২খ – ১ত্থ – ৩সা)। •</p>
+<p>চতুর্থ: গাম।</p>
+<p>( ছিতীয়া খণ্ডা। প্রথমং হক্তেং। চতুর্বং লাম।)<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">4</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">5</a></sup></p>
+<p>Castifia: I 次,和利子</p>
+<p>শারণ-ভাস্তা । 'এবঃ' সোম: 'হিডঃ' দিহিড: হৰিদ্ধানে 'বি নীয়তে' ওমাৎ স্থানাৎ আহৰনীয়ং প্ৰতি ‘ৰান্তঃ’ তরোম্মধালেনে ‘শুক্ষাবিতা’ শুক্ষিমতা ‘পথা’ মার্গেশ ‘যদি’ ষদা ‘তৃঞ্জি’ প্রমন্ত্রি (सरबडा: 'कुर्वझा' च द्रगमीना: मध्ययां नदा: ; जना विभोन्नज देखि समधदाः । 'अक्षां गजा'- 'खलावडा'--- देखि गार्ठो ॥ ( &gt;•भ - २४ - &gt;२ - 8गो )॥</p>
+<p>চতুর্থ ( ১২৬৭) সামের মর্মার্থাঁ। মহটী মভাৰতঃই একট ভটিলভাসম্পন। প্রচলিত ব্যাখ্যাকারগণ এই ভটিলভার বৃদ্ধি. করিয়াছেন মাত্র। নিরে একটা প্রচলিত বঙ্গালুবাদ উদ্ধত হইল,—“এই সোম ( ছবির্দ্ধানে ) আহিত হইয়া, নীত হইয়া (আহ্বনীয় দেশে) যখন মধ্যগতী শোভাযুক্ত পথে প্রদত্ত হয়েন, ভখন অধ্বর্গাগও নীত হয়।” ব্যাথাটো অধিকাংশহৃলেই ভাক্তাতুগারী। ‘আহ্বনীয়’ পদ- ছলে ভায়্যে ‘আহবনীয়’ শদ দু? হয়, এবং তাহাই সম্ভণতঃ প্রচলিত বাঝি।কুসুারে শুদ্ধ পদ। কিন্তু ‘আহ্বানীয়’ অথবা ‘আহবনীয়’ যাহাই ব্যবস্থৃত হউক না কেন, এই ব্যাখা ৰাবা কোনও ভাৰই অধিগত হয় গা। উপয়ে উদ্ধত বাংলা অঞ্বাদের বে কোন লক্ষত অর্ধ হইতে পারে আমরা তাহা মনে করি না। মন্ত্রের এক একটা অংশ সম্বন্ধে আলোচনা করা যাউক। "এই त्राम इविद्वारन आहित हहेबा. नीज वहेबा"- यहे वाकार लब कि मलज कर्ब बहेरज भारत ? ‘হৰিদ্ধানে আহিত’ শধৰা ‘নীত’ হওয়ার মর্ব দি ? আবার ব্যাখ্যার পরের আঁশের প্রতি. দৃষ্টিপাত কলন,— “আছবনীয় দেশে যখন মধাবতী শোভাযুক পণে প্ৰদত হয়েন ; আছবনীয় দেশ না হয় বুঝা গেল। কিন্তু “মধাবজী শোঁচাযুক পগ” জিনিষ্টা কি ় ভাছাতে (गांग रावछ रव कित्राल ? मात (क काराक नाथत मामा धेरे (नांम अमान करत ? धहे ষাকাংশের ফোন একটা অংশেরও কোন গম্ব পাওরা যার না, মনে হয়, কতকণ্ডলি পর্বহীন শব্দ যেন বাঙ্গালা অক্ষরেশ্যাজাইরা রাখা হইরাছে। তায়-সহত্বেও এই উক্তি সভা। ্যাধায়ে খেষাংশ এই,—*তখন ৰথৰগ্যগণও নীত হয়।" সোধায় নীত হয়, কাহার বারা এমং কেন নীত হর ৭ নন্ত্রের এক বংশের সহিত 'মত্ত অংশের কোনও লহস্ক আছে বলিয়া মনে হয় না। প্রচলিত ভাষ্যাদিতে থধারীতি পোদরণের সাহ্যান করা হইয়াছে। কিন্তু বাধ্যাদিতে গোমরদের আবির্ভাবে যে কোন আর্থ-সঙ্গতি ঘটিরাছে ভাহা ভো নয়ই, অধিকস্ত ব্যাখ্যাদি কভকগুলি পর্বহীন শব্দুসমষ্টিজে পরিণত হইয়াছে মাত্র। যাহা হউক, আগরা যে ভাবে মহার গ্রহণ সরিয়াছি, ভাগা আলোচনা করা যাইতেছে। ৰথান্তৰ্গত 'ভূৰ্বন্ন:' পদে ভাষাহিসাৱে 'লাধকা:' কৰ লাভ করা বায়। 'তুগুন্তি' পদে গৃমন করা, - সাধকগণ সাধনমার্গে উদ্ধিগথে, উচ্চতরলোকেই গণল করিরা থাকেন, তাই উক্ত পদের “উদিং পদ্ছতি” পর্ধ এহণ করা হইরাছে। সেই পন্তই’ ‘বল্লা ভূগর: ভুলাভি” পৃষ্ঠমুহের প্র</p>
+<p>नामटवल-गरस्थि।</p>
+<p>[ 5+Wj/24'}' দ্বাঁড়ার – বধন সাধকগণ উদ্ধিয়ার্গে গমন করেন, অর্ধাৎ বধন মোজমার্লে গমন করিবার পামবা জন্ম। তথম তাঁহারা কি করেম অথবা কিরণে দেই দাগবাঁলাত করেন ? 'গুল্লাখত' পথা অব্য এবং বিনীয়তে?--তখন উচারা সন্মার্গে সৎকর্শ্বলাধনে তদসত হগরে উৎপাদিত কর্তিক, অর্থাৎ জ্বদায় শুদ্ধপন্থ উৎপন্ন হটলে গাখকগণ উর্দ্ধার্গে গগনে সমর্থ হারেম। 'গুরাখিতা পথা' পদ-ৰব্বের ভাষাধি ‘গুদ্ধিমতা গথা”---সন্মার্গেণ অর্ধাৎ দল্মার্গে মিলকে পরিচার্শিত করিরা, সংকর্মানাধনের হারা। আমরা এই ভাবেই ভাস্তার্থ গ্রহণ করিয়াছি। লংকর্মানাধনের হারাই মাতৃৰ মোক প্রাপক গুরুমবলাতে দমৰ হয়েন। তাই উর্দ্বগানের উপারবর্প বলা হইরাছে--- 'গুন্ধাৰত। শৰ্ধ।' মোকপ্ৰাণক সেই সন্বভাবের মত্রশ কি ? তাহা 'হিতঃ' - বিখে বর্ততাল অধবা বিশে অনুষ্ণত অবস্থার আছে, অধবা ‘হিতকারকঃ’, ‘পরমমঙ্গলগাধকঃ।</p>
+<p>সঙ্গ চলোখে লামরা উত্তর অর্থই গ্রহণ করিয়াছি। পরমমকলনাধক এই শুভুসবকে জবরে বারণ করিতে হটবে, তবেই মোকগার্গে অগ্রনর তওয়া গন্তবপর। মরে এই মিত্যপতাই পরিকীর্ত্তিক ছইয়াছে। (১ অ---২খ - ১ হ - ৪ শা)। •</p>
+<p>भक्षमा भाम।</p>
+<p>( चिन्हीतः बंखः । अधमर प्रजरा अंकमा नामा)</p>
+<p>এষ. রুক্মিভিরীয়তে বাজী শুভেভির৺ শুভি:।</p>
+<p>পতিঃ দিক্স্নাং ভব্ন্ ৷ ৫ ৷</p>
+<p>মন্দ্রারুগারিণী-গাখ্যা'। 'এষঃ' ( ♥য়ৼ, প্রাণিদ্ধঃ, ভগবাণ ইতি ভাবঃ )® লিজু নাং' ( ♥য়ৢতণমুন্তালাং ) ''পটিঃ' ( খামী ) 'ভৰন' ( ভৰতি ) ; 'ৰামী' ( শক্তিমান, দক্ৰাজিমান ) লা লেখা 'আ জিতি' ( গাধঁকৈ: ) 'গুল্লেভি: আংগুঁতি:' ( নির্শ্বগব্দোভিতি:, গরাজানেন ইতি তাঁঝ: ) 'জিরতে' ( সভাতে, লব্ব: ভবতি )। নিতাগতামূলক: অবং মন্ত্র। লাগকাঃ পরাজালেন অষ্ রশ্বমাশঃ ভগ্ৰষণ নভত্তে - ইতি ভাবঃ। ( &gt;•অ - ২৭ - &gt;ত্ - ৫০। )।</p>
+<p>বঙ্গান্থবাগ 1</p>
+<p>ভগ্বান অমুচ গমুদ্রের আমী হয়েন ; গর্বপক্তিমান পেই দেবতা নাধকগণ + জ ক পরাজান দ্বারা লব্ধ হয়েন। ( সন্তুটি নিভাগভাষু ।</p>
+<p>এই সাগ मल्ली नार्थन-नरदि डांद्र नगम मलागद गकान राख्यत छठोंदा वर्ष (मिर्ड जिडेक) बहेग जगाका गक्षम बर्रात जडगीछ ) ।</p>
+<p>3891864+1 32, ent 1 3 ভাব এই বে, -- সাধকগণ পদ্বাজালের বারা পত্তত্বরূপ ভগবানকে সাত 年で日日 1 )+ ( )· ペーマペー ンガー クガ!) +</p>
+<p>Pige-Bime 1 'এবঃ' লোমা 'ক্লিজি' অধ্যয় দিভিঃ সহ 'ঈরতে' গছতি। তীদুশ এবং ? 'বাজী' (रगराम, 'अखिः' गोरेवः जरअठिर्दिनिडेः । जयेता कच्छित्रिणिण्डगरारण-तित्यवर्गर । 'तिकृतार' जन्मवातातार जनातार 'गठिः' 'डवर' बीज्रक देछि । ( &gt; व २१- &gt; १ - ११) ।</p>
+<p>পঞ্চম ( ১২৬৮ ) সামের মর্মার্থ। মন্ত্রী নিতাপতাৰ্পক ন মন্তের মধ্য এই যে, ৵সাধকগণ পরাজানের ঘারা অমৃতবরণ ভগবানকে প্রাপ্ত হয়েন। কিন্তু প্রচলিত ব্যাধ্যাবিতে মন্ত্রীকৈ নোমার্থক-রপে করনা করা ছইয়াছে এবং মন্ত্রান্তর্গ পদসমূহের তদগুরুপ ব্যাখ্যাও প্রদন্ত হইয়াছে। নিরে একটা প্রচলিত 🦗 ষ্যাখ্যা প্রমন্ত হইল,—“এই বেগবান শুক্ত লভাবিলিই সোম অন্দমনি রলের পতি হইবা গমন করেন ." বব্রে আছে 'এবঃ' পদ । ভার্তকার উক্তপদে সোমকে লক্ষ্য করিয়াছেন । কিন্ত সংগ্র অপ্তার পরের প্রক্তি দৃষ্টিশাত করিলেই স্পাই প্রতীত হইবে বে, উত্তপদে তথবানকে লক) করিডেছে। 'এবঃ' পদের বিশেষণখরণ 'দিষ্কাং পতিঃ' পদ্বম ব্যবস্থত হইয়াছে। উত্তাদের ভাষ্টার্ধ 🛯 “গুল্মমানানাং রসানাং প্রতিঃ”—‘ওল্মমান রলের প্রতি’ অর্ধাৎ বে রস ক্রিয়া পড়িভেছে ভাৰার প্রস্তু। যদি এই পর্ব গৃহীত হয় তবে প্রশ্ন উঠে - এই রদের পরি কে ? राक्षामा न्यासाकाद छछत्र वित्रादन-' खत्रगडानिमिटे त्याम' पर्वार त्यामगणा । कि महा 'छल गा। विभिन्ने अर्थराडक (कांब गढ़ गाहे। यहि यहाँहे रहि (य-'छट्टकिंग अरछकिंग' পদ্ধর হইতে উক আব: রাচ করা বার, তথাপি অর্ব-পদ্ষতি গাধিত হয় না। কারণ ভাষা হইলে গোষ্ণভাই “গমন কুরেন” ফ্রিার কর্তা হয়। 🛙 পিত প্রচলিত সভাতুসারেই ‘সোমলতা’ গমৰ করে না-পাৰন করে লোমরণ। পুতরাং দেখা যাইডেছে বে, এই অবরে প্রচলিত গৰেও ভাৰণসভি রন্দিত হয় না ৷ णायतां गाम कृति - ' uti' भाष कगवात्मत अधिरे जम्मा आहि। कितिरे 'निकृताः वर्ष रहेगाए । किनि 'वाको' अर्थार न्यूमनकिंगल्य्य, यस्तनक्तिमान् । अहे विरनवन छौदावरे উপরুক্ত। ভান্তারিতে 'বাজী' লিবের অর্থ করা হইয়াছে 'বেগবানু', কিন্তু 'বাজ' লকে লক্তি वर्त अवस्य करता आयता सर्वताहे के वार्त नवकि सका कतिहा जानित्वहि, रहीशांनवृत्वा ঞ্জ প্ৰের জোন ব্যতার গৃই হর না। পার 'বাজী' পদ্ধে বৃধি 'বেগবান' প্রেই গ্রহণ করা</p>
+<p>गांगरनग-गर दिए। ।</p>
+<p>[ 1:19 14] হয়, তথাপি উক্ত অৰ্থত ভূগৰালের প্রতি প্রযুক্ত হইতে পারে। ক্রিনিই বুঁজুাশেল। বেগবান গতিশীল আশুমুক্তিমারক। প্রতরাং ভায়ার্থ গ্রহণেও আমাদের আগতি মাই। 🚌 द</p>
+<p>সাধকগণ ভগৰচ্চরণ লাভ করেন, ৰিন্তু কিরণে ? ভাহার উত্তরশ্বরূপ বলা ১ই তেছে - ‘শুদ্রেটিঃ বংশুটিঃ’—নির্শ্বলক্ষ্যোন্তির সাহায়ো, পরাজ্ঞানের বার। সাধকগণ তগশানকে গাত করেন। ইংই মন্ত্রে সার মর্দ্রা (১০ ম -- ২খ - ১ হ -- ৫ গা)। 🜻<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">6</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">7</a></sup></p>
+<p>उंखनाकिकः । খুলকৰ উভাৰ এই ⊲বে,—ভগবান্ রুপাপূর্ঘক পাধকলিগকে পায়াজান भेतमधन क्षणान करतना) । ( ) • भ- २थ- २मू-७मा) ।</p>
+<p>শারণ-ভারিং।</p>
+<p>'এবঃ' সোমঃ 'শৃলাণি' শৃলৰহুমভানংশৃন্ অভিযৰকালে 'দোধুবৎ' ধুলোভি 'যুথ্যঃ' যুথাৰ্হো ষ্থণতিঃ 'গ্ৰহ।' ব্ৰৰঙঃ যথা 'শিন্দীতে' তীক্ষে পূলে ধ্ৰনোতি তৰৎ। কীদৃশঃ ? 'ওলসা' বলেন 'नुष्गा' नृष्गांति थनानि 'वयानः' 'अन्त्रवर्षः थातन्। ( ) • अ २४ ) ह - ७७! ) ह</p>
+<p>্ ষষ্ঠ ( ১২৬৯ ) সামের মর্মার্থ।</p>
+<p>প্রধমেই আমরা মন্ত্রের একটা প্রচলিত বঙ্গাহবাদ উদ্ধৃত করিতেছি। দেই অহবাদটা এই,— "লোম শৃঙ্গ কম্পিত করেন। উহার শৃঙ্গ যুখপতি ব্রবভের ভার তীক্ষ, ইনি বলপ্রযুক্ত আমাদের অস্ত ধন ধারণ করেন।’’ এই অন্তুত ব্যাখ্যাদৃষ্টে আসরা বাত্তবিকই হতবুদ্ধি হইরাছি। এখানে ব্যাখ্যাকার লোম বলিন্তে কোন্ বস্তুকে লক্ষ্য করিয়াছেন তাহা নির্ণর 🎍 করা ছরহ। পোধ যদি ভরণ মাদক দ্রব্য হয়, তাহা হইলে তাহার শূল বা লেজ কিছুই থাকা সন্তবপর ময়। কিন্তু বর্তমান ব্যাধ্যার আমরা দেখিতেছি যে, গোমের শুঙ্গ আছে এবং ভিনি ভাহা ৰন্দিতও করেন। এই লোম কে ? আর ভাহার শূলই বা কি ? শৃল বলিতে যদি আমরা গো-মহিবাদির 'শিং' অর্থ গ্রহণ করি, তাহা হইলে 'সোম' শব্দে তরল মাদক্তব্য গোমরসকে কিছুভেই বুঝাইভে পারে না। কারণ তরণ-ত্রব্যের আরুতিই নাই, ভার আবার শৃঙ্গ প্রভৃতি থাকিবে কিরণে ? বিশেষতঃ প্রচলিত ব্যাধ্যাদিতে আবরা শোমরসেয় যে চিন্তা শাইয়া বাণিভেছি, পেই চিন্তের সহিত এই বর্ণনার কোন সাভুষ্টই নাই। এখানে 'শৃঙ্গ' শব্দের কোন বিশিষ্ট অব যদি থাকে তবে হয় তো কোন তাব উদ্ধার করা যাইতে পারে। কিন্তু ব্যাথ্যায় তাহার কোন ইপিতও নাই। ভাষ্যকার এই মন্ত্রের ব্যাখ্যা-সহক্ষে একটুখানি রূপকের আশ্রের গ্রহণ করিয়াছেন। ‘শৃঙ্গাণি’ পদে ভাষাকার মার্ব করিয়াছেন – ‘শৃঙ্গবহুমতানংশৃন’। ‘মাংশু’ লব্বে ভাষাকার ‘লঙা’ মার্ব গ্রহণ করিয়াছেন বলিরাই মনে হয়, কারণ মন্ত্রে সোমের প্রসঙ্গ পধ্যাস্তত হইয়াছে। ধাহা ৰউক, তিনি নোমের উপর শুক্লের আরোপ করেন নাই। বিবরণকার আবার ‘শুঙ্গ’ লর্বই গ্রহণ করিরাছেন। উক্ত পদের ব্যাধ্যার তিনি লিধিয়াছেন,—“বছবচনং দ্বিচনক্ত স্থানে অইব্যং শৃলে" পৰাৰ পৰাদিৱ চুইটা শুল থালে, প্ৰভয়াং বছৰচনাত 'শুলাণি' পদছলে ছিৰচনাত 'শুলে', পদ হইবে-ইহাই তাঁহার অভিপ্রার। কিছ প্রচলিত অধায়লারেই সোমের উপর খুল আবোগ করিলে যে তাব-বিশৃঝলা উপন্থিত হয়, তাহা আমরা প্রদান করিয়াছি। আমরা প্রশানি প্রদান হইটা তাব প্রহণ একরিয়াছি</p>
+<p>गांगरका-गरहिछा ।</p>
+<p>[ )·m, 2013 'गुम' भरम णाकिशांतिक बार्ट उद्यक्षी युवांत । कुछत्रार पश्चित्रां जमकरवारंग केख्रभाहत 'छेरकर्दार' येछिनक श्रहन कतिवाछि । दिछोन्नडः, णागार्व जन्ननारत्व अन्नेने बांधा श्रहन कता বায়। উক্তপদের ভাষার্ব, - 'শৃরবহুরতান সংশৃন'। ‘সংশ্ত' শঙ্গ কিরণ-বাচক। gante 'উন্নত কিরণ' খলিতে উর্দ্ধগতিদারক পরাজানকেই লক্ষ্য করে। তাই আবরা এই লেখেকে অর্থও গ্রহণ করিরাছি। 'লিশীতে' পদের অর্থ 'ভীক্ষৈ'। উহা হইতে পরমণতি দায়ক তাব আলে। 'ভীকু' অৰ্থি উপযুক্ত কৰ্মগাধনসমৰ্য। সঙ্গাজ্ঞালের বিশেষগল্প ম্যাম্বত অভয়াতে উক্তপদে 'প্রমণক্তিদায়ক' বর্ধ ই সকত হয়। তাই ময়ের প্রথমাংশেয় পার্থ দাঁফাইয়াতে--- “ভগবান পরমশক্তিগায়ক পরাজ্ঞান অধধা উৎকর্ষা প্রাক্ষম করেন।”</p>
+<p>'যুখ্য' পদের কর্ব যুখণতি । 'যুখ' শব্দ সঙ্হার্বক । প্রতরাং 'যুখণতি' শব্দে লকলের অধিপতি, বিশ্বপতিকে লক্ষ্য করে। তিনিই মাতৃ্যকে ‘নুষ্ণা’ অধীৎ পর্বধন প্রদান</p>
+<p>ভগণানই রুপাপুর্বাক মাহযকে পরমধন, পরাজ্ঞান প্রশাপ করেন - ইংগই করেন। মন্ত্রে মন্দ্রার্থ। (১০ জ-২৭-১২ই ৬লা)। *</p>
+<p>गर्खनः गाम्।</p>
+<p>( विजीबः संख्या अध्य एकरा नक्षय नामा)<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">8</a></sup><sup id="fnref:p40-2"><a class="footnote-ref" href="#fn:p40-2">9</a></sup></p>
+<p>উত্তর।চির্চিক:। 37, 9711] ( গন্তুটি নিত্যপত্যমূলক। ভাগ এই যে, — ভগবান লোকদিগের শত্রুকে विगाभ करतनः)। ( २०१४-२४-२मू-- भगा)।</p>
+<p>গায়ণ-ভারাং। 'बक्टनि' चांड्यानकानि बक्चांश्वन 'शियतः' शोड्यन् 'এव.' हांगः 'शक्रवा' शर्द्दना 'अडि' জারিক্রমা ‘যয়িগান’ গজ্ছন ‘শাদেযু’ শাতনীয়েযু রক্ষঃকু ‘লা গজ্ছরি’। ‘শিক্ষনঃ’– 'ণিজনা' - ইতি পাঠোর (১০ ম - ২খ - ১ হ - ৭ মা ; ।</p>
+<p>সপ্তম ( ১২৭০ ) সামের মর্মার্থ।</p>
+<p>সামবেদ-সংহিতা।</p>
+<p>[ &gt;•W, 241 পদে “তাং বিনাশিত্যু প্রাপ্নোন্ডি” অর্ধ গ্রহণ করিয়াছি। গুন্তান্ত বিধ্য জামাদের মর্শ্বাহুসারিণী-ব্যাধ্যাভূটেই অবেগত হওরা যাইবে। (১০অ - ২ধ---১ম্থ - ৭সা)। *</p>
+<p>অন্তমং সাম।</p>
+<p>( বিতীয়: খণ্ডা প্রথমং হকেং। আইমং লাম।) 0 2 0</p>
+<p>ত্যং দশ ক্ষিপো হরিল্ হিন্বন্তি যাতবে নিত্র</p>
+<p>স্বায়ুধং মদিন্তমম্ ॥ ৮ ॥</p>
+<p>মন্দ্রাতুলারিণী-ন্যাথ্যা i 'দশক্ষিণঃ' (দশাজুলয়:, বৌ হতৌ, লৎকর্মসাধনশক্তিঃ ইতি ভাব: ) 'যাতবে' ( গমনায়, উদ্ধগমনাল, মোকপ্রাপ্তরে ইতার্ব:) 'বাযুধং' (রক্ষাত্রধারিণ:) 'মদিত্বমং' (পরমানন্দ- দায়কং) ‘এডং’ (প্রানিরং) ‘ত্যং’ (ডং) ‘হরিং’ (পাণহারকং - ওছনবং ইভি যাৰৎ) 'উ' (নিশ্চিতং) 'হিম্বন্থি' (প্ৰোৱয়ন্তি, হৃদি সমু২ণাদমন্তি-ইতি ভাৰঃ)। নিতাসভাষুণক: ময়ং মন্ত্র:। লংকর্মণাধনেন মোকদায়ক: শুদ্ধনত্ব: গভাতে--- ইতি ভাবঃ। ( ১০ল-২খ-&gt;হ-৮সা )।</p>
+<p>বঙ্গালুবাদ।</p>
+<p>শংকর্মসাধনশক্তি, মোক্ষপ্রান্তির জন্ম রক্ষান্তমারী পরমানন্দদায়ক প্রশিদ্ধ গেই পাণহারক গুদ্ধগড়কে নিশ্চিতরপে হৃদয়ে গমুৎপাশন করেন। ( মন্ত্রটি নিভ্যগত্যমূলক। ভাব এই যে,— দৎকর্মগাধনের ষারা মোকদায়ক শুদ্ধপত্ত লব্ধ হয়।)। (১০ গা-- ২খ--- ১গ--- ৮গা)।<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">10</a></sup></p>
+<p><em>Scan pages 30–42 of the <a href="https://archive.org/details/in.ernet.dli.2015.477668">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p31-1">
+<p>প্রথম ( ১২৬৪) সামের মর্মার্থ।</p>
+<p>বিভাগভাষুঁলক এই মহটা হই ভাগে বিচক। প্রথম ভাগে লাধকের পশ্চাব-গ্রান্তির fert affa etnig der fabe mien onter bilda Bris wire seifter i minal भुषकृत्राद धेई छेत्र जराम गयाक जाताहन। कत्रिगत मूर्त्स अक्ती विषय भूतिकावद्वारा বলা প্রবোজন মনে করিছেছি। গল্পের উত্তর অংশেই মল্পের ভাষা এগমভাবে প্রয়োগ করা परेशाए (व, जाहारक संसम्पद्म-नेवकांवेई युवि नरफेई नोयन कात, अथवा कनवरनेवोरन भेषमें करते। किंग्रे मादव अङ्गढ चार अहे रग, कुषुनुषुन्यविष्ठ नागक नरकर्षनागन पांश ज्यत्र मात्रीमा मात्र चट्रात । এতং মুজন্তি মর্জ্জ্যমুপ দোণেধায়বঃ।&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>२इ</p>
+<p>প্রচক্রাণং মহীরিষঃ॥ ৩॥</p>
+<p>मर्माद्रमात्रिमी-गांधा ।</p>
+<p>'महोः' ( महजोर ) 'हेराः' ( निक्रिः) 'अठकांगर' ( कूर्त्रागर,' वायिगर, भारता हेर्डा : ) 'भण्मार' ((मानगोधर) 'এতर' ( अणिकर-नष्ट्रवारर) 'माध्रका' ( महजाः-नावकाः ) 'खारगब्' ( अन्यक्रगचनरगव्, शनद्वयु ) 'छनम्मखि' । (नामद्राह, विश्वयर क्र्सचि, वांत्रद्रदि वां ইন্তার্গ্র)। নিতাগত্যমূলকঃ পরং মন্ত্র। পাধকাঃ প্রতীটনারকং বিশুদ্ধ প্রতীবং বৃদ্ উৎশাদরত্তি—ইতি ভাবः। (১০খ–২খ-১হ–৬মা)।</p>
+<p>지막[문격]박 1</p>
+<p>মহতী সিদ্ধিৰাতা, শোধনীয় প্ৰসিদ্ধ গণ্ডতাককে লাবকঁগণ হৰেৰে विछद् ( शातग ) करतन।</p>
+<p>(মন্ত্রটা নিডাপডাযুলক। ভাব যে,--- গাধকুগণ পভাল্টলায়ক বিশুদ্ধ গত্তাৰ তাদয়ে</p>
+<p>উৎপাদন करवन ।)। ( :• ण-- ३ थे-- २मू--- २म)।&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>अरे नान-मडी बायन-नःविछात्र मयन मछानत्र शक्षम प्रक्रात्र विभेग्न कर् ( প্রটা পথ্যার, গশ্ব বর্গের অভর্গত ) ।&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>হিতো বি নীয়তেহন্তঃ শুদ্ব্যাবতা</p>
+<p>2911</p>
+<p>যণী তুঞ্জন্তি 'ভূর্ণয়ঃ॥ ৪॥</p>
+<p>মর্শানুসারিণী-ব্যাখ্যা।</p>
+<p>'ষদী' ( যদা ) 'ভূর্বরঃ' ( ভরণশীলা: লাখনাপরারণা: অনা: ) 'তুঞ্জিতি' ( গচ্ছস্তি, ঊর্জং গছান্তি), তলা 'শুস্কাবিতা পথা' ( শুস্কিগভা পথা, লগার্গেণ, লগার্গান্থলরপেন, সংকর্মসাধনেন চ ইতি ভাব: ) ‘হিতঃ’ ( হিতকারক:, পরমষলনাধকঃ, যথা – নিহিতঃ, বিশ্বে বর্ত্তমানঃ ইত্যৰ∢ ) 'এবঃ' (अन्नर, প্রসিদ্ধ: – দখভাবঃ ) তৈঃ 'অন্তঃ' ( অন্তরমধ্যে, হাদি ) 'বিনীন্বতে' ( প্রস্কাটরপেশ নীরতে, উৎপান্থতে ইত্যর্ব: ) নিতানতামূলক: ময়ং মন্ত্র: । সাগকা: সৎকর্মণাধনেন শুত্রনতাং লক্। তৎ প্ৰভাবেণ মোকং প্ৰাগু বস্তি – ইতি ভাবঃ )। ( ১০ ল – ২৭ – ১ হ – ৪০। )।</p>
+<p>वकानूराम ।</p>
+<p>गाधनांशतात्रग बाक्तिगण छिक्तगमन करत्रन, ७ धन म्यार्शाष्ट्र-</p>
+<p>যথন সরপের ও সৎকর্মানাধনের ছারা পরমমঙ্গলগাধক ( অধবা বিশে বর্তমান) প্রনিদ্ধ সত্ত্বভাব তাঁহালের কর্তৃক অন্তরমধ্যে — হালয়ে উৎপাণিত হয়েন। (মন্ত্রটি নিভাগভাপ্রখ্যাপক। ভাব এই যে,—গাধকগণ সৎকর্ণা- সাধনের দ্বারা শুদ্ধগত্ত লাভ ক্রিয়া তৎপ্রভাবে মোক্ প্রাপ্ত&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>[Skt.] া 🖝 এই সামৃ-মন্ত্রটা ঋষেদ সংহিতার দেশদ মগুলের পঞ্চমা হজের লপ্ত্রমা গল্প 🕵 🖉 🕸 ज्हेम जगात, शक्म वर्णत जवर्गछ ) ।&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>वर्षः माम।</p>
+<p>( दि তীয়া থণ্ডা। প্রাণমং হকেং। বছং লাম। )</p>
+<p>[Skt.]</p>
+<p>দোধুবচ্ছিশীতে যুথ্যোও রুষা।</p>
+<p>শঙ্গণি</p>
+<p>২র ৩</p>
+<p>নুম্ণা</p>
+<p>দধান ওজসা ॥ ৬ ॥</p>
+<p>मर्पाष्ट्रगाद्रिगी-बार्था।</p>
+<p>'এবঃ' ( মন্নং, প্রদিদ্ধঃ, ভগবান্ ইতি ভাবঃ ) সাধস্বান্ন 'শিশীতে' ( তীক্ষে, ভীক্ষাণি भत्रममकिमात्रकर देठार्गः) 'मुंत्राभि' ( ઉ९कर्दानि, छे९कर्दार थरा मुन्न रहत्रकान जरम्म, উईन्डिशानकर नतालानर देखि जातः ) '(माधूनर' ( धूरमाछि, मात्रवाछ, क्षेत्रक्र्डि ) ; ' यूनाः' ( যুধপতিঃ সংগ্ৰাং পতিঃ বিখপতিঃ ইতি ভাব: ) 'বুবা' ( অতীষ্ট বিকা ) স: পর্বদেবঃ 'ওজসা' ( শন্তন্যা, আক্মশন্তন্যা সহ ) পাগতার ‘নুষ্ণা’ ( নুষ্ণানি, পরগধনানি ) ‘ৰ্ধানঃ’ (ধারয়তি, এষদ্ভতি ইত্যর্বঃ)। নিত্যসভাযুলক: ময়ং মহা। ভগধান কুপরা সাধকেভাঃ भवाकांगर भवगधनर अव्यक्ति -देनि छातः । ( &gt; - भ-२५ - &gt; १ - ७७ ) ।</p>
+<p>বঙ্গাতু বাগ। ভগবান গাধককে পরমশক্তিদায়ক ওৎকর্ষ্য ( অথবা উদ্ধান্ত প্রাপক भूतांखान) अलान करतन; विद्यभणि बाधीन्छे वर्षक रनहे भूतनाम्बद्धाः আল্প্রজির সহিত গাধককে পরমধন প্রশান করেন। ( সন্ত্রটী নিত্যুন্ত্র- अहे गाम-महोगे वर्षत-गरिष्ठांत मरम मक्षणत्र लकतन राखना लक्षमी करू ( रई जिहे के&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>জ্টন অধ্যান, পঞ্চন ধর্গের অন্তর্গত 🖓 ।&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>33</p>
+<p>পরুষা</p>
+<p>অতি ৷</p>
+<p>বস্থনি</p>
+<p>পিক্বনঃ</p>
+<p>যারবাল</p>
+<p>শাদেষ গচ্ছতি ।</p>
+<p>তাব</p>
+<p>मर्गाष्ट्रगातिषी-वार्था। 'এব:' ( जहर, अग्रिड:, अग्रवाम् देण्डार्ड: ) 'वर्यनि' ( नद्रमयमानि ) 'निसनः' ( (दांधकान्- শত্রন ইত্যৰঃ) 'গরুষা' ( পৌরুষেণ, খশক্যা ইন্ডার্থ: ) 'অভিযান্নিধান্' ( অভিগন্ডন, অক্সি- গচ্ছতি, বিনাশয়তি ইত্যৰ্ব: ); 'শাদেৰু' (শাতনীয়েরু রক্ষাত্ম, বিনাশবোগ্যা রিপুণ ইত্যাব: ) 'অবগছতি' (প্রাথ্নোতি - তাং বিনাশিতুং ইতি শেবঃ)। নিতানতারুলকঃ আরং বরাঃ। ভগবান লোকানাং শত্রন বিনাশয়তি। (১০জ – ২খ – ১হ – ৭সা)।</p>
+<p>বঙ্গান্থবাদ।</p>
+<p>ভগবান পরমধনরোধক শত্রুদিগকে অশক্তিতে বিনাশ করেন, বিনাশ- ব্যোগ্য রিপুদিগকে বিনাশ করিবার অন্ত ভাহাদিগকে প্রাপ্ত প্রবের। ... এই जॉम-माठी बरधन-नरदिणात नवन बेखरगत जमनम रराष्ट्र "हर्ष्ट्री क्षेत्र " ( रह জউল, জাইন অধ্যার, গর্কার বর্গের অন্তর্গত )্র&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-2">
+<p>N 0 0 8 8 বর্তমান মল্লের ব্যাখ্যাও পুর্বে মল্লের ভাগ জটিব চাপুর্ব। নিরেদ্ধত বঙ্গার বার হতে প্রচলিত বাধোর মর্ম অন্নতুত হইবে। অরবাণটী এই, – "এই পোম আচ্ছালক, পীড়িত রাক্ষগণকে পর্বত ধারা অভিক্রম করতা তাহানিগকে অণগত হইতেছেন। এই বাকা হারা যে কোন পঙ্গত অর্থণাওয়; যাইতে পারে, তারা মাধাদের মনে হয় না। এচলিত মভাওসারেই মন্ত্রের ভাবপরিগ্রহের চেষ্টা করা যাউক। ‘দোম’ বলিতে সোমরুপ নামক তরণ মানকন্দ্রব্য বুঝায়। এই সোণরস পর্বতের বারা রাক্ষণগণকে অভিক্রমণ করিবে কিরপে এবং এই অভিক্রেম করার অর্ধ-ই বা ফি ৫ কেবল তাহাই নহে, — "পক্ষত হারা অভিক্রম করতঃ তাহাদিগদে ( অর্ধাৎ রাক্ষসদিগকে ) লবগত হইতেছেন।” এখানে কোথায়ও কোন রেশক বাউপমাকি ডুই নাই। বুভরাং ব্যাখ্যার যে গকল পদ বাবহুত হইয়াছে, তাহাদের প্রচলিত সাধারণ কার্ব-ই প্রকাশ করা উচিত। যণি তাহাই লয়, তালা ক্ইলে উপরোক্তন বাঙ্গালা অন্যুণাদের,কি অর্থ হইতে পারে। তরলন্দ্রণ পোষরস পর্শনত দারা অভিক্রেম, করিবে কিরপে। অবশ্র এখানে অভিক্রম করার দুয়ার্বক ‘বিনাল করা’ প্রভিলক গ্রহণ করা যায়, কিন্তু ভাহা করিলেও দোমরণ শব্দিত হারা রাক্ষণ বিনাশ করিবে কিরপে ? অণিচ, 'রাক্ষণগণের' বিশেষণ 'ণীড়িত' শদই বা আদিল কোথা হইতে ? এতব্যতীত মন্ত্রের লেবাংল – “তাহাদিগকে ( অর্ধাৎ রাক্ষণদিগকে ) অবগত হইতেছেন” [Skt.] ইহার অর্থ-ই বা কি 🔋 ধ্বংশ করিরা কি অবগত হওরা যায় ? আর রাক্ষসদিগকে অবগত হওরার প্রকৃত অর্ধ কি ? ভাস্তকারও ব্যাখায়ে নানা গোলযোগ করিয়াছেন। ‘বন্থনি’ গদে ভাষ্যকারও অস্তত্ত্ অর্থ করিয়াছেন - ‘ধন’। কিন্তু বর্ত্তমানস্থলে অর্থ করিয়াছেন - "আচ্ছালকানি রক্ষাংশি' । কেন, কিরপে যে এই অর্ধ সাধিত হইল ভাহ। বুঝা যায় না। আধার, ‘পক্ষযা’ পদের অর্ধ 'পশিণা' পদের ধারা ভাষ্যকার কি ইঙ্গিত করিয়াছেন তাহাও অবোধ্য। আমরা 'বহনি' পদে 'ধনানি' অর্থ ই গ্রহণ করিয়াছি। 'পরুষা' পদের অর্থ পৌরুষেণ, — শক্তিৰারা, খশক্তি ৰারা। তাই উক্ত পদে ‘খশক্ত্যা’ অর্থ গৃহীত হইয়াছে। ‘লখ গল্পতি! পদের কোন প্রতিশব্দ ভাষা।দিতে নাই। অর্থসক্তির দিকে লক্ষ্য রাখিরা আমরা উক্ত সায়ণ-ভাষ্য। 'ছারং' ভারতবর্ণ 'তা।' তং 'এতং' এতদেব লোমং 'দশ কিপঃ' দশ-সংখ্যাকা অসুলয়: 'या हरव' गमनाथ 'हिवलि' अत्रव्य को मुभामनर ? 'या यूथर' (भांछनायू थर 'मनिखमर' মাৰ্ছ্নিত্তমং রক্ষোহনন-প্রদর্শনায় স্বায়ুধ-শস্প্রাবণং। 'ইরিংহিষ্ঠিযাতবে'--- 'মৃলজি न्द्रध्येण्ड्राः - इणि भारते । ( ) म २५ - २५ - २५ - ११) । ইতি দশমন্তান্যায়ত দিতীয়া ধন্য।&#160;<a class="footnote-backref" href="#fnref:p40-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>ं अहे नाम-भग्नति वर्धन-गर्रावछात्र सबम मखरलत्र अधन्म प्रायक्षत्र यही खक् ( यह 'जहेंक, লটন অধ্যায়, পঞ্চন বর্গের অন্তর্গত )।&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. উত্তরাচ্চিকে—দশমোহধ্যায়ঃ">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. উত্তরাচ্চিকে—দশমোহধ্যায়ঃ
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. তৃতীয়ঃ খণ্ডঃ">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. তৃতীয়ঃ খণ্ডঃ
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

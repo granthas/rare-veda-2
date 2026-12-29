@@ -1,0 +1,677 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-339578-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. পঞ্চম অধ্যায় - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. পঞ্চম অধ্যায়
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Philosophical Study Of The Rig-veda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philological-study-of-the-rig-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+PHILOLOGICAL STUDY OF THE RIG-VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভূমিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+গ্রন্থসূচী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. প্রথম অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. দ্বিতীয় অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. তৃতীয় অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. চতুর্থ অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. পঞ্চম অধ্যায়
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. পঞ্চম অধ্যায়
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 পঞ্চম অধ্যায়
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ষষ্ঠ অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. সপ্তম অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+পরিশিষ্ট
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+বর্গান্থক্রম শব্দসূচী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+বিজ্ঞাপন
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 পঞ্চম অধ্যায়
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5">Chapter 5: পঞ্চম অধ্যায়<a class="headerlink" href="#chapter-5" title="Permanent link">&para;</a></h1>
+<h2 id="51">5.1 পঞ্চম অধ্যায়<a class="headerlink" href="#51" title="Permanent link">&para;</a></h2>
+<p>বৈদিকতন্ত্রে ভাষাবিজ্ঞান</p>
+<p>পঞ্চম অধ্যায</p>
+<p>আর্য্যজাতি — যাযাবর যুগ</p>
+<p>সম্প্রদায় বিভাগ</p>
+<p>আর্যাজাতি</p>
+<p>অযাজিক বা নহয়: I</p>
+<p>বাজিক</p>
+<p>অহুধ্য II (Assyrian)</p>
+<p>দে বয় যি</p>
+<p>어정 II(a)</p>
+<p>मांश II(b)</p>
+<p>माग्री İI(c)</p>
+<p>পণস্থা ৰা পণি II(d)</p>
+<p>(Phoenicians)</p>
+<p>(Medes)</p>
+<p>(Magi or</p>
+<p>(Persians)</p>
+<p>Chaldeans)</p>
+<p>ৰs IV</p>
+<p>তৰ্বশ V</p>
+<p>অনু VI</p>
+<p>कहा VII</p>
+<p>যাযাবর আর্যালিগের ধর্ম বর্ণনা প্রদক্ষ আমরা তাঁহালের সাম্প্র- দারিক কলহের কথা উল্লেখ করিয়াছি। বর্ত্তমান অধ্যায়ে তাঁহাদের সেই সাম্প্রদায়িকত্বের বিষয় বিরুত করিতে চেষ্টা করিব। ধর্মেদ আমরা আর্যালোভির সপ্ত সম্প্রদায়ের উলেখ পাই। উক্ত সপ্ত সম্প্র- नारत्रत मत्या छर्द्री मन्द्रानांत्र याखिक धदः धकी मन्द्रानांत्र वयाखिक हिःगन । इन्ने राखिक मल्लमासन मधा आवात भक मल्लमात्र मिवयाकि</p>
+<p>1 350 ] পঞ্চম অধ্যায়</p>
+<p>যান্তিক এবং ‘নতুস’ বা অযান্তিক এবং একটা সম্প্রদার অদেববাজি ছিলেন। পৃর্বেই আমরা দেখাইরাছি যাধাবর আর্ধাগণ আদিমাবহায় অধ্যক্তিক ছিলেন। পরবর্ত্তি যুগে অপ্নি পুৰা প্ৰৱতি হইলে বাহারা তদ্ধর্ম গ্রহণ করিলেন না। তাঁহারা এবং পূর্দ্নবর্ত্তি যুগের অষাজ্ঞিক আর্য্যগণ 'নত্বঃ' অর্থাৎ 'অকৃতহোম' বলিরা অভিহিত হইলেন। এই বিষয় পুর্বোদ্ধ ত গ্রেদ পম মণ্ডল ৬ হক en মন্ত্র সূচিত হইয়াছে-</p>
+<p>"স নিরুধা নত্ব: যহব: অগ্নি:</p>
+<p>বিশশ্চক্রে বলিহৃত: সংহাতি: ॥</p>
+<p>"মহান আগি বলপুর্বাক ‘নতদ’দের নিরোধ করিয়া মতুন্তগণকে পুরোপহরগনীল করিলেন।” এইখানে সাম্প্রদায়িকত্বের স্ত্রপাত ছইল। কালক্রমে বাজ্ঞিক সম্প্রদায়েরা প্রবল হইয়া উঠিলেন এবং নত্রদের পতন হইল। ইহাই নত্বের মর্গরাজ্যলাভ ও পরে তাঁহার ম্বর্গচ্যতি প্রসঙ্গে পুরাণে বর্ণিত হইয়াছে। পূর্ব্বে আমরা দেখাইয়াছি ষে বৈদিকযুগের পূর্ব্বে এবং বৈদিকযুগেন্ত ‘অহ্বর’ শব্দে স্থরবিরোধিত্বের কল্পনা হয় নাই। বৈদিকযুপের পুর্ব্বে এবং বেদেও আর্যাগণের দেবতা- গণ ‘অহুর’ শব্দের অভিবাচ্য ছিলেন। এই জন্তুই ঝাথেদ ১ম মণ্ডল ১৬৪তম হুক্তে ১৬শ মন্ত্র ধাবি দীর্ঘতমা: এই সপ্ত সম্প্রদায়ের কথা উল্লেখ করিয়া বলিতেছেন---</p>
+<p>"সাকমুজানামু সপ্তমমু আছ রেকজম্</p>
+<p>ষ্ট্ ইৎ গমা: ঋষয়: দেবজা: ইতি।</p>
+<p>তেষামু ইষ্টানি বিহিতানি ধামশ:</p>
+<p>যাজ্ঞিক এবং ‘নছস’ বা অযাজ্যিক পঞ্চম অধ্যায়</p>
+<p>স্থাত্রে রেন্ধন্তে বিরুতানি রূপশ: ॥” *</p>
+<p>“সহলমাদিগের মধ্যে সপ্তমও সেই আদিমূল হইতে উৎপন। তাঁচা- দের মধ্যে ছয়জন নিয়ামক মন্ত্রদ্রষ্টা এবং দে সন্থত ছিলেন। ইঁহাদেব ব্দুক্ত ইষ্টধান সকল বিহিত হইয়াছিল। আবসথ স্থানের ভিন্নতা হেতু ষ্ঠাহাদের আরুতিগত বৈসাদৃশ্র সংঘটত হয়।” এই মন্ত্রের প্রথম চরণে উলিখিত সপ্তান সম্প্রদায় দ্বারা যে অধ্যক্তিক ‘নছযেরা’ উদ্দিষ্ট ১ইয়াছেন তাহা উক্ত মন্ত্রের দিতীয় চরণ হইতেই সহজে অনুগত হয়। দিতীয় চরণোক্ত ষট সম্প্রদায় সকলেই যজ্ঞ তুঠানপর ছিলেন। ইংহারা সকলেই অধির পুত্রা এবং অগ্নিতে আছতি প্রদান করিতেন। “অভিপৃক্ষ: বিশাঃ অধিমৃ সচন্তে।" ১মং ৭১ তৃঃ ৭মঃ। "আমাদের সম্পর্কিত সকলেই অগ্নির পূজা করেন।" তাঁথারা সকলেই সোমরস পান করিতেন। এই সোমরস পানের কথা অগ্নাপাসক পারসিকগণের আদি ধর্ম পুস্তক বেন্দাবেত্তায় উল্লিখিত হইয়াছে। জেন্দভাষায় সংস্কৃত ভাষার 'স'কার * সাকম্জানাম্--সহজয়নাম্। ‘‘সাকং সতা সমং সহ’’ ইত্যমরঃ। একরম্-সমগ্রস্তম্। ষমা:---যমন্নতি নিরমন্নতি ইতি নিরস্কার: ইতার্থ: । बर्य:--- मन जलेतिः । দেৰলাঃ---দেৰাৎ লাগতে বে তে--দিৰা।: ইত্যৰ্থ:। शाख-शान (छमाद। विछिन्न शानवामार। রেমতে --- শেভতে, সম্পৃততে ইত্যর্থ:। বিরুতানি--বিভিন্নীরুতানি। মপশ:---রপেণ, আরুত্যা ইত্যর্থ:।</p>
+<p>[ 350 ]</p>
+<p>যাজ্ঞিক — ‘দেবযাঞি’ এবং ‘অসুষ্য’ পঞ্চম অধ্যায় ন্থানে ‘হ’কার পঠিত হয়। সংস্কৃত ভাষার ‘সধা’ ‘সেনা’ ‘সপ্ত’ ‘সিন্ধু’ প্রভৃতি শব্দ জেন্দভাষায় ‘হখা’ ‘হাএনা’ ‘হণ্ড’ ‘হিন্দু’ প্রভৃতি আকার ধারণ করে। এই জন্তু ‘সোম’ শব্দ জেন্দভাষায় ‘হাওম’ বলিয়া উল্লিখিত ছইয়াছে। আবার ‘যজ্ঞ’ এই শব্দও যন্ন’ এই আকারে প্রচলিত আছে। কালক্রমে এই যাজিক ষ্টু সম্প্রদায় মহাপ্রভাবশালী ও ঋদ্ধিমানু হইয়া উঠিয়াছিলেন। এই জন্ত তাঁহারা উক্ত মন্ত্রে 'যম' মর্থাৎ সর্বনিয়ামক ৰলিয়া বর্ণিত হ'ইয়াছেন। স্থিতিশীল ক্ষযিযুগে তাঁহারা স্ব অভীষ্টানু- ষারি আবসথ কল্পনাপুর্মক বাস করিতে লাগিলেন। ‘অস্থর’ শব্দ পর্ব্যালোচনার সময় দেখাইয়াছি যে এই যাজ্ঞিক ষট্ সম্প্রদায়ের মধ্যে অক্সভম সম্প্রদায় অস্তরত্বে দেবত্ব করন। করিতে অস্বাকার করিলেন। কেবল তাহাই নহে। তাঁহাদের মধ্যে ইন্দ্রাদি কয়ে+টী দেবতার পুঙ্গা একেবারে রহিত হইয়া গেল। স্থতরাং ঐ সম্প্রদায়ের সহিত দেবষারি অপের পঞ্চ সন্প্রদায়ের বিরোধ উপস্থিত হইল। পরে বিরোধের মাত্রা অভিশয় বুদ্ধিপ্রাপ্ত হটলে অদেবযাজি সম্প্রদায় কর্ত্তক ইক্ত নরকা- ধিরালম্বে করিত হইলেন। ফলে উক্ত অদেবখাজি সম্প্রদায় দেববাজি অপর পঞ্চ সম্প্রদায় হইতে চিরকালের জন্ত বিচ্চিন্ন হইয়া পড়িলেন। এই বিষয় তৃতীয় অধায়ে বিশদভাবে বর্ণিত হইয়াছে। আসরা এই অদেবধালি সম্প্রদায়কে ‘অন্ত্র্যা’ (Assyrian) সম্প্রদায় নামে মভিহিত করিব। এই ‘অন্তর্ঘ্য’ সম্প্রদায়ের মধ্যে কয়েকটা অবান্তর সম্প্রদায়ের উল্লেখ আমরা বেদে পাই, যথা-পন্ত, মাধ্য এবং মাগ্রী। ইহারাই ইতিহাদে পারসীক, মিডার এবং মেজাই বা চালদীয় নামে প্রসিদ্ধ। পূর্বোদ্ধত প্রথম মণ্ডণ পঞ্চানিক শতংম হুক্তে অষ্টমমন্ত্র আছিরস</p>
+<p>[ 330 ]</p>
+<p>অবান্তর সম্প্রদায় – পশু – মাধ্য – মারী পঞ্চম অধ্যায় হুৎস ধৰি বলৈতেছেন-</p>
+<p>"সংমা তপদ্ধি অভিতঃ সপতীৱিব গর্শবঃ।</p>
+<p>মুখো ন শিশা বাদন্তি মাধা: স্তোতারমুতে শহক্রতো ॥</p>
+<p>"সপত্মীগণের স্থায় পশুরা (Persians) চতর্দ্দিক হইতে আমাকে ক্লেশ দিতেছে। হে শতক্রতো! মুষিক যেরপ খনন করিয়া পৃথীতল অন্ত:সারশুক্ত করে সেইরপ মাধ্যগণ (Medes) ইন্দ্রিয় স্থথের প্রণোতন ছারা আপনার স্তাৰকবর্গকে বিমার্গগামী করিতে চেষ্টা করিতেছে।” ১ম মণ্ডল ৫৩তম সুক্ত ৭ম মন্ত্র আলিরস সব্য ঝাষি ইন্দ্রদেবের উদ্দেশ্যে ৰণিতেচেন--</p>
+<p>"পরাব্তি নিবর্ত্তর নমুচিং নাম মায়িনমু"</p>
+<p>“হে ইন্দ্রা মোক্ষবিরহিত মায়িকে দুর দেশে প্রেরণ করুন।” পুরাণে দৈতাদানবগণের মধ্যে এই নমুচি একটী শীর্ষস্থান অধিকার করিয়াছেন। নিষেধার্থক 'ন' শব্দ এবং 'মুচু' বা 'মুঞ্চ' ধাতু হটতে নিষ্পন্ন মোক্ষবাচি 'মুচি' শব্দের সমবারে 'নমুচি' শব্দ গঠিত হথ রাছে। এই 'মায়ি'দিগের কণা তৃতীয় মণ্ডল বিংশ হুক্ত তৃতীয় মন্ত্রে ঋষি কৌশিক গাণী বলিতেছেন-</p>
+<p>‘’লধে ভূরীণি তব জাতবেদ:</p>
+<p>দেব স্বধাব: অমৃতস্ত নাম।</p>
+<p>যাত্ত মায়াঃ মায়িনামু বিশ্বম ইস্ব</p>
+<p>(भ পूर्वी: मस् मरू: शृहेराकां ॥" ·<sup id="fnref:p131-1"><a class="footnote-ref" href="#fn:p131-1">1</a></sup></p>
+<p>[ 359 ]</p>
+<p>মায়ী-Magi পঞ্চম অধ্যায়</p>
+<p>‘‘হে জাতবেদ দেব আগে। তুমিই আমের বসতিস্থা। তোমাতেই ভুৱি অমৃত্ত বিদ্যমান রহিয়াছে। হে বন্ধুগণের কুশল পুচ্ছে।! মারি- গণের যে সকল মারা (প্রজ্ঞা) পৃথিবীতে ব্যাপ্ত হইরাছিল তাহা তাহারা তোমাতেই নির্দেশ করিয়াছিল।" ইতিহাসে আমরা দেখিতে পাই চালদীয়গণের পুরোহিত মেজাই বা মায়িগণ অগ্নির উপাসনা করিতেন এবং তাঁহার কুপায় ভূতভবিষ্যৎ জ্ঞান সম্পন্ন ছিলেন এবং অস্তাক্ত আক্ষর্যা ক্রিতে পারিতেন বলিয়া প্রকাশ করিতেন। বেদে উপরিহ্নত ময়ে তাহাই উলিখিত হইয়াছে। পত (Persian), মাধ্য (Mede) এবং মারি (Magi or Chaldean) সম্প্রদার ছাড়া অর্থ্য সম্প माय्रिय यात्र এकটी व्यवास्त्रत्र मन्द्रमाय्रित्र कथा वित्त वहन्द्रत्न छेन्निधिङ হইয়াছে। আমরা ফিনিশীর (Phoenicians) জাতির কথা বলিতেছি। জ্ঞানেন বলিয়াই অগ্নির নাম জাতবেদা: হইয়াছে।'' আবার প্রথমাষ্টক প্রথমাধ্যার প্রথম বর্গে ‘জগ্নিমীড়ে পুরোহিতং হোতারম্ রত্বধাতমন্’’ এই মন্ত্রে অগ্নিকে রত্নধাতম ৰলা হইয়াছে। অতএৰ 'লাতম,' বেদ: রত্নম অস্মাৎ 'যাহা হইতে রত্ন উৎপন্ন হইয়াছে' এই প্রকার ব্যুৎপত্তিও করা যাইতে পারে। নিষণ্ট ২র অধ্যায় ১০ম বর্গে ধন আর্ধ 'বেদস' শব্দের প্রয়োগ আছে।</p>
+<p>ৰধাবঃ--- অল্লের বসতি ছল। ৰধা+ বস্+ কিল্। নিঘট্ ২র অধ্যার ৮ম বর্বে অনব।চক শব্দ তালিকায় 'বধা' শব্দ দৃষ্ট হয়।</p>
+<p>মায়া:--- প্রতা। নিখণ্ট ৩র অধ্যায় ৯ম বর্গে প্রজাবাচি শব্দ তালিকার এই শব্দ मुडे इत् ।</p>
+<p>ইৰ – নিবন্টু ২র অধ্যায় ১৪শ বর্গে পতিকর্মবাচি শব্দ তালিকার 'ইনুতি' শব্দ गुष्टे एव ।</p>
+<p>(1-19)</p>
+<p>[ 350 ] পঞ্চম অধ্যায়</p>
+<p>পণি-পণস্থা-ফিনিশীয় ইংগরা বেদে পণি এবং পণস্থা নামে অভিহিত হইয়াছেন। এই পণি পণস্থা বা কিনিশীয় জাতি যে এককালে প্রবল পরাক্রান্ত ও ঋদ্ধিমান্ ছইয়াছিলেন তাহা ঋগেদ হইতে সমাক প্রতীত হয়। পণিগণ ও অকার আর্য্য সম্পূদায়ের ত্রায় অগ্নির উপাদক ছিলেন। ঝথেন ২য় মণ্ডল ২৪তি স্থক ৬১ এবং ৭ম মন্ত্রে ব্রহ্মণস্পতি দেবের উদ্দেশ্যে ধবি গৃৎসমন ৰণিতেচেন--</p>
+<p>"অভিনক্ষয়ো গুহা হিতং পণীনাম</p>
+<p>তমু পরময় নিধিয় অভি আনশু:।</p>
+<p>विद्याःगः अठिहकान्डा भूनः</p>
+<p>যত পুনরায়ন্ তদাবিশমুদীয়:॥ •</p>
+<p>‘‘ঝতাবান: প্রতিচক্ষাানুতা পুন:</p>
+<p>আ অত: আতত্ত: কবয়: নহম্পথ:।</p>
+<p>তে বাহুভ্যাম ধনিতম অিম্পনি<sup id="fnref:p133-1"><a class="footnote-ref" href="#fn:p133-1">2</a></sup></p>
+<p>পণি-পণস্থা -- ফিনিশীয় পঞ্চম অধ্যায়</p>
+<p>नकिः म चलि चतनम कर्ट्राइम्॥" *</p>
+<p>"চতুর্দ্ধিকে ভ্রনগন্ধীল বিশ্বানগণ পণিদিগের পরমনিধি স্বরূপ বহু- রফিত গুপ্রধর্ম আস্বাদ করিয়াছিলেন। কিন্তু তাহার অসতাতা পরি- দর্শন করিয়া তাহা হইতে প্রত্যাবর্ত্তনপূর্দ্ধক পুনরায় ব্রহ্মণস্পতি দেবকে গ্রহণ করিয়া উদীগ্রমান হইরাছিলেন।</p>
+<p>“সভাসক মনীষিগণ অসতা পরিদর্শন করিয়া তাহা হইতে প্রত্যারত হইয়া পুনরার জ্যোতিশ্বর পন্থা অবলম্বন করিলেন। বাছময় দারা উপলখণ মর্বণোৎপাদিত অগ্নি কি অস্থন্য নয় ? অতএব তাঁহারা সেই অগ্নি পরিত্যাগ করিয়াছিলেন।’ এই মন্ত্রদ্বয় হইতে উপলব্ধি হয় যে পণিগণ অগ্নিপুরা করিতেন কিন্তু দেবযাজি আর্যাগণ যেরপ অরণিকাষ্ঠণম মন্তনে অগ্নি উৎপাদন করিতেন পণিগণ তাহা না করিয়া উপলখণ্ডের সহায়তা গ্রহণ করিতেন। ইতিহাস পাঠে আমরা জানিতে পারি পণিদিগের এই অনিপুরায় শিশুবলি প্রভৃতি অনেক কুক্রিয়ার অভিনয় হইত। এই সকল কুক্রিগাই উপরিগ্নত বেদমন্ত্র ‘অনুতা’ বা অসত্যা- চার বলিয়া স্বীসত হইয়াছে। পণিগণ সমুদ্রবক্ষে অর্ণবপোতারোহণে দেশদেশান্তরে বাণিজ্য করিয়া বেডাইতেন। বানিজ্যপ্রভাবে তাঁহারা</p>
+<p>* ৰতাৰান:--- ৰতং সত্যৰ এৰামত্তীতি। বৈদিকোরম্ প্রয়োগ:। লৌকিকে পঞ্চম অধ্যায</p>
+<p>পণি – পণস্থা – ফিনিশীয় অতুৰ সমুদ্ধিসম্পন্ন হইয়। উঠিয়াছিলেন। বানিজ্যবশত: পণিগণের আভাব ও সমুদ্ধি এবং ধর্ম্মের নামে তাঁহাদের কুল্রিয়া ও কদাচার বৈদিক আর্যাগণ প্রীভির চক্ষে দেখিতেন না। এইজন্ত বেদে আমরা পণিদিগের বিরদ্ধে ভূয়োভুয় অভিযোগ, অভিসম্পাত ও অমঙ্গল কামনা দেখিতে পাই। ঝারদ ৪র্থ মগুল ২৫তি হুক্ত ৭ম মন্ত্রে ঋষি বামদেব বলিডেছেন--</p>
+<p>"ন রেবতা পণিনা স্থ্যমু ইক্র:</p>
+<p>অন্থৰতা স্তৃতপাঃ সংগৃণীতে।” *</p>
+<p>"প্রভাবশালী ইন্দ্র সমূদ্ধিগান কিন্তু মধাক্সিক পণির সহিত সখ্যতা অঙ্গীকার করেন না।" ৫গ মণ্ডল ৩৪শং স্তুত্ত ৭ম মন্ত্রে প্রাজাপত্য সংবরণ ঋষি বলিতেছেন---</p>
+<p>"সমু ঈম্ পণে: অক্তি ভোজনং মুয়ে "</p>
+<p>‘‘পণির ভোজন চৌ:রর উদ্দেশ্তেই ব্যয়িত হয়।’’ ষষ্ঠ মণ্ডল একোনচন্ধারিংশৎ স্তক্ত দিতীয় মন্ত্রে বাইম্পত্য ভরম্বাজ ঋষি বলিতেছেন · अनीन वाहा ि ब्रिशिशाधनिमः"-"इम्रामव वाखाव धांत्राই अगिमिलात्र সহিত যুদ্ধ করিয়াছিলেন।” ঐ মণ্ডলে ৪৪শৎ হুক্ত ২২তি মন্ত্রে বার্ছ- ম্পত্য শংযু ঋষি বলিতেছেন---</p>
+<p>‘‘অরম দেবঃ সহসা জারমানঃ 🗰 রেবতা-ধনশালিনা।</p>
+<p>[ 225 ]</p>
+<p>পণি-পণস্য-ফিনিশীয় পঞ্চম অধ্যায়</p>
+<p>ইক্রেণ যুক্সা পণিমু অন্তভায়ৎ।</p>
+<p>অয়মু স্বগু পিতৃ রাযুধানি</p>
+<p>ইন্ত: অমুষ্ণাৎ অশিবস মারাম ॥' *</p>
+<p>বগৰীধ্যপ্ৰপুত ইন্দুদেৰ ইল্লের সহিত মিলিত হইয়া পণিকে দমন করিয়াছিলেন। তিনি স্বীয় পিতার অস্ত্রাদি স্থন্দরতাবে ক্ষেপণ করিয়া অমঙ্গলকারির চুষ্ট মাধা ধ্বংগ করিলেন।” এই ধবিই পরবর্ত্তি হুক্তে ৩) भ९ माख हेन्द्रात् वटक "तुवुः পंगीनामु"-" भनितन निरुषा दनिया উল্লেখ করিয়াছেন। ১ম মণ্ডল ১৮২তম হুক্তে ৩া মন্ত্রে অখিনধরের উদ্দেশে कारता श्वा वि विटिउ किन-</p>
+<p>‘’কিমত্ত দশ্রা রুণুথ কিমাসাথে</p>
+<p>জনো য: কশ্চিৎ অহবি: মহীয়তে।</p>
+<p>অতিক্রমিষ্টমু জুরতমু পণে রহুমু</p>
+<p>জোতি বিপ্রায় রূণতম বচস্তবে " t<sup id="fnref:p136-1"><a class="footnote-ref" href="#fn:p136-1">3</a></sup></p>
+<p>[ 222 ]</p>
+<p>পণি – পণস্থা – ফিনিশীয় পঞ্চম অধ্যায়</p>
+<p>“হে অখিনযুগল ! আপনারা কি করিতেছেন ? কেন বসিয়া আছেন ? দেখিতেছেন না অণতহবি: ব্যক্তি ঐর্ধর্যালাভ করিতেছে। অতিক্রম করিয়া পণির জীবন হরণ করুন। আপনাদের স্কৃতিকারি ষনীষিকে জ্যোতি: প্রদান করন।" উক্ত ঋষি পরবর্ত্তি ১৮৪ হুক্ত ২র मात वाचिनयूगालत डेप्प्र खा विगिर्डाइन "डेर भगीन रुटम डेमा"- “পণিগণকে সমুদ্র তরজ হারা নাশ করুন।” ৬ট মণ্ডল ১েশং স্তক ১৪শ মন্ত্ৰে গুক্তিখা গুয়ি বলিতেছেন---</p>
+<p>“জহি নি অত্রিণমু পণিমু বুকোহি সং” *</p>
+<p>"भाउछ भनितक कय ककन, त्म निम्हब्र होत्र।" अम मखन ३२8 স্ক্ত ১০ম মন্ত্রে কক্ষীবান ঝিষি বলিতেছেন ‘‘অবুখ্যমানাঃ পণয়: সসন্তঃ’’া --- “পণিরা নিদ্রা যাক, তাহারা যেন জাগরিত না হয়।” এই কথা গ্র বামদের ৪র্থ মণ্ডল ১১শৎ স্থক্ত ৩য় মন্ত্রে বলিয়াছেন-</p>
+<p>“অচিত্রে অন্ত: পণয়: সসন্ত</p>
+<p>অবুধ্যমানা তমসো বি মধ্যে।"</p>
+<p>कामाल - जिहेवः ।</p>
+<p>অহবি:---অকৃতহে।খ:, অব। জিক: ইত্যর্থ: ।</p>
+<p>त्रहोग्राज-महान चर्ना ।</p>
+<p>জুরতম্— জীৰ্ণীকুঙ্কতম্। বিথ্যায়—মেধাৰিলে। নিগণ্টু ৩য় অধ্যায় ১৫শ বৰ্গে মেণাৰিবাচি শব্দ তালিকা দেব।</p>
+<p>व्हछार-- छाउँकादित हेठार्थः।</p>
+<p>🗰 অত্রিশং---শক্রম্। বৃকঃ---চৌরঃ। নিযণ্টু ৩য় অধ্যায় ২৪তি বগে তেল অৰ্থাৎ চৌৱবাচি শব্দ তালিকা দেখ।</p>
+<p>† সমস্ত:--নিজিতা: ।</p>
+<p>[ 220 ]</p>
+<p>পণি-পণস্থা-ফিনিশীয় পঞ্চম অধ্যায়</p>
+<p>"নিরবচ্ছিন অন্ধতমস মধ্যে গণিরা নিন্দা যাক। যেন তাহারা জাগরিত না হয়।" ৬ঠ মগুল ৫০শং হুক্তে পুষণ, দেবতার উদ্দেশ্রে अत्र अतर स्म इरेटि भ्य माख अपि श्रनः श्रनार्ट्रहन "रह रहत অঙ্গশাহাতে পণিগণের হৃনম ছিন্ন ভিন্ন করিয়া দাও।” উক্ত মন্তগুলি हरे. 5 लोहे मजीवमान हव (य व्यानन्यालि व्यन्थी मच्छेमारवज्ञ मास পণিগণের উপরেই যেন দেবযাজি আর্থাগণের আল্রোশ সর্বাপেক্ষা অধিকতর ছিল। পণিগণের বানিজ্য প্রসার এবং সমুদ্রে তাহাদের একাধিপত্য যে এই বিষম আক্রোশের মুনীভূত কারণ ছিল তৎপঞ্চে কোন সন্দেহ নাই। এই কারণেই বছযুগ পরে রম্যক জাতীয়ের সহিত পণিগণের অন্ততম শাখা কার্থেজনগরবাদিগণের সংঘর্ধ উপস্থিত হইয়া ছিল। উহা ইতিহাসে পিউনিক বা পণিক যুদ্ধ নামে অভিহিত হয়। পৰিরা সমুদ্রে প্রভাবশালী হইয়া যে আর্যাগণের চক্ষুঃশুল হইয়াছিলেন তাহা ঝায়দ ৪র্থ মণ্ডল ৩০ শৎ স্তুক ১৮শ মান্ত স্তিত হইয়াছে। ঝাৰি বানদেব এ মন্ত্র ইন্দ্রোদেশ্রে বলিতেছেন "অর্ণাচিত্ররথাছবধী:"--- 'व्यर्गाहिखत्रथग्रगरक वय ककन'। 'वर्षम्' अर्थ ममूख। 'व्यर्गाहिखत्रथ.' অর্থে সমুদ্রগামি বিচিত্র পোতবিশিষ্ট জাতি। ইহা যে পণিদিগের উদ্দেশ্সে বলা হইয়াছে তাগার কোন সংশয় নাই। কিন্তু পণিগণ দেব্যাজি আর্য্যগণের বিশ্বেষের পাত্র হইলেও তাঁহাদিগের মধ্যে কেহ কেহ দেবধানি আর্ধানিগের বন্ধ ছিলেন। ইহার নিদর্শনও আমরা বেদে পাই। ঝারদ ৫ম মগুল ৪১শং স্তক ৯ম মল্লে অতি ঝৰি वनिर्ाष्ट्रन-""अभिणः आश्वाः यकेँठः मतानः"-""अभितिरात्र मरधा ধাঁহার। আমাদিগের বিশ্বস্তা ও বন্ধা তাঁহার। আমাদিগের সহিত পুজা পঞ্চম অধ্যায়</p>
+<p>দেবযালি আর্য,গণের পঞ্চ সম্প্রদায ককন "</p>
+<p>यक्रे गांगरहांगांतित अनमूकांग रहजु 'नह्य' मच्छेतायत्र धवः विक्रह পুদ্ধানুষ্ঠান পদ্ধতি হেতু অন্তর্য্য সম্প্রদায়ের হুষ্টি হইয়াছিল দেব্যাবিদ আর্যাগণের মধ্যে সম্প্রদায় হৃষ্টি তদ্রেপ কোন কারণবশত: হয় নাই। দেবযাজি আর্য্যাগণের মধ্যে সম্প্রদায় বিভাগ অন্ত কারণে হইয়াছিল। দেবধাজি আর্থাগণ আপনাদিগকে ‘পঞ্চজন’ বণিয়া অভিহিত করিতেন ৷ নিষ্ণ্টুর ২য় অধ্যার ৩য় বর্গে মন্যুয়বাচি শব্দ তালিকায় ‘পঞ্চজনা:’ এই পদটী দৃষ্ট হয়। মনুষ্যবাচি ‘পঞ্চজনাঃ’ ইহার সাধারণ লোকিক অর্ধ পঞ্চজন বা পঞ্চ ব্যক্তি। দেবধাজি আর্যাগণ পঞ্চ সম্প্রদায়ে বিভক্ত ছিলেন বলিয়াই আপনাদিগকে 'পঞ্চজনা:' বলিতন ইহা আগরা দেখাইব এবং কি জন্তই বা পঞ্চ সম্প্রদায়ের উদ্ভব হট্যাছিল তাহা বুঝাইতে চেষ্টা করিব। এই বিষয় বুঝাইতে হাল পৌরাণিক যথাতি উপাণ্যানের পুনরুলেখ করা প্রয়োজন। পুরাণে আমরা দেখিতে পাই রালা য্যাতি শুক্রাচার্য্যন্তুছিতা দেব্যাণির পানিগ্রহণ করেন এবং দেব- ষানির সঙ্গে অস্থর কন্তা শগিষ্ঠা তাঁহার দাসী রূপে যযাতির গৃহে প্রবেশ করেন। বাজা যযাতি কালক্রমে শশিষ্ঠার প্রতি আসক হন। শুক্র- কন্তা দেবযানি তাহাতে নিডাস্ত ক্রুরা এবং অ'ভেমানপরবশা হইয়া স্বীয় পিতৃসন্নিধানে যথাতি রাজার এবস্বিধ গর্হিত আচরণের জন্ত অভিযোপ করেন। গুক্রন্চার্য্য চুহিতৃল্বেহপরবশ হইয়া য্যাতির প্রতি অভিসম্পাত করিংলন যে অচিরাৎ তাঁচার দেছে সর্বজন বিগর্হিত জ্বরার অধিঠান হইবে। মহারাজ যযাতির বিষয় বাসনার তথনও তৃপ্তি হয় নাই। ৰৌৰনের ভোগলালগা বহি তথনও তাঁহার হৃদয়ে উদ্দামভাবে জ্বণিতে</p>
+<p>1 320 ]</p>
+<p>পঞ্চ সম্প্রদায়-যযাতি উপাধানি পঞ্চম অধ্যায় ছিল। বার্ধকোর সকল আলাহারি শমদম প্রসূত স্থাীতল: শান্তিবারির কথা ভ্রমেও তাঁহার করনা পথে আদে নাই। দৈত্য গুরুর বজুনির্ঘাত বাণী শ্রবণ করিয়া রাজা যযাতি মন্মাছত হইলেন। আনেক অন্থনয পিনয়ের পর শুক্রাচার্য্য কথঞিৎ প্রসন্ন হইয়া তাঁহার অভিসম্পাত বাণির এই মাত্র খতিপ্রসব করিলেন যে যদি তাঁহার পঞ্চ পুত্র মহ তুর্বশ অনু জত্য এবং পুরু ইহাদের মধ্যে কেহ তাঁহার বার্দ্ধকাভার লইতে প্রস্তুত ? হয় তাহা হইলে সেই পুত্রের দেহে জ্বরা সংক্রামিত করিয়া রাজা যযাতি পুনর্যোবন লাভ করিতে সমর্থ হইবেন। রাজা একে একে তাঁহার পুত্র যতু ভূর্বশ অনু ও চেন্ছার নিকট স্বীয় অকালবার্দ্ধকোর পরিবর্তে ভাহাদের যৌবন বিনিময় যাচঞা করিলেন। কিন্তু ঐ চারি পুত্রের মধ্যে কেছই যৌবনের বিনিমন্নে সকল সৌন্দ্ব্যাপহারি কুৎসিং বার্দ্ধক্য- ভার লইতে সন্মত হইল না। অবশেষে মহারাজ য্যাতি অনত্যোপায় ্ হইঃ। প্রিয়তম কনিষ্ঠ পুত্র পুরুর শরণাপন্ন হইলেন। পিতৃপ্রসাদের নিকট যৌবনের অচিরস্থারি সৌন্দর্ঘা, আকাজ্যা তৃস্তির ক্ষণিক হথ ভলিমান পুত্রের নিকট অতি তুদ্ধ বিড়ম্বনা মাত্র বিবেচিত হইল। পিতৃভক্তির বেদিকায় এরপ জ্বলন্ত আস্মোৎসর্গের দৃষ্টান্ড অতি থিরল। পিতৃণত্য পালনাধ চহুদদশবর্ষের জন্ত শ্রীরামচন্দ্রের বনগমনে পুরাণ পিতৃ- ভক্তির আর একটা অতুননার চিত্র অঙ্কিত করেন। কিন্তু একত্র স্থাপিত হইলে প্রথম আদলের নিকট দ্বিতাঁর আদর্শ বান হইয়া যায়। ষিত্রীয় আদর্শে দেশভ্রমণগ্রনিত আনন্দ আছে, নৈসর্গিক শোভাদর্শন জনিত প্রীতি আছে. প্রেমের লিগ্ধ শাঁতণ ছায়া আছে, সৌলার ও দৈত্রীর অবগন্ধন আছে, শত্রুণমনের উৎসাহ আছে, স্বল্প লাণগমে</p>
+<p>528 1</p>
+<p>পঞ্চ সম্প্রদায়—যযাতি উপাধানে পঞ্চম অধ্যায় রাজালান্ডের আশ। আছে। অপর আদর্শে আছে কেবল নিরানন্দ নিরুৎসাহ সর্বাজন বিগর্হিত কুৎসিত বার্দ্ধক্যভার স্বেচ্ছার গ্রহণ করিয়া পিতদৈবত পুত্রের পিতৃপ্রসাদের ধ্রুবতারার দিকে দৃষ্টি করিয়া স্থিরণক্ষা নিল্চেষ্টভাবে পিতার আতৃপ্রিকান অবস্থান। ধরু পিতৃভক্ত পুত্র ! ধরু পুরাণ ! এই আথ্যান্নিকার পুরাণ যে কেবল পিতৃভক্তির একটা অনতি- ক্রমণীয় আদর্শের হুটি করিয়াছেন তাহা নহে। ইহাতে আধ্যগণের জাতীয় ইতিহাসের একটী অঙ্ক অতি নিপুনভাবে স্থদক চিত্রকর দ্বারা চিঞিত হইয়াছে। সকলেই জানেন চলচ্ছক্তিরাহিত্য, গমনে অরতি, একস্থানে অবস্থান প্রিয়তা ইহাই বাদ্ধক্য বা স্থবিরম্বের প্রথম ও প্রধান লক্ষণ। চঞ্চলতা এবং গতিপ্রিয়তাই যৌবনের স্বভাব। যৌবন ও স্ববিরত্বের এই চুইটী ধর্ম্ম মনে রাখিলেই বযাতি আধ্যায়িকার এই অংশ অতি সরন ও স্বথবোধ্য হইয়া উঠিবে। যথাতির এই স্থবিরত প্রাপ্তি এবং পুনযোঁবন লাভ বর্ণনাম যাযাবর যুগ এবং স্থিতিলীল কৃষিযুগ এই উভয়ের মধাবর্ত্তি 'গন্ধিযুগ' পৌরাণিক ভাষায় বিরৃত হইয়াছে। পূর্ব্বা- ধায়ে বলিয়াছি নিরস্তর পর্য্যটন ক্লেশ এবং জীবিকার অনিশ্চয়তা নিবন্ধন ক্রমশঃ যাযাবর যুগ অন্তর্হিত হইরা স্থিতিশীল কৃষিযুগ প্রবর্ত্তিত इरेग्नाइन। किन्छ এই युगान्डत्र चटेना अक्तित्न वा ट्ठां रहत्र नाई। মধ্যে বছকাল অভিবাহিত হয়। এই মধ্যবর্ত্তিকালকে আমরা সন্ধিযুগ নামে অভিহিত করিয়াছি। এই সন্ধিযুগে যাযাবরগণ স্থায়ি আবসথ নির্দ্মানপূর্ব্বক জীবিকার এখান উপায় স্বরূপে কৃষিধর্ম্ম অবলম্বন করিতে আরস্ত করিলেন। ইহাই য্যাতির স্থবিরত্ব। পুর্ব্বেই দেখাইয়াছি ষয়াতি শব্দ গতিবাচি ‘যা’ ধাতুর বীষ্পাত্মক রূপ মাত্র এবং ঐ শব্দের</p>
+<p>[ 454 ]</p>
+<p>পঞ্চ সম্প দায়-যযাতি উপাধ্যান পঞ্চম অধ্যায উপাদানে যায়াবর যুগের বিশিষ্ট ধর্ম্ম গতিশীলতার অভিযাক্তি স্পষ্ট মড়িত রহিয়াছে। গতিই যৌবনের ধর্ম, একস্থানে অবস্থিতিই স্থবিরত্বের লক্ষণ। অভগ্র ধায়াবর ধর্ম পরিত্যাগ করিয়া স্থিতিশীলতা অবলন্থন করাই পৌরাণিক ভাষায় যৌবনের পরিবর্ত্তে যযাতির স্থবিরত লাভ ৰণিরা বর্ণিত হইয়াছে। যাযাবর আধ্যগণ সন্ধিযুগে স্থায়ি আবসণ নিশ্মান করিয়া কৃষিধর্ম অবগত্বন করিলেন বটে কিন্তু যাযাবর যুগের মায়া বিস্তুত হইতে পারিলেন না। যাযাবর যুগের সেই মুক্ত স্বাধীন देर्वाइ को राम के पा रा के मान मुख्य जरत के रा के रा के रा के रा के रा के रा के रा के रा के रा के रा के रा के र আহুল হইয়া উঠিত। ইহাই পৌরাণিক আখ্যায়িকায় যযাতির পুন- ধিবিন লাভের জন্স ব্যাকুলতা বলিয়া বর্ণিত হইয়াছে। কালের এমনই প্রভাব যে উহার মধ্য দিয়া দেখিলে অতীতের কোন দোষই দৃষ্ট হয় না --- অতীত স্থবর্ণমণ্ডিত ছইয়া যায়। আর্ঘাগণ ‘সন্ধিযুগে’ প্রবেশ করিয়া যাযাবর জীবনের পর্য্যটন ক্লেশ এবং উপজীবিকার অনিশ্চয়তা হেতু নিডা মানসিক উধেগের কথা বিশ্বত হইলেন। ‘সন্ধিযুগে’ দন্য এবং রাক্ষগগণ হইতে তাঁহাদের স্থায়ি আবসধ রক্ষা করিবার জন্ত আর্যাগণকে ষে বিশেষ কণ্ট পাইতে হুইত তাহা পুর্বাধ্যায়ে গৃহবাচি চুরোণ শব্দ পর্যালোচনার সময় দেখাইয়াছি। ইহাও সন্ধিযুগে আর্য্যগণের ষাযাবর জীবনের স্মৃতিতে মাধুষ্য ঢালিয়া দিয়াছিল। এই জন্তুই সন্ধিযুগেই ात्रवर्षा क वार्ष अलंद गर्था व्यत्तरक भूनतां ग्र गांवांवत वृष्ठि श्रेरंग करतन । ইহাই পৌরাণিক আধ্যান্বিকার ভাষার যযাতির পুনর্যে বিন লাও। মাঁহারা স্থিতিশীল কৃষিবৃত্তি জীবিকার প্রধান উপায় বরুপে অবলম্বন পুর্বক স্থায়ি আবদথ নির্দ্ধান করিয়া ব্রহিয়া গেলেন তাঁহারা 'পুরু' নামে</p>
+<p>[ 320 ]</p>
+<p>যত্ত্ব শ-অন্থ-ফ্রন্থা - পুরু পঞ্চম অধ্যায় বিখ্যাত হইলেন। ইহাই পৌরাণিক আখ্যায়িকায় পুরুর ত্ববিরত্ব গ্রহণ বলিয়া বর্ণিত হইয়াছে। এইথানে দেবধাজি আধ্যগণের ষণ্যে সম্প্রদায় স্ঠির স্ত্রপাত হইন।</p>
+<p>আসরা নিঘণ্টুর ২য় অধ্যায় ৩য় বর্গে মন্যুয়বাচি শব্ব তালিকার 'ষদবঃ' 'তুর্বশাঃ' 'অনবঃ' 'দ্রুহার্য:' এবং 'পুরবঃ' এই পাঁচটী পদ পাই। এই সকল পদ বগাক্রমে যহ তুর্বশ অন্থ ফ্রেন্ড্য এবং পুরু শব্দের বহুবচনে দিহ্ন হয়। অতএব যহ প্রভৃতি শব্দ যে সাধারণ মহুয্যবাচি তৎপক্ষে সন্দেহ নাই। সাধারণ মনুষ্যবাচি অর্থে বেদে ঐ সকল শব্দের প্রয়োগ হইয়াছে। তবে উক্ত শব্দগুলি যে দেবযাক্সি আর্থাগণের ভিন্ন ভিন্ন সম্প্রদায়কে বুঝাইতেছে বেদ হইতেই তাহার স্পষ্ট উপলব্ধি হয়। अध्यम 8 र्थ मखन अम्बर रुक &gt;म मछ अपि रामरमव मारां पुवियोत्र উদ্দেশ্যে বনিতেছেন-</p>
+<p>“উতো হি বাম্ দাত্রা সন্তি পূর্বা</p>
+<p>যা পুরুভ্য: ত্রসদস্থা: নিতোশে।</p>
+<p>কেত্রাসাম্ দদথু রুর্বরাসাম্</p>
+<p>ঘনমু দস্থাতাঃ অভিভৃতি মুগ্রম্ ॥" *</p>
+<p>‘হে দ্যাবাপৃথিৱী ! অস্যমান দন্ত্যগণের নিধনে দন্তাগণকে পুন:<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">4</a></sup></p>
+<p>[ 322 ]</p>
+<p>यर-जूरम--जुर-मुक्--भूक পঞ্চন অধ্যায় পুন: বোরভররপে পরাজিত করিয়া পুরাকালে পুরুলিগকে যে সকল উব্বর ক্ষেত্র প্রদান করিয়াছিলেন তাহা এখনও বর্ত্তমান রহিয়াছে।" 'मञ्चाग्रेवर्क পরাজয় করিয়া পুরুগণের উর্বার ক্ষেত্রলাভ' ইহা ঘারা ম্পষ্ট था ठी ठ हब (य भूक बारे गर्म थायेग शाधिजात कृषित्र वि वरणघन कतिशा' ছিলেন। ক্রমশ: অন্ত দেবা, জি আগাগণ যাযাবর বুত্তি পরিতাগ করিয়া পুরুদিগের ক্রায় স্থ:বিভাবে রুযিরুত্তি অৰণন্থন করিতে আরস্ত कतिराग । कानज्जम এই अकाद्र मिरुवाकि आधाशलत मधा शक সম্পূৰায়ের হৃষ্ট হইন। পুৰুগণের পর ষত এবং তুর্বশঙ্গণ তায়িতাৰে কৃষিরুত্তি অবলম্বন করেন। ইহার নিদর্শন আমরা ঝরেদে পাই। বছ এবং তর্বশগণের প্রতি পুরুগণের সহাত্তুতি ও প্রীতি এবং তাহাদিগকে ম্বপঞ্চে থানিবার জন্ত আহ্বান ও দেবতাদিগের নিকট প্রার্থনা বেলে बहुछल लिभिवह इहेग्राइ। हर्ष मधन ०० मर रुक ३१म धवः ३४म মন্ত্র ধাবি নামনের বলিতেছেন-</p>
+<p>'উ 5 ত্যা তুর্বশাষদু মহাতারা শচীপতি:।</p>
+<p>ইত্ৰ বিৰান অপাৱমৎ।</p>
+<p>“উত ত্যা সদা: আর্থা: সরয়ো: ইব্র পারত:।</p>
+<p>वर्नाटिवरूश वधीः ॥" *</p>
+<p>"তুর্বন এবং ষহু মাতক না হইলেও বিদান শচীপতি ইঞ্চ তাঁহা-<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">5</a></sup></p>
+<p>1 300 ]</p>
+<p>যহ-তুর্ব শ - অনু - ফ্রা - পুরু পঞ্চম অধ্যায দিগকে উদ্ধার করিয়াচিলেন।</p>
+<p>“ধাধাবর হইলেও তাঁহারা সন্ত্র আর্ঘ। হে ইস্ত ভাহাদিগকে পার करून এবং অগीठिजत्रथ (अर्थार পণিগণ) গণকে বধ कक्नन।" এই শেবোক মন্ন হইতে প্রতীত হয় যে বহু এবং তর্বশগণ কিছকালের অক্স পণিদিগের পক অবগন্ধন করিয়াছিলেন। এইজরই বোধ হয় ধরি भूरमया २ग्र मखन २८ जि मुल्ल पुरसाक उ ७ विवर १म मास वनिशाहन "চ হুর্দ্দিকে ভ্রমন কারি বিশ্বানগণ পণিদিগের যতুরক্ষিত গুপুধর্ম আস্থাদ করিয়াছিলেন ! কিন্তু তাহার জনারতা এবং অসত্যতা পরিদর্শন করিয়া প্রবার বন্ধাস্পতি দেবকে গ্রহণ ও সভ্যপথে প্রত্যাবর্তন করেন।" পুরুগণ ছারিভাবে রুষিবৃত্তি অবলম্বন করিলে পর যাযাবরবৃত্তি অন্তান্ত দেবগাদি আর্থ্যগণ তাঁহাদিগকে পরিত্যাগ করিয়া দুরদেশে গমন করেন। ষহ এবং ভুর্বশগণই মর্বাপ্রথম দূরদেশ হইতে প্রত্যাগমনপূর্বক পুরুগণের সহিত মিলিত হন এবং ধাষাবরধর্ম পরিত্যাগ করিগা প্রকলিগের ভাষ श्वांत्रि कृषित्र खि खवनधन करतन । वाई आठा भःयू स्रवि के मलुन हरमद হুক্তে ১ম মন্ত্ৰে বলিতেছেন -</p>
+<p>“ৰ আনয়ৎ পরাবতঃ জ্নীতী তুর্বশম্ যচুম।</p>
+<p>हेत: म (ना यूवां मर्शा ॥" *</p>
+<p>"আমাদের পরম বন্ধু নিত্য যৌবনশালী ইক্স স্থনীতি ভূর্বশ এবং ৰহকে দূরদেশ হইতে আনরন করিয়াছেন।’’ বেরণ উপরিধত মন্ত্র-ু গুলিতে যহু ও ভূর্বশগণের প্রতি প্রীতি ও সংগ দ্যোতিত ১ইতেছে<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">6</a></sup></p>
+<p>[ 205 ]</p>
+<p>যহ — তুর্ব শ — অনু — দ্রন্থা — পুরু পঞ্চম অধ্যায় সেইরপ খনেক মন্ত্র আছে যাহা হইতে অরু ও ক্রন্ত্র সম্পুদারগণের সহিত তুর্বশ ও যহগণের প্রণধ ও সন্তাব স্তিত হয়। ধাথের ৭ম মণ্ডল ১৮শ হু জ ৬ ঠ মন্ত্রে বশিষ্ঠ গবি বলিতেছেন-</p>
+<p>"পুরোডা: ইৎ ভুর্বশ: যক্ষ হাসীৎ</p>
+<p>রায়ে মৎস্থান: নিশিতা অপীৰ</p>
+<p>कहिः हजुः छगरः छहार्म्ह</p>
+<p>गवा गवाइम् य ठद्र विषुटाः "</p>
+<p>“তুর্বশগণ পুরোডাশ থারা যজ্ঞ করিয়াছিলেন। তাঁহারা উগ্র इहेरान वेर्वा मालिए क्यामान हहेएलन । एए वर क्रांग उंहा- দের কণা ভাবণ করিতেন। সগাই সধাকে বিপদ হইতে উদ্ধার করেন।" ত্বশ এবং জন্ডাপ পের মধ্যে যে সম্প্রীতি ছিল এবং তাঁহারা যে পরম্পরের মতাবলম্বী ধইয়া চলিতেন তাহা এই মন্ত্ৰ হুইতে ম্পষ্ট উপনৱি হয়। ঐ হুক্তের ১৪শ মন্ত্র ধবি বলিতেছেন-</p>
+<p>"निगवारः वनरः क्रश्रत"<sup id="fnref:p146-1"><a class="footnote-ref" href="#fn:p146-1">7</a></sup></p>
+<p>1 :02 ] পঞ্চম অধ্যায়</p>
+<p>विश्वा हेद हेलाछ बीर्या कुर्डानि " *</p>
+<p>"পৃথিবী বিষয়াভিলাষী অন্থ এবং ক্রস্থদিগের ৩৬০০০৬৬ জন বীর নিস্তানেবার জনাপনোদন করিডেছিলেন। তাঁহারা ইব্রদেবের বীর্যা- প্রস্ত কার্যাকলাপের পুরা করিয়াছিলেন।"</p>
+<p>উপরিগ্বত বেদমন্ত্রগুলি হইতে ম্পষ্ট বুঝা যায় যত্ত তুর্বশ অনু জ্রন্থা এবং পুরু এই কয়টী শক্ষ ব্যক্তিবিশেষ বাচকত্ব প্রচলিত হয় নাই। উপরোক্ত মন্ত্র গুলিতে এবং বেদের অক্তান্ত স্থলেও ঐ সকল শন্দ মনুষ্য- সামাগ্রবাচকত্বে প্রযুক্ত হইয়াছে। মহামৃতি যাস্কের নিম্বণ্টু গ্রন্থেও মন্থ্যবাচি শব্দতালিকায় ঐ সকল শব্দ নিবন্ধ হইয়াছে। কিন্তু উদ্ধৃত মন্ত্রজল হইতে ইহাও স্পষ্ট প্রতীত হয় যে এ সকল শব্দ আর্যাগণের দেবযানি পঞ্চ সম্প্রদায় বাচকত্বে প্রযুক্ত হইত।</p>
+<p>একাপে দেখা যাক ঐ সকল শব্দের কি অভিব্যক্তি ছিল, কোন ভাবের অঙ্কনে অঙ্কিত হই হা এ সকল শব্দের স্থি হই য়াছিল। ‘পুরু’ শন্ধ ‘পুরু’ বা ‘পৃ’ ধাতু হইতে নিষ্পন্ন। ‘পুরু’ বা ‘পৃ’ ধাতু আবার এकটी रोगिक शर्ड। देहा भानन वा ब्रक्रगवाहि 'भा' शाजु धवः गडि ৰা প্ৰান্তিবাচি 'ৰ' ধাতুর সমবায়ে গঠিত হইয়াছে। অতএব 'যাহারা পानन त्रकन वा भूषि आंध दभ' वह अण्टियांक 'भूक' मार्कत छेशामारन জড়িত রহিয়াছে। পুর্বোদ্ধ ত ৪র্থ মণ্ডল ৩৮শৎ স্তল ১ম মন্ত্র হাতে<sup id="fnref:p147-1"><a class="footnote-ref" href="#fn:p147-1">8</a></sup></p>
+<p>[ 500 ]</p>
+<p>যত্র-তুর'শ- জমু- দ্র হা- পুরু পঞ্চম তথ্যায় জানরা দেবাইয়াছি পুরুরাই সর্বপ্রেথম দন্ডাগণকে অভিভুত করিয়া উর্দার ক্ষেত্রস≠ল লাভ করেন। এবং তাহারাই সর্বাপ্রথম খ্রিটিণল क्वियुन अवर्तिंड कतिराहित्नन। এই विषधे भूतात यथा ि इदंटा পুরুকর্ত্তক স্থবিরম্বলাভচ্ছলে বর্ণিত হইয়াছে। 'যদু'গণ সর্মপ্রথম পুরগণের পদা স অনুসরণ করিতে 'যতমান' হন। এই মতা bটার্থক 'যত' ধাতু হইতে ভাষাদের 'যন্থ' এই নামীকরণ হইয়াছিল। আবার 'তুর্বশ'গণ তদ্বিষয়ে 'সত্তর' ২ইয়াছিলেন এইজন্ত 'ত্তরা' বাচি 'তুর্' শব্দ হুইতে 'তুর্বশ'গণের নামীকরণ ছইয়াছিল। পুরুষত এবং ভুর্বশগণের 'পশ্চাৎ' 'অন্মু'গণ যাযাবর ধর্ম পরিত্যাগ করিয়া স্থিতিশীল কৃষিবৃত্তি অবলম্বন করিয়াছিলেন। এইজক্তই তাঁহাদের 'অমু' এই নামীকরণ হয়। 'পশ্চাৎ' এবং 'সাদৃশ্চ' অর্ধে অন্থ শক্ষের প্রয়োগ প্রসিদ্ধ। • দেবযাজি আর্ধাদিগের মধ্যে জ্রতারাই শেষ পর্যন্ত যাগাবরবুত্তি পরিত্যাগ कात्रन नाहे। এই बज़हे (माहराहि 'कह' थांड हरे ड डाहापत 'कहा' এই নামীকরণ হয়।</p>
+<p>এতএব দেখা গেল ঋথেদে প্রধানত: সপ্ত সম্প্রদায়ের কথা উলিখিত আছে। এই বিষয় ঋগ্ৰেদে বছস্থলে বছতাবে বর্ণিত হইয়াছে। বিষ্তু আর্থাদিগের মধ্যে সম্প্রদায় বিভাগ ও তাঁহাদের যাযাবর বুন্তি পরিত্যাগ এবং হিতিশাল কৃষিবৃতি গ্রহণ যে বৈদিকযুগের বছপুর্বে সম্পাদিত হইয়াছিল তাহাতে অনুমাত্র সন্দেহ নাই। বেদে ঐ সকল বিষয়ের উল্লেখ স্থুদুর অতীতের ধ্বনিগাত্র। কিন্তু তথনও উহা মরণাতীত বিষয়বাচৰতে পর্যাবনিত হইয়া পৌরাণিক আখ্যায়িকার উপাদানতে</p>
+<p>‘পশ্চাৎ সাদৃষ্ঠযোৱন্থ’’ ইত্যমরঃ।</p>
+<p>যহ-তুর্বশ-অন্থ-দ্রছা-পুরু পঞ্চম অধ্যায় পরিকলিত হয় নাই। এ সকগ বিষয় যে বৈদিক যুগের বহুপুর্বে সংষ্টিত হই য়াছিল তাহ। নিয়লিখিত বেদমন্ত্র হইতে লাই প্রতীত হয়। अध्यत २म मखन २७८टम शुरु हर्ष माझ अपि मोर्च जमाः वलिख्हिन-</p>
+<p>"কো দদর্শ প্রথময় জায়মানম</p>
+<p>অন্থস্য যদনস্থা বিভর্তি।</p>
+<p>ভূমা: অহু: অহগাত্মা কৃত্বিং</p>
+<p>को विद्यारम् उनगार अहे (मटर ""</p>
+<p>“কে যাযাবরগণের প্রথম উৎপত্তি দেখিয়াছিল ? দ্বিতিশীলগণ যে কোন সময় ছইতে ভূমি মারা তাঁহাদের দেহ প্রাণ ও রক্তের পরিপুষ্টি করিতে আরম্ভ করিলেন তাখাই বা কে দেখিয়াছিল ? বিদান ব্যক্তির নিকট কে এই বিষয় জিন্তাসা করিতে গিয়াছে ?’ এই ঋষির সময় দেবহাজি আর্য্যগণের ভিন্টী মাত্র সম্প্রদায় স্থিতিশীল কুষিবুত্তি অবলন্থন করিয়াছিলেন। তখনও অর এবং ত্রুত্য গণ অপর সম্প্রদায়ত্ররে পৃদার অহসরণ করেন নাই। এই বিষয় উদ্দেশ করিয়াই ধবি উক্ত হুক্তের ১ম মন্ত্রে বলিবেছেন-</p>
+<p>এছৰওম্—ন ছীয়তে যন্মিন্ তৎ অছন্ যাবাবয় ঃম্ ইতার্থ ডঃ বিদ্যতে অন্ত रेडि अहन्।न, यायावत्रः जम्।</p>
+<p>ভুষ্যা:--কেত্রকর্ষণাৎ ইত্যর্থ:। এবং পরতাপি অটবাম,। পঞ্চম অধ্যায়</p>
+<p>मले मखेषांग</p>
+<p>"ৰন্ত ত্ৰাতা মধাম: অন্তি অগা:</p>
+<p>তৃতীয়ো বাঙা ছতপৃষ্ঠ: অন্ত।" •</p>
+<p>"আকাশন্যাপি মেশ্ব ইহাদের মধ্যম এবং বারিবাহ ইহাদের তৃতীয় পাগরিতা।" তিন সম্প্রারের দৈবমাড়ক ক্রুবির্ভিই যে এই মল্লের षठिगुङि छाहार्ड भाद लान मत्मर नाहे। এरे मर्डरे धरि বলিতেছেন---</p>
+<p>“ৰুত্তাপশ্ৰম বিশ্পতিম দপ্ত পূত্ৰম।”</p>
+<p>"ইহাদের মধ্যদিরাই আমি সপ্ত পুত্র মানবরাটুকে অবলোকন করিতেছি।" 'সপ্ত পুত্র' ইহা বারা সপ্ত সম্প্রদায় স্চিত হইতেছে। উপরিগ্নত হক্তের ২য় এবং ৩য় মন্ত্রদর এইরপ--</p>
+<p>गर्थ र्बेडि रेभम वक्ठकम्</p>
+<p>এক: অব: বহতি সপ্ত নাম।</p>
+<p>তিনাতি চক্রম অলরম অনর্বম</p>
+<p>যতেমা বিশ্ব। তুবনাধি তষ্থ: ॥ *</p>
+<p>"हेमम् द्रथम् अधि य मक्ष एछः</p>
+<p>সপ্ত চক্ৰম সপ্ত বহন্তি অশাঃ<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">9</a></sup></p>
+<p>5.00 1 পঞ্চম অপার্য</p>
+<p>সপ্ত সপ্রদায়</p>
+<p>গপ্ত স্বসার: অভিসংনবন্তে</p>
+<p>যৱ গৰাম্ নিহিতা সপ্ত নাম ॥” *</p>
+<p>“সেই সপ্ত জন এক চক্র বিশিষ্ট রথ ব্যবহার করিতেন। একটা মাত্র অর্থ সেই সপ্ত জনকে বহন করিত। সেই চক্রের অজর এবং অনর্ব তিনটা নাতি ছিল যাহার উপর নিশিল ভুবন প্রতিষ্ঠিত হইয়া চিল।</p>
+<p>'সপ্ত জন এই যে রথে অধিষ্ঠিত হইয়াছিলেন পরে তাহা সপ্ত চক্তে পরিণত হইন। এবং সপ্ত অখ তাহা বহন করিয়াছিল। সপ্ত ভগিনী ভাহাদের চরণে প্রণতা হইলেন। এবং ভূমিতাগের সপ্ত নামীকরণ हरेन।" এই মন্ত্র দেশ দায়ের প্রাথমিক এক জাবস্থিতি এবং পরে পরস্পরের বিচ্ছেদ এবং ভিন্ন ভিন্ন দেশে পদন বর্ণিত হইয়াছে। 'সপ্ত ভলিনী তাঁহাদের চরণে প্রণতা হইলেন' ইহার অর্থ সপ্ত প্রদেশ তাহাদের বশীভূত হইল, সপ্ত সম্পুদারের প্রত্যেকে এক একটা आमाल अधी बत्र इहेलन। এই अर्थ यख गराम निहि छा गरा नाम'-- 'বেধানে ভূমিখণ্ড সকলের সপ্ত নামীকরণ হইল'-এই শেষ চরণে বিশেষ পরিক্ট হইয়া উঠিয়াছে। প্রথমে একাখবাহিত একচক্র রথে সপ্ত জনের অগস্থিতি এবং পরে সপ্তাখণাহিত সপ্ত চক্রে তাঁহাদিগের अधिष्ठान हेहा इन्द्रां मर्थ मम्भु मार्यत्र आगमिक धकढावशान धरन शद বিচ্চেদ ও বিভিন্ন দেশে গমন ষ্ঠচিত হইয়াছে। 'চক্রের অজর এবং</p>
+<p>জতিসংনবস্তে -- অতি সমগ্রৎ সংনবস্তে প্রণমন্তি।</p>
+<p>গৰাম--ভূমিগঙানাম,</p>
+<p>[ 100 ]</p>
+<p>দেবযাজি আর্য্যগণের ক্রমিক কুষিবুতি পঞ্চম অধ্যায় অনর্ব তিনটা নাতি ছিল’ ইহা দারা সম্প্রদায়ত্রদের স্থিতিশীল ক্রষির্ত্তি হুচিত হইতেছে। ‘অনৰ্ব’ শব্দ ‘অনরু’ শব্দের আকার ভেদ মাত্র। ‘মনরু’ শব্দে যাহারা ‘অরু’ অর্থাৎ যাযাবর নহে এই অভিব্যক্তি নিহিত রহিয়াছে। 'অরু' অর্থাৎ যাযাবরপণের নেতা এই অর্থে আমরা ইন্দ্রের উদ্দেশ্রে 'অরুণী' শব্দের প্রয়োগ পুর্বে পাইয়াছি। স্থিতিমীল কৃষিবৃত্তি- লম মনের উপরই যে নিখিল ভূবন প্রতিষ্ঠিত ইংগই প্রথম মন্তের শেষ চরণে উক্ত হইয়াছে।</p>
+<p>দেবধাজি আর্য্যপণ বে একে একে সম্প্রদায় ক্রমে ক্রমিব্রন্তি অবলম্বন করিয়াছিলেন তাহা নিয়োক ত বেদমন্তগুলি হইতে বুঝা যায়। ঝগ্রেদ ৪র্থ মণ্ডল ৩০শৎ স্তরু ৫ম, ৬ষ্ঠ এবং ৭ম মন্ত্রে ঋতুদেবতাগথের উদ্দেশ্বে ঋষি বানদেব বলিতেছেন -</p>
+<p>“কোষ্ঠ আহ চমসা ধাকরেতি</p>
+<p>ৰনীয়ান ত্রীন করবাগ ইত্যাহ।</p>
+<p>কনিষ্ঠ আহ চহুরঙ্করেতি</p>
+<p>ৎষ্টা ঋভবः তৎ পনয়ৎবচোব: ॥</p>
+<p>"গতামুচ: নর: এবাহি চকু:</p>
+<p>অনু স্বধাং ঝত্ব: জগ্ম: এতান।</p>
+<p>বিভাজমানান চমসা তাহেৰ</p>
+<p>অবেনৎ ওষ্টা চতুর: দদখানু।</p>
+<p>' মাদশদান যৎ অগোহত</p>
+<p>আতিথ্যে রণন্ ঝতবং সসস্ত:।</p>
+<p>হুক্ষেত্রা অন্তথন্ অনয়ন্ত: সিষ্কৃ</p>
+<p>1 300 ]</p>
+<p>দেবযাজি আর্যাগণের ক্রমিক কৃষিহৃতি পঞ্চম অধ্যায়</p>
+<p>धव वा वहिर्हन अवयीः निग्रमांशः ॥" *</p>
+<p>"জোষ্ঠ বলিলেন মেছকে হুই ভাগ কর। কনিয়ান বলিলেন মেঘকে তিনভাগ করিব। কনিষ্ঠ বলিলেন ৪ ভাগ কর। স্বষ্টা ঋতুগণ তোমা- দিগের সেই বাব্যের প্রশংসা করিয়াছিলেন।</p>
+<p>“সত্যই বলিয়াছিলেন। মনুযোৱা এই প্রকারই করিয়া ছিল। পশ্চাৎ ঋতুগণ এই সকল অন্ন প্রাপ্ত হইয়াছিলেন। জাঁহারা দিনের<sup id="fnref:p153-1"><a class="footnote-ref" href="#fn:p153-1">10</a></sup></p>
+<p>[ 502 ]</p>
+<p>দেবযাজি আর্ধাগণের ক্রমিক কৃষি জৈ পঞ্চম অধ্যায় छात्र मोशिमान हुठ्ठेग्ररक रमरवत्र श्रेजीकां कतिरह स्थियाहित्वन ।</p>
+<p>“ইহাদের মাতিথো প্রীত এবং নিদ্রাদ্বারা বিগতরুষ হইয়া ঋতুরা ষাদশাহ অতিক্রম করিলেন। তাঁহারা কেত্র সকল উর্দ্নরা, মরুভূমিতে নদী এবং ওষধির মূলে জল আনম্বন করিয়াছিলেন।”</p>
+<p>এই কয়টী মন্ত্র অনুধাবন করিলে স্পষ্ট প্রতী চ চইবে যে দেবগাল্পি আর্থাগণের চারিটা সম্প্রদায় একে একে কৃষিগুতি অবলম্বন করিয়া ছিলেন। তাঁহাদিগের পঞ্চম বা ফ্রন্থা সম্প্রদায় সম্মশেষে কুষিংতি অবলম্বন করেন। কুষিকার্য্যে সফলতার জন্ত তাঁহারা সেম্বারির অপেক্ষা করিতেন। এইজন্সই চারি সম্প্রদায়ের একে একে ক্ষয়িত্ব অবলম্বনের সঙ্গে সঙ্গেই মেম্বকে একে একে চারি ভাগে বিভাগ করিবার কথা বলা হইয়াছে। কিন্তু ঠাঁহারা কুষিকার্যের সাঞ্চল্যের জন্ম যে অনুক্ষণ দৈবমুখাপেক্ষী হইয় গাৰিতেন তাহা নতে, পুরুষ চারের ও অভিয় লইতেন। স্বচেষ্টায় তাঁহারা মরুত্বলে নগী প্রবাহিত করিয়া অনুর্বার কেত্র সকলকেও শশুসম্পদে ভূষিত করিয়াছিলেন। নিষ্টুর<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">11</a></sup></p>
+<p>বৈদিকতত্ত্বে ভাষাবিজ্ঞান</p>
+<p>ষদ্র অধ্যায</p>
+<p>আৰ্য্যজাতি – যাযাবর যুগ</p>
+<p>অভিযান ও উপনিবেশ 'অধীয়া' মহাদেশ-Asia--'অৰ' শব্দের প্রশংসাবাচকত্বে গেল অভিায়ক্তি-ভাহার হেত্র-মর্ণশার ও আরবস দেশ-বর্ত্তমান দিশর (Egypt) এবং আবিসিনীয় দেশ-মেশরদেশীয় রাজা দল্মেশ यभोग्रा-Europe-कित्रांड-किलांड-किलां- गल-वर्छनि--</p>
+<p><em>Scan pages 127–154 of the <a href="https://archive.org/details/in.ernet.dli.2015.339578">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p131-1">
+<p>वाउरवर:--- वहे मधन ३०म गुरु ३०म माउ खत्रवास वरि এই मास्त्र এहे अल ৰাৎপত্তি করিয়াছেন বধা---''বিখা বেদ জনিমা জাতবেদা:'' ''নিখিল জল্মিগণকে&#160;<a class="footnote-backref" href="#fnref:p131-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-1">
+<p>অভিনকত:---অভি সমন্তাৎ নকন্ত: গচ্ছত:। নিগট ২ হ অধ্যার ১৪শ বর্গে গতিকর্শ্ববাচি শব্দ তালিকার ‘নক্ষতি’ এই পদ দৃষ্ট হর। গুহাহিতম -- গৃঢ়মিতার্থ: । অভি আনগু:--- এভি সমাক্ আনগু: আখাদিতবন্তা। অশ্ ভোজনে ইতি Alcoi: I अठितका--- पृष्ट्रो । अनुठा--- अनुठानि--- अगठानि -- मिथातात्रान् इठार्थः । ९-- ३२ उक्त रेजार्डा देवीयुः-- अकाणमानाः बाह्यम् । তু বতবন্ত:। নিষ্ণ এর অধ্যায় ১০ম বর্গে সভাবাচি শব্দ তালিকার 'ধতম' এই পাদ দৃষ্ট হয়। करनः--- स्थादिनः । मिषण् अब अधाव ३८म वर्त्त स्थाविवाहि मस छानिकान्न 'ক্ৰি' শব্দ দৃষ্ট হয়। भन्नभू- अन्नभ्वीत्रम् । जुडीत स्थारत 'खद्रगा' भरमन्न भर्तारतांड्या स्वयं। শহনুডা--- বজন, অনুর্বতা---অব্যক্তিকেন ইতার্থ:। স্থতপা:--- হ হুষ্ঠ তাপয়তীতি -- মহা প্রভাবশালীত্যর্থঃ। সংগৃণীতে --বীকরে।তি।&#160;<a class="footnote-backref" href="#fnref:p133-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-1">
+<p>महना-वालन। যুজা-সহ। অন্তভায়ৎ---অন্তিত: অকরোৎ। ষস্ত-- হ হষ্ঠ অস্ত কেপয়িত্বা। অমুঞ্চাৎ---সংজহার। অশিবস্তু-অমঙ্গলালরস্ত পণে ব্রিতি শেষ: । মারাং--কুৎসিতাং প্রজাম ।&#160;<a class="footnote-backref" href="#fnref:p136-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>मार्वा-मानानि। पूर्वा-पूर्वम कुर्णान। নিতোশে—নিধনে। ি ঘট ২ গ অধ্যায় ১৯তি বর্গে বধৰুর্গ্রাচি শব্দ তালিকায় 'নিডোশডে' এই পদ দৃষ্ট হয়। क्वामाः छेर्ततामाः---क्वानःम् छेर्ततानाम् हेछि लोकिकः अदागः । অভিভূতিম -- পরালয়ম্।&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-1">
+<p>ত্যা-ত্রো। তাদ শপক বিবচনাত প্রয়োগেংহ্বম্ । चत्राडात्र!--चत्रांड(को । সররো:--- ব্যধানর বৃষ্ঠি ভাগি। ‘হু’ পমনে ইতি থাডোঃ। অগাচিত্রপা – গণিং স ুজেরু চিত্রাঃ রপাঃ বেষাং তে-পগয়ং ইত্যর্থ: ।&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-1">
+<p>পরাবত:--- ছ্রদেশাৎ। নিঘট ু ৩র অধ্যার ২১শ বর্গে দুরবাচি শব্দ তালিকার 'नत्रांवर्छ' अहे भग पृढे हत्र । ষষ্টি শতা স্থুপুঃ ষট সহলা।। षष्ठि वीत्रांगः सथि यहे इत्वायूः&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-1">
+<p>वक्:-- पछाम, कर्छ म, हेछू:। রায়ে- এখ: গ্। নিঘণ্ট ২য় অধ্যায় ১০ম বর্গে ধনবাচি শব্দ তালিকাম 'রাম:' পদ নেখা যায়। মৎস্থাসঃ--- জ্যামানার। ‘মন্’ হর্ষে ইতি ধাতো: । ৰিশিডাঃ--উগাঃ। मा श:-- अन्तः । विष्टाः- विष्यः ।&#160;<a class="footnote-backref" href="#fnref:p146-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-1">
+<p>गबाबः---जाञ्चनः गाः পृथिवीः देख्छत्तः -- भृषिः हिगीववः देठार्थः।</p>
+<p>ছবোষু:--পরিচরণ: কৃতবস্ত:। নিঘন্ট ওয় অধ্যায় ৫ম বর্গে পরিচরণ ত্রিয়াবাচি শন্দ তালিকায় ‘ছবস্থতি’ এই পদ দেখা যায়।&#160;<a class="footnote-backref" href="#fnref:p147-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>ভাসা-পোষক:-'ভ ভ ভি পুষ্টো:' ইতি ধাতো:। অগ্ন:---দেখ:। নিষ্ঠু ১ম অধ্যায় ১০ম বর্গে মেঘবাচি শব্দ তালিকার 'অগ্ন:' এই পদ দৃষ্ট হয়। যুত পৃঠ:--- মেখ:। যুত: জলম পৃঠে যক্ত ইতি। নিঘণ্ট ১ম অধ্যায় ১২শ বর্গে উদৰবাচি শৰ ভালিৰায় ‘যুত’ শল পঠিত হইয়াছে। । अन्देय-- दि उनीनम्। म+अङ्गाय। अङ्गः ⇒. शठिमीनः।&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-1">
+<p>চমণা---বেনে। নিৰ্ট ১ম অধ্যায় ১০ম বৰ্গ মেছবাচি শব্দ তালিকায় 'চমসঃ' এই পদ দৃষ্ট হয়। দাকর---দ্বিভাগং কুরু ইতার্থঃ। ‘কর’ ইতি বৈ দিক প্রয়োগ: ‘কুরু’ ইতি লৌকিক:। পনয়ৎ-- প্রশংসন্তে। নিঘণ্টু তৃতীয় অধ্যায় ১৪শ বর্গে অর্চনা কর্মবাচি শব্ধ তালিকার 'পনস্থতি' এবং পনায়তে এই উভয় পদ দৃষ্ট হয়। ৰধাং----অলম্। নিঘণ্ট ২ অধ্যায় ৭ম বৰ্গে অলবাচি শব্দ তালিকায় 'বধা' শব্দ দেখা যায় ৷ बग्रः--मग्र त्रिणि लो किकः। विजालमानान-- (मालमानान, मीनामानान, । ন্তাহৰ-নি অহা ইৰ-নিঃশেষেণ অহা দিনেন তুল্যম্ জ্বেনৎ---প্রশংসয়াঞ্চকে। নিঘট এর অধ্যায় ১৪শ বর্গে অর্চনা বর্ন্মবাচি শব্দ ডালিকার 'বেনতি' এই পদ দেখা যায়। धानममात - धानमाशनियाणा । অগেহি--অরকরে। बनन- औठः मन्। 'दन्' राष्ट्रद १मराटाः मगार्थकः। সসত:---নিডরাঞ্চকু:। অৱণুন --- অা বন্ ইতি জৌনিকঃ। धन -- मे श्रु शाः।&#160;<a class="footnote-backref" href="#fnref:p153-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>সু অধ্যায় ৩ য় বর্গে মন্যুয়্যবাচি শব্দ তালিকায় ‘রুষ্টন্নঃ’ এবং ‘চর্যনয়ঃ’ এই চুইটী শব্দ দেখিতে পাওয়া যায়। কৃষিধর্ম অবগন্ধন করি। আর্যা- গণ আপনাদিগকে ঐ চুই নামে অভিথিত করিয়া ছিলেন। ঝারেদ ২য় মণ্ডল ২র স্তু ১০ম মন্ত্রে আমরা পাই 'পঞ্চ্যাধ্যু'- 'রুষিধর্মাবলন্দি পঞ্চ সম্প্রদায়’। ৩য় মণ্ডল ৫৩শৎ হুক্ত ১৬শ নন্ত্রে গাই ‘পাক্জন্তা স্থ কৃষ্টিমু'। ইহা হইতে প্রতীত হয় যে সর্দ্রশেষে দ্রুছা সম্প্রদায়ও অপর চারি সপ্রদায়ের তায় কৃষিহুতি অবগন্থন করিয়াছিলেন।&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. চতুর্থ অধ্যায়">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. চতুর্থ অধ্যায়
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. ষষ্ঠ অধ্যায়">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. ষষ্ঠ অধ্যায়
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

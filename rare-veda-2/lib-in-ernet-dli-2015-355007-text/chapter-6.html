@@ -1,0 +1,577 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-355007-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. বেদবাহু নানা আচার - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. বেদবাহু নানা আচার
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Bharater Sanskriti (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভারতের সংস্কৃতি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+সূচা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ভামকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. আর্য ও অনার্য সংস্কৃতির মিলন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. প্রাক্ষোৎপত্তি
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. বেদবাহু নানা আচার
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. বেদবাহু নানা আচার
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 বেদবাহু নানা আচার
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ভক্ত ও ভাগবতদের উদারতা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. পাছড লোহা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. বৌদ্ধ দোহা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ভাগবতদের মত
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. উপনিবং ও সংহিতা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. বৈদিক ও অবৈদিক ধারার যুক্তবেণি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ভারতে মুসলমান-সাধনা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. বাহু আচার ও ভাবভক্তি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. রামানন্দ-ধারায় সমন্বষ্ঠ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. প্রাচীন যুগের সমদৃষ্টি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. সন্তদের মত
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 বেদবাহু নানা আচার
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: বেদবাহু নানা আচার<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 বেদবাহু নানা আচার<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>মনে হয় মাটিতে পোঁতাই ছিল প্রাচীনতম নিয়ম। যেথানে এই অস্থি পোঁতা হত তার নাম শ্মশান। শ্মশান অর্থ যেথানে শ্মা অর্থাৎ শব শুয়ে থাকে ( শ্মান: শবাং শেরতে যত্র)। দাহন্থানও মাশান বলে অভিহিত হল। মাশান এক হিসাবে অতি অপবিত্র, সেখানে চণ্ডালেরই গতিবিধি। হরিশচন্দ্রের সেরা দৃঃথ হল শ্মশান-সেবা। আবার শ্মশান সাধনার স্থান, শিবের ও কালিকার ভূমি, সিদ্ধির পীঠ। পুরাতন-নৃতন নানা ভাবে ঋশানের নানারপ মাহাত্ম্য ও হীনতা।</p>
+<p>বেদবাহ্য নানা আচার</p>
+<p>হিন্দুদের বিবাহ আট রকমের। ত্রাহ্ম, দৈব, আর্য, প্রাজাপত্য, আহুর, গান্ধর্ব, রাক্ষস, পৈশাচ১৫। এর মধ্যে গান্ধর্বই বোধ হয় প্রাচীনতম পদ্ধতি, কারণ বরকন্তার মনের আকর্ষণে এই বিবাহ, তাই পাত্রকে বলে বর অর্থাৎ যাকে বরণ করা হয়েছে। এই আট রকমের বিবাহের মধ্যে ব্রাহ্ম, আর্ধ, দৈব, প্রাজ্ঞাপত্য মনে হয় বৈদিক। আন্তর, পৈশাচ ও রাক্ষস বিবাহ যে অবৈদিক তা নামেই বুঝা যায়। এর মধ্যে বলে-ছলে বিবাহ হল রাক্ষস ও পৈশাচ এবং পয়সা দিয়ে বিবাহ হল আস্থর১৩। এখন তো সমাজে আস্থর বিয়েই চলেছে, মাঝে মাঝে গান্ধর্ববিধি এসে পড়লে আস্থরকে একটু সরে দাঁড়াতে হয়। তবে কিছুদিন পূর্বেও আস্থর বিবাহে কন্তাপক্ষকে পয়সা দিতে হত, এখন দিতে হয় বরপক্ষকে। সেই হিসাবে কন্তার চেম্নে বরের মান্তত। এখন বেড়েছে তাকে দ্রবিড়সংস্কৃতির উপর আর্যসংস্কৃতির জয় বলা যেতে পারত, কিন্তু অধিকাংশ স্থানে বিবাহের লেনদেন ব্যাপারটা বেশি হয়ে থাকে বরপক্ষের মহিলাদেরই নির্দেশে, কাজেই তাই পুরাপুরি আর্যও একে বলা চলে না। আস্থর বিবাহই তো চলেছে, তার মধ্যেই অগ্নি সাক্ষা করে দেবারাধনায় বৈদিক মন্ত্রও উচ্চারিত হচ্ছে।</p>
+<p>অপূর্ব সমন্বয়। এতে যে মন্ত্র অগ্নি ও দেবতার অপমান হচ্ছে সে-কথা ভাববার অবসর কই। তাছাড়া অরপ্রাশন প্রভৃতি কর্মেও অবৈদিক বিস্তর আচার আছে। গর্ভাধান, পুংসবন প্রভৃতি প্রায় অনেক স্থলে এখন দেখাই যায় না। দোল<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">1</a></sup> তুর্গোৎসব পালপার্বণ তো সবই অবৈদিক ব্যাপার। তীর্থব্রতও তাই।</p>
+<p>উপনয়নটা বৈদিক, তান্ত্রিকী দীক্ষাটা অবৈদিক। উপনয়নের সন্ধ্যাগায়ত্রীর সঙ্গে তান্ত্রিকী সন্ধ্যাও করতে হয়। কাজেই আজ আমাদের ধর্মকর্মের মধ্যে অবৈদিক অনেক কিছুই আছে। সৰ্বত্ৰই প্ৰায় অবৈদিক তান্ত্ৰিক প্ৰাক্নতাদি ধর্মের প্রভাব দেখতে পাওয়া যায়। স্বর্গীয় হরপ্রসাদ শান্দ্রী মহাশয় দেখিয়েছেন মহাযান বৌদ্ধধর্মের প্রভাবে আমাদের দিনচর্যাগুলি প্রায় ঠাসা।</p>
+<p>এখনকার হিন্দুদের উপনয়নের সময়ে বা বিবাহাদিতে কালে-ভন্তে বৈদিক গোটা কয়েক মন্ত্র শোনা যায়। পরে দৈনিক জীবনের জন্ত বাকি থাকে গায়ত্রীমন্ত্র বা বড়ো জোর সন্ধ্যা-মন্ত্র। তা ছাড়া দেখা যাচ্ছে আমাদের পূজা-পার্বণ, প্রান্ধ-তর্পণ, ব্রত-উপবাস, ক্লু তপস্থা, তীর্থধর্ম সবই এই সব সে-যুগের প্রাক্নত ধর্মের অবশেষ। যাগযজ্ঞের যায়গায় এখন এদেছে সব দেবদেবীর পূজা। সেই সব দেবতার সঙ্গে দেই যুগের আর্যদের কি কম ঝগড়া গিয়েছে। ভৃগুর বংশ সে যুগে বৈদিক আদর্শের মহাসমর্থক ছিল। তাই শিববিরোধী দক্ষযন্তে ভুগুর উৎসাহ ও পরে দেবান্থচরদের হাতে ভৃগুর বিড়ম্বনা এই তুই কাহিনীই পুরাণ- পাঠক মাত্রই জানেন। বিষ্ণুকে অপমান করবার জন্ম ভুগুই তাঁর বক্ষে করলেন পদাঘাত। সেই ভগুপদটি এখনও বিষ্ণুবক্ষ হতে লুপ্ত হয়নি। ক্রমে ইন্দ্রের ন্থান বিষ্ণুই অধিকার করলেন। তাই অমরকোযে বিষ্ণুর নাম “ইন্দ্রের কনিষ্ঠ বা পরবর্তী”—“উপেন্দ্র ইন্দ্রাবরজ্ঞः”।</p>
+<p>ঋথেদে ‘শিশ্নদেব’ কথাটি একাধিকবার মেলে১৪। আনেকে বলেন এই শিশ্নদেব কথাটিতে লিঙ্গপূজার বা phallic worship-এর কথাই বলা হয়েছে। আর্যেরা শিশ্নদেবকে পছন্দ করেননি। কেউ কেউ বলেন চরিত্রহীন শিশপরায়ণদের নিন্দার কথাই সেখানে হুচিত হয়েছে। পরবর্তী সব পুরাণের আখ্যান দেখলে লিঙ্গপূঁজার সঙ্গে বৈদিক ধর্মের বিরোধটি বেশ ভালো করে চোখে না পডে যায় না।</p>
+<p>বামনপুরাণে দেখতে পাই তপঃক্লিষ্ট মুনিদের আশ্রমে নগ্নবেশে বনমালা</p>
+<p>তান্ বিলোক্য ততো দেবো নগ্নঃ সর্বাঙ্গস্থলার:।</p>
+<p>বনমালাকৃতাপীড়ো যুবা ভিক্ষাকপালভৃৎ ।--বামনপুরাণ, ৪৩, ৫৭</p>
+<p>মুনিপত্নীরা সর্বাঙ্গস্থন্দর যুবা নগ্ন মাল্যধারী শিবকে দেখে মোহিত হয়ে সভ্যতার সব সীমা লজ্যন করলেন ১৫। মুনিরা আপন আশ্রমেই নিজ নারীদের এরপ ক্ষোভ দেখে কাঠপাথর নিয়ে “মার মার” করে আক্রমণ করলেন।</p>
+<p>ক্ষোভং বিলোকা মূনর আগ্রমে তু স্বযোষিতাম্।</p>
+<p>হন্ততামিতি সম্ভায় কাষ্ঠপাৰাণপাণয়: ।--- এ, १० সকলে মিলে শিবের অঙ্গচ্ছেদ করে তবে তাঁকে ছাড়লেন ১ । কিন্তু পরে মুনিদের মনে ভয় হল, এবং অবশেষে মুনিপত্নীদের একাস্ত অভিলষিত শিবলিঙ্গ- পূজাই প্রবৃতিত হল "। বহু পুরাণে এই কথা নানা আকারে আছে, সব যদি লেখা যায় তবে ধৈষ ধরে কেউ পড়তে পারবেন না। কুর্মপুরাণ উপরিভাগে আছে যে নারীবেশধারী বিষ্ণুকে নিয়ে মনোহর বেশে পরমস্থন্দর দিগন্বর তরুণ শিব মুনিদের সেবিত দেবদারু-বনে বিচরণ করতে লাগলেন। মুনিকুমার ও মুনিপত্নীরা দেখে কামমোহিত হয়ে নির্লঞ্জ আচরণ করতে লাগলেন9 । মুনিরা বিরক্ত হয়ে শিব ও বিষ্ণুকে শাপ দিতে লাগলেন ১। যষ্টিমুষ্টিদ্বারা তাড়না করেও°° মুনিরা পরিশেষে শিবপূজা গ্রহণ করতেই বাধ্য হলেন।</p>
+<p>अन्मभूतान भारत्यत्र ७ वर्ष वध्याय, ७ नागत-४७ अभ्य वधगय, लिम्भभूतात পূর্বভাগে ৩৭শ অধ্যায়ে, বায়ুপুরাণে পূর্বভাগে ৫৫তম অধ্যায়ে এই শিব কাহিনীই নানাভাবে বর্ণিত আছে। শিবপুরাণে ধর্মসংহিতায় দশম অধ্যায়ে দেখা যায় শিবই আদি দেবতা, তাই কামার্তা মুনিপত্নীরা স্থরতপ্রিয় শিবকে চান। মুনিরা কামাতুরা পত্নীদের সামলাতে পারেন না। ভুগু মুনি রুথাই ধর্মের দোহাই দেন, অবশেষে মুনিরা শিবকে স্বীকার করতে বাধ্য হলেন। এরপ কথা আরও বছ স্থানে আছে। আর বলার প্রয়োজন নেই।</p>
+<p>মুনিপত্নীবাই খুব সম্ভব শিবপূজাপ্রবর্তনের মৃলে, কিন্তু তার হেতু হয়তো মাত্র ২৫। বামনপুরাণ, ৫৩, ৫৯-৬৯ ২৬। বামন পুরাণ, ৭১ 🔹 ৽ । ঐ, ৪৩-৪৪ অধ্যায় २४। जे, ७१, ३७-३१</p>
+<p>২৯। কুম্ব ৩৭, ১২</p>
+<p>৩০ ঐ,৩৯ কাম নয়। শিব ছিলেন শৃদ্রের দেবতা। শবর ও কিরাতদের দ্বারা পুঞ্জিত শিব ছিলেন কিরাতবেশী, শিবানী ছিলেন শবরী-মৃতি, এই সব কথা নানা পুরাণেই মেলে। আর্থেরা যথন ভারতে এলেন তথন তাঁদের সঙ্গে নারীর সংখ্যা ছিল কম। সেই যুগে মুনিরা বহু ক্ষেত্রেই অনার্ধ কত্তাদের যে বিবাহ করেছেন সেই সব কথা নানা শান্ত্রেই দেখতে পাই। তাই ব্রাহ্মণপত্নী হলেও নারীরা শূত্র। ব্রাহ্মণকন্তা হলেও এখন ব্রাক্ষণপত্নীরা শূব্র বলেই গণ্য। সেইজন্তুই মুনিপত্নী হয়েও নারীরা তাঁদের পৈত্রিক উপাস্ত দেবতাকে স্বীকার করেছেন। মুনিরা হয়তো তাতে বাধা দিয়েছেন কিন্তু ক্রমে মুনিপত্নীদের মধ্য দিয়েই চারিদিকের প্রাক্নত ধর্ম মুনিদের মধ্যেও এসে পড়েছে। এই সব গণদেবতার প্রচণ্ড স্রোতকে বাধা দিতে বহু চেষ্টা করেও মুনিরা পারেননি।</p>
+<p>এখনও কিন্তু এই কথাটি সকলে জ্বানেন যে, শূদ্র-দেবতার কাচে ব্রাহ্মণের মাথা নত করা অহচিত। তাই শৃদ্রেরা শিব বা বিষ্ণু প্রতিষ্ঠা করবার সময় নিজেরা দেবপ্রতিষ্ঠা না করে প্রতিষ্ঠার কাজটা করান আপন পুরোহিত বা গুরুকে দিয়ে। এই প্রক্রিয়ার দারা শৃদ্র-দেবতাকে ব্রাহ্মণ-দেবতা করা হয় ?। এতেও প্রাচীন যুগের শুদ্র-দেবতার সঙ্গে বিরোধের কথাই মনে আসে।</p>
+<p>ঋথেদে ‘শিব’ নামক একদল লোকের কথা পাওয়া যায় ৫২। এই সব আদিম মানবদের পূজ্য দেবতাই কি শিব ছিলেন। গণপতিও তো গণের দেবতা, তিনি বিদ্বনাশন। অর্থাৎ যজ্ঞের বিদ্ব নাশ করবার জন্য গণপতিকে সর্বযজ্ঞের আদিতে পূজা করতে হয়। হব্যকব্য মন্ত্রের মধ্যে অস্থব-দানব-যক্ষ-ব্লক-পিশাচ- যাতৃধানদের মেরে সরিয়ে দেবার কথা এখনও উচ্চারণ করতে হয়।</p>
+<p>ওঁ নিহন্মি সর্বং যদমেধ্য বন্তুবেদ হতাশ্চ সর্বেহস্করদানবা মরা।</p>
+<p>রক্ষাংসি যক্ষাঃ সপিশাচসংঘা হতা মন্না যাতৃধানাল্চ সর্বে ।৩৩</p>
+<p>চারিদিকে যে অগণিত মানবমণ্ডলী তাদের সঙ্গে ক্রমাগত বিরোধ আর কতকাল চলে। তাই ক্রমে তাদের দেবতার পূজাকে যজ্ঞের আরম্ভে স্বীকার করে নিয়ে যজ্ঞগুলিকে নির্বিদ্ন করাটাই বুদ্ধিমানের কাজ বলে সবাই বুঝতে<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">2</a></sup></p>
+<p>বেদবাঞ্ছ নানা আচার পারলেন। তাই যজ্ঞারন্তে বিশ্বনাশন গণদেবতা অর্থাৎ প্রাকৃতজনের দেবতা গণেশের পূজা প্রতিষ্ঠিত হল। হোমাগ্নির পাশে শালগ্রাম শিলা স্থান পেল। হন্মানের পূজা সকল কর্মারন্তে পশ্চিমভারতে এখনও তাই সকলের করণীয়। যজুর্বেদের বাজসনেয়ী সংহিতায়°8 তৈত্তিরীয় সংহিতায়°৫ কাঠক সংহিতায়°• এই কারণেই রুদ্র ও শিবকে স্বীকার করে গণ-চিত্তের অন্তকুলতা প্রার্থনা করা হয়েছে। অথর্ববেদেও বহু স্থলে এই চেষ্টার পরিচয় মেলে»।</p>
+<p>এই চেষ্টার একটি চমৎকার উদাহরণ এইখানে দেওয়া যাক। বহুদিন পূর্বে একবার পান্তপতধর্মের আলোচনা উপলক্ষ্যে আমাকে গুজরাতে বড়োদা রাজ্যের অন্তর্গত কারবণ নামে গ্রামে যেতে হয়েছিল। এই গ্রামটি শৈবদের একটি প্রসিদ্ধ ভীর্থস্থান। এখানে এক মন্দিরের বাইরে পাথরে খোদিত একটি মসজিদের মূর্তি দেখতে পেলাম। কারণ জিজ্ঞাসা করায় স্থানীয় প্রাচীন লোকেরা বললেন মুসলমান-যুগে মুসলমানদের আক্রমণ হতে রক্ষা পাবার জন্ত মন্দিরের বাইরে পাথরের গায়ে এই মসন্ধিদের মৃতিকে থোদিত করতে হয়েছিল। যে স্বীকৃতির জ্ঞোরে কারবণের মন্দিরগুলি মুসলমানদের আক্রমণ হতে আত্মরক্ষা করতে পেরেছে, ঠিক সেই কারণেই যজ্ঞের আরন্ডে শিব-বিষ্ণু- গণেশাদির পূজা স্বীকার করতে হয়েছিল।</p>
+<p>এখন আমাদের বৈদিক সন্ধ্যার সঙ্গে তান্ত্রিক সন্ধা চলে। গুজরাত প্রভৃতি স্থানে দেখেছি ব্রাহ্মণদের সব কুলদেবী আছেন, প্রায়ই তাঁদের মৃতি কুপের ভিতরে প্রাচীরের সঙ্গে গাঁথা,—এই ভাবে মৃতিগুলিকে সকলের দৃষ্টি ও আক্রমণ হতে রক্ষা করা হয়েছে। এখন আমাদের এই সব অবৈদিক দেবতা ও আচার সৰ মিলে মিশে বৈদিক বলেই চলে যাচ্ছে। কাজেই দেবীমাহাত্মেও দেবীকে বেদবন্দিতা বলতে শোনা যায়। পরমপণ্ডিত তুলসীদাসও রামবিরোধীদের নিরসন করবার সময় রামভক্তির পথকে বলেছেন “শ্রুতিসন্মত হরিভক্তিপথ••৮।. অনার্য দেবতাদের যখন আর্যেরা স্বীকার করতে লাগলেন তথন ক্রমে সেই সব অনার্য দেবতার পুরোহিতের স্থলেও ব্রাহ্মণেরা এসে বসতে লাগলেন। তবু</p>
+<p>30 1 8, 0, 3-33</p>
+<p>061 20, 22, 26</p>
+<p>081 36.80-89<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">3</a></sup> অনার্থ যুগের পৌরোহিত্যের প্রাচীন ব্যবস্থার অবশেষ এখনও অনেক স্থলে দেখা যায়। দক্ষিণ-ভারতে মাতৃতস্ত্রতারই ছিল প্রবলতা। সেথানে নারীরাই প্রধান। এককালে সেথানে পুরোহিতও ছিলেন নারীরা। নারীরা দেবারাধনার অঙ্গস্বরূপে দেবতার কাছে নৃত্যগীতও করতেন। ক্রমে পূজার অংশটুকু ব্রাহ্মণদের হাতে চলে এল। এখন শুধু পূজাঙ্গরূপে নৃত্যগীতটুকু করে নারীরা হয়ে রয়েছেন দেবদাসী। দেবদাসী-প্রথা আজ অতিশয় হেয় ও মলিন হয়ে পড়েছে কিন্তু একসময় সেই সব দেবতার পুরোহিতই হয়তো ছিলেন নারীরা। দেবদাসী-প্রথার হুর্গতির মধ্যে এখনও দেই পুরাতন যুগের নারীদের গৌরবময় অধিকারের একটু স্থচনার অবশেষ আছে। যেমন “দেবর” কথার মধ্যে বৈদিক যুগে যে নারীরা পতির মৃত্যুর পর সহমৃতা না হয়ে দেবর বা দ্বিতীয় বরকে নিয়ে মর করতেন তার একটু স্থচনা রয়ে গেছে।</p>
+<p>মহাভারতে দেখতে পাই যথন দিগিজয় প্রসঙ্গে সহদেব মাহিমতী পুরীতে গেলেন তথন দেখলেন যে সেখানে বৈদিক দেবতা অগ্নি পৌছেছেন বটে তবে অগ্নিকে জ্বালাবার ভার তথনও সেদেশে মেয়েদেরই উপর। অগ্নি সেখানে মেয়েদের চারু ওঠের ফুৎকার ছাড়া জলেন না° । সেখানে নারীরা স্বাধীন এবং স্বেচ্চাচারিণী স্বৈরিণী8°।</p>
+<p>দক্ষিণ-ভারতে এখনও বহু অনার্য জাতির গুরুতা ব্যবসা আছে। শুদ্র হলেও শুদ্র দাসরীরা বহু জাতির গুরু १ । ইরালিগা জাতিরা বনদেবীর পূজক, ইহাদের পূজারী বলে। নারীদেবতার পূজক মাদিগারা অতিশয় হীন জাতি8 । মাদিগাদের নারীদের মাতঙ্গী বলে। দেবীর এক নাম মাতঙ্গী। ত্রিবাঙ্করের অরণ্যবাসী কানিকর জাতি দেবাঁর পূজক, মীন ও কন্তাতে অর্থাৎ চৈত্রে ও वमरा रेहामित अधान मितीशृजा 8°।</p>
+<p>801 2.03,00</p>
+<p>৩৯। সভাপর্ব বঙ্গবাসী সংস্করণ ৩১, ২৯</p>
+<p>851 Nanjundayya and A. K. Iyer, Mysore Tribes and Caster, Vol. III.</p>
+<p>p. 117 821 Ibid., p. 157 80| E. Thurston, Castes and Tribes of Southern India, Vol. III.</p>
+<p>p. 170</p>
+<p>জগন্নাথ-মন্দিরে প্রাচীনকাল হতে লবরজাতীয় “দৈত”রা সেবা করে আসছেন। অথচ এখন উড়িয়ার পাণ-কণ্ডা প্রভৃতি হীন জাতিদের জগন্নাথ মন্দিরে প্রবেশ নেই। হয়তো এইভাবে আমরা যে-দেবতাকে অনেক বিরুদ্ধতার পরে গ্রহণ করেছি তাঁর পূজায় আমরা আদি-প্রবর্তকদেরই বঞ্চিত করছি। তামিলদেশের অত্যস্ত শুদ্ধাচারী কোনো কোনো শৈবমন্দিরে বিশেষ বিশেষ উৎসব-দিনে অস্পৃষ্ঠ পারিয়ারা প্রতুত্ব করেন88। দক্ষিণ কর্ণাটে নাপিত · কেলসারা শৃস্তদের কোনো কোনো ধর্ম-অন্নষ্ঠানের পুরোহিত হয়ে থাকেন8 ।</p>
+<p>শৈব ও বৈষ্ণব ভক্তগণের মধ্যে অনেকে অস্তাজ ও হীনজাতীয়। আচারীদের অনেক আদিগুরুও হীনজাতির মাত্রয়। সাতানীরা বৈষ্ণব মন্দিরের সেবক. তারা “সাত্তাদবন” অর্থাৎ শিখাস্থত্রহান। রামান্টজও বিষ্ণুমন্দিরে এই শুদ্রগণের সেবা অন্থমোদন করেছেন8 ।</p>
+<p>১৪১৫ খ্রীস্টাব্দে মধ্যভারতে এক মুচি বিষ্ণুমন্দিব স্থাপন করেন।</p>
+<p>তার বিবরণ এখন প্রাচীন লেখ দেখে পাওয়া গেছে89।</p>
+<p>এখন শিব বিষ্ণু দেবী প্রভৃতি সবার পূজ্য হলেও সে-যুগে যে-সব ব্রাহ্মণ এইসব দেবতার পৌরোহিত্য স্বীকার করেছিলেন তাঁরা এখনও অপাংক্রেয়। মারক ব্রাহ্মণেরা বিষ্ণু মন্দিরের পূজক হয়ে ব্রাহ্মণত্ব হারিয়েছেন8৮। গুজরাতে শিবমন্দিরের পুরোহিত তপোধনরা অত্যন্ত হীন8 । দক্ষিণ দেশের শিবনাম্বী বা শিবারাধ্যগণ শিবমন্দিরের পূজারি হওয়ায় ব্রাহ্মণ হয়েও সমাক্সে অচল° । শিবধ্বজগণ স্মার্ত-সম্প্রদায়ের শিবমন্দিরে পূজারি ব্রাহ্মণ হলেও সমাজে তাঁদের স্থান নেই। কোচিন ত্রিবাঙ্কুরের শিবপূজক ব্রাহ্মণদের অবস্থা এর চেয়ে একটু<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">4</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">5</a></sup><sup id="fnref:p30-3"><a class="footnote-ref" href="#fn:p30-3">6</a></sup><sup id="fnref:p30-4"><a class="footnote-ref" href="#fn:p30-4">7</a></sup><sup id="fnref:p30-5"><a class="footnote-ref" href="#fn:p30-5">8</a></sup> ভালো হলেও বিশেষ ভালো নয়। দেবাংশ বা শিবপুত্তক বলে তাঁদের প্রাধান্তের দাবি পরবর্তী সমাজ-ব্যবস্থায় নামঞ্জুর হয়েছে। এখন তাঁরা কাপড় বুনে জীবিকা নির্বাহ করেন • )। মুস্সাদরা ব্রাহ্মণই ছিলেন, এখনও আচার বিচারে তাঁরা বিশুদ্ধ নম্বুদ্রী ব্রাহ্মণের সমান, সংস্কৃত সাহিত্যে ও শান্ত্রে তাঁরা প্রবীণ পণ্ডিত, কিন্তু দ্বাপর যুগে শিবনির্মাল্য খেয়ে তাঁরা আজন্ত পতিত হয়ে আছেন 🔍। দক্ষিণ-ভারতে তুলুব নামে এক জাতি আছে। তাদের মধ্যে কোনো নারী যদি কোনো কারণে বিবাহ-বন্ধন থেকে মুক্ত হতে চান তবে তার দোজা রাস্তা হচ্ছে শিবমন্দিরে গিয়ে একট শিবনির্মাল্য খাওয়া। তবেই তাঁর সামাজিক বাঁধন ও মর্যাদা নষ্ট হয়ে যায় ৩ । এতকালে শিব যদিও দেবতা বলে আর্যদের দ্বারা গৃহীত হয়েছেন শিবের নির্মান্য তবু আজন্ত তেমনি অচল রয়েছে। চিদম্বর তীর্থের নটরাজ-মন্দিরে প্রবেশ করবার পথে ভক্তপ্রবর নন্দনারের মৃতি আছে। নন্দনার ছিলেন জাতিতে অস্পৃশ্য পারিয়া। নন্দনারের মৃতি ও তাঁর ভক্তিসংগীত পূজ্য। কিন্তু নন্দনার ও পারিয়া জাতি আজও অস্পৃশ্য।</p>
+<p>শান্ত্রাহুদারে গ্রাম্যদেবতার পূজা নিষিদ্ধ, মন্থ বহুবার দেই সব দেবতার পূজকদের পতিত বলেছেন৫ । হোলি বা দোলকে শূদ্রোৎসব বলে। তাতে যে-সব অঞ্লীল গান হয় তা যে কিছুতেই আর্য নয় সে কথা সহজেই বোঝা যায়। হোলির আগুন এখনও ভারতের অনেক স্থানে অস্পৃষ্ঠদের কাছে থেকেই আনতে হয়। বেরারের কুনবীরা এই সময় অস্পশ্য মহারের ঘর হতে আগুন আনতে বাধ্য হন ৫৫।</p>
+<p>দেবীপুঞ্জাতেও নারীদের গীতবান্ত চাই " এবং নারীদের সেই সময় অত্যস্ত অশ্লীল গান করা • • ক দরকার। সেইসব গান যে কী রকম অশ্লীল হতে হবে সে-ব্যবস্থাও সেখানে দেওয়া আছে, অন্যুসন্ধিংস্থ পাঠক পড়ে দেখতে পারেন।</p>
+<p>Mysore Tribes and Castes ; Vol. III, p. 187</p>
+<p>Castes and Tribes of Southern India, pp. 120-23</p>
+<p>Ibid., p. 81; Mysore Tribes and Castes, 1; p. 218</p>
+<p>5. SER ; 0. SF.</p>
+<p>সিন্দুর এখন পূজায় লাগে, অথচ এটা নাগদের কাছে পাওয়া জিনিস। নাগ শব্দের অর্থ সিন্দুরও হয়। সিন্দুর দানের যে মন্ত্র পুরোহিতদর্পণে দেখা যায় তার সঙ্গে সিন্দুরের কোনো সম্পর্ক নেই। সামবেদীয় ও ষজ্রবেদীয় ঘটস্থাপনে যে সিন্দুর দানের মন্ত্র৫ ৭ দেখা যায় তা সিন্ধু নদীর ধারার সঙ্গে তুলনার কথা। শুধু শব্দসাম্যে তাই দিয়ে সিন্দুরের অন্নষ্ঠানমন্ত্র চালিয়ে নিতে হয়েছে। সামবেদীদের অধিবাস-অন্নষ্ঠানের স্বন্তিক, শঙ্খ, রোচনা, স্বেত সর্বপ, তাম, চামর, দর্পণাদির যে যে মন্ত্র তার সঞ্চে ঐ সব জ্বিনিসের কোনোই সম্পর্ক নেই। পূজা কথাটাই দ্রাবিড।</p>
+<p>ভক্তির উদ্ভব দ্রবিডদেশে। পদ্মপুরাণে দেখা যায় ভক্তি বলছেন, "আমার জন্ম দ্রবিড়ে, বুদ্ধি কর্ণাটে, কিছুকাল স্থিতি মহারাষ্ট্রে, জীর্ণতা গুষ্করাতে।"</p>
+<p>উৎপন্না দ্রবিডে চাহং কর্ণাটে ব্রন্ধিমাগতা।</p>
+<p>ন্থিতা কিঞ্চিৎ মহারাষ্ট্রে গুর্জরে জীর্ণতাং গতা 🗤</p>
+<p>বিষ্ণুপুরাণেও এই কথার সমর্থন পাওয়া যায়, কারণ ভক্তির উপদেষ্টা কালিঙ্গ বা কলিঙ্গদেশীয়৫»। এই ভক্তি প্রবর্তিত কলিতে, তাই কলিযুগ ধন্ত। এই যুগে নামকীর্তনেই ইষ্টসিদ্ধি ঘটে ", নারী ও শুদ্রগণও সহজেই ইষ্টসিদ্ধি লাভ করেন তাই তাঁরাও ধন্য" ।</p>
+<p>হিন্দীতেও ভক্তদের কথায় আছে ভক্তির উৎপত্তি দ্রবিড়ে, উত্তরভারতে তা এল রামানন্দের রুপায়।</p>
+<p>মাত্র এখনকার মানদণ্ড অন্থসারে ভারতবর্ষকে বিচার করলে ভুল হবে। এখন মনে হয় যেন সে পাশ্চান্ত্র্য শিক্ষায় শিক্ষিত হয়ে তার সব পুরাতন উদারতা হারিয়ে ফেলেছে। তথনকার দিনে সে অনেক বাইরের জিনিস আপন করে নিতে পেরেছে।</p>
+<p>ফলিত জ্যোতিষও অনেকথানি আমাদের বাহির হতে সংগৃহীত বস্তু।</p>
+<p>৫৭। পুরোহিতদর্পণ, হুরেন্দ্রমোহন ভট্টাচার্য, ৮ম সংস্করণ, পৃ. ৮, ১০</p>
+<p>৫৮। পদা, উত্তরথণ্ড, ৫০-৫১</p>
+<p>৫৯। ৩, সপ্তম অধ্যায়</p>
+<p>৬১। এ ৬, দ্বিতীয় অধ্যায়</p>
+<p>७०। विक्ष ७,२,७२ আমাদের পুরাণে জ্যোতিষ ছিল গণিতসিদ্ধ। আমাদের জ্যোতিষ ছিল যাগযজ্ঞের কালনির্ণয়ের জন্স বা সেই প্রসঙ্গে শুভাশুভ ফল নির্দেশের জন্স।</p>
+<p>973 গ্রীক প্রভৃতি পাশ্চান্ত্য আচার্যদের থেকে ভারতে এল তাঁদের ফলিত জ্যোতিষ। তথনকার সনাতনধর্মীরা তাতে বিস্তর বাধা দিয়েছেন। তাই বরাহমিহিরের বৃহৎ সংহিতায় * দেখি “যবনরা যদিও মেচ্ছ তবু তাঁদের মধ্যে এই ফলিত শাস্ত্র সম্যক্রপে অবস্থিত। তাঁরাও ঋষিদের মতোই পুঞ্জিত। তবে যাঁরা দৈববিৎ ফলিত-জ্যোতিষবাদী ব্রাহ্মণ তাঁরা কেন প্রক্সিত না হবেন।”</p>
+<p>নেচ্ছা হি যবনান্তেযু সম্যক শান্ত্রমিদং স্থিতম্।</p>
+<p>ঋষিবৎ তেৎপি পূজ্যন্তে কিম্পুনদৈববিদ দিজ: ।--বৃহৎসংহিতা, ২, ১৫</p>
+<p>এখনো জ্যোতিযের ‘হোরা’ ‘দ্রেক্কাণ’ প্রভৃতি কথাগুলি গ্রীক। বরাহ- মিহিরক্নত বৃহৎসংহিতার ভূমিকাতে কান সাহেব এইরপ ছত্রিশটি গ্রীক শব্দের তালিকা দিয়েছেন যা সংস্কৃত না হয়েও ভারতীয় জ্যোতিষে চলছে।</p>
+<p>সে-সব শব্দ গ্রীকদের থেকে পাওয়া৩৩। যাঁর দেখবার ইচ্ছা তিনি সেখানে দেখতে পারেন। Weber মনে করেন ভারতীয় জ্যোতিষের প্রমাণরূপে ধৃত আচার্য মনীখ হলেন Manetho, তাঁর গ্রন্থের নাম Apostelemata 🕫 কান এই বিষয়ে বরাহমিহিরের রহংসংহিতার চৌষটি পৃষ্ঠাব্যাপী ভূমিকায় অনেক তথ্যের পরিচয় দিয়েচেন।</p>
+<p>জ্যোতিষে তিনটি স্বন্ধ। হোরা বা জাতক স্বন্ধ, গণিত স্বন্ধ, সংহিতা স্কন্ধ। তার মধ্যে সংহিতা স্বন্ধের এবং গণিত স্বন্ধের অধিকাংশ ভারতীয় যদিও তাতেও কতক পরিমাণে গ্রীক প্রভাব দেখা যায়। হোরা বা জাতক স্কন্ধটা প্রায় সম্পূর্ণই গ্রীকদের থেকে পাওয়া। এইজন্তই আমাদের পুরাণের সঙ্গে পরবর্তী জ্যোতিষের অনেক জায়গায় অমিল দেখা যায়, পুরাণের মতে চন্দ্র হলেন তারাপতি, শুষ্ণ হলেন দৈত্যগুরু, কাজ্জেই পুরুষ। কিন্তু যেহেতু Diana (গ্রীকদের চন্দ্র) এবং Venus (গ্রীকদের শুক্র) গ্রীকদের মধ্যে<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">9</a></sup> নারী তাই ফলিত জ্যোতিযে চন্দ্র এবং শুক্র স্নীগ্রহ। এটা ভারি অন্তুত। গবার সঙ্গে বরাহ নিজেও তাঁর হোরাশাস্ত্রে এই অভুত কথার উল্লেখ করেছেন। • *</p>
+<p>আমাদের পুরাণে দেখা যায় মাহুষের ব্যক্তিগত জীবনের উপর গ্রহাদির বা দেবতাদের কোনো প্রভুত্ব নেই। মাহুযের জীবনে ফলাফল নির্ভর করে তার কর্মের উপর। কিন্তু ফলিত জ্যোতিযে কর্মকে অতিক্রম করে গ্রহাদির ফলাফলই মান্নবের জীবনকে নিয়ন্ত্রিত করে। এই হল গ্রীক মত। আমাদের ফলিত জ্যোতিষে গ্রীকদের মতই নেওয়া হয়েছে। বরাহমিহির এই অসংগতিতে সামঞ্জস্ত করবার প্রয়াস করেছেন তাঁর হোরাশান্ত্রে । আচার্য উৎপল এ- বিষয়ে আরও বেশি প্রয়াস করেছেন।</p>
+<p>অভারতীয় গ্রীক শব্দ কী ভাবে ফলিত জ্যোতিষে এসেছে তার দষ্টাস্ত হোরাশাস্ত্রের একটি শ্লোক দেখলেই বোঝা যায়</p>
+<p>ক্রিয়তাবুরিজিতুমকুলরিলের পার্থোনজ ককোর্পাথ্যাঃ।</p>
+<p>তেক্ষিক আকৌকেরো হৃদরোগন্চের্থসিঃ ক্রমশঃ ।---&gt;, ৮</p>
+<p>হোরাশান্ত্রে ধবনাচার্যদের প্রমাণ দেওয়া হয়েছে-ময়যবনমণিখশক্তিপূর্বেঃ ইত্যাদি লোকে । প্রাহর্যবনা স্বতুঙ্গগৈ প্রভৃতি লোকেও প বরাহমিহির দেই কাজই করেছেন। দ্রেরাণরপ খবনোপদিষ্টম্* প্রভৃতি বহু বহু স্থল সেই একই কথা।</p>
+<p>তথনকার দিনে সনাতনীরা এই নবাগত ফলিত জ্যোতিষের বিরুদ্ধে বছ রকম চেষ্টা করেছেন অথচ আজ দারা ভারতে দেই ফলিত জ্যোতিষেরই জয়জয়কার। মহাসনাতনী ভৃগুর নামেও বিদেশী এই ফলিতজ্যোতিষবিতা এখন চলেছে। বিদেশ হতে জ্যোতিষ থাদের দ্বারা আনীত আন্তুও তাঁরা কিস্ক সমাজ্রে ঠিক স্থান পাননি। নক্ষত্রদর্শকেরা পংক্তিতে সবার সঙ্গে বসে আহার করবার যোগ্য নন৬৯ক। প্রাদ্ধে তাই তাঁদের নিমন্ত্রণ করা অন্থচিত৩ ।</p>
+<p>591 29,3</p>
+<p>৬৫। হোরাশাস্ত্র ২,৬ ৬৬। ঐ ১,৩</p>
+<p>5,20 160 ৬৮। হোরাশাস্ত্র ১১, ১</p>
+<p>৬৯ক। মহাভারত অনু ৯০. ১১ ৭০। কৃর্ম, উপরি, ২১ ৩৭ গ্রহবিপ্ররা নামে বিপ্র হলেও সমান্ধে তাঁদের স্থান একটুও তালো নয়। তাঁরা স্থপুজক ছিলেন। সেই স্থ ক্রমে বিষণুর সঙ্গে একাত্ম হয়ে গেলেন। কিন্তু গ্রহবিপ্রদের স্থান আজও ভালো হতে পারল না। স্থা বা গ্রহের নামে আমাদের বারের নাম যথা রবি সোম মঙ্গল এও খুব পুরাতন নয়। একটি মন্ত জিনিস দেখতে পাই যে দেবতা যেখান হতেই আন্থন না কেন এদেশে সেই দেবতার ধ্যানধারণা ক্রমে ভাগবত সব সাধকের সাধনার বলে এত উচ্চ ও পবিত্র হয়ে উঠেছে যে আজ সকল জগতের কাছে গৌরবের সঙ্গে তা ধরাযায়। ইংরেজিতে একে বলা হয় sublimation বা শুদ্ধীকরণ।</p>
+<p>ভক্ত ও ভাগবতদের উদারতা</p>
+<p>এই যে এত সব জিনিস বাহির হতে ক্রমে আমাদের মধ্যে আসতে পেরেছে তার মূলে হচ্ছে ভক্তিপ্রধান ভাগবতদের চেষ্টা। বেদপন্থী যাগযজ্ঞপরায়ণ আর্যেরা এ-কাজ করতে পারেননি। আসাযাওয়ার পথ বন্ধ হলে ক্রমে জাতটা মরে যায়। ভাগবতরা এই ভাবে গ্রহণ করবার দার খুলে রেখে জাতিকে ও সাধনাকে জীবস্ত রেখেছেন। ধ্যান ও ধারণার দ্বারা নবাগত সেই সব দেবতাকে ক্রমে তাঁরা পবিত্র মহান ও বিরাট করে তুলেছেন। আমাদের শিবের ধারণা ক্রমে যেরপ অপূর্ব হয়ে উঠেছে তার তুলনা কোথাও মেলা হুঙ্কন। যোগে- ধ্যানে-তপন্থায়-প্রেমে শিব অতুলনীয়। প্রেমে-মাধুর্যে-মাহাত্ম্যে বিষ্ণুনারায়ণ সকলের অন্তরের ধন।</p>
+<p>বাহিরের সঙ্গে যোগ হচ্ছে জীবনের ধর্ম। তাতে বাধা দিলেই ধাঁরে ধারে মৃত্যু এসে জাতিকে অধিকার করে। এককালে ভারত দেশেবিদেশে সমুদ্রপথে গিয়েছে, উপনিবেশ করে সংস্কৃতির যোগস্থাপন করেছে। যেই সে এই যোগপথটি নিযিদ্ধ করে দিল অমনি দেখতে দেখতে প্রবল বিদেশী প্রভাব তার ঘরে এসে উপস্থিত হল। যোগভ্ৰষ্ট ছুৰ্বল দেশ তাতে বাধাও দিতে পাৰব না। যে- বিপদকে সে নাইরে ঠেকিয়ে রাখতে চেয়েছিল সেই বিপদ বসল তখন তার ঘর জ্বড়ে। প্রাচীন ভারতে ধখন দেশে জীবন ছিল তখন নানা দেশে গিয়ে</p>
+<p><em>Scan pages 24–35 of the <a href="https://archive.org/details/in.ernet.dli.2015.355007">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p24-1">
+<p>মনু ৩, ২১, হাত্তবক্ষ্য, ১, ৫৮-৬১ ২৩। হাত্তবক্ষ্য, ১, ৬১ 7824 বিভূষিত হয়ে ভিক্ষাৰুপাল-হন্তে সৰ্বাঙ্গস্থন্দর যুবক শিব প্রবেশ করলেন। 581 1, 57 6 ' 74' 8' 6'&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>(9) Bhattacharya, Hindu Tribes and Castes, 1896, pp. 19-20 521 9, 35, 9 ৩৩। পুরোহিতদর্পণ, হুরেন্দ্রমোহন ভট্টাচার্য, ৮ম সংস্করণ,:পৃ, ৫৭৭&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>৪, ২৯ , ৭, ৪২ , ৭, ৯২ ইত্যাদি</p>
+<p>৩৮। রামচরিতমানস, উত্তর, দোহা ১৫৯&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Ghurye, Caste and Race in India, pp. 26-27&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>Castes and Tribes of Southern India, Vol. III, p. 269 851 Mysore Tribes and Castes, Vol. V1, p. 591&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-3">
+<p>Epigraphia Indica, Vol. II, p. 229; Caste and Race in India,</p>
+<p>p. 99&#160;<a class="footnote-backref" href="#fnref:p30-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-4">
+<p>Ibid., p. 810&#160;<a class="footnote-backref" href="#fnref:p30-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-5">
+<p>Wilson Indian Castes, Vol. II, p. 122 4. Mysore Tribes and Castes, Vol. II, p. 818 Ghurye, Caste and Race in India, p. 26 দেবী ভাগবত ৩, ১৬, ৩৬ ৫৬ক। বৃহদ্ধর্ম পুরাণ, পূর্ব থণ্ড, ২২, ৩৩&#160;<a class="footnote-backref" href="#fnref:p30-5" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>৬২। বৃহৎসংহিতা, A S. B. ২, ১৫</p>
+<p>७०। এ ভূমিকা, পৃ. २४</p>
+<p>481 39.02&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. প্রাক্ষোৎপত্তি">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. প্রাক্ষোৎপত্তি
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. ভক্ত ও ভাগবতদের উদারতা">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. ভক্ত ও ভাগবতদের উদারতা
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

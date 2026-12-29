@@ -1,0 +1,704 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-wg1145-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. प्रथमोऽङ्कः । - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. प्रथमोऽङ्कः ।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1912 -The Pratijnayaugandharayana (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tbhvandrum-sanskrit-serie-no-xvi-pratijnay-augandharay-ana.html" class="md-nav__link">
+<span class="md-ellipsis">
+TBHVANDRUM SANSKRIT SERIE / NO. XVI. / PRATIJNÂY AUGANDHARÂY AŅA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+अनन्तरायनसंस्कृतग्रन्थावलिः । / ग्रन्थाङ्कः १६. / ल्रघुटिप्पण्या च सुंक्रोजितम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+निवेदना । / अस्य रूपकस्य ‘मतिज्ञायौगन्धरायणम्’ इति ‘मतिज्ञानाटिका ’ इति
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+पात्राणि ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+॥ श्रीः ॥ / श्रीगणेशाय नमः । / प्रतिज्ञायौगन्धरायणम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. प्रथमोऽङ्कः ।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. प्रथमोऽङ्कः ।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 प्रथमोऽङ्कः ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथ द्वितीयोऽङ्कः ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. अथ ततीयोऽङ्कः ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. अथ चतुर्थोऽडुः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-t.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX T. / मन्त्राङ्कव्याख्यानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix 11. / पाठभेदः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix III. / कथावस्तुसंक्षेपः ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix IV. / श्ठोकानुकमणिका ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 प्रथमोऽङ्कः ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: प्रथमोऽङ्कः ।<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 प्रथमोऽङ्कः ।<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>सालकैः --- (क) महत्तरेण सिणेहेण अय्यं उवचिहामि ।</p>
+<p>योगन्धरायणः — हन्त यास्यति, बलवान् यस्य सहार्थः। कुतः,</p>
+<p>सिग्धेष्वासज्यं कर्म यद् दुष्करं स्याद्</p>
+<p>यो वा विज्ञाता सत्कृतानां गुणानाम् ।</p>
+<p>कीतं सामर्थ्यं यस्य तस्य क्रमेण</p>
+<p>दैवप्रामाण्याद् *अत्रयते वर्धते वा ॥ ३ ॥ अथ वेणुवनात् त्रिषु गहनेषु नागवनं श्वः प्रयाता स्वामी प्रागेव सम्भावयितव्यः ।</p>
+<p>सालकः—(ख) अय्य ! ळेहो खु मं ओवज्झइ, जहिं आअत्तं कय्यसरीरं ।</p>
+<p>योगन्धरायणः —— विजये !</p>
+<p>(प्रविश्य)</p>
+<p>विजया —— (ग) अय्य! इअह्मि ।</p>
+<p>यौगन्धरायणः — विजये! त्वर्यतां लेखः प्रतिसरा च।</p>
+<p>विजया — (घ) अय्य! तह । (निष्कान्ता)</p>
+<p>(क) महत्तरेण स्नेहेनार्यमुपतिष्ठे ।</p>
+<p>(ख) आर्य ! टेखः खलु मामपवहति, यस्मिन् आयत्तं कार्यज्ञरीरम् ।</p>
+<p>(ग) आर्य! इयमस्मि ।</p>
+<p>(घ) आर्य! तथा। १. 'कः∽ अय्य ! म' ख. पाठः. २. 'नाश्रितेषु' ख पाउः. ३. 'तुहो खु मय्यो पंछ जहि आयतकेअसरीरम्'(?) ख. पाठ:.<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">1</a></sup></p>
+<p>योगन्धरायणः — अथ दृष्टपूर्वस्त्वयेष पन्थाः ।</p>
+<p>सालकैः --- (क) णहि, सुद्पुरुवो ।</p>
+<p>यौगन्धरायणः --- एतदपि मेधाविलक्षणम् । भोः! गजप्रच्छादितशरीरं नीलहस्तिनमुपन्यस्य प्रचोतः स्वामिनं छल- यितुकाम इति प्रवृत्तिरुपगता नः । अपीदानीं स्वामिनो बुद्धच- तिकमो न स्यात् । अहोतुखलु वत्सराजभीरुत्वं प्रचोतस्य । व्यक्तीकृतमसामर्थ्यमक्षोाहिण्याः । कुतः,</p>
+<p>व्यक्तं बलं बहु च तस्य न चैककार्यं</p>
+<p>सङ्ख्यातवीरपुरुषं च न चानुरक्तम् ।</p>
+<p>व्याजं ततः समभिनन्दति युद्धकाले</p>
+<p>सर्वे हि सैन्यमनुरागमृते कलत्रम् ॥ ४ ॥</p>
+<p>(प्रविश्य)</p>
+<p>विजया -- (ख) ळेहो खु अअं । पडिसरा सव्ववहूजण- हत्था(दो) तुवारीअदित्ति भट्टिमादा आह ।</p>
+<p>योगन्धरायणः — विजये! विज्ञाप्यतीं तत्रभवसे – सर्व- वधूजनईंस्तप्रयुक्ता वा *एका वा प्रतिसरा दीयतामिति ।</p>
+<p>(क) नहि, श्रुतपूर्वः ।</p>
+<p>(ख) लेखः खल्वयम् । प्रतिसरा सर्ववधूजनहस्तात् वर्यत इति भर्त्तृमाताह । १. कः - ‘अय्य ! ण’ ख. पाठः.</p>
+<p>3. 'स' ख. पाठ:.</p>
+<p>२, ‘दिश’ ख. पाठः. ४. 'दा' क. पाठः. ५. 'तामत्र' ख. पाठः. ६. 'सहस्रप्र' ख. पाठः.<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">2</a></sup></p>
+<p>विजया — (क) अय्य! तह । (निष्कान्ता)</p>
+<p>(प्रविश्य)</p>
+<p>निर्मुण्डकः — (ख) सुहं अय्यस्स ।</p>
+<p>योगन्धरायणः --- कथं निर्मुण्डकः ।.</p>
+<p>निर्मुण्डकः — (ग) अय्य! एसो भट्टिपादमूळादा ओवट्टि- इओ हंसओ आअदो।</p>
+<p>यौगन्धरायणः — कथं हंसकु एकः प्राप्तु इति । सालक! विश्रम्यतामिदानीं मुहूर्तम् । त्वरितं वा यास्यसि सविश्रमो वा ।</p>
+<p>सालकः — (१) अय्य! तह । (निष्कान्तः)</p>
+<p>योगन्धरायणः — निर्मुण्डक! प्रवेश्यतां हंसकः ।</p>
+<p>निर्मुण्डकः — (ङ) अय्य! तह । (निष्क्रान्तः)</p>
+<p>यौगन्धरायणः — स्वामिनाविरहितपूर्वो हंसक एकः प्राप्त इति ६साविझमिव मे मनः । कुतः, यथा नरस्याकुलबान्धवस्य गत्वान्यदेशं गृहमागतस्य । तथाहि मे सम्प्रति बुद्धिशङ्का श्रोष्यामि किन्नु प्रियमप्रियं वा ॥ ५ ॥ (क) आर्य! तथा। (ख) सुखमार्यस्य । (ग) आर्य ! एष भर्तृपादमूलादौपस्थितिको हंसक आगतः । (घ) आर्य ! तथा । निर्मुण्डकः — (क) एदु एदु अय्यो । हंसकः — (ख) कहिं कहिं अंच्यो । निर्मुण्डकः — (ग) एसो अय्यो चिट्ठइ, उवसप्पदु णं हंसकः — (उपराम्य) (घ) सुहं अय्यस्स ।</p>
+<p>यौगन्धरायणैः — हंसक! न खलु गतः स्वामी नागवनम्।</p>
+<p>हंसकः — (ङ) अय्य! हिज्जो एव्व गदो भट्टा ।</p>
+<p>योगन्धरायणः — हन्त निष्फलमनुप्रेषणम्। छलिताः स्मः। अथास्ति प्रत्याशा, अँचैव प्राणा मोक्तव्याः ।</p>
+<p>हंसकः — (च) धरदि खु दाँव भट्टा ।</p>
+<p>योगन्धरायणः — धरते तावदिसैनूर्जिता विपत्तिरभिहिता। गृहीतेन स्वामिना भवितव्यं ननु ।</p>
+<p>(क) एत्वेत्वार्यः ।</p>
+<p>(ख) कुत्र कुत्रार्यः ।</p>
+<p>(ग) एष आर्यास्तिष्ठति, उपसर्पत्वेनम् ।</p>
+<p>(घ) सुखमार्यस्य ।</p>
+<p>(ङ) आर्य ! ह्य एव गतो भर्ता ।</p>
+<p>(च) धरते खछ तावद् भर्ता ।</p>
+<p>१. ‘य्यो, उ’ ख. पाठः २. ‘सृत्य)’ ख. पाठः. ३. 'णः—न’ क्पाठः. ४. ‘ए’ क. पाठः. ५. ‘णः---नि’ क. पाठः. ६. ‘अथ प्रा’ ख. पाठः. ७. ‘भा’ ख. पाठः. ८. ‘दन्,’ क. पाठ:. ९. ‘स अञ्चिता’ स, पाठ:.</p>
+<p>हंसकः — (क) *सुट्ट अच्येण विण्णादं, गहोदी भट्टा।</p>
+<p>योगन्धरायणः --- कथं गृहीतः स्वामी । हन्त भोः! महान् खलु भारः प्रद्योतस्य भाग्यैर्नित्तीर्णः । अद्यप्रभृति वत्स- राजसचिवानां प्रतिष्ठितमसामर्थ्यमयराश्च । इदानीमनुत्पन्नकार्य- पैण्डितो रुमण्वान् के गतः । इदानीमश्वारोहणीयं क गतम् । कुतः,</p>
+<p>सिग्धं च सौहदहतं च कुलोइतं च</p>
+<p>व्यायामयोग्यपुरुषं च गुणार्जितं च ।</p>
+<p>कीतं परैगेहनदर्गतया प्रनष्टं</p>
+<p>युद्धे समस्तमतिभारतया विपन्नम् ॥ ६ ॥</p>
+<p>हंसकः — (ख) जइ समग्गजोहबळपरिवारौ भट्टा, ण एसो दोसो भवे।</p>
+<p>यौगन्धरायणः - कथमसमप्रयोधबलपरिवारो नाम स्वामी।</p>
+<p>हंसकः — (ग) सुणादु अय्यो ।</p>
+<p>यौगन्धरायणः --- अध्वश्रान्तो भवान् । आस्यताम् ।</p>
+<p>(क) सुष्ट्रार्येण विज्ञातं, गृहातो भर्ता ।</p>
+<p>(ख) यदि समग्रयोधबल्परिवारो भर्ता, नैप दोषो भवेतु ।</p>
+<p>(ग) श्रणोत्वार्यः ।</p>
+<p>'वणिंतो' ख. पाठः. २. 'कः' ख. पाठः ३. 'द' ख. पाठः. ४. 'रो णाम भ’ख. पाठः.<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">3</a></sup></p>
+<p>हंसकः -- (क) अय्य! तह । (उपविश्य) सुणादु अय्यो । सावसेसपचूसाए रअणीए वाहणसुहाए वेळाए वाळुआतित्थेणै णइं णम्मदं तरिअ वेणुवणे कळत्तं आवासिअ छेत्तमत्तपरिच्छ- देण गजजूहविमइजोग्गेण बळेण मग्गमदअ(णी?न्ती)ए* वीहीए- णाअवणं पआदो भट्टा ।</p>
+<p>योगन्धरायणः --- ततस्ततः ।</p>
+<p>हंसकः — (ल) तदो इर्सुंक्खेवमत्तोत्थिदे सुच्ये एत्तिअम त्ताणि विअ जोअणाणि गच्छिअ कोसमत्तेण विअ मदअं(धीर?) पव्वदं अणासादिअ तडाअपङ्कुक्खित्तं अद्यणिम्मिदसिळाकम्मं विअ विसमदंसणं दिइं णो णाअजूहं ।</p>
+<p>योगन्धरायणः --- ततस्ततः ।</p>
+<p>हंसकः — (ग) तदो णिज्झाअन्तीसुँ सेणासु समुप्पण्णस- ङ्कापिण्डिदे तसिंस जूहे इमस्स अणत्थैस्स उप्पादओ कोचि पदादी भट्टारं एव्व उवहिदो । (क) आर्च ! तथा श्वणोत्वार्यः । सावशेपप्रत्यूषायां रजन्यां वाहनसुखायां वेलायां वालुकातीर्थेन नदीं नर्मदां तीर्त्वा वेणुवने कलत्रमावास्य छत्रमात्रपरिच्छदेन गजयू- थविमर्दयोग्येन बलेन मग्नमदयन्तिकया वीध्या नागवनं प्रयातो भर्ता । (ख). तत इषुक्षेपमात्रोत्थिते सूर्ये एतावन्मात्राणीव योजनानि गत्वा क्रोशमात्रे- णेव मदय(न्धीर ? न्ती)पर्वतम् अनासाच तटाकपङ्कोक्क्षितम् अर्धनिर्मितारीलाकर्मेव विषमदर्शनं दष्टं नो नागयूथम् । (ग) ततो निध्यायन्तीषु सेनामु समुत्पन्नराङ्गापिण्डिते तस्मिन् यूथेऽस्यानर्थस्यो- त्पादकः कश्चित् पदातिः भर्तारमेवोपस्थितः । १. 'ण यण्गम्म' ख. पाठः. २. 'बच्छे ख. पाठः. ३. 'सन्धेणाभाजहत्तदो' ख. पाठः. ४. 'सु स' ख. पाठः. ५. 'पीडिदे' ख. पाठः. ६. 'ह्र' ख. पाठः.<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">4</a></sup></p>
+<p>यौगन्धरायणः --- तिष्ठ । इतः कोशमात्रे महिकासील- प्रच्छादितशरीरो नखदन्तवर्जमेकनीलो हेरती मया दृश्यते इत्युक्तवान् ननु ।</p>
+<p>हंसकः — (क) हं पडिण्णादं खुँ अय्येण । जागत्तिं खु समुपण्णो अअं दोसो ।</p>
+<p>यौगन्धरायणः — हंसक! जाग्रतोऽपि बलवत्तरः कृतान्तः। ततस्ततः ।</p>
+<p>हंसकः --- (ख) तदो सुवण्णसदप्पदाणेण तं णिसंसं पडिप्रजिअ भट्टिणा उत्तं-अत्थि एसो चक्कवट्टी हत्थी णीळ- कुवळअतणू णाम हत्थिसिक्खाएँ पठिदो । ता अप्पमत्ता होह तुह्मे इमसिंस जूहे । गअं तं अहं वीणादुदीओ आणेमि ति ।</p>
+<p>यौगन्धरायणः — अथ कथमुपेक्षितस्तदानीं स्वामी रुम- ण्वता ।</p>
+<p>हंसकः — (ग) णहि णहि । पसादिअ भट्टा अमचेण विण्णाविदो – ण हु दे एळावणादीणं वि दिसागआणं गहणं ण</p>
+<p>(क) हं परिज्ञातं खल्वार्येण । जाप्रति खलु समुत्पन्नोऽयं दोषः ।</p>
+<p>(ख) ततः सुवर्णशतप्रदानेन तं नृशंसं परिपूज्य भत्रींक्तम् - अस्त्येष चक्रवर्तीं हस्ती नीलकुवलयतनुर्नाम हस्तिशिक्षायां पठितः । तद् अप्रमत्ता भवत यूयमस्मिन् यूथे । गजं तमहं वीणाद्वितीय आनयामीति ।</p>
+<p>(ग) नहि नहि । प्रसाद्य भर्तामाखेन विज्ञापितः - न खुलु ते ऐरावणादीनामपि दिशागजानां प्रहणं न सम्भावनीयम् । अपितु दुरारक्षतयासन्नदोषाणि विषयान्त- १. 'लताप्र' ख. पाठ:. २. 'महन्ति म' ख. पाठ:. ३. 'तवा' ख. पाठ:. एदं अ' ख. पाठ:. ५. 'न्ति स' ख. पाठ:. ६. 'ती' ख. पाठ:. ७. 'ए मए प' ख, पाठ:. ८. 'णं दि' क, पाठः. न्तराणि । तहिं णिळ्ळजो णिरभिजणो पच्चन्तवौसी जणो । ता पदादिमैत्ताहिहिदं इमं जूहं करिअ सब्व एवव गच्छामो, ण एकाइणा सामिणा गन्तव्वं ति ।</p>
+<p>यौगन्धरायणः — अपि महाजनैसमक्षमेवमुक्तः स्वामी रुमण्वता । एवमप्यवक्तव्यां स्वामिभक्तिमिच्छामि । ततस्ततः ।</p>
+<p>हंसकः — (क) तदो अत्तजीविदणिदिहेण सवहेण णिवा- रिअं अमचं णीळवळाहआदो हत्थिणो ओदरिअ सुन्दरपाडळं णाम अस्तं आळुहिअ अणर्डांगए सुय्ये विंसदिमत्तेहिं पदा- दिहि सहं पआदो भट्टा ।</p>
+<p>योगन्धरायणः — विजयाय । हा धिक्, संहात् पूर्ववृ- त्तान्तो नावेक्षितः । ततस्ततः ।</p>
+<p>हंसकः — (ख) तदो दिउणं विअ अद्याणं गच्छिअ सा- ळळुक्खच्छाआए सवण्णणहणीळदाए परुब्मासिदेहि असरीर- राणि । तत्र निर्हज्जो निरभिजनः प्रत्यन्तवासी जनः । तत् पदातिमात्राधिष्ठित- मिदं यूथं कुत्वा सर्व एव गच्छामः, नैकााकिना स्वामिना गन्तव्यमिति ।</p>
+<p>(क) तत आत्मजीवितनिर्दिष्टेन शपथेन निवार्यामात्यं नीलवलाहकाद् हस्तिनो- ऽवतीर्य सुन्दरपाटलं नामाश्वमारुह्यानधोगते सूर्ये विंशतिमात्रैः पदातिभिः सह प्रयातो भर्ता।</p>
+<p>(ख) ततो द्विगुणमिवाध्वानं गत्वा सालवृक्षच्छायायां सावर्ण्यनष्टनीलतया प्रोद्धा-</p>
+<p>‘णिरभिजणो णिर्रुज्जो प’ ख. पाठ:. २. 'सी जवासी ज' ख. पाठ:. ३. हिमन्त- हिविदं ख. पाठ:. ४. ‘नमहास’ ख. पाठ:. ५. ‘अचं’ ख. पाठ:. ६. ‘स’ क, ‘सुम्रन्द’ ख. पाठः. ७, 'वा' ख. पाठः. ८, 'दिव प' ख. पाठः. ९. 'सेहान् पू' क. पाठः. - ,विणिक्खित्तेहि विअ दन्तजुअळेहि* सूँइदो धणुसदमत्तेण विअ दिद्रो सो दिव्ववारणपडिच्छन्दो।</p>
+<p>यौगन्धरायणः --- हंसक! अस्मत्परिताप इत्युच्यताम् । ततस्ततः ।</p>
+<p>हंसकः — (क) तदो भट्टिणा ओदरिअ अस्सादो आअभिअ देवदाणं पणामं करिअ गहीदा वीणा । तदो एँककिदणिचओ विअ महन्तो कण्ठीरवो समुप्पण्णो।</p>
+<p>यौगन्धरायणः ---- कण्ठीरव इति । ततस्ततः ।</p>
+<p>हंसकः — (ख) तदो कण्ठीरवपरिण्णाणणिमित्तं परिवुत्ता अ वअं । महामत्तोत्तराउहीआंहिडिँदो पचुगगदो सो किदअ- हत्थी ।</p>
+<p>योगन्धरायणः ---- ततस्ततः ।</p>
+<p>हंसकः — (ग) तदो णामगोत्तग्गहणेण समरसांसिअ सिताभ्यामशरीरविनिक्षिप्ताभ्यामिव दन्तयुगळाभ्यां सूचितो धनुःशतमात्रेणेव दृष्टः स दिव्यवारणप्रतिच्छन्दः ।</p>
+<p>(क) ततो भन्नीवर्तार्याश्वादागम्य देवतानां प्रणामं इत्वा गृहीता वीणा । तत एककृतनिश्चय इव महान् कण्ठीरवः समुत्पनः ।</p>
+<p>(ख) ततः कण्ठीरवपरिज्ञाननिमित्तं परिवृत्ताश्च वयम् । महामात्रोत्तरायुधीयाधि- ष्ठितः प्रत्युद्धतः स कृतकहस्ती ।</p>
+<p>(ग) ततो नामगोत्रप्रहणेन समाश्वास्य कुलपुत्रजनं सर्वथा प्रद्योतप्रयोग एषः, भ 'सिणिक्खित्तेहि असररीिविणि' ख. पाठः. २. 'हि अ' ख. पाठः. ३. 'आळिदो' ख, पाठः ४. ‘म् । हं’ ख. पाठः. ५. ‘चट्ठदो एककाणि’ ख. पाठः. ६. ‘भा’ ख. पाठः. ७. 'ओ' ख. पाठः. ८. 'स्स' ख. पाठः.<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">5</a></sup> कुळवुत्तजणं सव्वहा पञ्जोदप्पओओ एसो, अणुगैच्छह मं, अहं दाणिं परस्स उवण्णासं विसमारम्भं पैरक्कमेण समीकरोमि त्ति भणिअ भट्टा पविहो एवव तं परबळं।</p>
+<p>योगन्धरायणः - प्रविष्ट इति । अथवा ननु स्थाने,</p>
+<p>बीलितो वञ्चनां प्राप्य मानी सत्त्वमुपाश्रितः।</p>
+<p>शुरश्चेकायनस्थश्च किमन्यत् प्रतिपद्यते ॥ ७ ॥ ततस्ततः ।</p>
+<p>हंसकः — (क) तदो कीळाअमाणो विअ अत्तच्छन्दाणुव- त्तिणा सुन्दरपाडळेण अस्मेण अत्ताभिष्पाआदौ अहिअं पहरन्तो अदिबहुकदाए परबळस्स अदिप्पउज्जमाणवाआमो विसण्णणहे- सव्वपारेजणो मए एकाइणा, णहि णहि भट्टिणा एवव रक्खिअ- माणो अणुबद्धदिवसजुद्धंपरिस्तन्तो बहुप्पहारणिपडिअतुरओ तम्माअमाणसुय्यदारुणाए वेळाए मोहं गदो भट्टा ।</p>
+<p>यौगन्धरायणः --- कथं मोहमुपगतः स्वामी । ततस्ततः । अनुगच्छत माम्, अहमिदानीं परस्योपन्यासं विषमारम्भं पराक्रमेण समीकरोमीति भाणित्वा भर्ता प्रविष्ठ एव तत् परबल्म् ।</p>
+<p>(क) ततः क्रीडनिवात्मच्छन्दानुवर्तिना सुन्दरपाटलेनाश्वेनात्माभिप्रायादधिकं प्रह- रन् अतिबहुकतया परवऌस्थातिष्रयुज्यमानव्यायामो विषण्णनष्टसर्वपरिजनो मयैका- किना, नहि नहि भत्रैंव रक्ष्यमाणोऽनुबद्धदिवसयुद्धपरिश्रान्तो बहुप्रहारानेपतिततुरग- स्ताम्यत्सूर्यदारुणायां वेलायां मोहं गतो भर्ता ।</p>
+<p>'अ' ख. पाठ:. २. 'पक्क' क. पाठ: ३. 'दो वि अ' ख पाठ:. ४. 'ष्ट्रप' ख पाठ:. ५. ‘द्वस्स’ ख. पाठः.</p>
+<p>हंसकः — (क) तदो जहासत्ति साण्णिहिदगहणुप्पाडिदाहि अविण्णाअमाणजादीहि कैकसाहि ळदाहि पाकिदो विअ सरी- रअन्तणादो पहेरिसिदो भट्टा।</p>
+<p>योगन्धरायणः --- कथं प्रधर्षितः स्वामी ।</p>
+<p>पीनांसस्य विकृष्टपर्वमहतो नागेन्द्रहस्ताकृते-</p>
+<p>श्चापास्फालिकरस्य दूरहरणाद् बाणाधिकारोपिणः ।</p>
+<p>विप्राभ्यर्चयितुः श्रमेषु सुहृदां सत्कर्तुरालिङ्गनै-</p>
+<p>र्न्यस्तं तस्य अजद्वयस्य वल्यस्थानान्तरे बन्धनम् ॥ ८ ॥ अथ कस्यां वेलायां प्रत्यागतप्राणः स्वामी ।</p>
+<p>हंसकैंः — (ख) अवसिदावळेवेसु पावेसु ।</p>
+<p>योगन्धरायणः - दिष्ट्या शरीरं धर्षितं, न तेजः। ततस्ततः ।</p>
+<p>हंसकः — (ग) तदो पचार्अदप्पाणं दाणि भट्टारं पेक्सिअ *अणेण मम भादा हुँदो, अणेण मम पिदा, अणेण मम सुदो, मम वअरसँ त्ति अण्णहा भट्टिणो परक्कमं वण्णअर्न्ता अभिदृदा दे पावा ।</p>
+<p>(क) ततो यथाशाक्ति सानिहितगहनोत्पाटिताभिराविज्ञायमान जातिभिः कर्कशाभि- र्छताभिः प्राकृत इव शरीरयन्त्रणात् प्रधार्षतो भर्ता ।</p>
+<p>(ख) अवसितावलेपेषु पापेषु ।</p>
+<p>(ग) ततः प्रसागतप्राणमिदानीं भर्तारं प्रेक्ष्यानेन मम आता हतोऽनेन मम पितानेन मम सुतो मम वयस्य इति अन्यथा भर्तुः पराक्रमं वर्णयन्तोऽभिद्धतास्ते पापाः । 'कसोहि' क. पाठ:. २. 'द्ध' ख. पाठ:. ३. वीणां न्यस्य (?) ख. पाठ:. ४. ‘कः — अय्य ! अ’ख. पाठः. ५. ‘ग’ख. पाठः. ६. ‘दो मम सु’ख. पाठः. ‘स्सो’ ख. पाठः. ८. ‘न्ता सव्वदो अ’ ख. पाठः.<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">6</a></sup></p>
+<p>योगन्धरायणः --- ततस्ततः ।</p>
+<p>हंसकै: --- (क) अण्णं च दाणि ॲच्छरिअं । एको ववसिदो अकैंय्यं कत्तुं। सो दक्तिखणाहिमुहं परिवत्तिअ भट्टारं समरवा- आमसङ्घोहिदाणि णिरुवआरं सङ्घिविअ केसाणि पीडिअ करेण करवाळं पहारवेगं उप्पादइदुकामो आधावन्तो ।</p>
+<p>यौगन्धरायणः — हंसक! वृत्तान्तं तावदाधारय । याव- ँइसुच्छुसामि+ ।</p>
+<p>हंसकः — (ख) तदो ळुहिळपडळपिच्छिळाए भूमीए सो णिसंसओ सएण वेएण ओघट्टिदचळणो पडिहदारम्भो हदो पडिदो ।</p>
+<p>यौगन्धरायणः --- पतितः पाप एषः । भोः!</p>
+<p>परचक्रैरनाकान्ता धर्मसङ्घरवर्जिता ।</p>
+<p>भूमिर्भर्तारमापन्नं रक्षिता परिरक्षति ॥ ९ ॥</p>
+<p>(क) अन्यचेदानीमार्श्वर्यम् । एको व्यवसितोऽकार्यं कर्त्तुम् । स दक्षिणामि- मुखं परिवर्स भर्तारं समरव्यायामसंक्षोमितान् निरुपचारं संक्षिप्य केशान् पीडयित्वा करेण करवालं प्रहारवेगमुत्पादयितुकाम आधावन् ।</p>
+<p>(ख) ततो रुधिरपटलपिच्छिलायां भूमौ स नृशंसकः खेन वेगेनावघट्टितचरणः प्रतिहतारम्भो हतः पतितः ।</p>
+<p>'कः — तदो अ' क. पाठः. 'अचाहिदं तहिं तहिं अण्णोण्णाणुणएण ए' ख. पाठः. ३. ‘कत्तुं’ ख. पाठ:. ४. ‘रस्सङ्खि’ ख. पाठ:. ५. ‘हा’ ख. पाठ:. ६. ‘द्वार’ ख. पाठ:. ७. ‘दुच्छ्व’ ख. पाठः. † उच्छ्वसामीति ‘न विश्वसेदविश्वस्तमि’तिवत् ‘आश्वसेयुर्निशाचरा’ इतिवच्च प्रयोगः । ‘उच्छ्वसिमि’इति वा पाठ्यम् ।</p>
+<p>हंसकः — (क) तदो भट्टिणा पुढमं कुन्तप्पहारजणिदमोहो साळङ्काअणो णाम पज्जोदरस अमच्चों ‘माखु माखु साहसं’ चि भणिअ तं देसंं उवहिदो ।</p>
+<p>यौगन्धरायणः ---- ततस्ततः ।</p>
+<p>हंसकः — (ख) तदो तकाळदुळ्ळहं पैणामं करिअ सरीर- अन्तणादो तेण मोइदो भट्टा ।</p>
+<p>योगन्धरायणः — विमुक्तः स्वामी। साधु भोः शालङ्कायन ! साधु । अवस्था खलु नाम रात्रुमपि सुहृत्त्वे कल्पयति । हंसक! व्यसनात किञ्चिदुच्छ्नसितमिव में मनः। अथ किं प्रति- पन्नं तेन साधुना ।</p>
+<p>हंसकः — (ग) तदो तेण अच्येण अँणेअं सोवआरं सन्ति- वअणं भणिअ गार्ढंबहुप्पहारदाए असमत्थो वाहणासणत्ति बन्धंसअणं आरोविअ उज्जइणिं एवव णीदो भट्टा।</p>
+<p>यौगन्धरायणः --- नीतः स्वामी । एष सोऽनर्थः ।</p>
+<p>एतत् तन्न्यँङ्गमस्माकमेष सोऽतिमनोरथः ।</p>
+<p>प्रचोतस्य मर्नस्वित्वात् स्वामी दुःखेषु वर्तते ॥ १० ॥</p>
+<p>(क) ततो भन्नी प्रथमं कुन्तप्रहारजनितमोहः शालङ्कायनो नाम प्रद्योतस्यामात्यो ‘माखलु माखलु साहसमि’ति भणित्वा तं देशमुपस्थितः ।</p>
+<p>(ख) ततस्तत्काल्टदुर्ल्लमं प्रणामं कृत्वा शरीरयन्त्रणात् तेन मोचितो भर्ता ।</p>
+<p>(ग) ततस्तेनार्येणानेकं सोपचारं शान्तिवचनं भाणित्वा गाढबद्धप्रहारतयासमर्थो वाहनासन इति बन्धशयनमारोप्योज्जयिनीमेव नीतो भर्ता । 'ची (ळ?उ)हिंदो मा' ख. पाठ:. २. 'सं आअदो' ख. पाठ:. ३. 'प्रमाणं करिअ ते' ख. पाठ:. ४. 'अस्सोवआरस्स' ख. पाठ:. ५. 'ढं' ख. पाठ: ६. 'न्धणसस' ख. पाठ:. ७. 'स्यङ्कम' क. पाठः, 'न्न्यङ्कमन्माक' ख. पाठः, ८. 'हस्थित्व1' क. पाठः,</p>
+<p>कथमगणितपूर्व द्रक्ष्यते‡ तं नरेन्द्रः</p>
+<p>कथमपुरुषवाक्यं श्रोष्यते सिद्धवाक्यः ।</p>
+<p>कथमविषयवैन्ध्यं धारयिष्यत्यमर्षे</p>
+<p>प्रणिपतति निरुद्धः सत्कृतो धर्षितो वा ॥ ११ ॥</p>
+<p>(प्रविश्य)</p>
+<p>प्रतीहारी ---- (क) अच्य ! ऐसा पडिसरा ।</p>
+<p>यौगन्धरायणः ----</p>
+<p>एतानि तान्यापतितानि काले§</p>
+<p>भाग्यक्षयान्निष्फलम् चतानि ।</p>
+<p>तरङमस्येव रणे निवृत्ते</p>
+<p>नीराजनाकौतुकमङ्गलानि ॥ १२ ॥</p>
+<p>प्रतीहारी — (ख) अय्य ! इमा पाडिसरा ।</p>
+<p>योगन्धरायणः --- विजये ! स्थाप्यताम् ।</p>
+<p>प्रतीहारी — (ग) किं त्ति भट्टिमादरं णिवेदेमि । (क) आर्य ! एषा प्रतिसरा । (ख) आर्य ! इयं प्रतिसरा । (ग) किामीति भर्तुमातरं निवेदयामि । १. ‘बन्धं धा’ ख. पाठः. २. ‘ति’ क. पाठः. ३. ‘इमा प’ ख. पाठः. ‡ ‘ततः स ददशे च तौं’, ‘तच्छृणुष्व मयाख्यातम् ’, ‘नन्दते च कुलं पुंसाम् ’ इति प्रयोगेष्वात्मनपदानुपपत्तिमाशङ्कय 'कर्मकर्तरि वा रूपाणि' इति समाधानमुक्तं दुर्घटवृत्तौ । सैव गतिरिहापि इष्टव्या 'दक्ष्यते' 'श्रोष्यते' इति । § 'गते' इति शेषः । 'अकाले' इति वा पाठः स्यात् ।</p>
+<p>प्रथमाऽङ: ।</p>
+<p>योगन्धरायणः --- विजये! एवमेतत् ।</p>
+<p>प्रतीहारी --- (क) किं एदं ।</p>
+<p>यौगन्धरायणः — इदम् ।</p>
+<p>प्रतीहारी — (ख) भणादु भणादु अय्यो भणादु ।</p>
+<p>योगन्धरायणः --- अथवा नैतच्छक्यं परिहर्तुम् । निवेद- यिष्याम्यत्रभवत्यै। विजये! स्थिरीकियतामात्मा। (कर्णे) एवमिव।</p>
+<p>प्रतीहारी — हं ।</p>
+<p>यौगन्धरायणः — विजया खल्वासि ।</p>
+<p>प्रतीहारी — (ग) एसा गच्छामि मन्दभाआ ।</p>
+<p>योगन्धरायणः --- विजये ! न खलु त्वयात्रभवत्ये गृहीतः स्वामीति सहसा निवेदैयितव्यम् । स्नेहदुई४ँठं मातृहृद्यं रक्ष्यम् ।</p>
+<p>प्रतीहारी --- (घ) कहं दाणि णिवेदेमि ।</p>
+<p>यौगन्धरायणः - शृण् ।</p>
+<p>पूर्वं तावद् युद्धसम्बद्धदोषाः</p>
+<p>प्रस्तोतव्या भावनाः संशयानाम् ।</p>
+<p>सन्दिग्धेऽर्थे चिन्त्यमाने विनाशे</p>
+<p>रूँढे शोके कार्यतत्त्वं निवेद्यम् ॥ १३ ॥ (क) किमेतत्। (ख) भणत भणत्वार्यो भणत । (ग) एषा गच्छामि मन्द्भागा । (घ) कथमिदानीं निवेदयामि । 'मस्तत्र' ख. पाठ:. 'हा' ख. पाठ:. 'दित' ख. पाठ:. 'लह' ख, पाठ:. ५. 'अ' ख. पाठ:. ६. 'मुद्धे शो' ख. पाठ:.</p>
+<p>योगन्धरायणः — हंसक! त्वमिदानीं स्वामिनौ किं न गतः।</p>
+<p>हंसकः — (ख) अय्य! ववसिदो खु अहं अत्ताणं अणु- गाहिदुं साळङ्खाअणेण णिउत्तो-गच्छ, इमं उत्तन्तं कोसम्बीए णिवेदेहि त्ति ।</p>
+<p>योगन्धरायणः — किन्नुखल्विदानीं निराशमनुसारं कर्तु- कामः, उताहो स्निग्धपुरुषसन्निकर्षे परिहरति ।</p>
+<p>हंसकः — (ग) अहइं ।</p>
+<p>योगन्धरायणः — स स्वकं विस्मैयादात्मानमाविष्करोति, उत सर्वारम्भासैन्दौ रमणीयं भवति । अथ मामन्तरेण स्वामी न किञ्चिदाह ।</p>
+<p>हंसकें: —— (घ) अय्य! अत्थि, पदक्खिणीकरअन्तो भट्टारं अन्तज्जळावगाढाएँ दिहीए बहुकं सन्दद्दुकामेण विअँ ह्मि भट्टिणा उत्ती—गच्छ जोअन्ध।</p>
+<p>(क) प्रहीष्यामि।</p>
+<p>(ख) आर्य ! व्यवसितः खल्वहमात्मानमनुग्रहीतुं सालङ्कायनेन नियुक्तः-गच्छेमं वत्तान्तं कौशाम्व्यां निवेद्येति ।</p>
+<p>(ग) अथकिम् ।</p>
+<p>(घ) आर्य ! अस्ति, प्रदक्षिणीकुर्वन् भर्तारमन्तर्जेळावगाढया दृष्टवा वहुकं सन्दे- ष्ट्रकामेनेवास्मि भत्रोक्तः --- गच्छ याँगन्ध ।</p>
+<p>‘ना सह किं’ ख. पाठः. ‘दुमय्येण सा’ ख. पाठः. ‘ल’ ख. पाठः. ४. ‘सन्निग्धो र’ ख. पाठः. ५. ‘कः – अस्थि’ ख. पाठः. ६. ‘ए ब’ क. पाठः. ७. ‘अ भ' ख. पाठः, टे. 'त्तो-जो' ख. पाठः.</p>
+<p>योगन्धरायणः ---- स्वैरमभिधीयतां, स्वामिवाक्यमेतत् ।</p>
+<p>हंसकः — (क) जोअन्धराअणं पैक्खेहि ति ।</p>
+<p>यौगन्धरायणः — मा तावत् । सर्वसचिवमण्डलमतिक- म्यैको यौगन्धरायणो द्रष्टव्य इत्याह ।</p>
+<p>हंसकः — (ख) अहडं ।</p>
+<p>योगन्धरायणः — तेन हि अनईप्रतिकियमनिर्विष्टभर्तृपि- ण्डमनुपकृतराजसत्कारं यदि खलु मां द्रष्टव्यं मन्यते स्वामी ।</p>
+<p>हंसकः — (ग) बाहं।</p>
+<p>योगन्धरायणः --- पुरुषान्तरितं मां द्रक्यति स्वामी.</p>
+<p>रिपुनृपनगरे वा बन्धने वा वने वा</p>
+<p>समुपगतविनाशः प्रेस वा तुल्यनिष्ठेम् ।</p>
+<p>जितमिति कृतबुद्धिं वञ्चयित्वा नृपं तं</p>
+<p>पुनरधिगतराज्यः पार्श्वतः श्ठाघनीयम ॥ १४ ॥</p>
+<p>(नेपथ्ये) (व) हा हा भट्टा !</p>
+<p>(क) यौगन्धरायणं प्रेक्षस्वेति ।</p>
+<p>(ख) अथकिम् ।</p>
+<p>(ग) बाढम्।</p>
+<p>(घ) हा हा भर्तः ! १. 'ष्टः' ख. पाठः. २. 'इ' ख. पाठः. ३. 'द्विवे' ख. पाठः.</p>
+<p>एष शोकप्रतीकारो यथाशक्ति निवेचते ।</p>
+<p>एतत् स्त्रीभिरसामर्थ्यं सन्त्रिणामनुवर्ण्यते ॥ १५ ॥</p>
+<p>(प्रविद्य)</p>
+<p>प्रतीहारी -- (क) अच्य! भट्टिमादों ।</p>
+<p>योगन्धरायणः — किं किम् ।</p>
+<p>प्रतीहारी - आह।</p>
+<p>यौगन्धरायणः --- किमिति ।</p>
+<p>प्रतीहारी -- (ख) एवंविहस्स सुहिज्जणेण परिगिहीदस्स तच्छराअम्स अअं युत्तन्तो । किं सकैं कत्तुं अन्तरेण विहाणं । ता सम्माणिअ सुहिज्जणं समत्थिअदु । जो खु दाणि सङ्कटेस वा ण विसीदिदि, विसमगदो वा ण पय्यवचिट्ठदि, वश्चिदो वा ण णिव्वेदं गच्छदिं, पडिघादेसुँ वा पाणा ण समुज्झदि, सो खु बुद्धिमन्तो पुच्छिज्जइ पढमं एवव मे वच्छरस वअरसो पच्चा अमचो आणेर्दु मे पुत्तअं पुत्तओं ति ।</p>
+<p>(क) आर्य ! भर्त्तमाना ।</p>
+<p>(ख) एवंविधस्य सुहृज्जनेन परिगृहातस्य वन्सराजस्यायं वृत्तान्तः । कि शक्यं कर्तुमन्तरेण विधानम् । तत् सम्मान्य सुह्रज्जनं समर्थ्यताम् । यः खल्विदानीं सङ्घटेषु वा न विषीदति, विपमगतो वा न पर्यवतिष्ठते, वञ्चितो वा न निर्वेदं गच्छति, प्रति- घातेषु वा प्राणान् न समुज्झति, स खलु बुद्धिमान् पृच्छ्यते प्रथममेव मे वत्सस्य वयस्यः पश्चादमास आनयतु मे पुत्रकं पुत्रक इति ।</p>
+<p>'त' ख, पाट:. 'दा-आह । योगन्धरायण:-किमिति' ख. पाठ:. 'कि' क. पाठ:. ४. 'णं । स' क. पाठ:. ५. 'डे वा णावसीददि' ख. पाठ:. ६. 'इ' ख. पाठ:. ७. 'म पांक, पाठः, ८, 'दि' क, पाठः. ९, 'ज्ञ' क, पाठः.</p>
+<p>योगन्धरायणः — अहोतुखल्वत्रभवत्या राजवंशाश्रितं धी- रवाक्यमभिहितम् । अत्रभवत्याः सम्भावनां पूजयामि । विजये ! आपस्तावत् ।</p>
+<p>प्रतीहारी ---- (क) अच्य ! तह। (निष्कम्य प्रविश्य) इमा आवो।</p>
+<p>यौगन्धरायणः — आनय । (आचम्य) विजये ! किमाह तत्रभवती ।</p>
+<p>प्रतीहारी — (ख) आणेंदु मे पुत्तअं पुत्तओ त्ति ।</p>
+<p>यौगन्धरायणः --- हंसक ! किमाह स्वामी ।</p>
+<p>हंसकः — (ग) जोअन्धराअणं पेक्खेहि त्ति ।</p>
+<p>यौगन्धरायणः — विजये !</p>
+<p>यदि शत्रुबॅलयस्तो राहुणा चन्द्रमा इव । (?)</p>
+<p>मोचयामि न राजानं नास्मि यौगन्धरायणः ॥ १६ ॥</p>
+<p>प्रतीहारी — (१) अय्य! तह । (निष्कान्ता)</p>
+<p>(प्रविश्य)</p>
+<p>निर्मुण्डकः — (ङ) अय्य! अच्छरिअं णिव्वुत्तं । भट्टिणो सन्तिणिमित्तं उवद्विअँमोअणं बह्मणजणं पेक्खिअ केण वि</p>
+<p>(क) आर्य ! तथा । इमा आपः ।</p>
+<p>(ख) आनयतु मे पुत्रकं पुत्रक इति ।</p>
+<p>(ग) यौगन्धरायणं प्रेक्षस्वेति ।</p>
+<p>(घ) आर्य ! तथा। (ङ) आर्थ ! आश्चर्यं निर्वृत्तम् । भर्तुः शान्तिनिमित्तमुपस्थितमोजनं ब्राह्मण- १. 'नं' ख. पाठ:. २. 'री-त' ख. पाठ:. ३. '(आच' ख. पाठ:. ४. 'णुवेदु' ख. पाठः. ५. ‘बग्र’ क. पाठः. ६. ‘अं अच्छरिअं । एदं खु भ’ ख. पाठः. ७. ‘अं णं बद्यणं पे'ख. पाठः, किळ उम्मत्तवेसधारिणा बह्मणेण उच्चं हसिअ उत्तं--- सेरं सेरं अह्नन्तु भवन्तो, अब्भुदअं खु इमस्स राअउळस्स भविस्सदि त्ति । तदो वअणसमआळं एवव अद्ंसणं गदो ।</p>
+<p>योगन्धरायणः — अपि सत्यम् ।</p>
+<p>(ततः प्रविशति ब्राह्मणः)</p>
+<p>ब्राह्मणः ---- इमेऽत्रभवता परिगृहीता आत्मप्रयोजनोत्स- ष्टाः परिच्छद्विशेषाः । एभिः प्रच्छादितशरीरो भगवान् देेपा- यनः प्राप्तः ।</p>
+<p>योगन्धरायणः --- एवं हैपायनः प्राप्तः ।</p>
+<p>ब्राह्मणः — बाँढम् ।</p>
+<p>यौगन्धरायणः --- तेन हि पश्यामस्तावत् ।</p>
+<p>व्राह्मणः — परयतु भवान् ।</p>
+<p>यौगन्धरायणः --- कथमन्यद् रूपमिव मे संवृत्तम् । हन्त भोः ! गतोऽस्मि स्वामिसन्निकर्षमेव । इदानीं ममोपदेशार्थमि- वोत्सृष्टाः ।</p>
+<p>उन्मत्तसदृशो वेषो धारितस्तेन साधुना ।</p>
+<p>मोचयिष्यति राजानं मां च प्रच्छादयिष्यति ॥ १७ ॥ जनं प्रेक्ष्य केनापि किल्लेन्मत्तवेषधारिणा ब्राह्मणेनोच्चं हसित्वोक्तं — स्वैरं स्वैर- मश्नन्तु भवन्तः । अभ्युद्यः खल्वस्य राजकुळस्य भविष्यतीति । ततो वचनसमका- लमेवादर्शनं गतः । ‘व’ ख. पाठः. २. ‘मं सेमं अहन्त भ’ ख. पाठः. ३. ‘द्रस्तण’ ख. पाठः. ४. ‘द’ ख. पाठ:. ५. 'न्यरूपमिदमेव सं' ख. पाठ:.</p>
+<p>(प्रविज्य)</p>
+<p>प्रतीहारी — (क) अथ्य ! भट्टिमादा आह — इच्छामि मे पुत्तअं पेक्खिटुं त्ति ।</p>
+<p>यौगन्धरायणः — अयमयमागच्छामि । आर्य ! शान्ति- गुहे मां प्रतीक्षस्व ।</p>
+<p>बाह्मणः — बादम् । (निप्कान्तः)</p>
+<p>यौगन्धरायणः --- हंसक ! विश्रम्यतामिदानीम् ।</p>
+<p>हंसकः — (ख) अय्य ! तह । (निष्कान्तः)</p>
+<p>योगन्धरायणः — विजये ! गच्छाग्रतः ।<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">7</a></sup></p>
+<p><em>Scan pages 12–32 of the <a href="https://archive.org/details/wg1145">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p12-1">
+<p>अत एव प्रयोगाद् अन्छुधातोरात्मनेपदित्वमपि।&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>'एका वा' इत्यस्य स्थाने 'या का वा' इति स्यात् । (ङ) आर्य! तथा। ‘हाइद हं’ ख. पाठ:. २. 'सः । सा' ख. पाठ:. ३. 'ततरं वा' ख. पाठ:. ४. 'ति' क. पाठ:. &#36; सावेगमिवेखर्थः.&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>‘सुष्ठु’ इत्यादि ‘स्वामी’ इत्यन्तं न पठ्यते ख. पुस्तके । 🛛 🙏 क्रीतं, प्रनष्टं, विपन्नम् इत्येतेषु प्रश्नकाकुर्बोध्या ।&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>मदयन्ती माल्लकी ।&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>दन्तचतुष्टयाभिप्राय स्यात्.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>एतत्प्रकरणेतिवृत्तौचित्यविचारप्रसङ्गे भासहेन प्रन्थनामानिर्दिशतापि वाक्यामेदमनूदित शब्दतोऽर्थतश्च । यथा---'हतोऽनेन मम भ्राता मम पुत्रः पिता मम । मातुलो भागिनेयश्च रुषा संरब्धचेतसा' इति ।&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>प्रतीहारी ---- (ग) अय्य ! तह । योगन्धरायणः — भोः !</p>
+<p>काष्ठादग्निर्जायते मध्यमानाद्</p>
+<p>भूमिस्तोयं खन्यमाना ददाति।</p>
+<p>सोत्साहानां नास्त्यसाध्यं नराणां</p>
+<p>मार्गारब्धाः सर्वयत्नाः फलन्ति ॥ १८ ॥</p>
+<p>(निष्कान्तौ)</p>
+<p>मथमोऽङः। , (क) आर्य ! भर्तृमाताह ---- इच्छामि मे पुत्रकं प्रेक्षितामिति । (ख) आर्य! तथा। (ग) आर्य! तथा। 9. 'तथास्तु।' ख. पाठ:. २. 'मथ्यमा' क. पाठ:.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ॥ श्रीः ॥ / श्रीगणेशाय नमः । / प्रतिज्ञायौगन्धरायणम् ।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+॥ श्रीः ॥ / श्रीगणेशाय नमः । / प्रतिज्ञायौगन्धरायणम् ।
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. अथ द्वितीयोऽङ्कः ।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. अथ द्वितीयोऽङ्कः ।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

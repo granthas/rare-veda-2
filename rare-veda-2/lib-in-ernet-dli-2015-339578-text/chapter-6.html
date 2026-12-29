@@ -1,0 +1,683 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-339578-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=31beb388af"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. চতুর্থ অধ্যায় - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<link rel="stylesheet" href="../../assets/finder.css?v=6702625f8f">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. চতুর্থ অধ্যায়
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Philosophical Study Of The Rig-veda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philological-study-of-the-rig-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+PHILOLOGICAL STUDY OF THE RIG-VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভূমিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+গ্রন্থসূচী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. প্রথম অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. দ্বিতীয় অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. তৃতীয় অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. চতুর্থ অধ্যায়
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. চতুর্থ অধ্যায়
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 চতুর্থ অধ্যায়
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. পঞ্চম অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ষষ্ঠ অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. সপ্তম অধ্যায়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+পরিশিষ্ট
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+বর্গান্থক্রম শব্দসূচী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+বিজ্ঞাপন
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 চতুর্থ অধ্যায়
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: চতুর্থ অধ্যায়<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 চতুর্থ অধ্যায়<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>বৈদিকতত্ত্বে ভাষাবিজ্ঞান</p>
+<p>চতুর্থ অধ্যায়</p>
+<p>আর্য্যজাতি—যাযাবর যুগ</p>
+<p>ষাযাবৰ আৰ্য্যদিলের ধর্ম-রণপ্রিয়তা হেতৃ ধর্মের উৎকর্ষ-রণ-</p>
+<p>क्लाज मांश्वा ७ विषाख अदिवाय -- दिमिक वर्षिणानंत्र छेमांत त्रक्रन-</p>
+<p>भीगठा--- यायावत्र आर्यागालत् आवमथ--- अमा-- अमावछा--- युग-</p>
+<p>নির্ণায়ক গৃহৰাচী শব্দ সকল-- অসরাণি গন্ন-- ভূরবন ভ্রোণ ও coin-यायावत्र आर्यागलंद आमि आवन्ध काथांत्र छिन-मिथांठि</p>
+<p>শৰ সকল ও তাহাদের অভিব্যক্তি-ইংরালি ভাবায় দিখাচি শল e তাহাদের অভিবাক্তি-widow এবং বিধবা শব্দ -- বাণ্টিক প্রদেশ</p>
+<p>বা কলনাভীয় দেশ আদি আবসথ নছে-তাহার কারণ-উত্তর-</p>
+<p>মেক্ল আদি আবস্থ নহে-তাহার কারণ-ৰেদে aurora Borealis &amp; উত্তরবাহিনী নগী প্রসঙ্গ-মঙ্গোলিয়া আদি আবদধ নহে</p>
+<p>-- যাযাৰর আগাগণের আদি আবসথ নির্ণয়-তাহার বৈদিক</p>
+<p>217191</p>
+<p>ষাযাবর আর্য্যগণ স্বভাবত: রণদ্রপ্রদ ছিলেন। কেন এরপ হইয়া- ছিলেন এবং এই রণচুর্ন্মদতা হেতুই কিরপে তাঁহাদের ধর্মভাবের উৎকর্ষ সাধিত হয় আমরা একণে তাহার পর্যালোচনা করিব। ‘অরণ্য’ শব্দ পধ্যালোচনার সময় পূর্ব্ববর্ত্তি অধ্যায়ে দেখাইয়াছি বৈদিক যুগে ‘রণ’ ও 'রম' ধাতৃদ্বর সমার্থক ছিল। সংগ্রাম আর্য্যদিগের অতি প্রির বস্তু ছিল বলিয়াই 'রণ' শব্দ ধারা অভিহিত হইয়াছে। ‘রণ’ শব্দের মাণিম</p>
+<p>যাযাবর আর্য্যগণের রণপ্রিয়তা চতুৰ্থ অধ্যায় অভিব্যক্তি 'রম্ণীয়'। জীবিকার জন্ম ধাবিত মুগের অনুসরণ খাপদগণ হুইতে মাত্মরকা, দত্য ও রাক্ষনগণের দমন এবং শত্রুতাসাধনপর জাতৃ- বর্গের সহিত কলহ যাযাবর আর্য্যগণের নিতাবুন্ডি ছিল বলিলেও মত্যুন্তি হয় না। ইহার ফলে তাঁহাদের বলিষ্ঠ স্থদুঢ় দেহ, অটল আত্মনির্ভর ও অবিচলিতা স্বপ্রতিষ্ঠা হইয়াছিল। ঝগ্রেদ ৫ম মণ্ডল ২য় স্তৃত ১২শ মন্ত্রে ঋষি বলিতেছেন -</p>
+<p>তুবিগ্রীব: রুষ :: বার্ধান:</p>
+<p>অশক্রঃ অর্য্যঃ সমজাতি বেদঃ।” *</p>
+<p>“প্রশন্তগ্রীৰ বুষভের ত্যায় বর্দ্ধনান অপ্রতিধন্দি আর্য্য ধনলাভ করেন।" এই ভাবই অমরকবি কালিদাদের অমৃতময়ী লেখনী হইতে বাহির হইয়াছে-</p>
+<p>“ব্যঢ়োরস্বো ব্যস্ক: শাল গাং ডমহাভুজ:।</p>
+<p>আৰ্বকৰ্মকমং দেহমু কাত্ৰোধৰ্মইবাশ্ৰিত: ॥”</p>
+<p>"बल्कालिम विमान, उन्नलम शुथु अ भारतन, आकांत्र मोर्च जवर जुल- শয় আজাতুলসিত। দেখিলেই বোধ হয় যেন ক্ষত্রিয় ক্ম স্বয়ং মু'র্ত্ত পরিগ্রহ করিয়া নিজের উপযুক্ত কর্দ্মক্ষম দেহ লইয়া অবহান করিতে- ছেন।" যাযাবর আর্য্যদিগের নিকট যুদ্ধই প্রধানপুরুষকার ছিল।<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">1</a></sup> চতুৰ্থ অধ্যায়</p>
+<p>যাযাবর আর্যাগণের রণপ্রিয়তা এই জন্তই নিষ্টু হয় অধ্যায়ে সংগ্রামবাচি শব্দ তালিকায় ‘পোংস্ত’ भवति मुडे रहा। (भोः अ अ( ‘भूमान्’ अर्थार भूकरतत उभयुक्त कार्या। আবার যুদ্ধই আর্য্যগণের নিকট খন ও অললাভের প্রকুষ্ট উপায় মধ্যে পরিগণিত হইত। ইহাও ওাহাদের রণপ্রিয়তার অন্ততম কারণ। নিষণ্টুর সংগ্রামবাচি শব্দ তালিকায় ‘বাজসাতৌ’ ও মহাধনে’ এই হুঃটী পদ দৃষ্ট হয়। বৈদিক 'বাজ' শব্দে আর বুঝার। আর্য্যগণের দেহ যেরপ বলিষ্ঠ ও স্থদৃঢ় ছিল তাঁহাদের মনেও দেই প্রকার অগীম ফুর্ত্তি বিরাজ করিত। ঝাখেদ প্রথম মণ্ডণ ১৫২ হুক্তে ঝবি ৰণিতেছেন—</p>
+<p>গমনশো জাত: অনভী ভারবা</p>
+<p>কনিত্রদৎ পতরং উদ্ধদায়:</p>
+<p>আচতম বন্ধ জুজুযু ধুবান:</p>
+<p>अभित्व धाम वक्रा शुना छ: " *</p>
+<p>"প্রাথমিক যুগে আর্য্যদিগের অগ ছিল না। অবরিত অর্থ ছেষার- মান হটরা পার্বিত্য প্রদেশে বিচরণ করিত। আধ্যযুবাগণও মিত্র এবং বরুণদেবের স্তৃতিগান করিয়া লঘুচিত্তে অন্ন গ্রহণ করিতেন।” এই লঘুচিত্ততাহেতৃই তাঁহাদের ধর্মতাবের উৎকর্ব হইয়াছিল এবং তাঁহাদের রণপ্রিয়তা এই উৎকর্ষ সাধনে বিশেষ সহায়তা করিয়:ছিল। त्रगक्क वहे नाःश वर त्रमाखन्मन्त अगम छत्मव रहेयाहिल, गिति-<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">2</a></sup></p>
+<p>1 40 1 চতুর্থ অধ্যায়</p>
+<p>রণক্ষেত্রে সাংখ্য ও বেদান্দের উন্মেষ গুহাঃ, নিতৃত খানে নহে। ঝগ্রেদ ৪র্থ মণ্ডল ৪২তম আত্মস্তে ৫ম মন্ত্রে ঋষি বলিতেছেন --</p>
+<p>‘‘নাং নরাঃ স্বর্খাঃ বাজয়ন্দ্র</p>
+<p>মাং রু হা: সমরণে হবন্তে।</p>
+<p>কুণোমি আজিয় মছণাহমিল:</p>
+<p>ইঃসি রেণুমু অভিভুত্যোগা: ॥’’ *</p>
+<p>“অশ্বানির্চ নরগণ আমার সহিতই যুগ্ধ করে। আবার আমা- কর্তৃক পরিব্বত গ্রহায়ই যুদ্ধার্থ আহ্বান করে। আমিই যুদ্ধ করি। আদিই মঘবা। আনিই ইব্র। সর্বাভিভবশক্তিশীল আমি রেণুর মধ্যেও প্রবেশ করি।” এই জন্তুই মহাভারতকার বিস্তীর্ণ কুরুক্ষেত্রের সমর প্রাঙ্গনে ভগণান বাস্থদেশের শ্রীমুখারবিন্দ হইতে গলিত স্বধাধারার ন্ত্রায় সর্ক্ষোপনিষৎসার শিরোমনি জগভের শ্রেষ্ঠ রত্ব গীতার মহাবাক্যা- বলির অবতারণা করাইয়া ছন। জীবনের যত কিছু আড়ম্বর যাহা কিছ আয়োজন ধৰই মৃত্যুর জন্ত। স্থা ও চন্দ্রদেব এতিমুহুর্ত্তে প্রতি- পলকে আমাদিগকে জীবনের শেষ মঙ্কের দিকে টানিয়া লইয়া<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">3</a></sup></p>
+<p>98 1 চতুর্থ অধ্যায়</p>
+<p>রণন্দেত্রে সাংখ্য ও বেদাস্বের উন্মেষ যাইতেছেন। কিন্তু মহামায়ার প্ররোচনায় আমরা এরপ মুগ্ধ ও প্রতারিত বে সেই শেষ যবনিকাপাতের কণা ভ্রমেও ভাবি না। মৃত্যুর নামে শিহরিয়া উঠি। যাহা আমাদের চিরস্হচর যাহা জনমুহুও হুইভেই ছায়ার জ্ঞায় আমাদের সতত অনুধাবন করিতেছে তাহার প্রতি এত মগ্রীতি ! তাহার জন্ত এত লয় ! জনাই মৃত্যুর আরম্ভ মায়াব.শ এই মহাসত্য আমেরা ভুলিয়া যাই। এই মহাস্ত্য বর্ধাইবার জন্ত শাস্তাদির ব্যাকুল চেষ্ট' ঐ মায়ামোহের নিকট বিফলীকুতা হটয়া যায়। কিন্তু শিশুর জায় সর্লমতি উদারচেতা: আর্যানীবগণ রণক্ষেত্রে এই মহাসত্য বিশেষভাবে হৃদয়ঙ্গম করিয়াছিলেন। যে দেন্দের উপর এত অনুরাগ এত প্রীতি, যে নেহের উপর সতত আগরা আত্মাংর প্রতিষ্ঠা কলনা করি সেই দেহ ছিন্ন ভিন্ন চইয়া সমরাঙ্গনে বাতাহতকদলী তরুর ন্তার তাঁহাদের চর্দিকে পণ্ডি হইত। সেং ধুলি বিলুক্তিত কদীকৃত পাঞ্চভৌতিক দেহে আত্মগ্রে আরোপ কদাচ সন্তবণর নহে ইহা তাঁহারা প্রত্যক্ষ অনুভব করি তন। তাঁহারা স্পষ্ট বুঝিতেন আত্ম। সেই পদার্থ যাগার ম্পর্শে এই পাঞ্চাতিক পিগু প্রিত্রাক্ষত হয়, যাহার অধিষ্ঠানে উহা হৃষ্টির সার পদার্থ বলিয়া বিবেচিত হয়। সমর তাঁহাদের জীড়া এাং মৃত্যু তাঁহাদের তুচ্চ জীড়নক ছিল। তাঁহারা স্থির বুঝিয়াছিলেন মানবের সার পদার্প যাগা, যাহাতে মানবের মানবত্ত, তাহার উপর মৃত্যুর কোন অধিকার নাই। সেই সার পদার্থ ছটতে ন্থলেক্সি গ্রাহ্ম পাঞ্চেতিক পিণ্ডের সাম্যিক বিচ্ছেদমাত্র মৃত্যুনামে অভিহিত হয়। তাঁহাদিগের নিকট মৃত্যুর বিভীধিকা ছিল না। বরং উচ্চা দেবস্থের প্রকৃষ্ট সোপান বলিখা বিবেচিত হইত। ইংগণ্ডাম চতর্থ অধ্যায়</p>
+<p>রণক্ষেত্রে সাংখ্য ও বেদান্তের উন্মেষ ভাষায় মৃত্যুৰাচী Death (ডেখ) * এই শব্দটী এখনও ইহার সাক্ষ্য আদান করিতেছে। Death এবং দেবত একই কথা। উপরিগ্নত মন্ত্রটী বেদের যে আত্মস্তুর হইতে উদ্ধার করিয়াছি সেই আত্মস্তের উ 1 ন দুষ্ট নিক্ষেপ করিলে বুঝিতে পারা যায় যে উহাই নিগম ও বেণায্যের মূল ভিত্তি। আত্মতত্ত্বে এই উল্মেগ রণকেতে হইয়াছিল। এই জন্মই উপনিষ: গন্তীর স্বরে বলিয়াছেন ‘‘নায়মু আত্মা বলহীনেন শভাः"--"বৰহীন ব্যক্তি কৰ্ত্তক এই আত্মতত্ত্বাভ হয় না।" এই জগ্রই পুরাণ বলিতেছেন-</p>
+<p>‘‘বাবিদৌ পুরুষৌ লোকে স্থ্যমগুল ভেদকৌ।</p>
+<p>পরিরাড্ যোগনির্ক: রণে চাভিমুথে হত: ॥’’</p>
+<p>অগ্বিপুরাণ।</p>
+<p>“গ্রুই প্রকার পুরুষ সূর্যাসগুল ভেদ করিয়া মুক্তিমার্গে প্রধাৰিত হইতে পারেন। যোগযুক্ত সন্নাদী অথবা সমুখ যুদ্ধে হত বীর পুরুষ।”</p>
+<p>ভূমিকায় আগরা দেখাইয়াছি যে ভাষাকে আর্ঘাগণ বান্দেবী জ্ঞানে পূজা করিতেন ও শব্দকে ব্রহ্ম বলিতেন সেই বাংক্রিকৈ সেই শব্দ- ত্রহ্মকে স্থবিজ্ঞ ব্যবচ্ছেদ-বিদ্যাপারদর্শি চিকিৎসকের ত্যায় ধীশক্তির শানিত ছুরিকায় ব্যবচ্ছিন্ন করিয়া ভারতীয় আর্ঘ্যগণ শব্দত্রক্ষের প্রভ্যেক অস্থি ও পঞ্জর গণন। করিয়াছিলেন। ধর্ম্মরাক্ষ্যেও বৈদিকযুগে ঠিক সেই ঘটনা ঘটিয়াছিল। খায়েদ ৩য় মণ্ডল ৬৯ হাজ ৯ম মত্তে আমরা<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">4</a></sup> চর্র্থ অধ্যায়</p>
+<p>আত্মসুক্ত-আত্মতত্ত্ব পাই দবেমাত্র:৩০টা দেবতা ও তাহাদের সংধর্মিণী। কিন্তু ঐ মণ্ডলের ৯ম স্তুক্তের ৯ম মন্ত্রে আমরা দেখি "ত্রীনি শতা ত্রিসহজ্ঞাণি আগ্নং ত্রিংশচ্চ দেবা নব চ অসপষ্যন।"-- 'তেন শত তিন হাজার ত্রিশ এবং ৯ জন দেবতা অগ্নির পুজা করিয়াছিলেন।" পুরাণের কিন্ত ইহাতেও সন্তোষ হইল না। তিনি দেবতার সংখ্যা আরও বাড়াইয়া দিয়া সান্ধ তেত্তিশ কোটি দেবসংখ্যা নির্ণয় করিলেন। কিন্তু ইতিমধ্যেই আত্ম- তত্ত্বের উন্মেষ হইরাছিল। একদিকে যে রূপ ইক্রায়ি বায়ু বরুণ মিত্র প্রভৃতি দেবগণের জন্ত আড়মরবহুল বিস্তীর্ণ যাগযজ্ঞাদির অনুষ্ঠান প্রবর্ত্তি গ্রহল অপর দিকে সেই প্রকার ঋষি ব'ললেন ‘’আমিই ইন্দ্র আমিই বরুণ। আত্মাই পরিদুশ্রমান জগতের নার। আত্মাতে ভুবন- সকলের প্রতিষ্ঠা। রেণু পরমাণু মধ্যেও আত্মা বিরাজ করিতেছেন। আয়া ছাড়া আর কিছই নাই।” ইহাই ঝায়েদ ৪র্থ মণ্ডল ৪২তম আত্মস্তরে সার মর্ম। এই আত্মতত্বের আসন ধর্মরাজ্যে বেকত উদ্ধি অবস্থিত তাহা নির্ণয় করা হংকঠিন। কিন্তু বৈদিকযুগের হুদুর- দশি জার্ধাগণ ধর্মের এই উচ্চ আদর্শ স্বান্তও নিয়ন্তরগুলির প্রতি অবহেলা বা ডাহাদের ধ্বংগ সাধন করেন নাই। বৈদিক আর্ধাগণের উদার রক্ষণনালতা যে কেবল ধর্মতানেই পর্যবনিত হইয়াছিল তাতা নহে। বচির্জগ'তের ইতিহাদেও আমরা ইহার ভূয়ো:ভুয়: প্রমাণ পাই। এই উদারর দণশীলতার ফলেই আজিও আসরা ভারতের নানাস্থানে গারো নাগা ভীল সাঁওতাল প্রভৃতি আ'দিম জাতিগণের বংশধরগণকে দেশিতে পাই। ভারত বাতীত মার যে কোন স্থানে আর্যাজাতীয়ের সহিত আদিম অধিবানি।দের সংঘর্ষ হইয়াছে বা হইতেছে সেইখানেই চতর্থ অধ্যায়</p>
+<p>যাযাবর আর্যাগণের আবসথ -- অমা আদম অধিবাদিগণের চিহ্ন হয় লোপ পাইয়াছে বা লুগুআর হইয়াতে।</p>
+<p>যাযাবর বুগে আর্য্যগণের আনসথ--</p>
+<p>গাধাবর যুগে আর্ধাগণের আবসথ কিরপ ছিগ এবং কোপায় ছিল এক্ষণে আমরা তাহার পর্যালোচনা করিব। যাস্কমুনিধুত ‘গৃহনামানি’ অর্থাৎ গৃহবাচি শব্দ তালিকায় দ্বাবিংশতি সংখ্যক</p>
+<p>ইহ্রে মধ্যে কতগুলি পদ এমন আছে যাগ পদ দন্ত হয়। 'গৃঙ' মাত্রের সামার ধর্মবাচী। কিন্তু তাহাদের গঠনে এরণ কোন উপাদান বা চিহু নাই বাহাতে কোন যুগে ঐ সকল শব্দের স্ট হই য়াছিল তাহা নির্ণয় করিতে পারা যায়। নিমে চুই একটা উদাহরণ দিতেছি। গৃহবাচি শব্দসমূহের মধ্যে 'অমা' শব্দ অঞ্চম। এই অঘ্য' শব্দের উপাদানে আমরা পাই--নিষেধার্থক 'ন' কারের রূপান্তর 'অ'কার এবং ঐ নিষেধবাচী 'মা' শব্দ। অতএব 'যেখানে নিযেও নাই' এই অভিব্যক্তি গৃহবাচী 'অমা' শব্দের উপাদানে স্পষ্ট জড়িত র হয়াছে। ‘যেথানে নিষেধ নাই, স্বচ্চন্দে অবস্থান করিতে পার। যায় তাহাই 'অমা'। এই শব্দে এমন কোন চিহু নাই যাহাতে স্থির করিতে পারা যায় যে এই শব্দটী যাযানর যুগে অথবা স্থিতিশীল কৃষিযুগে কিন্থা উভয়যুগের মধাবর্ত্তি সদ্ধিযুগে প্রচলিত চলয়াছিল। তবে উচা যে অতি গাটীন যুগের কগা তাখা অমাবস্থা’ বা ‘অমবাস্থা’ এই শব্দটীর দ্বারা গুতীয়মান হয়। ‘গে ডিথিতে ‘অমা’ অর্থাৎ গৃত্ ‘বাগ’ করিতে হয়’ এই ভাবেঃ অভিব্যক্তি ‘জমাশস্তা’ শব্দের উপাদানে জ্ঞিত রহিয়াছে। অধুনাতন মূজ দীপালোকে উদ্ভাসিত সৃহের মধ্যে বদিয়া বা আংলাকমালায় অপনারিভদ্বনাক্ষকার নগরবীথিকায় সমগ চতুর্থ অধ্যায়</p>
+<p>অমাবস্থা করিতে করিতে কেহ করনায়ও আনিতে পারেন না যে স্থনুর অতীতে এমন এক দিন চিল যখন রাত্রিকালে ভগবদ স্থলিত আকাশবিহারি চন্দ্র ভার কাদি কোতি ষ্ণাণের আলোক বাতীত আর কোন আলোকের উদ্ভাবন হয় নাই। ভুগু এবং অঙ্গিরা কর্তৃক অরণ্যানি হইতে অগ্নি সংগৃহীত হইয়া সকল সম্প্রদায়ের গৃহে গৃহে প্রতিষ্ঠিত হুইলে পর আর্যা- গণের এই অভাব কতক পরিমাণে দুরীকৃত হইয়াছিল। ঝার্বদ প্রথম মণ্ডণ ৫৮ সুক্ত ৬৪ মন্ত্র পাই---</p>
+<p>"দধুষ্টা ভগবো মানুষেষু আ</p>
+<p>রয়িম্ন চিত্রমু স্থহবম্ জনেতা: ॥" *</p>
+<p>‘‘হে অগ্নে! হোমকার্যোর সহায় আপনাকে মন্ত্র্যাগণের মধ্যে ভগুরাই সুন্দর স্কুন্ট রহের আছ জনগণের ‘নকট উপস্থাপিত করিয়া- ছিলেন।” অন্তান্ত মণ্ডলেও এসম্বন্ধে বত্ব নিদর্শন পাওয়া যায়। আবিষ্কৃত ও সঞ্চিত হইবার পর নৈশ অক্ষকার দূর করিবার জন্ত অগ্নি ব্যবহৃত হইত। ৬ ঠন এল ৩য় সুক্ত ৩য় মন্ত্রে বলা চই রাছে ‘‘ও রুগো<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">5</a></sup><sup id="fnref:p93-2"><a class="footnote-ref" href="#fn:p93-2">6</a></sup> চতুর্য অধ্যায়</p>
+<p>অসাব সা ১১শ স্তৃ ৬ষ্ঠ মন্ত্রে অগ্নি “দোষা শিবঃ” ‡ অর্থাৎ “রাত্রিকালের মঙ্গল- কারক” বলিয়া বর্ণিত হইয়াছেন। রাত্রিকালে অগ্নির জালোকে পথে ধাতায়ত প্রচলিত হইথার পুর্বে যে তিপি বিশেষে আকাশে চন্দ্রদের দেখা দিতেন না, কাজেকাজেই খনাগ্ধকারে পৃথিবী ব্যাপ্ত হইত সেই তিথিতে 'গৃহে বাস করিতে হইবে' এই নিয়ম পরিকলিত হয়। এবং এই অভিব্যক্তির সার্থকতার জন্স এ তিথির ‘অসাবস্তা’ এই নামীকঃণ হয়। কিন্তু কালক্রমে লেংকে বিশ্বত হইল যে এমন এক যুগ ছিল যখন দীপালোক উদ্ভাবিত হয় নাই. অগ্নি আবিষ্কৃত হয় নাই। তথ্ন ‘অমাবস্থা’ শব্দের প্রকৃত অভি চাক্তি ও তাহার কারণ অম্পষ্টীকৃত হইল। এইথানে পুরাণের ক্সায় স্মৃতি তাঁহার শাসন লইয়া উপস্থিত হইলেন এবং বলিলেন 'পক্ষান্তবিধায়' উক্ত তিথিতে যাত্রা নিষিদ্ধ। হুতর।ং অমাবস্থা ভিথিতে গৃগাবস্থিতিনিয়মের কারণ নির্দেশ করিতে গিয়া স্থাধৰল-চক্তিকাশালিনী পুৰ্ণিমা যামিনীতেও স্মৃতি যাতা নিষেধের বাবস্থা করিয়া ব সলেন। ‘অমা’ শব্দের ত্যায় গৃহবাচী ‘নীল’ শব্দের উপাদানেও যুগ নির্ণয়ের কোন চিহ্ন নাই। বৈদিকযুগের গৃহবাচি ‘নাঁণ’ শব্দ ‘নাঁড’ শব্দের রূপান্তর মাত্র। নিষেধবাচি ‘ন’ শব্দ এবং পুজার্থক 'ঈল' বা 'ঈড়' ধাতুর যোগে 'নীল' শব্দের উৎপত্তি হই খাছে। ‘যেথানে পুদ্ধা পাওয়া যায় ন.’ ইহাই উক্ত শব্দের অভিব্যক্তি। বাছিরে যতই কেন পান্ধত হও না গৃহে তুমি আবাল্যাবধি যাহা ছিলে ভাহাই। বাহিরের পুজায় তোমার পাঁরজনবর্গ প্রীত হইবে কিন্তু তাহা বলিয়া t দেয়ো শস ও রাত্রিবাচি শব্দ ভালিকার পঠিত হইয়াছে। চরুর্য অন্যায়</p>
+<p>গৃহণ: চি নীল-- ধসরাণি -- স্বস্থ ভোমার প্রতি তাহাদের পূর্ব্ব গবের কোন বৈলগণ্য ঘটেবে হা। এই বিশেষ ভাবের অভিযুক্তির জন্ম গৃহ অর্থে ‘নীল’ শব্দের প্রয়োগ ও প্রার্তন হটয়াছিল।</p>
+<p>কিন্তু নিষ্টুর গৃহ্বাচি শব্দ তালিকায় এমন কতগুলি শব্দ দৃষ্ট হয় যাহাদের উপাদানে যে যুগে ঐ সকল শব্দ গঠিত হইয়াছিল তাহার হিছুম্পষ্ট বিদ্যমান দেখা যায়। ‘অসর ণি’ শব্দ উভাদের অন্ততন। য যাবর আর্থাগণ যেরপ পুত্রকলত্রাদির সহিত স্থান হইতে স্থানান্তরে গমন করিতেন তাঁহাদের অবিষণত সেইরপ স্থান হইতে স্থানা স্থানত হই হ। 'এক হান হইতে অত্ত হানে চলমান' এই মভিব্যক্তি গৃহবাচি ‘রগর’ শবেদ বিদ্যনান রহিয়াছে। অতএব যায,বর যুগে চলনাথক হু ধাতুর যোগে গঠিত 'স্বদর' শব্দের প্রয়োগ গৃহনাচকত্বে সার্থক হট্রাছিল। যাযাবর যুগ এতাঁত ২ইলে ‘স্বধর’ শব্দের অভিব্যাজ অস্পত্ত হইয়া গেগ। এবং গৃহবাচ হয়ে ঐ শব্দের আর কোন সার্থক তা দৃষ্ট হইল না। হতেরাং গৃগ্বাচকত্বে ‘স্বগর’ শব্দ অপ্রচলিত হইল। নিষ্টুর প্রথম অধ্যায়ে দিবাৰাচি শব্দসমূহের তালিকারও এই শব্দটা দৃষ্ট হয়। এখানেও চলমান’ এই অভিযাক্তি উক্ত শক্তের উপাদানে জড়িত রহিয়াছে। যাযাবর যুগের পর এই অভিব্য'কে ক্রমশ: অপ্পষ্ট হইয়া বর্ত্তবানে দিশাবাচকত্বেও শব্দটী অগ্রচলিত হইয়া গিয়াছে। কিন্তু টক্ত ছই মর্থে শব্দটা অপ্রচলিত হইয়া গেলেও ভিন্নার্থে এখনও উহার প্রচলন আছে। আমরা সংহাদর বাচি ‘স্বস্থ’ শব্দের কথা বালতোছ। 'বিনি স্ব মর্থাং আধনাকে চালিত করেন অর্থাং পিতৃ- লোত হয়তে গোতাজেরে চলিয়া যান' এই অভিযুক্তি 'সম্প' পজের চহৰ্থ সমায়</p>
+<p>গয -- গর্ব উপাদেনে নিদ্যমান রগ্যিছে। ইংলগ্রীয় ভাষায় 'Sister' শব্দ এই ‘স্বত’ শদের রপান্তা মাত্র।</p>
+<p>নিষ্ট্র গৃহবাচি শব্দ ভালিকাম 'গম' শব্দ দৃষ্ট হয়। গতিবাচি 'গা' ও 'যা' ধাতুর সমবায়ে এই শব্দ গঠিত হইয়াছে। গতিই এই শব্দের আদিম অভিব্যক্তি। পূর্ব্বে দেখাইয়াছি ‘অপত্য’ ও ‘ধন’ অর্থেও ষাবাবর যুগে 'পগ' শন্দ ব্যবস্থত হইত। পত্তবৃগই যাধাবর আর্যাগণের প্রধান ধনসম্পত্তি ছিল। তাঁহাদের অপত্য ধনসম্পত্তি এবং আবস্থ তাঁহাদের সঙ্গে সঙ্গে ভান হইতে স্থানা স্থার ফিরিত বলিয়া উগদিগকে ‘গম্ব’ এই নামে আভহিত করা সার্থক চইয়াছিল। যাধাবর যুগ অতীতের গর্তে লীন হইলে স্থিতিশীলু ক্রষিযুগে ঐ সকল অর্থে আর ‘গর’ শব্দের সার্থকতা দৃষ্ট হইশ না। দ্বিতিশীল কৃষিযুগে আর্ঘাগণ বিশ্বত হইলেন যে এমন একদিন ছিল যখন তাঁহাদিগের পুর্ব্বপুরুষগণ খীয় অপত্য ও গঙ্যুথ লইয়া ধরণীপৃষ্ঠে নিত্য পর্যাটন করিয়া বেডাইতেন। তাঁগাদের আবদখও যেন তাঁহাদের সক্ষে চলিত। হু sait বে ভাবের অভিব্যক্তি লইয়া ‘গর’ শব্দের হুষ্টি হইয়াছিল ক্রমশ: ग्रिडे जारवत सहन अम्महे रहेगा जुरा रहेगा धवः जाहात घल के সকল অর্থে ‘গধ’ শব্দ ম প্রচলিত হই রা গেল।</p>
+<p>'গন্ধ' শংস্থের ভাগ্ন যাযানর যুগে 'গন্ত' শব্দও গৃতৰ্চিকত্বে প্রযুক্ত হইত। 'গৰ্ভ' এই শব্দের উপাদানে গতিবাচি 'গা' ও 'ঋ' ধাতু বর্ত্তমান আছে। যে কারণে স্থিতিশীল কৃষিযুগে 'গম' শব্দের গৃহবাচকত্বে অভিবাক্তি অস্পষ্ট হইয়াছিল ঠিক সেই কারণবশতই ‘গর্ড’ শক্ষেরও তদিষয়ে অভিব্যক্তির মম্পষ্টতা হইল এবং ‘গর্ড’ শব্দ ও গৃহণাচকত্বে</p>
+<p>গর্ত-- চরোগ-- দ্রোগ চতুৰ্থ অধ্যায ম প্রচলিত হইরা গেল। কিন্তু ছিন্তু আর্থে এখন ও 'গর্ড' শশের প্রচলন আছে। সর্পের বা মুৰিকের গর্ত্ত বলিলে এখনও যেন ষাধাবর যুগে গৰ্ত্ত শব্দ মারা যে ভাবের অভিব্যক্তি হইত তাহার ধ্বনি, অতিশয় ক্ষীণ ও অপষ্ট হইলেও, মানগপথে উদিত হয়।</p>
+<p>এই স্থলে মহামতি যাস্বের নিম্বর্ণ্ট ধ্বত গৃহবাচি শব্দ তালিকার মধ্যে আরও তুএকটা শব্দের পর্য্যালোচনা করিব। ঝারেদে গৃহবাচি ‘তুরোণ’ শব্দের বহুল প্রয়োগ দৃষ্ট হয়। হিন্দুগ্রানি ভাষায় ঐ ক্মর্থে ‘ডেরা’ শব্দের প্ররোগ এখনও প্রচলিত আছে। ‘ডেয়া’ শন্দ বৈদিক ‘তু রাণ’ শব্দের অপত্রংশ মাত্র। বৈদিক যুগেই গৃহবাচি ‘তুরোণ’ শব্দ সংকুচিত হুইরা 'দ্রোণ' এই আকার ধারুণ করিয়াছিল। ঋথেদে ৬ষ্ঠ মণ্ডল ২য় হুক্ত ৮ম মন্ত্রে আমরা পাই-</p>
+<p>‘'ক্রত্বা হি ভোণে অজ্যদেষ্থে বাজী ন রুত্বা: ।'' *</p>
+<p>“হে অগ্নে স্থাশকিত অথের ত্যায় ক্রত দ্বারা তুমি আমাদিগের গৃহে জ্ঞাগমন কর।” পূর্ববঙ্গ অঞ্চলে এই ‘দ্রোণ’ শব্দ এখনও প্রচলিত আছে কিন্তু বিভিন্ন অর্থে। ‘চুরোণ’ শব্দ আবার ‘চুরবণ’ এই শব্দের সংক্রিপ্তাবয়ব। ছংথবাচি 'গ্রু' উপদর্গ এবং রক্ষণার্থক 'ব্যুর' ধাতুর সমবায়ে ‘তুরবণ’ এবং তাহা হইতে ‘তুরোণ’ শব্দের স্ষ্টি হইয়াছে। অন্তেএব ‘যাহা কষ্টে রক্ষা করা যায় এই ভাবের অভিবাক্তি গৃহবাচি<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">7</a></sup> চতুর্য অধ্যায়</p>
+<p>छुत्ररग-छुद्रांग-ट्रांग 'দুরোণ' শব্দের উপাদানে অভিত রহিয়াছে। এক্ষণে দেখা যাক আর্যাগণের জাতীয় জীবনের কোন যুগে ঐ ভাবের অঙ্কনে অঙ্কিত হইয়া গৃহবাচি ছয়োণ শব্দের স্টি হটয়।ছিল। আমরা দেথাইয়াছি ষাযাবর যুগে আর্য্যগণ পুত্রকলত্রপশুযুগাদি লইয়া স্থান হইতে স্থানা- ন্ধরে পর্যাটন করিয়া বেড়াইতেন। তাঁহাদের আবস্থও তাঁহাদের সঙ্গে সঙ্গে কিরিত। যাযাবর যুগে পর্যাটন ক্লেশ আর্য্যগণের নিত্য সহচর ছিল। এদিকে আৰার ব্রতির অনিশ্চয়তা নিবন্ধন ভবিশ্বতের প্রেবল চিন্দা যাযাবর আর্যাগণের মনে নিতা জাগরক থাকিত। তাঁচা- দিগের প্রধান সম্পত্তি পশুযুগের মারীভয় ও তাহাদের নিমিত্ত তৃণ- জল।দির সাময়িক অপ্রাচ্য্য নিবন্ধন আকস্মিক বিপদে তাঁহারা নিতান্ত উদ্বিগ্ন হইয়া গড়িতেন। এই সকল কারণে স্থিতিশীল কৃষিযুগের প্রবর্ত্তন হয়। কিন্তু যাযাবর যুগ হইতে কৃষিযুগের প্রবর্ত্তন একদিনে বা হঠাৎ হয় নাই। এই উভয় যুগের মধ্যে বহুকাল অভিবাহিত হইয়াছিল। উভয় যুগের মধাবর্ত্তি এই সময়কে আগরা ‘সন্ধিযুগ’ নামে অভিহিত করিব। সন্ধিযুগ এবং ধিতিশীল ক্রষিযুগের বিষয় তত্তৎ অধ্যায়ে বিশদভাবে বর্ণিত হইবে। এই সন্ধিযুগে যাযাবর আর্য্যগণের মধ্যে কোন কোন সম্প্রদায় যাযাবর ধর্ম পরিত্যাগ করিয়া স্থায়ি জাবদধ নিশ্বাণপুদ্ধক ক্ষমিধর্ম অবলম্বন করিতেছিলেন। কিন্তু এই স্থারি আবসথের নিমিত্ত সরিষুগে আধ্যগণকে বহুতর ক্লেশ সহু করিডে হুই রাছিল। ৰাযাবর যুগে শত্রু প্রবল হইলে আয্যিগণ অনায়াসে নিজ পুত্রকলত্ত্র পশুবৃথাদি লইয়া স্থানান্তরে প্রস্থান করিতে পারিতেন। কিন্তু কৃষির্তি অবনশ্বন করিয়া স্থায়ি আবদথ নির্মাণ করিলে পর ইহা</p>
+<p>6 48 ]</p>
+<p>যাযাবর যুগ-সন্ধিযুগ-কৃষিযুগ চতুর্থ অধ্যায় এক প্রকার অসম্ভব হইয়া উঠিগ। তাঁহাদিগের স্থায়ি আবসথ রাক্ষস ও দম্বাগণের লোলুপণ্টর কেন্দ্রীভূত হইন। ষাযাবরবৃত্তিগর জাতি- বর্গ হইতেও আপনাদিগের স্থায়ি আবসণ রক্ষা করিতে সন্ধিযুগে আধ্য- গণকে বিশেষ আয়াদ পাইতে হইত। জাঁহাদের আবসথ তথনও বিশ্রাসের স্থান, শান্তির নিকেতন, স্থথের নিদান হয় নাই। উঠা তাঙাদিগের মনে সর্বনাই তদরক্ষণজনিত কষ্টের স্বৃতি জাগাইয়া তুলিত। এই জন্তুই 'যাগ করে রক্ষা করা যায়' এই ভাবের অভি গাজির জন্থ, এই ভাবের লহ্বনে অক্তিত হইয়া স্থিযুগে গৃহবাচি ‘চুরোণ’ শব্দের হৃষ্টি ও প্রচলন হয়। সন্ধিযুগ অতীত হইলে যখন কৃষিযুগ স্থায়িতাবে खार्वा इंग बर यनन क्रांष्यर्था रगनि आर्था श अहान खार होग উঠিলেন তখন দুরোণ' শব্দের অভিব্যক্তি ক্রমশ: অস্পষ্ট হইয়া গেণ। তথন আর্থাদিগের আবসণ আর তাঁহাদের মনে তদরক্ষণজনিত কষ্টের স্তি জাগাইয়া তুলিত না, তখন উহা স্থের নিদান বলিয়া 'শর্ম' * নামে অভিহিত হটল, বিভামের স্থান বলিয়া ‘সন্থা আথ্যা প্রাপ্ত হইল। কৃষিযুগে হবোণ শব্দের অভিবাত্তি ক্রেমণ: অম্পষ্ট ১ইয়া গেল। গৃহবাচকত্বে আর উলার সার্থকতা দৃষ্ট হইল না এবং এ শব্দটী এন্সশঃ व्य शहील इ इहे आ रंगन ।</p>
+<p>য'দও গৃহব:চি ‘দুরোণ’ শব্দ অপ্রচলিত চইয়া গিয়াছে উচার সংক্ষিধাবয়ৰ 'দ্রোণ' শব্দ এখনও পূর্বাবঙ্গে প্রচলিত আছে।</p>
+<p>বি জ তথায় 'দ্রোণ' শব্দ ভূমির পরিমাপবাচী। 'দ্রোণ' শব্দে পূর্ব্ববঙ্গে নির্দ্ধিষ্ট<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">8</a></sup> চ হুথ অধ্যায়</p>
+<p>छत्रांग - त्मांग পরিমাপের বিস্তীর্ণ ভূমি থণ্ড বুঝার। কেন এরপ হইল বুঝিতে গেংল শব্দতট্বের আর একটু আলোচনা করা আবশ্রুক। প্রতোক শক্ষের গ্রই প্রকার অভিব্যক্তি আছে। একটা উধার মুখ্য অভিব্যক্তি যাহা ঐ শব্দের উপাদানের সহিত জড়িত থাকে, যাহার ভাবে আঙ্কিত চুটয়া ঐ শব্দের হৃষ্টি ও প্রচলন হয়। এযাবৎ আমরা শব্দের মুখ্য অভিব্যক্তির বিষয়ই পর্য্যালোচনা করিয়া আসিতেছি। কিন্তু কালক্রমে শব্দণাচ্য বন্ধর ধর্ম স্বভাব বা গুণবিশেষ তত্তৎ শব্দের মুখ্যাভিব্যক্তির গহিত জডিত হইয়া যায়। শব্দ উচ্চারিত হইবা মাত্র মুখ্যাভিবাক্তির সহিত তৎ শব্দবাচ্য বস্তুর ধর্ম স্থভাব আরুতি ক্রিয়া বা গুণবিশেষ মানসগটে উদিত হয়। শব্দের এই শেষোক্ত ক্রিয়াকে তাহার গৌণ অভিব্যক্তি বলা যায়। মুখ্য অভিব্যক্তিকে শব্দের স্বাভাবিক শক্তি এবং গৌন অভিনাক্তিকে তাহার অধিগত শক্তি স্বরূপে নির্দেশ করা যাইতে পারে। একটা উদাগ্রণ দ্বারা আসরা এই বিষয় স্পষ্টীকৃত করিতে চেষ্টা করিব। •কাক' শল্পে 'ষাহা কা এই প্রকার ধ্বনি করে' ইহাই বুঝার। উহাই 'কাক' এই শন্ধের মখা অভিব্যক্তি। কিন্তু কাক শন্ধবাচ্য জীববিশেষে 'b ঝল তা' ও 'লোলুপ হ' এই চুইটা ধর্মানিরৰ চেছুদে দৃষ্ট হয়। 'কা 4' भक्त उक्तातिज इहराई जरभक्ताठा कीर्यी ‘का’ এहे तब करत এह মুখ্য অভিব্যক্তি মনে উদয় হয় এবং তৎসক্ষ সংস্ক 'কাক' শব্দৰাচ্য জীবের চবল ও লোলুণ স্থতাব মাননপটে আছিত হয়। শেংযাজ ক্রিয়।ই 'কাক' শব্দের গৌণ অভিব্যক্তি। কখন কখন এরপ ষটে যে গৌন মভিব।ক্তিকে মুখ্য অভিব্যক্তিরূপে কল্পনা করিয়া সেই ভাবের ভঙ্গনে নৃতন শদের গঠন ও প্রচলন হয়। এইরপেই ‘কাক’ শব্দের</p>
+<p>ডরোগ-ডোগ চত্ত্র্ধ অধ্যায় (गीन अভिवाकि 'हक्ष्वाजा'तक मुशा अভिवाकि कारी कहाना कतिया 'हक्षन' অর্থবাচি 'কক' ধাতৃর স্টি হইয়াছিল। কিন্তু অধিকাংশ হলে মুখ্যাভি- वाकित मध्रहलन (गोगाडिवाकि उँशित चल प्राधिकांत कतिमा वरग। একলে 'দ্রোণ' শব্দ লওয়া যাক। যাযাবর আর্ধ্যগণ সন্ধিযুগে কৃষিবুত্তি অবলম্বন করিয়া যখন স্থায়ি আবসথ নির্দ্মাণ করিতে আরম্ভ করিলেন তখন প্রত্যেক ‘চুরোণে’ এক একটা সমগ্র পরিবারের যাহাতে স্বত্বদ্দে জীবিকা নির্ব্বাহ হইতে পারে তচুপযোগি ভূমি পরিকলিত হইত। কারণ তখন ভূমির অভ্বযাবহার বর্ত্তমানের ভ্রায় কটিল হয় নাই ও হইবার কোন প্রয়োজনীয়তা বর্ত্তমান ছিল না। ক্রমশঃ গৃহবাচি 'তরোণ' শব্দের মুখ্যাভিব্যক্তির সহিত বিস্তাঁণ ভূমি থণ্ডের অভিবাক্তি গৌণভাবে জড়িত হইগা গেল। ফলে মুখ্যাতিবাজির অস্পষ্টতার সহিত ‘দুরোণ’ শব্দ কালক্রমে অব্যচলিত হইয়া গেলে ড:হার সংক্ষিপ্তাবয়ব 'দ্রোণ' শব্দ 'বিস্তীর্ণ ভূমিখণ্ড' এই গৌণ অভিব্যক্তি লইয়া পূর্ব্যবঙ্গীয় ভাষার চলিত রহিয়া গেল।</p>
+<p>এক্ষণে ষায়াবর আর্য্যদিগের আবসথ কোথায় ছিল আমরা তাহার পর্যালোচনা করিব। এবিষয়ে মনীষিগণের মধ্যে বহুল মতভেদ দৃষ্ট হয়। কিন্তু মধিকাংশ মতই কল্পনা অনুমান ও তর্কের উপর প্রতিষ্ঠিত। আমরা বৈদিকতত্ত্ব ও ভাষাবিজ্ঞানের ভারা এবিষয়ে গতটুকু জানিতে পারা যার তাহা দেখাইতে চেষ্টা করিব। উপোদ্থাত অধ্যায়ে আমরা বনিয়াছি এবং আবার বলিতেছি যেরপ ভুগর্জের প্রতি স্তরে স্তরে নিখিলজীৰ নিৰ্যাসভূতা মেদিনীয় আস্থানিক তত্ত্ব নিছিত রহিয়াছে এবং ভূতৰ্বিৎ পণ্ডিতের চকে তাহা যেরপ সমাকৃ প্রতিভাত হয় সেইরপ</p>
+<p>6 69 1</p>
+<p>आही- अवाही- शिष्ठीही- हेंमीहो চতুৰ্থ অধ্যায় মানবঙ্গাতির অন্তর্জগতের বা ভাবরাজ্যের ইতিহাস তাঁহাদের ভাষায় নিবন্ধ রহিয়াছে। বৃগ্জাগতিক ইতিহাস উক্ত অন্তর্জগতের বা ভাব- রাজ্যের একাংশের বিকাশ মাত্র। ভাষাবিজ্ঞানধিদের নিকট প্রভোক শন্ধ প্রাচীন ঐতিহে দিগদর্শন যন্ত্রস্বান প্রত্যেক শন্ধ ভাষাওত্ত্ববিদের নিকট ক্ষুব্রিতা তড়িৎকণার স্তায় ভাবরান্ব্যের এক এক দেশ আলোকিত করিয়া দের। অতএব প্রাচীন ঐতিহ্বে শব্দের প্রমান ভূতত্তবিদের পার্থিব স্তরের প্রত্যক্ষ প্রমান অপেক্ষা কোন অংশে ন্যন বা নিরুষ্ঠতর নহে। কবিবর অমরসিংহ*কুত অমরকোষ নামক অভিধানে আমরা</p>
+<p>"প্রাচ্যবাচী প্রতীচ্যস্তা: পূর্ব দক্ষিণ পশ্চিমা:।</p>
+<p>उत्तरा मिलमोठी छा९"</p>
+<p>"গ্রাচী অবাচী এবং প্রতীচী যণাক্রমে পূর্ব্ব দক্ষিণ এবং পশ্চিমদিকের नांग। উত্তরাদিকের নাম উদীচী।" প্রাচী অবাচী প্রতীচী ও উদীচী দিয়াচী এই চারিটী শব্দেই গভিবাচী ‘অন্চ’ ধাভুর প্ররোগ বিদ্যমান রহিরাছে। অতএব দিক্সকলের ঐরপ নামীকরণ খারা ইহা বুঝা ষার যে আর্য্যগণ স্বকীয় আবসণ স্থল হইতে ততদ্দিগভিমুখে প্রস্থিত হইয়াছিলেন এবং আরও বুঝিতে পারা যায় যে তাঁহাদের আবসথ স্থল রুস্তক্ষেত্রের কেব্রের ভার কোন মধ্যপ্রদেশে অবস্থিত ছিল। বেরপ প্রাচী অবাচী প্রতীচী এবং উদীচী এই চারিটী দিয়াচী শব্দ গমনক্রিয়ার অভিযাক্তির ছারা যাধাবর আর্থাগণের আবসণ স্থল নির্ণয়পক্ষে কোন মধ্য প্রদেশের দিকে অঙ্গুলি নির্দ্বেশ করিতেছে সেইরপ ঐ সকল শব্দের সমার্থবাচী পূর্বা দক্ষিণ পশ্চিম এবং উত্তর শব্দে উক্ত গমনক্রিয়ার</p>
+<p>1 25 চতুৰ্থ অধায়</p>
+<p>পর্বে-- দশিণ -- পশ্চিম - উত্তব পারম্পর্যা স্টিত হটতেছে। 'পশ্চা' বা পশ্চাৎ শাব্দের মর্থ 'পরে' এবং ‘উত্তর’ শব্দের অর্থ ভবিস্থাং ইচা প্রদিদ্ধ। অভ এব ব্যাযায় ‘পশ্চা’ না পশ্চাং শক্ষ হটতে উৎপন্ন 'পশ্চিম' শক্ষ যে দিকের অভিবাচী তদভি- মুখে যাযাবর আর্যাগণের অভিযান পশ্চাৎ বা পরে হইরাছিল। ভবিষ্ণু- দাচী 'উত্তর' শব্দে যে দিক হ'চত হয় তৎ গুচি অভিযান সর্বলেয়ে হই য়াছিল। পুর্বাশন্দ আদি বা প্রথমবাচী। অতএব পুর্বাভিমুখে সর্ব প্রাপম অভিযান হয়। পুর্বে বলিয়াছি যাযাবর আর্ঘাগণ প্রাকৃতিক দৌ দর্য্যের নিতান্ত পক্ষণাতি ছিলেন। প্রাকৃতিক দৌন্দর্ব্যের উপরেই ভাঁহাদের দেবত কল্পনা প্রতিষ্ঠিতা হয়। সেই প্রকাতর প্রাণদাতা স্বিভূদেৰ এবং ললামভূতা উষোদেবী যে দিগ্বিভাবে প্ৰথম দৃষ্ট হন সেই দিকেই নে যাগবের আর্যাগণের প্রথমাভিয়ান কল্পিত চইবে তাহা আর বিচিত্ত কি। সেই জন্তই এই দিকের 'পূক্ষ' অর্থাৎ 'সর্ব্ব প্রথম' এবং 'প্রাচী' অর্থাৎ প্রকৃষ্ট গমন' এই নামীকরণ হৃত্যাছিল। কিন্তু যাযাগর আর্থনিগের দক্ষিণাভিযানই যে বল ও ঋদ্ধির হেতুভূত হইয়াছিল তাহা এ দিকের 'দক্ষিণা' এই নাগাকরণে প্রতীরমান হয়। কারণ 'বল' অর্থে ‘দক’ শব্দের প্রহোগ ঝারদে বছল দৃষ্ট হন। নিষ্টু ২য় অধ্যায় ৯ম বর্গে 'দক্ষ' শব্দ 'বলনামানি' অর্থাৎ বলবাচি শব্দ ভালিকার পঠিত হইয়াছে। পূর্ব ও দক্ষিণাভিষানের পশ্চাতে যে পশ্চিমাভিষান হইয় চিল এবং দৰ্ব্ব, শবে যে উত্তরাভিষান হয় তাচার বিশিষ্ট কারণ বর্ত্তমান আছে। পশ্চিন দিগভিষানে ষায়াবর আর্য্যাগাকে বছতর ক্লেশ ভোগ করিতে হইয়াছিল। পূর্ব ও দক্ষিণাভিষান যেরপ হুখসাধ্য হইয়াছিল পশ্চিমাভিযান সেরপ হয় নাই। এই জন্তই প্রতিকুল ভাবাচি 'প্রতি' চতুর্ঘ অধ্যায়</p>
+<p>হরিযুপীয়া - ইউরোপ এই উপদূর্গের সহিত পশ্চিম দিয়াচি 'প্রতীচী শব্দ জড়িত রহিয়াছে। ‘যেদিকে গমন প্রতিকূলতা বা বাধা জড়িত’ ইহাই প্রতীচী শব্দের অভিব্যক্তি। ঝাইদে আমরা ইহার অনেক নিদর্শন পাই। এর মণ্ডশ</p>
+<p>“শুরন্তেব যুধ্যতঃ অন্তমস্ত</p>
+<p>প্রতীচীনমু দদৃশে বিশ্বমায়ৎ।" *</p>
+<p>“তাঁহারা নিকটবর্ত্তি যুধ্যমান শুরের নাম প্রতীচ্য জগৎকে সমুপস্থিত অবলোকন করিয়াছিলেন।” আবার ৩র মণ্ডল ১৮শ স্তৃত ১ম মস্ত্রে ঋষি অগ্নিদেবকে সম্বোধন করিয়া বলিতেছেন—‘‘প্রতি প্রতীচীদহতাৎ জরাতী:"—'প্রতিকৃল প্রতীচ্য শত্রুগণকে দগ্ধ কল্পন।" পশ্চিমাভি- যানে যে আর্ঘাদিগের বিশেষ বলক্ষর হইয়াছিল তাহা ধার্যেদ ষষ্ঠ মণ্ডল ২৭তি সুক্ত মে মন্ত্র ধুত বর্ত্তমান ইউরোপ মহাদেশবাচি “হরিযুপীয়া” শব্বে অভিব্যঞ্জিত হইয়াছে। নিঘণ্ট ২য় অধ্যায় ৩য় বর্গে মন্মুস্তবাচি শব্দ তালিকায় ‘হরি’ এই শব্দ দৃষ্ট হয়। ‘যুপ’ অর্থে বলিকাষ্ঠ। ‘বে স্থান ‘হরি’ অর্থাৎ মন্যুস্তাগের ‘যুপ’ অর্থাৎ বলিদানের কাষ্ঠ স্বরুপ হইয়াছিল' এই অভিব্যক্তি হরিষ্পীয়া শব্দের উপাদানে স্পষ্ট জড়িত রহিয়াছে। এবং ইহাই যে হরিযুগীয়া শব্দের প্রকৃত অভিব্যক্তি তাহা উপরিগ্নত মন্ত্রবায় হইতেও হচিত হয়। আবার তুষারাবৃত থাদ্য বিরল হিমবর্ধে প্রলোভনের বস্তু বিশেষ কিছু নাই বলিয়া ঐদিকে অভিযান সর্বশেষে হইয়াছিল এবং সেই জন্তুই ঐ দিকু ভবিষ্যমাচি 'উত্তর' শব্দের অভিবাচ্য হয়।<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">9</a></sup></p>
+<p>1 00 ] চতুর্থ অধ্যায়</p>
+<p>East-West-South-North</p>
+<p>স্থদুর শ্বেতদ্বীপবাসিগণের ভাষায়ও দিথাচি শব্দগুলিতে উপরি লিখিত অভিব্যক্তি জড়িত রহিয়াছে ! ইংলগ্রীয় ভাষায় পুর্ব্ব দক্ষিণ পশ্চিম এবং উত্তর দিক মণাক্রমে East (ইষ্ট), South (गाउँथ), West (वष्टे) এবং North (নর্থ) নামে অভিহিত হয়। এক্ষণে দেখা যাক এই সকল শব্দের অভিব্যক্তি কি। এই সকল শব্দগুলির শেষে 'st' বা 'th' এই অংশ দৃষ্ট হয়। এই 'st' বা 'th' অংশ যে রমাক জাতির রাডীন (Latin) ভাষার অবস্থানবাচি 'Sto' ধাতৃ এবং সংস্কৃত ভাষার 'স্বা' ধাতুর রপান্তর মাত্র তদ্বিধয়ে অনুমাত্র সন্দেহ নাই। East (ইষ্ট্) শব্দের পুর্বাংশ রাতীন (Latin) ভাষার গত্যর্থক 'Eo' ধাতু এবং সংস্কৃত ভাষার ‘যা’ বা ‘ইন্’ ধাতুর রূপান্তর। অতএব ‘East’ এই শব্দকে সংস্কৃত ভাষায় রূপান্তরিত করিলে ‘যান্থ’ এই প্রতিশব্দ পাওয়া যায়। ‘যেথানে স্তিতির নিমিত্ত গমন' ইহাই 'যাস্থ' বা 'East' শব্দের অভিব্যক্তি। এই অভিব্যক্তি সংস্কৃত ভাষার ‘প্রাচী’ শব্দের অভিব্যক্তি হইতে বেশী দূরবর্ত্তি নছে। ‘প্রাচী’ শব্বের অভিব্যক্তি ‘প্রকৃষ্ট গমন’। ‘East’ শব্দের অভিন্যক্তি 'স্থিতির নিমিত্ত পমন'। এই হুই অভিন্যক্তিই যে একই ভাবে অনু প্রাণিত তদ্বিষয়ে সন্দেহ নাই। এই চুই অভিব্যক্তির 'কাগ্যকারণ সম্বন্ধ। প্রকৃষ্টগমন স্থিতির অন্তই হইয়াছিল। ইংলণ্ডীয় ভাষায় দক্ষিণ দিগ্বাচি 'South' (সাইথ্) এই শব্দের পূর্ব্যাংশ সংস্কৃত ভাষার স্বন্দর বা স্থখবাচি ‘স্থ’ শব্দ মাত্র। ‘South’ শব্দ সংস্কৃত ভাষায় রপান্তরিত করিলে উহার 'স্রুথ' বা 'স্নুস্থ' এই প্রতিশন্দ পাই। 'যেখানে ক্সবে থাকা যায়’ ইহাই ‘স্কুথ’ বা ‘South’ শব্দের অভিৰ্যক্তি। পুর্বে দেখাইয়াছি আর্থাগণের দক্ষিণাভিয়ান বল ও ঝদ্ধির হেতৃভূত হইয়াছিল। চতুর্থ অধ্যায়</p>
+<p>East-South-West-North এই জন্মই ঐ দিক 'দক্ষিণ' বা 'দক্ষিণা'.নামে অভিহিত হয়। ঐ আভি- যানিক স্থাৰ স্মৃতি লইয়াই 'দক্ষিণা' শক্ষের ভায় 'স্থু' বা 'South' শক্ষ গঠিত হইয়াছিল ৷ ইংগণ্ডীয় ভাষার পশ্চিগ দিগাচি 'West' শব্দের আদি- ভাগ সংস্কৃত ভাষার বিরুদ্ধ বা প্রতিকুলবাচি ‘বি’ এই উপসর্গের রূপান্বর মাত্র। 'West' (বেষ্ট) শব্দকে সংস্কৃত ভাষার রূপান্তরিত করিলে 'বিস্থ' এই প্রতিরপ পাওয়া যায়। ‘ষেখানে অবস্থান বিরুদ্ধ বা প্রতিকল’ এই অভিব্যক্তি ইংলগ্রীয় ভাষায় 'West' (বেষ্ট) শব্দে জডিত রহিয়াছে। অভএব এই শব্দ যে সংস্কৃত ভাষার পশ্চিম দিগাচি ‘প্রতীচী’ শব্দের সহিত সমান অভিব্যক্তি প্রকাশ করিতেছে তাহা অনায়াসে উপলব্ধি হয়। এক্ষণে 'North' (নর্থ) শব্দ লওরা যাক। এই শব্দের অন্তর্বর্ত্তি 'র' কারকে বিসর্গ স্বরূপ কল্পনা করিয়া উক্ত 'র' জাত বিসর্গকে 'স'কারে পরিণত করিলে আমরা 'North' (নর্থ) শব্দের রূপাস্তরে নস্থ' এই প্রতি- শব্দ পাই। ইংলণ্ডীয় ভাষায় উচ্চারণকালে পদমধ্যস্তিত বা পদাস্তস্তিত ‘র’কারের উচ্চারণ নাই। উহা বিদর্গের তাম ব্যবহৃত হয়। সংস্কৃত জাষাধ 'স'জাত ও 'র'জাত বিদর্গের বহুস্তলে বিনিময় ও বিকর হয়। অত এব 'যাহা অবস্থান যোগা নহে' এই অভিব্যক্তি 'নস্থ' বা 'North' (নর্থ) শব্দের উপাদানে জড়িত রহিয়াছে। যে কারণে উত্তরদিগভিমুখে সর্বশেষে অভিযান হইয়া ছিল তাহা ‘নস্থ’ বা ‘North’ (নর্থ) শব্দে অভিব্যঞ্জিত হইতেছে।</p>
+<p>পাঠকপাঠিকাগণ মনে করিবেন না যে ইংলণ্ডীয় ভাষার দিগ্রাচি শব্দ কয়টার পর্যালোচনায় আপনাদিগকে একটা কপোল কলিত মায়া- চিত্র মাত্র দেখাইলাম। ইংলণ্ডীয় ভাষায় এমন শত শত শব্দ আছে চতুর্থ অধ্যায়</p>
+<p>Horse-ward-Widow-and খাহা হইতে ঐ দেশবাসিদের নিকট ভাবের অভিব্যক্তি একেবারে ধুইয়া মুছিয়া উঠিয়া গিয়াছে। তদ্দেশবাসিরা ঐ সকল শব্দ বস্ত প্রাণি খণ বা ক্রিয়ার জ্ঞাপক চিহ্রমাত্র স্বরূপে ব্যবহার করিয়া থাকেন। কোন্ সন্ত্রবলে তত্ত্বদ্বস্তু তত্তৎশব্বের অভিবাচ্য হইল তাহা তাঁহারা জানেন না। কিন্তু স্থদুর অতীতে এমন একটি ভাষা ছিল যাহার সাহায্যে ঐ সকল শব্দের লুপ্তপ্রায় এবং অস্পষ্ঠীকৃত অভিব্যক্তি আবার ফুটাইয়া জাগাইয়া তুলিতে পারা যায়। ইহা জামরা উপোদ্যাত অধ্যায়ে 'Horse' (হর্ম্) এবং বৈদিক ‘অরুষ’ শক্বের পর্য্যালোচনার সময় দেখাইয়াছি। এই ধানে আর একটা শব্দের পর্য্যালোচনা করিব। ইংলণ্ডীয় ভাষায় •Widow' (বিডো) মৃতভর্ত্তকা স্ত্রীলোক বুঝার। ঐ শব্দের উপাদানে কি ভাবের অভিব্যক্তি জড়িত আছে যাহার দ্বারা ঐ শব্দের ঐ প্রকার অভিবাচ্য হইতে পারে । ইংলণ্ডীয় ভাষার ‘Wi’ এই অংশ বা ‘dow’ এই অংশের কোন অর্থ বা বিশেষ অভিব্যক্তি নাই। তবে কোন্ ব্লাদায়নিক শক্তিবলে ঐ চুই স্বংশের সমবায়ে গঠিত ‘Widow’ শব্দ মৃত তর্ত্তকাবাচী হইল ; Sিন্তাশীল বিবেকী মানব ঈশ্বরের সার হুষ্টি। সানৰ যে তাঁহার বুদ্ধি এবং ইন্দ্রির গ্রাহ্য পদার্থনিচয়ের নামীকরণ বিষয়ে নিরর্থক চিহ্রমাত্র শ্বরূপে কতগুলি শব্দ ব্যবহার করিবেন ইহা নিতান্ত অসম্ভব। ইহা ভাবিলেও মানবন্ধাতির অযথা গ্লানি করা হয়। জেন্দ ভাষায় ‘Widow’ শব্দের প্রতিশব্দ মৃতভর্তৃকাবাচি ‘বিধু’ শব্দ এবং সংস্কৃত ভাষায় ‘বিধবা’ শব্দ পাওয়া যায়। সংস্কৃত ভাষায় ‘বি’ এই উপ- সংগর অর্থ ‘বিযুক্ত’ বা ‘ভিনীকৃত’ এবং ‘ধব’ অর্ধে ‘মনুষ্য’। আবার এই দ্রই অংশের উচ্চারণও ইংবাজি শব্দের তার। অন্তঃস্থ ‘ব’ কারের</p>
+<p>অভিবাক্তির অস্পটতা—অভিযানের চহুৰ্থ অধ্যায়</p>
+<p>দিঙ নির্ণয় উक्ताइन्र'डेब्र' এই ज़्म हन्ना 'रि' धरः 'श्र' धरे हरे बश्मत उखनार्थ প্ররোগ সংস্কৃত ভাষার বহুল দৃষ্ট হয়। অতএব প্রতিপন্ন হইতেছে, যে সকল শব্দের অভিব্যক্তি সংস্কৃত বা বৈদিক ভাষায় লক্ষিত এবং স্পষ্টীকৃত হয় সেই সকল শব্দ স্থদুর খেতঘীপবাসিদিগের ভাষায় কিঞ্চিৎ বিভিন্ন আকারে লক্ষিত হইলেও তথায় ঐ সকল শব্দে কোন ভাবের অভিয্যক্তি লক্ষিত চয় না। ঐ সকল শব্দ তথায় কোন বস্ত প্রাণি গুণ বা ক্রিয়া- বিশেষবাচক প্রাণহীন চিহ্ন স্বরূপে ব্যবহৃত হয়। এতমারা ইহাও প্রাতপন্ন হয় যে যায়াবর আর্য্যাগণ মধ্যপ্রদেশ হইতে যখন ঘিভিন্ন দিকে অভিযান করেন তথন জাতীয় শব্দভাগ্ডারও সঙ্গে লইয়া যান। দেশ कान कन बाय अ थान्गानित्र देवहित्व अवर शार्थकारहजू जाँहाम्ब्र मात्री- রিক গঠনের সহিত শব্দগুলিও বিভিন্ন আকার ধারণ করিল। এই জন্মই ঝায়দ ১ম মগুল ১৬২তম হুক্ত ১৬শ ময়ে ঝাৰ দীৰ্ঘতমা: বলিতেছেন-</p>
+<p>"স্থাত্রে রেজস্থে বিকু তানি রূপশং"</p>
+<p>"আর্থাজাতিগণ একজ হইলেও স্থানভেদে বিভিন্ন আকারে বিরাজ করিতেছেন।" আর্থাগনের অভিযান ও উপনিবেশ অধ্যায়ে এবিষয়ের আমরা বিশেষরপে পুনরালোচনা করিব। উদ্ধে যাহা বলিলাম তাহা হইতে স্বতই উপলব্ধি হয় যে যেহানে শব্দের অভিবাক্তি স্পষ্ট বা অস্থুল্ল রহিয়াছে সেইস্থান হইতেই জাতীর শব্দভাগ্রার লইয়া যাযাবর আর্যাগণ স্থানান্তরে চলিত হন এবং যে সকল স্থানে ঐ শবস্তলি অভিব্যক্তিহীন ভটয়া পদার্থবিশেষের প্রাণহীন চিহ্ন স্বরূপে পরিণত হইল সেই সকল স্থান চতুর্থ অধ্যায়</p>
+<p>উত্তরমেরু আদিম আবসথ নক্তে ষাযাবর আর্যাগণের আদিম আবসথ স্থল হইতে অভিযানের দিঙ্'নর্ণর করিতেছে। এতদ্বিপরীত মীমাংশা অস্বাভাবিক এবং যুক্তি বংিভূ'ত। এইজন্ত গাইস (Sayce) প্রমুখ প্রতীচ্য পণ্ডিতপণের দিদ্ধান্ত যে 'স্কল- নাভীয় বা বাণ্টিক প্রদেশ আর্য্যগণের আদি আবসথ স্থণ ইহা কদাচ গ্রাহ হইতে পারে না।</p>
+<p>কোন কোন প্রতীচ্য মনীয়ী এবং তৎসঙ্গে মহাত্মা বাল গঙ্গাধর তিলক মেদিনীমগুলের উত্তর মেরুপ্রান্তে আর্য্যগণের আদিম আবস্থ নির্ণয় করেন। ইহাও সমীচীন সিদ্ধান্ত নহে। যদি উত্তরদিক আর্ঘ্য- গণের আদি আবসথ স্তল হইত তাহা হইলে আর্যাজাতিগণের কোন না কোন ভাষায় উত্তরদিগাচি কোন না কোন শব্দের 'আবদথ তুল' বা ‘আদি আবদথ’ এই প্রকারের বা উক্ত প্র চার ধ্বনিবিশিষ্ট অভিব্যক্তি হইত। কিন্তু এরপ কোন প্রনাণ আমরা পাই না। তদন্তৎায় আমরা দেখাইয়াছি উক্ত দিগাঁচি 'উণীচাঁ' শব্দে উক্ত দিগভিমুথে মভিযানের অভিযাক্তি স্পষ্ট জড়িত রহিয়াছে এবং উক্ত দিখাচি ‘উত্তরা’ বা উত্তর’ শব্দে ঐ অভিযান যে ভবিষ্যৎকালে হই য়াছিল তাহা বুঝা যায়। আবার ইংলণ্ডীয় ভাষায় 'North' (নর্থ) এই শব্দের অভিব্যক্তিতে ঐদিকে ন্দ্রভিষান ভবিষ্যৎকালে হইবার কারণ স্থচিত হইতেছে। যদি যথার্থই উত্তর মেরুগ্রদেশ আর্থ্যগণের আদিম আবদথ স্থল হইত তাহা হইলে বেদাদি প্রাচীন গ্রন্থে ইহার স্পষ্ট নিদর্শন পাওয়া যাইত। অবশ্য চুই এক স্থলে বেদে মেরুপ্রদেশবর্ত্তিনা দীর্ষ কালব্যাপিনী আলোকমালার (Aurora) কথা উল্লিখিত হইয়াছে। তাহাও ঈলিতে। ঝথেদ অ মঙল ৫৫শৎ হুক্ত ১১শ মন্ত্রে প্রজাপতি ঝাধ পুর্বতন আধ্যগণের কার্য্য- চ হব অধ্যায়</p>
+<p>Aurora Borealis কলাপ বর্ণনা প্রদঙ্গে বলিতেছেন-</p>
+<p>“নানা চক্ৰাতে যম্যা বপুংষি</p>
+<p>তয়ো রত্রৎ রোচতে কৃষ্ণমন্তৎ " *</p>
+<p>“রাত্রি নিঙ্গের দেহ নানাপ্রকার করেন। তন্মধ্যে কোনটী দীপ্তিমৎ অন্তটী তমোময়।” পাছে হাত্রির রোচনশীল বপু দ্বারা পুর্ণিমার রাত্রি বুৰাইতেছে এইরপ আশঙ্কা উপস্থিত হয় এইজন্ত তৎপরবর্ত্তি মন্ত্রে ঋষি বলিতেছেন —</p>
+<p>"মাতা চ যত্র হুহিতা চ ধেনূ</p>
+<p>সবহ খে ধাপরেতে সমীচী।" †</p>
+<p>"বেখানে মাতা ও চুহিতা উভয়ে সমত্যাপিনী এবং গালী যেরপ পালম্বিতাকে হগ্ধ প্রদান করে দেইরপ পোষ্যিত্রী।" এখানে রাত্রিকাল মাতা এবং উষা তাহার হুহিতা স্বরূপে বর্ণিতা হইয়াছে। মেরুপ্রদেশেই রাত্রি এবং উষা সম্ব্যাপিনী। রাত্রি সমাগদের সঙ্গে সঙ্গেই মেরু- প্রদেশে নভন্তলে 'অরোরা' (Aurora) নামক তেঙ্গ:পুঞ্জের আবির্তাব হয় এবং তাহার আলোকে তথায় অদ্ধ দম্বৎসরব্যাপিনী রাত্রি প্রভাত- বেলার ত্যায় প্রতিভাত হয়। পরবর্ত্তি ১৭শ মন্ত্রে ঋষি আবার<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">10</a></sup> চতর্থ অধ্যায়</p>
+<p>Aurora Borealis বলিতেছেন-</p>
+<p>"থদরাক রুষ ডঃ রোর গীতি</p>
+<p>সঃ অন্তান্মিন যুথে নিদগাতি রেতঃ।</p>
+<p>সহি ক্ষপাবান স ভগঃ স রাজা " *</p>
+<p>“যে রুষভ অন্তাদের অন্ত শব্দায়মান হন তিনি অন্তাদের যুথে রেতো নিধান করিয়া থাকেন। তিনিই চন্দ্র এবং তিনিই শোভমান স্থ্য।" এখানে মেরু প্রদেশের নভ:স্থলে প্রকাশমান ভেজোরাশির প্রভাবে উষারনানা বংগরার্নব্যাপিনী রাত্রিকে মন্তান্ত প্রদেশের রাত্রি ও উষা সকল হইতে পৃথকু করা হইয়াছে। অক্সার প্রদেশে চন্দ্রমা উদিত হইয়া স্নিগ্ধাজ্জন জ্যোৎস্বায় রাত্রিকাল উদ্ভাগিত করিয়া থাকেন এবং হুগ্য স্বীয় কিরণজ্ঞটায় চতর্দ্দিক আলোকিত করিয়া উষার পশ্চাতে আসিয়া উপস্থিত হন। মেরুপ্রদেশে কিন্তু তাহা হয় না। সেখানে নিশা প্রবর্তমানা হইয়া নিজ চুহিতা উষাকে বেন কোলে লইয়া উতন্থে একত্তে বৎদরান্ধের জন্ত অবস্থিতি করেন। নিশাকে রমণীয় করিবার জন্ত সেখানে চন্দ্রমার আবশ্রুক নাই। উষার আবির্ভাবের সঙ্গে সঙ্গে ধ্রতজারাঞ্চন দ্রৈণের জার স্থ্যদেব সেখানে আসিরা উপস্থিত হন না। চতুর্থ অধ্যায়</p>
+<p>উত্তরবাহিনী নদী এমন কি আছে যাহা দ্বারা মেরুপ্রদেশই আর্য্যদিগের আদিম আবসধ এইরপ সিদ্ধান্তে উপনীত হইতে পারা যায়। খায়েদে চুই এক স্থানে উত্তরবাহিনী নদী এবং তাহাদের জল সময়ে সময়ে খনীভূত হইয়। কঠিনাকার ধারণ করার বিষয় উল্লিখিত আছে। ইন্দ্রদেবের উদ্দেশ্রে ঋষি গৎসমদ ২য় মণ্ডল ১৫শ হত ৫ম মন্ত্রে বলিতেছেন---</p>
+<p>"স ঈমু মহীমু ধুনিম এতো: অরয়াৎ" *</p>
+<p>“ইন্দ্রদেব নদীর সংডী জলরাশির গতিনাশ করেন।” এবং তৎপর মন্ত্র আবার বলিতেছেন---</p>
+<p>"দোদঝম সিন্ধম অবিণাৎ মহিতা" †</p>
+<p>"ভিনিই আবার উদক অর্থাৎ উত্তরবাহিনী নদাকে নিজ মহিমায়<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">11</a></sup></p>
+<p>উত্তরবাহিনী নৃণী চহুৰ্থ অধ্যায় हनगानां काउन।" किन्द बिखांगां कांद्र हेहांद्रि कि स्वकृत्वल आधा- দিগের আদিম আবসথ কলনার কোন সহায়তা করে। উত্তরদিগভিমথে আর্থ্যদিগের অভিযান ত হইয়াছিলই। তদিয়াচি 'উদীচী' শব্দ এখন ও তাহার সাক্ষ্য প্রদান করিতেছে। আর্ঘ্যগণ উত্তরদিগভিষানে অনত্য- সাধারণ বিশ্বয়কর দুশ্র যাহা দেথিয়াছিলেন তাগাই তাঁহাদের প্রাচীনতম গ্রন্থে লিপিবদ্ধ করিয়াছেন এই সিদ্ধান্তই সমাচীন এবং সঙ্গত। য'দ মেরুপ্রদেশ তাঁহাদিগের আদিম আবদথ হইত তাহা হইলে তাঁহা'দ'গের প্রাচীন গ্রন্থে আমরা ঐ বিষয়ের স্পষ্ট এবং অভ্রাস্ত নিদর্শন পাঠত।ম। আবার ভূতত্ত্বের প্রত্যক্ষ প্রমাণও এবিষয়ের কোন সহায়তা করে না। মেরুপ্রদেশের ভুগর্ভে এমন কোন পার্থিবস্তর আবিষ্কৃত হয় নাই যাহা অভ্রান্তভাবে দেখাইতে পারে ইহাই আর্যাগণের আদি আবাস স্থল। ভাষাবিজ্ঞান ভুতত্ত্ব বা আগুবাকোর উপর যাগ প্রতিষ্ঠিত নহে, বে মত কেবল অনুমান কল্পনা ও তর্কের উপর নির্ভর করে, তাহা কথনও উপাদের হইতে পারে না।</p>
+<p>বর্ত্তমানে কোন কোন মনীষী অধুনাতন ভূচিত্রের মঙ্গোলিয়া দেশকে আধ্যগণের আদি আদমণ স্থল বলিয়া নির্দেশ করিতে প্রয়াস পাইয়া- ছেন। মহামৃতি তিলকের 'Arctic Home of the Aryans'--'(মরু अल्ल वार्षागलन वालि वादगथ' এই मठ रा राकातल 58. मल्झालिन দেশে আর্থ্যাগণের আদি আবস্থ কল্পনায়ও সেই সকল কারণ বর্তমান त्रहिशां ए। তবে এই দিগভিমুখেই যে যাধাবর আর্থাগণের প্রথমাভিগান কল্পিত হইয়াছিল তাহা পূর্বদিয়াটি ‘প্রাচী’ শব্দ ধারা প্রতাত হয়। এবং এইদিকেই যে আগ্যগণের দিতীর প্রায়ৌক: কলিত হইগাছিল চত্তথ অধ্যায়</p>
+<p>মক্লোলিয়া দেশ আদি আবসথ নতে তাহা ইংল্ণ্ডীয় ভাষার 'East' এই শব্দ দ্বারা স্টতি হয়। আর্ধ্যগণের অভিযান ও উপনিবেশ অধ্যায়ে আমরা এই বিষয়ের সমাক আলোচনা ৰুৱিব।</p>
+<p>বর্ত্তমান আলতাই পর্বতগ্রেণীর 'ইলাস্থায়ি' এই নাম নির্দ্ধেশ করিয়া এবং তন্নিকটবর্ত্তি কোন প্রদেশে স্থমেরু পর্ব্বতের অবস্থান নির্ণয় করিয়া আধুনিক মনীষি প্রবর মঙ্গোলিয়া দেশকে আর্যাগণের আদিম আবসথ বলিয়া কল্পনা করিয়াছেন এবং বলিয়াছেন ঐ দেশই আর্যাগণের (वामाक (मा): वा कर्ग। আनতाই गर्वाखद 'हेनावाद्वि' नाम इहेलहे বা তন্নিকটবর্ত্তি কোন প্রদেশে স্থমেরু পর্বতের অবস্থান নির্দ্দিষ্ট ১ইলেই যে মন্ধোলিরা দেশ আধ্যগণের আদি আবসথ চইতেই হইবে তাহার কোন কারণ নাই। বর্ত্তমান পীতবর্ণ বিকুতনাসিক ধর্মাকৃতি শক্ষ- বিরাহত জাতিগণের অন্যভূমি যে এফকালে গৌরকান্তি দীর্ঘবপু: বিশালবক্ষা: বুষস্কর বক্রোন্নতনাসিক বিরাজিত-শাঞ আর্ঘাগণের আদি আবসথ ছিল ইহা কল্পনায়ও আনা স্থকটিন। মনীধিপ্রবর কোন প্রাচীন জাতির ইতিহাস বা কিম্বদন্তী হইতে এমন কোন অভ্রান্ত প্রমাণ উপস্থাপিত করিতে পারেন নাই যাহাতে তাঁহার সিদ্ধান্ত মুহুর্ত্তের জন্তও তথ্য-মীমাংগার তীব্ররশ্মি সহু করিতে পারে। যে সিদ্ধান্ত মানবতত্ত শাস্ত্র দ্বারা সমর্থিত হয় না, যাহার অন্তুকুলে কোন প্রাচীন জাতির ইতিহাস বা কিশ্বদন্তী বাঙ্নিম্পত্তি মাত্রও করে না, ভূতত্ব যাহার অমুকূল নহে, ভাষাতত্ত্ব এবং ভাষাবিজ্ঞান যাহার দিকে ফিরিয়াও চায় না, সেই সিদ্ধান্ত স্থাপনার চেষ্টা খপুষ্পের বান্তবাবস্থান নির্ণন্বের স্তার একান্ত বিফল ৷</p>
+<p>500 1</p>
+<p>অযিগণের পার্ব্বত্য আয়ার্থ চতুর্থ অধ্যায়</p>
+<p>একণে বেদে আর্যাদিগের আদিম আবদধ সম্বন্ধে কি আছে দেখা যাক। ঋথেদ ৪র্থ মণ্ডল ১ম স্তব্দ ১৩শ মন্ত্রে আর্থ্যগণ "অঁশাত্রজাঃ" অর্থাৎ পার্বেত্য প্রদেশের অধিবাসী বলিয়া বর্ণিত হইয়াছেন। আবার পরবর্ত্তি মন্ত্রে ঋষি বামদেব বলিতেছেন-</p>
+<p>"তে মমু জত দদ্রিবাংস: অদ্রিম</p>
+<p>তেষামু অন্তে অভিতঃ বিবোচন।</p>
+<p>পশ্বযন্ত্রাস: অভিকারম অর্চন</p>
+<p>বিন্দন্ত: জ্যোতিশ্চরপন্ত: ধীতি: ॥" •</p>
+<p>"তাঁহারা মার্জিতধী ৬ইলেন এবং পার্ব্বত্য প্রদেশ বিদীর্ণ করিয়া চিলেন অর্থাৎ পাধাত্য প্রদেশ অতিক্রম করিয়া বাহিরে আসিয়া পডিলেন। তাঁহাদিগের মধ্যে কেহ কেহ চতুর্দ্ধিকে লোকশিক্ষায় নিযুক্ত হইলেন। তাঁহারা পশুচালিত যন্ত্রাদি (অর্থাৎ গোশকটাদি)</p>
+<p>🛎 মন্ত্রত-মার্লিতা: অভূবন্।</p>
+<p>দলিবাংস:--- বিদারিত বস্তঃ। তমাৎ নিষ্ণান্তা: ইতার্থ:।</p>
+<p>অভিত:--সর্বাত:।</p>
+<p>विद्याहन -- व्यभिक्स् म् ।</p>
+<p>গণবস্থাস:---পণ্ডচালিত্বসম্পন্।</p>
+<p>আভকারম,-শিলম্।</p>
+<p>अर्हन - नइम्यमानः ।</p>
+<p>विमन्त्र:-नजमानाः।</p>
+<p>(बार्डा:-कानम्।</p>
+<p>চরপতা: -- দরাম, কুর্বন্ত; ।</p>
+<p>[ 202 ] চ হব অধ্যায়</p>
+<p>আর্যাগণের পার্বেতা আবসথ ব্যবহার করিতেন এবং কারুকার্য্যের সমাদর করিতেন। তাঁহারা বৃদ্ধিবলে জ্ঞানালোক প্রাপ্ত হইয়াছিলেন এবং দন্নাপরবশ ছিলেন।" ইনা দ্বারা প্রতীত হয় এসিয়া মহাদেশের মধ্যবর্ত্তি কোন পার্ব্বতা প্রদেশে আধ্যগণের আদি আবসথ ছিল। দ্বিতীয় মগুল ৩য় সুক্ত ৬৪ মন্ত্রে ঋষি শৌনহোত্র ভার্গব গৃৎসমদ বলিতেছেন---</p>
+<p>‘‘দৈব্যা হোতারা প্রথমা বিচুষ্টরা</p>
+<p>ঋজু যক্ষতঃ সমূচা বপুষ্টরা।</p>
+<p>দেবান যক্তথা পতৃথা সমঞ্চতঃ</p>
+<p>নাভা পৃথিব্যা অধিসাতুষু ত্রিযু। *</p>
+<p>"প্রণম কল্পের অপেক্ষারুত অধিকতর জ্ঞানবান ও স্থন্দরবপুঃশালি দিব্য হোতৃগণ সর্বাঙ্গস্থন্দর ঋষ্ সকলের দ্বারা সরণভাবে দেবার্চনা করিতেন। তাঁহারা পৃথিবীর 'নাভি' অর্থাৎ মধ্যস্থলে পর্ব্বতশিধরত্বয়ের উপর যথা ঋতুতে সমবেত হইয়া দেবযজন করিতেন।” তৃতীয় মণ্ডল ৪র্থ স্তৃক্ত ৭ম মন্ত্রে এবং ৭ম স্তুক্ত ৮ম মন্ত্রে এই মন্ত্রটীই কিঞ্চিৎ বিভিন্ন আকারে পুনরুক্ত হইয়াছে। আবার এই ভাবই ৬ মওল ৭ম স্তু ৬ঠ মন্ত্রে প্রকটিত হটয়াছে। ইহা দ্বারা প্রতীত হয় যে আধ্যগণের<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">12</a></sup></p>
+<p>[ 302 ] চতুর্থ অধ্যায়</p>
+<p>ডার্যাগণের পার্ববত্য আর্মসথ আদিম পার্দ্বত্য নিবাস বৈদিকযুগে ঝ্বিগণের স্মৃতিতে স্পষ্ট জাগরক ছিল। খাগ্রেদ চতুর্থ মণ্ডল ৫৪শৎ হুক্ত ৫ম মন্ত্রে সবিতাদেবের উদ্দেশে শ্ববি বামদেব বলিতেছেন---</p>
+<p>"ইন্দ্রোষ্ঠান রহন্তা: পর্বতেভা:</p>
+<p>ক্ষান এতা: স্বসি পন্তাবিত:।</p>
+<p>যথা যথা পতরন্ত: বিযেমিরে</p>
+<p>এব এব তস্থ: সবায় তে॥” •</p>
+<p>“হে স্বিতঃ ! যাঁথান্দের কর্ত্তক ইন্দ্র প্রশন্তম ছিলেন সেই মহৎ পর্বতবাসিদিগের জন্ত আপনি গৃহসনাগ নিবাসস্থান স্থ কেরেন। যেখানে যেখানে ঐ পর্বাতবাসিরা গমা করিয়া প্রাধান্ত লাভ কারয়া ছিলেন সেই সেই স্থলেই তাঁহারা আপনার যজ্ঞ প্রতিষ্ঠা করিয়াছেন।" এই মন্ত্রেও পার্বত্য প্রদেশই আয়াগণের আদি আবদগন্থলরণে লাক্ষত হইয়াছে। ২র মণ্ডল ২৭তি স্তুক্ত ১১শ মন্ত্র ঝাষি গৃৎসমদ আদিত্য</p>
+<p>500 ] টজুর্থ অধ্যায়</p>
+<p>মধ্যপ্রদেশে আবসথ দেবের উদ্দেশ্রে বলিতেচেন-</p>
+<p>"ন দক্ষিণা বিচিকিতে ন সবা</p>
+<p>ন প্রাচীনং আদিত্যা নোত পশ্চা।</p>
+<p>পাকা চিং বসবং ধীৰ্যা চিৎ</p>
+<p>যুম্মানীতম অভয়ম জ্যোতিরস্থাম ॥” *</p>
+<p>“হে আদিত্যদেব। ভবদত্ত ভয়হারি জ্যোতি: এবং ধীরগণের বোগ্য প্রশস্ত ধনরত্ব যেন আমরা ভোগ করি। দক্ষিণ উত্তর পূর্ব্ব এবং পশ্চিমবাসিরা যেন ইহা না জানিতে পারে।" মধ্য প্রদেশ যে আর্য্য- গণের আবসথ চিল এই মন্ত্রে তাহা স্পষ্ট উদ্দিষ্ট চইয়াছে। ইন্দ্রদেব আর্যাগণের অতি প্রাচীনতম দেবতা ছিলেন। এই ইন্দ্রদেবের পূজা লইয়াই অগ্নাপাদক পারদিকণিগের পুরপুরুষগণের সহিত বৈদিক আর্য্যগণের কলছ হয় এবং ক্রমশ: তাঁহালিগের সহিত সম্বন্ধ বিচ্ছিন</p>
+<p>1 308 1</p>
+<p>আর্য্যগণের পার্ব্বত্য আনুসর্থ চতুৰ্থ অধ্যায় হইয়াছেন। ৩র মণ্ডল ৩৭শং স্তৃক্ত ১১শ মন্ত্রে বিশ্বামিত্র ধবি ৰলিতেছেন :---</p>
+<p>"অর্বাবতো ন: আগহি অথো শত্রু পরাবত:।</p>
+<p>উ লোকে। যস্তে অদ্রিব: ইক্রেহ তত আগৃহি॥” *</p>
+<p>‘‘হে শক্রু ! স্থদুর অধ্যহল স্থান হইতে আগ্যন করুন। হে ইন্তর তোমার যে পার্বত্য প্রদেশ আছে তথা হটতে আগমন করন।” ঐ ঋষি আবার ৪১শৎ স্তক্তে ১ম মন্ত্রে ইন্দ্রদেবকে বলিতেছেন ‘’যাহি অলিব:"-- "(হ পর্বতালয় গমন করুন।" শে মণ্ডল ৩০শৎ স্তৃত ১ম মন্ত্র ইন্দ্রদেবকে 'গৈরিক্লিত' অর্থাৎ 'গিরিনিবাসী' বলা হইয়াছে। ৫ম মণ্ডল ৩৫শং সুক্ত ৫ম মন্ত্র এবং ৩৬শং সুক্ত ৩য় মন্ত্রে, ৬৪ মণ্ডল ২২তি স্তুক ২য় মন্ত্রে ৪৬শৎ স্তুক ২য় মন্ত্রে ইন্দ্রদেব ‘অদ্রিব’ বলিয়া আথ্যাত হইয়াছেন। ইন্দ্রদেবের আর একটা নাম 'দিবস্পতি' বা 'দ্যোষ্পিতা'। এই 'দ্যৌষ্পিতর'ই গ্রীক এবং রমাকদিগের বজ্রহস্ত 'জুপিতর' (Jupiter) দেব। তাঁহারও নিবাস ‘অলিম্পদ’ পর্ব্বতে। আর্যাগণের প্রধান দেবতা 'ইন্দ্র' বা 'জুপিতর' দেবের পান্মত্যনিবাস কল্পনায়ও তাঁহাদিগের আদিম আবসথ স্চিত হইয়াছে।</p>
+<p>এই পার্ব্বত্য আদিম আবদথ হইতে বহির্গত হইয়া যাযাবর আর্যাগণ মধ্যত্রসিয়ার মরুবত্তল প্রদেশে দ্বিতীয় প্রত্নোক: কল্পনা করেন। চতুর্থ অধ্যায়</p>
+<p>মরুন্থলৈ আবসপ রত্বেদে আমরা ইহার নিদর্শন পাই। স্থানে স্থানে কৃপের বিষয় এরপ ভাবে লিপিবদ্ধ হইয়াছে যে তদ্ধারা এরপ অনুমান সঙ্গত বলিয়া মনে হয়। ২য় মণ্ডল ১৭শ স্ক্ত ৬৪ মন্ত্রে ঝবি গৃৎসমদ ইক্রোদেশ্রে ৰণিতেছেন-</p>
+<p>‘‘যেনা পথিব্যাং নিক্রিবিং শয়ধ্যৈ</p>
+<p>বজ্ঞেন হত্বী অরুণক তৃবিষণিः ॥” *</p>
+<p>"বলবান ইন্দ্র আমাদিগের স্থুখ স্বচ্ছল বিধানের জন্ত বজামাতে পৃথিবী বিদীর্ণ করিয়া কৃপ নির্ম্মান করিয়াছিলেন ৷” উষ্ট্র-পৃষ্ঠে যে ষাযাবর আর্য্যগণ সর্বাগা মরুদেশ অতিক্রম করিতেন তাহা নিয়োষ্ট্রত মন্ত্ৰ হুইতে পাষ্ট বুৰা ধায়। ১ম মগুল ১০৮তম হুক্তে ২য় মন্ত্ৰে ক্ষি পকচ্ছেপ পৃষাদেবের উদ্দেশ্রে বলিতেছেন ---</p>
+<p>“উষ্টো ন পীপর: মৃধ:” †<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">13</a></sup></p>
+<p>[ 203 ]</p>
+<p>মঙ্গ ছলে আবৃঙ্গথ চ হৰ্থ অধ্যায়</p>
+<p>"উষ্টের স্তায় আপনি আমাদিগকে সংগ্রাম হইতে পার করুন," অর্থাং---- "উষ্ট যেরপ মরুপ্রদেশে আমাদিগকে উদ্ধার করে আপনি সেইরপ আমাদিগকে সংগ্রাম চহতে উদ্ধার করুন।" যাযাবর যুগে কোন না কোন সময়ে মরুবছল প্রদেশে যে আর্যাগণের আবগথ কলিত হইয়াছিল এই মন্ত্রে আমেরা তাহার স্পষ্ট নিদর্শন পাই। এই হলে আমরা আর একটা শব্দের অবতারণা করিব। গতিবাচি স্থ’ধাতু হইতে নিষ্পন্ন ‘সরমা’ শব্দ বেদে বছন্থলে ব্যবহৃত হইয়াছে। গতার্থ 'স্থ' ধাতু হইতে গঠিত সরমা' শব্দ দ্বারা আগ্যগণের যাযাবর যুগ অভি- ব্যক্ত হইতেছে। ‘সরমা’ শব্দ যে আর্যাদিগের যাযাবর যুগবাচি একটী বিশিষ্ট শব্দ তাহা দে সকল বেদমন্ত্রে এ শব্দটী ব্যবহৃত হইয়াছে তদ্ধারা ম্পষ্ট হৃদরঙ্গম হয়। ওয় মণ্ডল ৩১শৎ স্তু ৬ঠ মন্ত্রে বিশ্বামিত্র ঝণ্যি ৰণিতেছেন-</p>
+<p>"বিদং যদী সরমা রুগমজে:</p>
+<p>মহি পাৰ: পূৰ্বাং সম্ভাক কঃ।</p>
+<p>वश्रम नगु९ रूभनो वक्षत्रांगाम्</p>
+<p>অচ্চারবম প্রথমা জানতী গাৎ ॥" *<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">14</a></sup> চন্দুর্থ অধ্যায়</p>
+<p>মরুন্থলে আবসথ</p>
+<p>"মেষস্থিত মহান বারিরাশি রুয়ের তার অবস্থান করিতেছে দেখিয়া সরমা সেই বারিরাশিকে নিজের সহিত পুর্বদিগভিগামি করিলেন। অ প্রতিহতগতিশীলা সরমা সত্যবাণি সর্ব্ব প্রথম জানিতে পারিয়া সনাতন আর্যাগণের অগ্রযান্নিবর্গকে যেন পথ দেখাইয়া লইয়া গিয়াছিলেন।" এই মন্ত্র যাযাবর আর্য্যগণের পূর্ব্বাভিমুখে প্রাথমিক অভিযান ও তাহার কারণ হৃচিত হইয়াছে। পার্ব্নত্য এদেশ হইতে বহির্গত হইয়া আর্য্য- গণ মরুবহুল প্রদেশে তাঁহাদের আবসও কলনা করিলেন বটে কিন্তু জলের অন্ত তথায় তাঁহাদিগকে বিশেষ ক্লেশ অন্তভ্ব করিতে হইয়াছিল। এই জন্তুই কৃপ খনন ইন্দ্রদেবের মহতীকীর্ত্তি খরপে বর্ণিত হইরাছে। এই জন্তুই বারির প্রতি প্রদ্ধা আর্যাগণের অন্তিমজ্জাগত হইয়াছিল। নিষ্টু গ্নত শব্দমালার প্রতি দৃষ্টি নিক্ষেপ করিলেই দেখিতে পাইবে বারিবাচকত্বে একাধিক শত শব্দ প্রযুক্ত হইয়াছে। এতদ্বারা অন্তমান হয় যাযাবর আর্যাগণের ভাবরাজ্যে গতিক্রিয়ার ত্যায় বারিবাচি পদার্থও এককালে প্রবল প্রভাব বিস্তার করিয়াছিল। বারিঘটিত ক্রেশবশতই প্রাচী দিগ্বিভাগে যায়াবর আর্য্যাগণের সর্বপ্রথম অভিযান কলিত হইয়া ছিল। ইহাই স্পষ্টভাবে উপরিগ্নত মন্ত্রে বর্ণিত হইয়াছে।</p>
+<p>এক্ষণে দেখা যাতৃ সেই পার্বভ্য প্রদেশ কোথায় যেখান হইতে ষাযাবর আর্য্যগণ বহির্গত হইয়া মরুবহল প্রদেশে আবস্থ কলনা कतिरलन। এবং পরে ক্রমশ: তথা হইতে প্রাচী অবাচী প্রতীচী এবং<sup id="fnref:p122-1"><a class="footnote-ref" href="#fn:p122-1">15</a></sup></p>
+<p>500</p>
+<p>আদি আবসথ পার্ববিত্য প্রদের্শের চতুৰ্থ অধ্যায়</p>
+<p>অবস্থান নির্ণয় भार क्रमनः उथा इहेर्ड आही बराही श्रेडीही खरः गर्सालीय डेमीही দিগ্রিভাগে ,অভিযান ও উপনিবেশ কল্পনা করিয়াছিলেন। ঋথেদের বহুস্থলে 'কুরোবিটু' অর্থাৎ তুর জাতীয় মহুয়ের উল্লেখ আছে। তুর জাতীয় সনুষ্যের সহিত এককালে যাযাবর আর্যাগণের যে খনিষ্ঠ সম্পর্ক ছিল ভাহা ঋথেদের নিয়োদ্ধৃত মন্ত্র হইতে বুঝা যায়। ১ম মগুল ১২১ স্তুক ৩য় মন্দ্রে ইন্দ্রোদ্দেশে ঝবি বলিতেছেন--- ‘ তুরো বিশাম অঙ্গিরসাম্ রাট্’’*—‘ইত্রদেব জ্বন্দরাবয়বশালি তুরমন্হয়গণের রাজা’। ঐ মন্ত্রে ইক্সকে ‘অরুণী:'--- ‘অরু’ অর্থাৎ বাযাবরগণের নেতা বলা ছইয়াছে।" তৎপরবর্ত্তি মন্ত্রে ঋষি বলিতেছেন—“অস্ত মদে ঋতায় উল্লিষাণাম্ অনীকম্ অপির্তম্।’’ †—‘‘এই তুরো মন্তুম্ব্যগণের আনন্দ ও স্থের জন্ত ইন্দ্রদেব তাহাদিগকে বন্ত্রসংখ্যক গোধন প্রদান করিয়াছিলেন। এই তুরো বিট্গণ যে যাযাবর আর্যাদিগের পুর্ব্বপুরুষ ছিলেন তাহা উক্ত হুক্তের পরবর্ত্তি করেকটী মন্ত্র ছইতে প্রতীত হয়। এয় মন্ত্রে ঋষি তুরো বিট্দিগের কথা বলিয়া ৫ম মন্ত্রে যে পূর্ব্ব পিতৃপুরুষগণ দেবোন্দেশ্রে দুগ্নাদি প্রদান করিতেন তাহার উল্লেখ করিয়াছেন। 👐 ও ৭ম মন্তবয় নিয়ে উদ্ধার করিলাম</p>
+<p>"अध आकरक उद्रणि मंगठ</p>
+<p>500</p>
+<p>আদি আবস্থ পার্ববত্য প্রদেশের চৰ্ত্ম অধ্যায়</p>
+<p>অবন্থান নির্বয অভিধাম যেতিঃ স্বেচু হবৈা: करना अध्य निकन हेमु: आहे ॥ "বিধা যৎ বনধীতি রপস্থাৎ ন্থরোহধ্বরে গোঃ পরিরোধনাহভুৎ। যদ্ধ প্রভাসি কর্যা অনুদ্যন্ অন্বিশে পথিষে তরায় "<sup id="fnref:p124-1"><a class="footnote-ref" href="#fn:p124-1">16</a></sup></p>
+<p>আদি আবসথ পার্ববতা প্রদেশের চতুর্থ অধ্যায়</p>
+<p>অবস্থান নির্ণয</p>
+<p>“অনন্তর উজ্জন উষার পর যেরণ স্থ্য উদিত হয় সেইরপ মুক্তিকান আসিয়া উপস্থিত হইল। আনন্দ কর। প্রতিগৃহে স্থুখাছ হব্য সকল ঞ্চবকাষ্ঠ মারা স্তুতিবাক্যের সহিত প্রদন্ত হইতে লাগিল এবং যজ্ঞ চতুর্দ্বিক ব্যাপ্ত হইল। ইন্ধনবছল বনবাস ব্যাপার অপগত হইল। দেবতাদিগের যজের অক সীমাবদ্ধ স্থান নির্দিষ্ট হইল। এই প্রকারে হে ইস্তদেব ৷ আপনি প্রতিদিন এই সকল কাগ্য দারা শকটারোহি পশুযুথাকান্দি ভুরগণের নিকট প্রকাশিত হইয়াছিলেন।’’ এই সকল মন্ত্র হুইতে জানা যায় যাযাবর আর্থাগণের পূর্ব্বপুরুষ প্রাচীন তুরগণ পত্তমুথ ও গোশকটাদি লইয়া ইন্ধনবহুল বনে বনে ভ্রমন করিয়া বেড়াই- তেন। যজ্ঞক্রিয়াদির অক্ত কোন নিদিষ্ট স্থান ছিল না। ত্রমশ: এই ক্রেশদায়ক বন পর্যাটন ভিরোহিত হইল। আধ্যগণ আনন্দমধ হিতি- শীল যুগে প্রবেশ করিলেন। প্রতিন্তাহে নির্দ্দিষ্ট হোমশালায় স্বাচু অর্থাদ প্রদানপুর্ব্বক স্ততিগানের সহিত যাগহোম।দি ক্রিয়া চলিতে লাগিণ। তুরগণ যে আধ্যাজাতীয় ছিলেন ইহা নি:সন্দেহ। কারণ তাহা না হইবে তাহারা কথনই মনুষ্য বা 'বিশ্' পদ্বাচ্য হইতেন না। বর্ত্তমান কাশ্রুপ হদের দক্ষিণ এবং দক্ষিণপশ্চিমস্থিত পর্বাতবছল প্রদেশ যে তুরন্ধাতিগণের আদিম আবসগ ছিল ৩৭ থকে অন্তমাত্র সন্দেহ নাই। যাযাবর আর্য্য- দিগের এই আদিম পার্গত্য আবদথ লক্ষ্য করিয়াই ঋষি বলিয়াছেন “তে মমু'জ গ দলিবাংস: অদিয়"- "আধাগণ মাজিত হইয়া পাৰ্বতা প্রদেশ ভেদ করিয়া বহির্গত হইয়াছিলেন।" বেদের এই হালাতভাব</p>
+<p>পখিষে-পশুষ, ইচ্ছতি যঃ ওলৈ। চহৰ অধ্যায়</p>
+<p>আদি আবসথ পার্বেত্য প্রদেশের</p>
+<p>অবস্থান নির্ণয লক্ষ্য করিয়াই যেন চরাচর গুরু নিথিলদেবাত্বরজনন্নিতা পুরাণমুনি কশ্যপের নাম বহন করিয়া কাশ্যপ (Caspian) হ্রদ আর্যাগণের আদিম আবসথের প্রতি নিশ্চন তর্জনি প্রদর্শনপুরক যাবচ্চস্রদিবাকর অবস্থান করিভেছে। আবার পূর্ব্বোদ্ধৃত ১২১ স্তৃক্ত ৩য় মন্ত্রে ঝবি বলিতেছেন “যৎ হ প্রসর্গে ত্রিককুপ নিবর্ত্ত? — “যে স্প্রিতে তিনটা মাত্র দিকু বর্ত্ত সান ছিল।" একবার তুরঙ্ক এবং উত্তরপারস্তের মানচিত্তের প্রতি দৃষ্টিনিক্ষেপ করিলেই ইহার অর্থ হৃদয়স্বম হইবে। যখন যাযাবর আর্ষগণ "দল্তি- বাংস: অজিম " অর্থাৎ তাঁহাদের পার্বত্য আদিম আবদথ ভেদ করিয়া বহির্গত হইলেন তখন মাত্র তিন দিকে তাঁহাদের গতি প্রসারিত হইতে পারিয়াছিল যথা পূর্বা দক্ষিণ এবং পশ্চিম। কাশ্তপ হলের বিস্তীর্ণ জলরাশি ভেদ করিয়া শকটারোহি বনপর্যটনকারি যাযাবর তুরগণের গতি উত্তরদিকে প্রসারিত হইতে পারে নাই। প্রাচী অবাচী এবং প্রতীচ্যাভিযানের বছপরে ভবিষ্যং কালে উত্তরাভিযান হইয়াছিল।</p>
+<p><em>Scan pages 85–126 of the <a href="https://archive.org/details/in.ernet.dli.2015.339578">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p86-1">
+<p>ভূবিগ্রীব: —তুবিঃ ৰহলা প্রশন্ত। ইত্যর্থ: গ্রীবা যস্ত। নিষণ্ট ুওর অধ্যার ১ম ৰগে 'তুৰি' শব্দ 'ৰছ' এই মথে প্ৰযুক্ত হংয়াছে। সমন্ধতি-সম্প্রান্তি। অন্ধ গতে) ইতি ধাতো:। বেদ:--- খনম্। বিষ্ণ্টু ২ র অধ্যার ১০স বর্গে 'ধন' আর্থে 'বেদস্' শক্ষা প্রস্তু হইয়াছে।&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>कनिजप९--जन्मवानाः---हिवाववानः। কৃত্ব:--- দেবরোমায়: । ‘জুব্' দেবারা: ইতি খাতো: ।&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-1">
+<p>441:--- 2.44 344 38: 1 राजयःख-यथारख। সমর.গ--সুদ্ধে। মিহণ্ট ২য় অধ্যায় ১৭শ বর্গ সংগ্রামবাচি শব্দ তালিকা দেখ। আজিম্ -- নংগ্রামম্। নিঘণ্ট সংগ্র মণাচি শন্দ তালিকা দেখ। ইয়মি---গচ্ছামি। ଷ୍ଠି ହୁମୋଗା:-- ମିତ୍ରୁ 'ତ: । ଏ ' ଓଡ଼ା୩ ଜିଜ ଓଟ: (ତର: ଏଡ ମଧ୍ୟ । ଏହି( ଡିତେ ( শকিশীল হতাৰ্য।&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>Death ( ডেগ্) --এই শন্দের আদিছে'গ 'Dea' অর্থে দেবতা বা ঈখর বুঝায় এবং 'th' এই জাল state বা অবস্থাবাচী।&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>নায়মক্তোঃ" + -- "অগ্নি রাত্রির কিপ্র রোধয়িতার ক্রায়।" ৪ র্থ মণ্ডল&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-2">
+<p>মানুষেৰু তগবঃ শহৰম্থা (ডাম্) চিত্ৰম্ (প্লুভাম্) রয়িম্ (ধনম্) ন (ইব) জনেত্য: আদধু: (ডপস্থাপিতবস্তঃ)। রয়ি: ইতি নিঘণ্ট ২য় অধ্যায়ে ১০ম বর্গে ধন- নামহ পঠিত:।</p>
+<p>🕴 শুরুণ:-- শু শীত্রম, রুণদ্ধি ইতি শুরুধ:--ক্ষিপ্ররোধরিতা---নিখন্ট্র হয় অধ্যায় ১৫শ বৰ্গ কিপ্ৰবাচি শব্দ ভালিকায় ‘শু’ শব্দ দৃষ্ট হয়।</p>
+<p>অংক্তা:--নিশাহা:। নিগত প্রথম অধ্যায় ১ম বর্ণ রাত্রিবাচি শব্দ ডালিকা 1741&#160;<a class="footnote-backref" href="#fnref:p93-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>ক্রড়া--কর্মণা প্রজ্ঞৰা বা। নিয়ণ্ট ২য় অধ্যায় ১ম বর্গে কর্মবাচি শব্দ ন্তালিকায় এবং এর অধ্যায় মম বর্গে প্রজ্ঞাবাচি শন্স তালিকায় ‘দ্রুতু’ শন্স দৃষ্ট হয়।</p>
+<p>আক্লাসে---আগচ্চি। আক্পতৌ ইতি খাতো:।&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>শশ্ন- গৃহ। নিৰণ্ট ৩য় অধ্যায় ৪ৰ্থ বৰ্গ গৃহৰাচি শব্দ তালিকা দেব । সম – সীপতি অতাইতি।&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>অন্তমন্ত-নিকটস্থিতত ।&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-1">
+<p>যম্যা---র। আি:। নিষণ্ট প্রথম অধ্যায় ৭ম বর্গ রাত্রিবাচি শব্দ তালিকা দেও। রাত্রিবাচি ‘যম্যা’ শব্দ গতিবাচি ‘ই’ ধাতু এবং গৃহবাচি ‘অমা’ শব্দ এই উভয়ের সমবান্ধে গঠিত হইয়াছে। ‘যে সময়ে গৃহে যাইতে হয়’ ইহাই ঐ শব্দের অভিব্যক্তি।</p>
+<p>† সবহু ঘি-পালকন্ত পোষয়তী।</p>
+<p>ধাপয়েতে- পালয়েতে।</p>
+<p>সমীচী---সমর্যাপিনো)। ইহাই উপরোক্ত মন্ত্র কয়টীর অর্থ ও মভিব্যক্তি। কিন্তু ঐ সকল মন্ত্রে রিতার্থ:। রোরবীতি-ভ শং শব্দায়তে। কাময়তীত্যর্থঃ। ক বাবান-কপা রাত্রি অস্তান্তি ইতি। নিশাপতি চন্দ্র ইত্যর্থ: ।&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-1">
+<p>উম্--- জলম্। নিঘণ্ট ১ম অধ্যায় ১২শ বর্গে তদকবাচি শব্দ তালিকায় 'ঈম্' শব্দ দৃষ্ট হয়। মহীম --- মহতীম । ধুনিম --- নদীম । নিযণ্ট ১ম অধ্যায় ১৩শ বর্গে নদীবাচি শব্দ তালিকার এই শব্দ দৃষ্ট হয়। এতো:---গমনাৎ। আ পৃৰ্বাৰ ই ৰা ইন্ ধাতু হইতে নিম্পন্ন। অরমাৎ--- দ্বখান। নিঘট ২য় অধ্যায়ে ১৯শ বর্গে বধকর্মবাচি শব্দ তালিকায় 'রষ্নাতি' পদ দৃষ্ট হয়। † সোৰঞ্জম্ -- স উৰঞ্জম্। 'স:' এই শব্দের সহিত এই প্ৰকার সন্ধি বৈদিক ভাষার প্রচলিত। উৎ উদ্ধ: উত্তরাদিগভিষুখম ইতার্থ অঞ্চতি গচ্ছতি তম্ --- উদক্ষ -- উত্তরদিক এবাহিতং। অরিণাৎ---অচালরৎ--- 'ঝ' গতে) ইতি খাতো: । महिया--- महत्वन, चीत्र अष्टादन हे ार्थ: ।&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>বিহুট্টরা: --অধিকতর জ্ঞানিন: । সমুচা---সম সম্যক কক সুক্ত মন্ত্র ইত্যর্থ: তয়। ৰপুষ্টরাঃ--- স্বন্দরতর দেহশালিন:। ৰতৃথা--- যথা ৰতে।। সমঞ্জত:---সংগচ্ছস্ত:। অঞ্চগতে) ইতিধাতো: ! নাভা---ন(ভৌ। মধ্যয় নে ইত্যর্থ:। # ইত্রব্যেষ্ঠান --- ইত্র: ব্যেন্ততম: যেৰু তান্। ‘ক্যান’ ইত্যস্ত বিশেষণম্। পর্বতেন্ডা:--পর্বতবাসিতা: ইতার্থ:। কয়ান,---'নবাপান্। হুবসি---বিদধাসি। পণ্ডাাৰতঃ---গৃহবছলান্। নিঘণ্ট ওর অধ্যায় ৪ৰ্থ ৰগ গৃহৰাচি শব্দ তালিকায় ‘পন্ত্যম্’ এই শব্দ দৃষ্ট হয়। পতবস্ত:--গচ্ছস্ত:। নিঘণ্ট ২র অধ্যার ১৪শ বর্গে গতিকর্মবাচি শব্দ তালিকার 'পত্তি' এই শব্দ দৃষ্ট হয়। বিযেমিরে--- বমা: নিরামকা: অভুবন্। 7419_495191 হইয়া যায়। এই ইন্দ্রদেব বেদে বছস্থানে পর্বতবাসী বলিয়া পরিকীর্ত্তিত বিচিকিতে-জানাতি। সবাা---উত্তরদিয়াসিন ইতার্থ:। প্রাচীন:-প্রাচীদিয়াসিন:। বেদে সর্ব্ব বিভক্তয়: সন্তি ইতি বিভক্তিব্যত্যয়:। পশ্চা---পশ্চিম দিয়াসিব: ইতার্থ:। পাক্যা--- প্রশন্তা। 'পাক:' ইতি প্রশন্ত নামস্ পঠিতং নিষষ্ট ৩ ম অধ্যায় অষ্টম বর্গ। যুথানীতং--- তৃদানীতং। অগ্রাম্ — ভলেম। # অর্বাৰতঃ---অধবহলা:। নিঘন্ট ১ম অধ্যায় ১৪শ বর্গে অধবাচি শব্দ ডালিকায় 'बार्च।' मक पृष्ठे हरा। পরাৰতঃ --- দুরঃদশাৎ। নিঘণ্ট ওর অধ্যায় ২৬তি বর্গে দুরবাচি শব্দ তালিকায় ‘भारति’ अरं गम पृष्टे हम।&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>राना-- रान। 'इलनि वहलम्' इंडि अखयत्र नोर्षदम्।</p>
+<p>ক্রিবিম — কুপম । নিঘন্ট এয় অধ্যায় ২০'ডে বর্গে কুণবাচি শব্দ তালিকায় 'ক্রিবিঃ' শন্দ দৃষ্ট হয়। 'ক্রিবি' শন্দের উপাদানে ক্রিয়াবাচি 'কু' ধাতু এবং বিশেষার্থক 'বি' এই জংশ দৃষ্ট হয়। যাহা বিশিষ্ট ক্রিয়া বা কাধ্য এই ভাবের অভিব্যক্তি ক্রিবি শব্দের উপাদানে জড়িত র হিয়াছে। আর্ধ্যদিগের নিকট এক সময়ে কৃপের সমাদর কিরপ ছিল ভাহা কৃপৰাচি 'ক্রিৰি' শব্দ হইডেই বুঝা যায়।</p>
+<p>শরধ্যৈ---শরিতুম্---স্থায় ইত্যর্থঃ।</p>
+<p>হখী-হা। ভুবিধণি:--বলবান্। নিঘট ওয় অধ্যায় ১ম বর্গে বছ এই আর্থে ‘তুবি’ শব্দ দুষ্ট হয়।</p>
+<p>† পীপরঃ---পারর। মৃধঃ---সংগ্রামাৎ। নিষ্ণ্টু ২য় অধ্যায় ১১শ বর্গে সংগ্রাম- ৰাচি শন্দ তালিকা দেখ।&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>विष९--क्रांनछी। यही-यहि। ‘इन्म्नि वहनम्’ देजि मीर्य इम्। জলেঃ---মেৰন্ত। নিৰণ্টু ১ম অধ্যায় ১০ম বৰ্গে মেম্বৰাচি শব্দ তালিকা দেখ। महि-महर। পाथः-- जनम्। भूर्राम्-- भूर्रामिग्गामि। সধ্রাকৃ---সহ অঞ্চ্রীতি---সহগামি। কঃ---অকরোও। ब्रम् -- ब्रायायिवर्गम् । द्र्लभी -- अडगायिनी । অক্ষরাণাম---অবিনাশিনাম, সনাতনানাং। चाक्तात्रवम् - म डावालिम् ।&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p122-1">
+<p>-- 21950 -1 व्यद्वांठाजां देगनः न कृतः। 🗰 অজিরসাম --- অঙ্গম, অন্তান্তীতি হৃন্দরাব্যবশালিনাম্। माम-हर्षात्र । উলিয়ানাম -- গৰাম্। নিখত ২র অধ্যার ১১শ ধর্গ গোবাচি শব্দ তালিক দেখ।&#160;<a class="footnote-backref" href="#fnref:p122-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-1">
+<p>অধ-- অথ, অনস্থরম,। 20100-72010:1 তরণি:--- মুক্তি:. উদ্ধার: । মমত -- এছৰাতু। মদহৰ্ষে ইতি ধাতো:। न-हेव। जूब:-- जूर्याः। অভিধঃম-গতি গৃহম । ষেত্ৰ-ষাহ। ধরণা-স্তত্যা 'ধরিতা' ইতিন্তোত্নামহ নিগন্টে) পঠিতং। ইন্দু:--বজ্ঞ:। ইন্দুরিতি বজনামস্থ নিখন্টে ওয়াধ্যারে ১৭শ বর্গে পঠিতম্। আই -- বিশ্বারয়ামাস । विश्वा--- हेकनबहना। बनशीडि:---वान शीडि: वर्छन: कीवनबांदा। শ্বোহধ্বরে-দেবতানাং যত্তে। গোঃ--পৃথিব্যাः। পরিরে।খনা----পরি পরিতঃ রোধনা সামাসংস্থাপনং। বনধীতে) পুরা যজ্ঞ ছালক্ত নির্ণয়োনাসাঁৎ। ৰত্র ওত্র চিৎ হবিদীয়তেক্ম। অপগন্থায়াং,বনধীতৌতু হোমশালায়াঃ নির্ণয়ে: হতৃৎ। হৃত্যা- কর্মণা। অনুদ্যন-- প্রেদিনম্। অনর্বিশে--অনসঃ শকটস্ত বিষ্টুমনুষ্যঃ ত দৈয় ।&#160;<a class="footnote-backref" href="#fnref:p124-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. তৃতীয় অধ্যায়">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. তৃতীয় অধ্যায়
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. পঞ্চম অধ্যায়">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. পঞ্চম অধ্যায়
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=2060d6ffd1"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script src="../../assets/finder.js?v=bd147723e5"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
